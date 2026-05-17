@@ -1,0 +1,38 @@
+{
+  "id": "CC_movement_no_dust_afad",
+  "card_type": "static_safety_card",
+  "domain": "movement",
+  "phase": "trapped",
+  "title_tr": "Enkaz altında hareket etmeyin, toz kaldırmayın",
+  "title_en": "Under rubble: do not move, do not stir up dust",
+  "steps_tr": [
+    "Hareket etmeyin ve toz kaldırmayın.",
+    "Ağzınızı ve burnunuzu mendil ya da kıyafetinizle kapatın.",
+    "Kibrit ve çakmak yakmayın.",
+    "Hareket kabiliyetiniz kısıtlanmışsa çıkış için hayatınızı riske atacak hareketlere kalkışmayın."
+  ],
+  "steps_en": [
+    "Do not move and do not stir up dust.",
+    "Cover your mouth and nose with a handkerchief or clothing.",
+    "Do not light matches or lighters.",
+    "If your ability to move is restricted, do not attempt actions to escape that would risk your life."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Deprem Anında Neler Yapmalısınız?",
+    "url": "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Enkaz altında kaldıysanız"
+  },
+  "applies_when": [
+    "user is trapped under rubble",
+    "dust hazard present",
+    "possible gas leak"
+  ],
+  "do_not_use_when": [
+    "immediate fire risk requiring evacuation",
+    "user is on stable open ground"
+  ],
+  "evidence_note": "Verbatim from AFAD. Movement under unstable rubble destabilises debris and inhales lethal cement/silica dust. No-flame rule applies because of likely gas leaks in collapsed structures."
+}

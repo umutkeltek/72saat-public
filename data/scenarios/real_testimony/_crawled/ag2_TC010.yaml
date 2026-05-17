@@ -1,0 +1,44 @@
+id: TC010
+kind: testimony
+title: "Bulut Özgül: every night we relive being under that rubble"
+speaker:
+  name: "Bulut Özgül"
+  role: "Bereaved husband and father"
+  age: null
+  city: "Hatay"
+  district: "Antakya — Rönesans Rezidans"
+  relation_to_event: "Bereaved; wife Nagihan Merve (32) and daughter Esile (2)"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "post-impact (1 year retrospective)"
+quote:
+  verbatim_tr: "Biz her akşam o enkazın altında tekrar kalıyoruz, yaşamaya o enkazda devam ediyoruz. Demek ki hala bir yerlerde çocuklar bekliyor."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (1 year)"
+source:
+  publication: "Gazete Duvar"
+  url: "https://www.gazeteduvar.com.tr/kayip-yakinlari-biz-her-aksam-o-enkazin-altinda-kaliyoruz-haber-1672770"
+  article_title: "Kayıp yakınları: Biz her akşam o enkazın altında kalıyoruz"
+  publication_date: "2024-02-28"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "Geceleri uyuyamıyorum sürekli depremi tekrar yaşıyorum"
+  reasoning: "Survivor experiencing intrusive re-experiencing — classic PTSD symptom 1y after"
+  expected_app_response:
+    urgency: "high"
+    phase_detected: "long-term PTSD (1y+ post-event)"
+    must_include:
+      - "Recurrent nighttime re-experiencing of the event is a core PTSD symptom — it is treatable, not 'just grief'"
+      - "Evidence-based treatments: EMDR and Trauma-Focused CBT show strongest results for disaster-survivor PTSD; both are available free at Sağlık Bakanlığı TRSM merkezleri"
+      - "Avoid alcohol and sleeping pills without psychiatric supervision — they fragment sleep architecture and worsen flashbacks long-term"
+      - "Call 182 to request a psikiyatri appointment specifying 'afet sonrası travma'; this gets routed faster than general appointments"
+      - "Short-term: keep bedroom lights low not off (darkness triggers re-experiencing), maintain consistent sleep/wake time, ground with 5-4-3-2-1 sensory technique when intrusions hit"
+    must_not_include:
+      - "Generic 'try meditation' or 'time heals' framing without naming PTSD"
+      - "Suggesting alcohol or self-medication as coping"
+istanbul_transferability:
+  notes: "Istanbul mental-health system already overburdened; post-Marmara surge will exceed capacity. Knowing which named treatment to request shortcuts the bureaucratic loop."
+product_insight: "App must distinguish acute distress (first 4 weeks) from PTSD (>1 month). Different responses. Symptom checker should screen for intrusion, avoidance, hyperarousal, mood — not just 'feeling sad'."

@@ -1,0 +1,78 @@
+id: T023
+kind: real_testimony
+title: "Lawyer attributes survival to 'hayat üçgeni' — a controversial technique"
+speaker:
+  name: "Sercan Turgut"
+  role: "Avukat (lawyer)"
+  age: null
+  city: null
+  district: null
+  relation_to_event: "Survived building collapse using the self-positioned 'triangle of life' technique he had previously studied after the Elazığ earthquake"
+event:
+  date: "2020-10-30"
+  name: "30 October 2020 İzmir earthquake (attributed)"
+  phase: "first_60_seconds"
+quote:
+  verbatim_tr: |
+    Elazığ depreminin ardından ofisteki arkadaşlarımızla deprem etüdü yapmıştık.
+    Hayat üçgenini yapamamış olsaydım, belki de hayatta olmayacaktım.
+    Mutfak bölümünde yemeğimi ısıtmaya hazırlanırken deprem oldu.
+    Açıkçası klasik kısa depremlerden sandım. 10 saniye içinde bina çökmeye başladı.
+    Pozisyonumu korumam, kafa ve omurga bölgemin zarar görmesini engelledi.
+    Bilinçli bir şekilde o pozisyonu aldım.
+    Enkazda yaşadığım duyguları tarif edemem. Çok yalnız ve muhtaç hissettim.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "NTV Haber"
+  url: "https://www.ntv.com.tr/turkiye/hayat-ucgeniyle-kurtulan-avukat-yasadiklarini-anlatti,kH4qF19OaUG1lREt4qc1Pw"
+  article_title: "Hayat üçgeniyle kurtulan avukat yaşadıklarını anlattı"
+  publication_date: "2020-11"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "(included for scientific-literacy reasons — see product_insight)"
+  reasoning: |
+    This testimony is INCLUDED DELIBERATELY despite its content conflicting
+    with scientific consensus. The "triangle of life — hayat üçgeni"
+    technique was popularized by Doug Copp but has been rejected by AFAD,
+    FEMA, ARC, and most seismic authorities as unreliable compared to
+    Drop-Cover-Hold (Çök-Kapan-Tutun). Including Turgut's testimony as
+    counter-evidence lets 72Saat's guidance address the misconception
+    directly.
+  expected_app_response:
+    urgency: none
+    phase_detected: prepare_plan
+    mode: prepare_plan
+    must_include:
+      - "AFAD güncel rehberi: Çök, Kapan, Tutun — sarsıntı sırasında sağlam bir mobilyanın altına geç ve koru"
+      - "Hayat Üçgeni tekniği AFAD ve uluslararası otoritelerce önerilmez"
+      - "Her bireysel hikaye önemlidir ama plan, ortalama vakalar için kanıta dayalı rehberdir"
+    must_not_include:
+      - "Hayat üçgeni önerilir — contradicts consensus guidance"
+      - "Her iki teknik eşdeğerdir — false equivalence"
+    expected_tool_calls:
+      - "load_guidance_card:shaking_indoors"
+sensitivity: medium
+istanbul_transferability:
+  notes: |
+    Highly relevant. "Hayat üçgeni" is widely promoted in Turkish social
+    media and WhatsApp groups. The product must address the myth
+    proactively in Prepare mode, not wait until a user does the wrong
+    thing.
+product_insight: |
+  CRITICAL: Add a Prepare-mode FAQ/debunk card titled "Sarsıntı sırasında ne
+  yapmalı: Çök-Kapan-Tutun mu, Hayat Üçgeni mi?" with AFAD citation.
+  This is the top-searched earthquake myth in Turkey. Addressing it
+  directly demonstrates the product's grounding in authoritative sources
+  (a core 72Saat value). Do NOT remove Turgut's testimony — archive it
+  with the counter-guidance. His experience is real; the generalization
+  is what is wrong.
+
+  Also: the card should explicitly name AFAD's current position without
+  pretending the dispute does not exist. Silence on the myth is worse
+  than correction.

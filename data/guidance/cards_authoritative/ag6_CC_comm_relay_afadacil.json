@@ -1,0 +1,40 @@
+{
+  "id": "CC_comm_relay_afadacil",
+  "card_type": "static_safety_card",
+  "domain": "comm_relay",
+  "phase": "first_hour",
+  "title_tr": "112'ye ulaşamıyorsanız — AFAD Acil uygulaması",
+  "title_en": "If 112 voice fails — use AFAD Acil app",
+  "steps_tr": [
+    "GSM hatları yoğunsa veya sesli görüşme imkânınız yoksa, AFAD Acil mobil uygulamasını kullanın.",
+    "Uygulama, internet üzerinden 112 Acil Çağrı Merkezi'ne tek tuşla erişim sağlar.",
+    "Sesli konuşamıyorsanız, uygulama içindeki hazır mesajları kullanarak yardım talebinizi metin olarak iletin.",
+    "Uygulama konum servisini açık tutar; bulunduğunuz nokta otomatik olarak ekiplere iletilir.",
+    "Uygulamayı önceden indirin: telefon numaranızı, kısa mesajla gelen şifreyi ve TC kimlik numaranızı önceden girip konum yetkisi verin."
+  ],
+  "steps_en": [
+    "If GSM lines are congested or you cannot make a voice call, use the AFAD Acil mobile app.",
+    "The app provides one-button access to the 112 Emergency Call Centre over the internet.",
+    "If you cannot speak, send your request for help as text using the app's preset messages.",
+    "The app keeps location services active; your position is automatically transmitted to responders.",
+    "Install the app in advance: enter your phone number, the SMS verification code and TR ID, then grant location permission."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "AFAD Acil Mobil Uygulaması, Afet ve Acil Durumlarda, Daima Yanında!",
+    "url": "https://www.afad.gov.tr/afad-acil-mobil-uygulamasi-afet-ve-acil-durumlarda-daima-yaninda",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "AFAD Acil — internet üzerinden 112"
+  },
+  "applies_when": [
+    "voice 112 fails or busy",
+    "user is trapped or unable to speak",
+    "user can reach mobile data or wifi"
+  ],
+  "do_not_use_when": [
+    "voice 112 is reachable — voice is faster",
+    "app not installed in advance and no signal to install now"
+  ],
+  "evidence_note": "Verbatim text and protocol from AFAD's official AFAD Acil app announcement. Designed exactly for the failure mode where GSM voice channels saturate after a major event but data still passes, and for trapped people who cannot make audible calls."
+}

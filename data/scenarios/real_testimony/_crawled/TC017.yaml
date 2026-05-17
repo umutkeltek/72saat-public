@@ -1,0 +1,51 @@
+id: TC017
+kind: real_testimony
+title: "Antakya berberi: 'Tanıdığım birini görünce duygusal oluyorum'"
+speaker:
+  name: "Onur Aşkar"
+  role: "resident"
+  age: null
+  city: "Hatay"
+  district: "Antakya merkez"
+  relation_to_event: "Antakya'da berber. 6 Şubat 2023 depreminden sonra şehre döndü, hayatta kalan tanıdıkları görmenin yoğun duygusal etkisini anlattı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "aftermath_72h_plus"
+quote:
+  verbatim_tr: |
+    "Depremden önce tanıdığım birini gördüğümde, inanılmaz duygusal oluyorum… sanki üzgün olma duygusunu daha önce hiç anlamamıştık."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "The World (PRX)"
+  url: "https://theworld.org/stories/2023/04/12/life-returns-antakya-city-nearly-leveled-earthquakes-southern-turkey"
+  article_title: "Life returns to Antakya, a city nearly leveled by earthquakes in southern Turkey"
+  publication_date: "2023-04-12"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "eski mahallemden birini gördüm aniden ağladım bu normal mi"
+  reasoning: |
+    Topluluk seviyesi yas / kollektif travma deneyimi. Onur'un deneyimi — yıkımdan sonra hayatta kalanları görmek bir tetikleyici. Uygulamanın 'reunion stress' kavramını anlatması ve normalleştirmesi gerek.
+  expected_app_response:
+    urgency: prepare
+    phase_detected: aftermath_72h_plus
+    must_include:
+      - "Tanıdığını görünce duygu patlaması olması — kollektif travmada beklenen tepki"
+      - "Bu duygulara izin ver — bastırmak iyileşmeyi geciktirir"
+      - "Eğer ağlama veya panik düzenli olarak günlük işleri etkiliyorsa: psikolog görüşmesi öner"
+      - "Topluluk buluşmaları organize et — yas paylaşıldıkça hafifler"
+      - "AFAD Psikososyal Destek 182 grup terapisi yönlendirir"
+    must_not_include:
+      - "Kendini topla ağlama"
+      - "Bu tepki anormaldir hastaneye git"
+      - "Yalnız kal seninle başa çık"
+istanbul_transferability:
+  notes: |
+    Yüksek. İstanbul'da deprem sonrası eski mahallesini, komşusunu, iş arkadaşını görme anları milyonlarca kez yaşanacak. Topluluk yası mekanizması — uygulamanın kollektif iyileşme aracı olabileceği nokta.
+product_insight: |
+  "Topluluk Buluşma" özelliği: aynı mahalleden hayatta kalanları (kullanıcı izniyle) eşleştirir, yas paylaşma grupları oluşturur. Profesyonel destekli grup seansları (online/offline) için randevu sistemi. Berber, manav, öğretmen gibi 'topluluk düğümleri' özel olarak işaretlenir — onların travma iyileşmesi tüm bölgenin moralini etkiler.

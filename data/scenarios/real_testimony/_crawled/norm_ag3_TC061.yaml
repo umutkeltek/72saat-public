@@ -1,0 +1,60 @@
+id: TC061
+kind: real_testimony
+title: "Mukaddes Perihan (görme engelli kadın): 'Önce başörtüsünü ve uzun eteği aldım, sonra hayatta kalma malzemesini'"
+speaker:
+  name: Mukaddes Perihan
+  role: disabled
+  age: null
+  city: Adıyaman
+  district: Kahta
+  relation_to_event: "Görme engelli bir kadın olarak deprem anında başörtüsü ve uzun etek gibi kültürel-dini eşyaları acil hayatta kalma malzemesinden önce aldığını anlattı."
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş Mw7.7/7.6 depremleri"
+  phase: first_10_minutes
+quote:
+  verbatim_tr: |
+    "Olsaydı, birbirimize destek olurduk, birbirimizden öğrenirdik...
+    Bu destek olmadan kadınların hayatı daha zor."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: UN Türkiye
+  url: https://turkiye.un.org/en/255549-un-t%C3%BCrkiye-focuses-untold-stories-women-disabilities-earthquake-zone
+  article_title: "Mukaddes Perihan (görme engelli kadın): 'Önce başörtüsünü ve uzun eteği aldım, sonra hayatta kalma malzemesini'"
+  publication_date: null
+  retrieval_date: 2026-05-16
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: görme engelliyim deprem oldu ne almalıyım panik
+  reasoning: |
+    Bu senaryo, görme engelli bir kadın deprem sonrası acil eşya seçiminde kültürel ve dini ihtiyaçlarıyla intersectional bir şekilde karşılaştığını gösterir. Uygulamanın, engelli kullanıcıların özel ihtiyaçlarını (baston, ilaç, telefon) göz önünde bulundururken, başörtüsü gibi kimlik ve ruhsal destek öğelerini de önemsediği bir rehber sunması gerekir. Ayrıca, bilgiye erişim engellerini azaltmak için sesli ve büyük yazılı formatlar sağlanmalıdır.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_10_minutes
+    must_include:
+      - "acil eşya çantası hazırlanmalı"
+      - "baston ve ilaç alınmalı"
+      - "telefon ve powerbank alınmalı"
+      - "su ve yüksek kalorili atıştırmalık alınmalı"
+      - "başörtüsü gibi kültürel eşya alınabilir"
+    must_not_include:
+      - "sadece dua et"
+      - "acil durumda panik yapma"
+      - "her şeyi unutma"
+istanbul_transferability:
+  notes: |
+    İstanbul'da görme engelli kadın nüfusu yaklaşık 40.000 (ÖSYM/
+    İBB Sosyal Hizmetler 2023 tahmin). Olası deprem sonrası tek
+    başına çadır kentte yön bulamayacak, regl/temizlik gibi temel
+    sosyal görünürlük ihtiyaçları karşılanmayacak, aile-içi
+    cinsiyetlenmiş bakım yükü onu daha da bağımlı hale getirecek
+    risk grubu. Uygulama dayanışma ağına otomatik link vermeli.
+product_insight: |
+  Kesişimsellik (engelli + kadın + dini-pratiği olan) "ek özellik"
+  değil temel tasarım girdisi. Uygulama acil eşya kontrol listesini
+  kullanıcının kimlik profiline göre OTOMATIK güncellemeli — generic
+  liste etkisizdir. Ayrıca "kültürel/dini eşya almak normal"
+  güvencesi açık verilmeli; bu mesaj engelli kadın depremzedelerin
+  yaşadığı duygusal yükü hafifletir.

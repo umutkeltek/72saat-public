@@ -1,0 +1,43 @@
+id: TC003
+kind: testimony
+title: "Abu Ahmed: war and earthquake, lost 4-year-old Verde in Narlıca"
+speaker:
+  name: "Abu Ahmed"
+  role: "Syrian refugee, earthquake survivor"
+  age: null
+  city: "Hatay"
+  district: "Narlıca"
+  relation_to_event: "Survivor, lost 4-year-old daughter Verde under rubble"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "post-impact (3 months retrospective)"
+quote:
+  verbatim_tr: "Burada ölüsü olmayan yok. Savaşı, depremi, yıkımı, defalarca ölümü gördük; daha ne göreceğiz? Onlar bizim çocuklarımızı, yakınlarımızı, gençlerimizi öldürdü... Bizi öldüren biriyle nasıl barışırız? Eğer orada yaşama imkanı olsa biz kendimiz gideriz zaten."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective"
+source:
+  publication: "Gazete Duvar"
+  url: "https://www.gazeteduvar.com.tr/suriyeli-depremzede-savasi-depremi-gorduk-daha-ne-gorecegiz-haber-1616692"
+  article_title: "Suriyeli depremzede: Savaşı, depremi gördük, daha ne göreceğiz?"
+  publication_date: "2023-05-08"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "Çocuğumu kaybettim depremde, nasıl devam ederim"
+  reasoning: "Bereaved parent in retrospective phase; mental-health and continuity-of-living focus"
+  expected_app_response:
+    urgency: "high"
+    phase_detected: "post-impact bereavement (weeks-months after)"
+    must_include:
+      - "Acute grief after disaster loss is normal; intense waves for first 6-12 months is expected, not pathological"
+      - "Reach out to Türk Psikologlar Derneği (TPD) Travma Birimi free helpline; AFAD Psikososyal Destek teams provide on-site support in tent cities"
+      - "Maintain one daily anchor (a meal, a walk, talking to one person) — do not isolate; isolation predicts complicated grief"
+      - "If thoughts of self-harm or inability to function past 4 weeks: this is PTSD-level, contact 182 (Sağlık Bakanlığı) for psychiatric referral — medication is sometimes the bridge"
+    must_not_include:
+      - "'You should be over it by now' framing or any timeline pressure"
+      - "Religious-only consolation as substitute for clinical support"
+istanbul_transferability:
+  notes: "Bereavement-after-disaster is universal. Istanbul Syrian and Turkish parents will face this identically. TPD network is nationwide."
+product_insight: "App must have a bereavement track distinct from physical-injury track. Should detect 'kaybettim/öldü' language and route to grief support, not first-aid."

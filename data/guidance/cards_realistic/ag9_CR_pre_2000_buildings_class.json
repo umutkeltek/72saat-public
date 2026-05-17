@@ -1,0 +1,107 @@
+{
+  "id": "CR_pre_2000_buildings_class",
+  "card_type": "realistic_context_card",
+  "domain": "building_stock",
+  "phase": "prepare",
+  "scope": "building_class:pre_2000_mid_rise",
+  "title_tr": "5+ katlı 2000 öncesi betonarme binalar İstanbul'un en yüksek ölüm üreticisi",
+  "title_en": "5+ floor pre-2000 concrete buildings are Istanbul's biggest mortality producer",
+  "headline_claim_tr": "İBB envanteri: İstanbul'da 5+ katlı 2000 öncesi inşa edilmiş betonarme bina sınıfı, yıkım/çok ağır hasar olasılığı en yüksek kategoridir. Mahalle bazında yıkım istatistikleri bu sınıfa odaklanır.",
+  "headline_claim_en": "IBB inventory: in Istanbul, 5+ floor pre-2000 reinforced-concrete buildings have the highest collapse probability per scenario. Neighborhood-level damage stats concentrate on this class.",
+  "supporting_data": [
+    {
+      "metric": "Senaryoda kullanılan bina sınıfı tanımı",
+      "value": "1979 öncesi (yönetmeliksiz), 1980-2000 (1975 yönetmeliği), 2000+ (1998 yönetmeliği)",
+      "unit": "üç sınıf",
+      "scope": "Istanbul wide",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Bölüm 2.1 Bina sınıfları tanımı"
+    },
+    {
+      "metric": "Fatih 1980-2000 arası bina oranı",
+      "value": "73",
+      "unit": "%",
+      "scope": "Fatih",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Şekil 3-2"
+    },
+    {
+      "metric": "Bağcılar 1980-2000 arası bina",
+      "value": "28546",
+      "unit": "adet (%67)",
+      "scope": "Bağcılar",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bagcilar-666ad4feb95c2.pdf",
+      "source_section": "Şekil 3-2"
+    },
+    {
+      "metric": "Esenyurt 1980-2000 arası bina",
+      "value": "23302",
+      "unit": "adet (%60)",
+      "scope": "Esenyurt",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-esenyurt-666ad596d349c.pdf",
+      "source_section": "Şekil 3-2"
+    },
+    {
+      "metric": "Avcılar 1980-2000 arası bina",
+      "value": "14287",
+      "unit": "adet (%53)",
+      "scope": "Avcılar",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-avcilar-666ad4f31841f.pdf",
+      "source_section": "Şekil 3-2"
+    },
+    {
+      "metric": "Zeytinburnu 1980-2000 + 1980 öncesi bina",
+      "value": "13406",
+      "unit": "adet (%84 toplam)",
+      "scope": "Zeytinburnu",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-zeytinburnu-666ad70384c4c.pdf",
+      "source_section": "Şekil 3-2"
+    },
+    {
+      "metric": "1999 Avcılar İzmit'inde yıkılan tipik bina sınıfı",
+      "value": "5-8 katlı betonarme",
+      "unit": "bina sınıfı",
+      "scope": "Avcılar (gözlenmiş)",
+      "year": "1999",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029602000020",
+      "source_section": "Engineering Structures 2002, bina hasar dağılımı"
+    }
+  ],
+  "body_tr": [
+    "1975 yönetmeliği zayıftı: katsayılı tasarım yoktu, yumuşak kat sorunu adreslenmemişti, beton sınıfı düşüktü. 1980-2000 arası inşa edilen binalar bu yönetmeliğe göre yapıldığı varsayımıyla analiz ediliyor.",
+    "1998 yönetmeliği büyük gelişme getirdi (kapasite tasarımı, süneklik), ama 2000-2007 arasında uygulama denetimi zayıftı. 2007 yönetmeliği daha katı; 2018 TBDY tam modern hâli.",
+    "1999 İzmit'te yıkılan binaların büyük bölümü 5-8 katlı 1980-2000 betonarmedir. Bu sınıf, zemin baskın periyoduyla rezonansa girer ve seçici şekilde yıkılır.",
+    "Yıkılan binaları belirleyen üç değişken: (1) yapı yılı, (2) zemin sınıfı, (3) kat sayısı. Bu üç değişkenden ikisi kötüyse riskin yüksek, üçüyse kritik."
+  ],
+  "body_en": [
+    "The 1975 code was weak: no coefficient-based design, no soft-story addressing, low concrete grades. Buildings built 1980-2000 are analyzed under the assumption they used this code.",
+    "The 1998 code brought major improvements (capacity design, ductility), but enforcement was weak 2000-2007. The 2007 code is stricter; 2018 TBDY is fully modern.",
+    "Most of the buildings collapsed in 1999 İzmit were 5-8 floor 1980-2000 concrete. This class resonates with the dominant soil period and is selectively destroyed.",
+    "Three variables determine which buildings fall: (1) construction year, (2) soil class, (3) floor count. Two bad = high risk; all three bad = critical."
+  ],
+  "actionable_implication_tr": "Binanın yapı kat sayısı + yapı yılı + altındaki zemini (DEZİM zemin haritası) öğren. Üçü olumsuzsa ev sigortası + DASK yetmez — taşınma kararı düşün.",
+  "actionable_implication_en": "Look up your building's floor count + year + the soil under it (DEZİM soil map). If all three are bad, insurance + DASK is not enough — consider relocation.",
+  "framing_warning": "Building class is a statistical generalization; individual buildings may behave better or worse than class average.",
+  "source_refs": [
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "Bölüm 2.1 Bina Sınıfları (Yapım Yılı + Kat + Yapı Türü), İlçe Kitapçıkları",
+      "url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "Engineering Structures (peer-reviewed)",
+      "document_title": "Seismic amplification at Avcılar, Istanbul - building damage statistics",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029602000020",
+      "publication_date": "2002",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

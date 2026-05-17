@@ -1,0 +1,37 @@
+{
+  "id": "CC_psychosocial_caring_for_helpers",
+  "card_type": "static_safety_card",
+  "domain": "mental_health_stabilization",
+  "phase": "day_2_plus",
+  "title_tr": "Yardım edenlere bakım: kendin ve meslektaşların için",
+  "title_en": "Caring for Yourself and Your Colleagues (PFA helpers)",
+  "steps_tr": [
+    "Sen veya ailen kriz durumundan doğrudan etkilenmiş olabilir. Doğrudan dahil olmasan bile, yardım ederken gördüğün veya duyduğun şeylerden etkilenebilirsin. Bir yardımcı olarak kendi iyiliğine ekstra dikkat etmen önemlidir. Başkalarına en iyi şekilde bakabilmen için kendine bak.",
+    "Yardım etmek için hazırlanırken: olayın ve durumun temellerini öğren. Hangi yardımın mevcut olduğunu ve insanların ne tür ihtiyaçlarının olabileceğini düşün. Kendi tepkilerini ve sınırlarını anla.",
+    "Stresi yönet: sağlıklı çalışma ve yaşam alışkanlıkları. Dinlenme ve düşünme zamanı ayır.",
+    "Çocuklar (özellikle ergenler) yaratıcı yollar bulabilirler — yaşa uygun şekilde olayı temsil eden, ele alabilecekleri bir şeyle çözmelerini destekle. Yaşlı çocuklar ve ergenler kriz durumlarında genellikle yardım edebilir; durumda katkıda bulunmaları için güvenli yollar bulmak onların daha fazla kontrol hissetmesine yardımcı olabilir."
+  ],
+  "steps_en": [
+    "You or your family may be directly affected by the crisis situation. Even if you are not directly involved, you may be affected by what you see or hear while helping. As a helper, it is important to pay extra attention to your own wellbeing. Take care of yourself, so you can best take care of others!",
+    "Getting ready to help: Learn the basics of the event and the situation. Consider what help is available and what kinds of needs people may have. Understand your own reactions and limits.",
+    "Managing stress: Healthy work and life habits. Rest and reflection.",
+    "Remember that children also have their own resources for coping. Learn what these are and support positive coping strategies, while helping them to avoid negative coping strategies. Older children and adolescents can often help in crisis situations. Finding safe ways for them to contribute in the situation may help them to feel more in control."
+  ],
+  "source": {
+    "authority": "WHO",
+    "document_title": "Psychological first aid: Guide for field workers (WHO, War Trauma Foundation & World Vision International, 2011)",
+    "url": "https://www.who.int/publications/i/item/9789241548205",
+    "publication_date": "2011-01-01",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Chapter 4 — Caring for yourself & your colleagues; Sections 4.1 Getting ready to help, 4.2 Managing stress, 4.3 Rest and reflection"
+  },
+  "applies_when": [
+    "Volunteer helping after disaster",
+    "Family member supporting traumatized loved one",
+    "Local emergency worker for extended shifts"
+  ],
+  "do_not_use_when": [
+    "Acute moment when survivor needs immediate help — return to LOOK-LISTEN-LINK card"
+  ],
+  "evidence_note": "WHO authoritative. Compassion fatigue and helper burnout are recognized risks in disaster response; the WHO PFA guide dedicates a full chapter to this. Particularly relevant for Turkish AKUT volunteers and ordinary citizen responders working long unstructured hours."
+}

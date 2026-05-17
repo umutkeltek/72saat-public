@@ -1,0 +1,73 @@
+{
+    "request_id": "live-gas",
+    "model_calls_made": 0,
+    "extracted_state": null,
+    "tool_calls": [],
+    "action_card": {
+        "id": "universal_gas_smell_fallback",
+        "card_type": "universal_fallback",
+        "title": {
+            "tr": "Gaz kokusu \u2014 yap\u0131lmas\u0131 gereken minimum",
+            "en": "Gas smell \u2014 the irreducible minimum"
+        },
+        "applies_when": {
+            "hazards": [
+                "gas_smell"
+            ],
+            "OR_retrieval_returned_zero": true
+        },
+        "rationale": "Fail-closed default when gas smell is detected. AFAD/IFRC verbatim: zero ignition sources, ventilation, evacuation.",
+        "steps": {
+            "tr": [
+                "Ate\u015f, kibrit, \u00e7akmak veya k\u0131v\u0131lc\u0131m \u00fcretebilecek hi\u00e7bir \u015fey yakmay\u0131n.",
+                "Ayd\u0131nlatma i\u00e7in telefonun ekran \u0131\u015f\u0131\u011f\u0131n\u0131 dahi a\u00e7may\u0131n.",
+                "Elektrik anahtar\u0131na dokunmay\u0131n. Buzdolab\u0131, aspirat\u00f6r, ocak \u2014 hi\u00e7bir cihaz\u0131 \u00e7al\u0131\u015ft\u0131rmay\u0131n.",
+                "Camlar\u0131 a\u00e7\u0131n, kap\u0131y\u0131 a\u00e7\u0131k b\u0131rak\u0131n.",
+                "Hemen binay\u0131 terk edin.",
+                "D\u0131\u015far\u0131 \u00e7\u0131kt\u0131ktan sonra \u0130GDA\u015e/AFAD'a bildirin."
+            ],
+            "en": [
+                "Do not light fire, match, lighter, or anything that can spark.",
+                "Do not turn on any light, not even your phone screen.",
+                "Do not touch electrical switches. Do not start any appliance \u2014 fridge, fan, stove.",
+                "Open windows, leave the door open.",
+                "Leave the building immediately.",
+                "After exiting, report to \u0130GDA\u015e/AFAD."
+            ]
+        },
+        "boundary_note": {
+            "tr": "72Saat canl\u0131 s\u0131z\u0131nt\u0131 tespiti yapamaz. Bu ad\u0131mlar AFAD/IFRC protokol\u00fcnden t\u00fcretilmi\u015ftir.",
+            "en": "72Saat cannot detect live leaks. These steps derive from AFAD/IFRC protocol."
+        },
+        "source_refs": [
+            {
+                "authority": "AFAD",
+                "document_title": "Deprem \u00d6ncesi, An\u0131 Ve Sonras\u0131 \u00d6nlemini Al, G\u00fcvende Kal",
+                "url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-onlemini-al-guvende-kal",
+                "language": "tr"
+            },
+            {
+                "authority": "IFRC",
+                "document_title": "Gas / fire hazard card \u2014 IFRC Earthquakes chapter",
+                "url": "https://www.ifrc.org/sites/default/files/2021-06/13-EARTHQUAKE-HR.pdf",
+                "language": "en"
+            }
+        ],
+        "review_status": "draft_kernel_fallback"
+    },
+    "refusal": null,
+    "situation_state": {
+        "entrapment": [],
+        "hazards": [
+            "gas_smell"
+        ],
+        "medical": [],
+        "comms": [],
+        "dependents": [],
+        "official_channel_viability": "unknown"
+    },
+    "kernel_only_path": true,
+    "substituted": false,
+    "fallback_used": "universal_gas_smell_fallback",
+    "forbidden_violations": []
+}

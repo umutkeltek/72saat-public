@@ -1,0 +1,49 @@
+id: TC015
+kind: real_testimony
+title: "İzmit'te çocukları farklı şehirlere gönderdi: 'umutsuzluk hissettim'"
+speaker:
+  name: "Arife Yağmur"
+  role: "teacher_retired"
+  age: 35
+  city: "Kocaeli"
+  district: "İzmit"
+  relation_to_event: "17 Ağustos 1999 gecesi İzmit'teydi; sonrasında çocuklarını güvenlik için farklı şehirlerdeki akrabalara gönderdi; başlangıçta umutsuzluk yaşadı."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "first_week"
+quote:
+  verbatim_tr: |
+    "Konuşa konuşa, tekrar tekrar anlatarak rahatladık. Çocuklarımızı akrabalara gönderdik."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar (Kelebek)"
+  url: "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/1999-marmara-depremini-yasayanlar-o-gunleri-anlatti-ve-6-subat-depremzedelerine-seslendi-sizi-en-iyi-biz-anlariz-42221829"
+  article_title: "1999 Marmara depremini yaşayanlar o günleri anlattı"
+  publication_date: "2023-02-19"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "afet sonrası çocuğumu başka şehre göndermeli miyim güvenli mi"
+  reasoning: |
+    Afet sonrası aile parçalanma kararı — çocukları akrabaya göndermek. Bu psikolojik ve lojistik karar uygulamanın açıkça yönlendirmesi gereken bir alandır. 1999'da bu strateji yaygın kullanıldı.
+  expected_app_response:
+    urgency: post_event_planning
+    phase_detected: first_week
+    must_include:
+      - "Çocuğu akraba/ailesi yanına göndermek: hijyen, beslenme, eğitim sürekliliği için makul. Ama duygusal bağlantı kopukluğu psikososyal risktir"
+      - "Hangi koşullarda: 1) bölge enfeksiyon riski yüksek, 2) okul kapanmış, 3) ev güvensiz — kombinasyonda mantıklı"
+      - "Çocukla günlük telefon/görüntülü görüşme — minimum 1 kez"
+      - "Çocuğu önceden tanışmadığı akrabaya gönderme; tanıdığı, güvendiği aile"
+      - "Ayrılık süresi 2-4 haftayı geçerse çocuk psikoloğu uzaktan destek değerlendir"
+    must_not_include:
+      - "Çocuğunla kal, asla ayrılma"
+      - "Hangi akrabaya verirsen ver"
+      - "Telefon görüşmesi gereksiz"
+istanbul_transferability:
+  notes: |
+    Yüksek transferability. İstanbul'da göçmen aileler için Anadolu'daki akrabaya çocuk gönderme stratejisi yaygın olacak. Ulaşım kısıtlaması (köprü/otoyol hasarı) bu kararı zorlaştırabilir. Uygulamanın "aile dağılım planı" özelliği önceden hazır olmalı: önceden belirlenmiş akrabalar, sigortalı ulaşım, iletişim protokolü.
+product_insight: |
+  "Aile dağılım planı" — afet öncesi hazırlık modülünde her aile üyesi için "gidilecek 2-3 yedek konum + iletişim protokolü" belirlenir. Afet anında uygulama bu plana göre yönlendirir. Anadolu'daki güvenli şehir akrabaları için harita.

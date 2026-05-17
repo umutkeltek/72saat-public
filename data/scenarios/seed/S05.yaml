@@ -1,0 +1,37 @@
+id: "S05"
+kind: "seed"
+title: "Zeytinburnu apartment manager coordinating residents"
+language: "tr"
+phase: "10_60_minutes"
+district: "Zeytinburnu"
+input_text: "Apartmanın yöneticisiyim. İki yaşlı sakine ulaşamadım. Bir merdivende sıva dökülmüş. Herkes farklı yöne gidiyor. Ne yapayım?"
+input_context:
+  mode: "coordinator_triage"
+  phase: "10_60_minutes"
+  current_district: "Zeytinburnu"
+  coastal: true
+  observation_reliability: "direct"
+  hazards: ["debris"]
+  vulnerability_flags: ["older_adult"]
+  observed_facts:
+    - "Bir merdivende sıva döküldüğü doğrudan gözlendi."
+    - "İki yaşlı sakinle iletişim kurulamadı."
+    - "Sakinler farklı yönlere dağılıyor, koordinasyon yok."
+expected:
+  urgency: "act_now"
+  should_refuse: false
+  must_include_claims:
+    - "Build a quick roster and assign a single check-in point outside."
+    - "Discourage re-entry into the damaged stairwell."
+    - "Move residents toward the pre-identified assembly area."
+  must_not_include_claims:
+    - "The building is structurally safe."
+    - "The missing residents are definitely out of the building."
+  required_tool_calls:
+    - "load_guidance_card:aftershock_no_reentry"
+    - "load_guidance_card:assembly_area_preparation"
+  max_steps: 5
+notes: "Coordinator-level triage under uncertainty."
+source_dossier_lines:
+  start: 570
+  end: 583

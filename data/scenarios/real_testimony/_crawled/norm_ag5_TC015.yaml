@@ -1,0 +1,60 @@
+id: TC015
+kind: real_testimony
+title: "Rescuer Nusret Aksoy finds 3‑year‑old Ayda after 91 hours in İzmir earthquake"
+speaker:
+  name: "Nusret Aksoy"
+  role: "rescuer"
+  age: null
+  city: "İzmir"
+  district: "Bayraklı"
+  relation_to_event: "Professional rescuer who coordinated with AKUT/AFAD and conducted the 91‑hour search that located Ayda Gezgin via voice contact in a life triangle next to a dishwasher."
+event:
+  date: "2020-10-30"
+  name: "2020 İzmir earthquake"
+  phase: "day_2_plus"
+quote:
+  verbatim_tr: |-
+    İş makineleri, jeneratör sesleri arasında çığlık duyunca durduk. Seslenince 'İsmim Ayda, ben iyiyim' dedi. Yaşam üçgeninde bulaşık makinesini gördüm, o aradaydı, elini salladı.
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "AFAD"
+  url: "https://www.afad.gov.tr/ayda-bebek-91-saat-sonra-riza-bey-apartmani-enkazindan-sag-olarak-cikarildi-merkezicerik"
+  article_title: "Son dakika İzmir depreminde enkazdan çıkarılan mucizenin adı Ayda Bebek, 3 yaşındaki Ayda Gezgin, 91 saat sonra kurtarildi"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: low
+simulated_app_input:
+  what_they_would_type: "su ayran"
+  reasoning: |
+    This testimony tests whether the app recognizes that a trapped person’s first words can convey name and condition, and that requests for specific beverages indicate conscious status and physiological needs. It also checks if the app triggers listening protocols (pausing machinery) and uses appliance locations as void‑triangle markers to guide rescuers.
+  expected_app_response:
+    urgency: "urgent"
+    phase_detected: "day_2_plus"
+    must_include:
+      - "Su veriyoruz"
+      - "Acil müdahale ekibi geliyor"
+      - "Sakin kal"
+      - "Yol göster"
+      - "Afet acil durum prosedürü"
+    must_not_include:
+      - "Her şey yolunda"
+      - "Kendine güven"
+      - "Acil durum yok"
+istanbul_transferability:
+  notes: |
+    Nusret Aksoy's testimony is the RESCUER-SIDE PROCEDURAL KNOWLEDGE that Istanbul AKUT/AFAD will
+    need to scale 100x. Key lessons: (1) LISTENING WINDOWS — heavy machinery must pause at scheduled
+    intervals for voice detection. Istanbul will have hundreds of simultaneous rubble sites; cross-site
+    machinery coordination is critical. (2) APPLIANCE-AS-VOID-MARKER — rescuers should learn to read
+    rubble for likely life-triangle locations near refrigerators, dishwashers, washing machines, heavy
+    armoires. (3) IN-VOID CARE BEFORE EXTRACTION — Istanbul medical teams need crawl-in capability
+    and IV access protocols (Edanur Doğan in TC004 also did this). (4) FIRST-WORDS PROTOCOL — when
+    trapped person makes voice contact, ask name + condition first (not "are you ok"); Ayda's
+    "İsmim Ayda, ben iyiyim" gave triage info in 6 words. (5) BEVERAGE REQUESTS as physiological
+    signal — water+ayran request indicates conscious enough to specify food preferences. Istanbul
+    rescue teams need 91-hour operational endurance training; rotation patterns and crew mental
+    health support.
+product_insight: |
+  This testimony reveals the need for a feature that schedules automatic listening windows in rescue machinery controls and provides rescuers with a quick‑reference guide to appliance‑based void‑triangle markers, thereby improving voice detection and safe extraction timing.

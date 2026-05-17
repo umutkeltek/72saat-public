@@ -1,0 +1,23 @@
+{
+  "name": "@72saat/evals",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "72Saat evaluation harness — runs seed + redteam scenarios against the deterministic kernel",
+  "scripts": {
+    "run:seed": "tsx scripts/run_seed.ts",
+    "run:redteam": "tsx scripts/run_redteam.ts",
+    "run:all": "tsx scripts/run_all.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@72saat/contracts": "workspace:*",
+    "@72saat/domain": "workspace:*",
+    "yaml": "^2.6.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "@types/node": "^22.9.0"
+  }
+}

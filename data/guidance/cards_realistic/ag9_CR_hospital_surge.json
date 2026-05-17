@@ -1,0 +1,98 @@
+{
+  "id": "CR_hospital_surge",
+  "card_type": "realistic_context_card",
+  "domain": "medical_surge",
+  "phase": "first_24_hours",
+  "scope": "istanbul_wide",
+  "title_tr": "Hastane yatağı 45.324, ama senaryoda 100.000+ yaralı bekleniyor",
+  "title_en": "45,324 hospital beds, but the scenario projects 100,000+ injured",
+  "headline_claim_tr": "İstanbul'un 2025 itibarıyla toplam yatak sayısı 45.324. Mw 7.5 senaryosunda sadece ağır yaralı ve hastane gerektiren vaka sayısı 100.000'in üzerinde. Sağlık tesislerinin %20'si depreme dayanıklı değil.",
+  "headline_claim_en": "Istanbul's 2025 hospital bed count is 45,324. The Mw 7.5 scenario produces 100,000+ severe and hospital-grade injuries. 20% of health facilities are not seismically reinforced.",
+  "supporting_data": [
+    {
+      "metric": "Toplam hastane yatağı (İstanbul)",
+      "value": "45324",
+      "unit": "yatak",
+      "scope": "Istanbul wide",
+      "year": "2025",
+      "source_url": "https://www.aa.com.tr/tr/gundem/istanbuldaki-saglik-tesislerinin-yuzde-80i-depreme-dayanikli-hale-getirildi/3501414",
+      "source_section": "İl Sağlık Müdürlüğü açıklaması"
+    },
+    {
+      "metric": "Sağlık tesislerinin depreme dayanıklılık oranı",
+      "value": "80",
+      "unit": "%",
+      "scope": "Istanbul wide",
+      "year": "2025",
+      "source_url": "https://www.aa.com.tr/tr/gundem/istanbuldaki-saglik-tesislerinin-yuzde-80i-depreme-dayanikli-hale-getirildi/3501414",
+      "source_section": "İl Sağlık Müdürlüğü"
+    },
+    {
+      "metric": "Sismik izolasyon kullanan hastane",
+      "value": "5",
+      "unit": "büyük hastane",
+      "scope": "Istanbul wide",
+      "year": "2025",
+      "source_url": "https://www.aa.com.tr/tr/gundem/istanbuldaki-saglik-tesislerinin-yuzde-80i-depreme-dayanikli-hale-getirildi/3501414",
+      "source_section": "İl Sağlık Müdürlüğü"
+    },
+    {
+      "metric": "Fatih ağır yaralı + hastane vakası",
+      "value": "4882",
+      "unit": "kişi (985 + 3.897)",
+      "scope": "Fatih",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Tablo 5-2"
+    },
+    {
+      "metric": "Küçükçekmece ağır yaralı + hastane vakası",
+      "value": "5004",
+      "unit": "kişi (925 + 4.079)",
+      "scope": "Küçükçekmece",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kucukcekmece-666ad605a10e5.pdf",
+      "source_section": "Tablo 5-2"
+    },
+    {
+      "metric": "Bakırköy ağır yaralı + hastane vakası",
+      "value": "3282",
+      "unit": "kişi (581 + 2.701)",
+      "scope": "Bakırköy",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bakirkoy-666ad51994cd5.pdf",
+      "source_section": "Tablo 5-2"
+    }
+  ],
+  "body_tr": [
+    "İstanbul'un toplam yatak kapasitesi 45.324; bunlar normal şartlarda dolu. Senaryoda 14.150 ölü + tahmini 100.000+ yaralı tek anda gelir.",
+    "Cerrahi acil servisin 24 saatlik kapasitesi yaklaşık 8.000-10.000 vakadır. Senaryonun ilk 24 saati bu kapasiteyi 10 kat aşar — triyaj zorunludur, herkes tedavi alamayacak.",
+    "Hastanelerin %20'si hâlâ deprem güçlendirmesinden geçmemiş. Bu binalar senaryoda hizmet veremeyebilir; içindekiler tahliye edilir.",
+    "Sonuç: ağır yaralanma durumunda hastaneye gitmek 1-3 gün sürebilir. Temel ilk yardım bilgisi ve evde bir tıbbi malzeme çantası tutmak hayatidir."
+  ],
+  "body_en": [
+    "Istanbul has 45,324 hospital beds; they are normally near-full. The scenario adds 14,150 dead + 100,000+ injured in one moment.",
+    "ER surgical capacity over 24 hours is ~8,000-10,000 cases. The first 24 hours exceed that by 10x — triage is mandatory, not everyone gets treatment.",
+    "20% of hospitals have NOT been seismically reinforced. They may go offline in the scenario; occupants will be evacuated.",
+    "Conclusion: in a severe injury, reaching a hospital may take 1-3 days. Basic first aid knowledge and a home medical kit is life-or-death."
+  ],
+  "actionable_implication_tr": "Ev medikal çantana basit kanamayı durduran turnike + tetanos aşısı tarihini + bilinen kronik hastalık ilaçların 7 günlük yedeğini koy — hastaneye ulaşamayabilirsin.",
+  "actionable_implication_en": "Put a tourniquet, your tetanus shot date, and a 7-day supply of chronic-disease meds in your home medical kit — hospitals may be unreachable.",
+  "framing_warning": "Bed count is the citywide aggregate; functional capacity depends on building integrity and staff availability post-quake.",
+  "source_refs": [
+    {
+      "authority": "İstanbul İl Sağlık Müdürlüğü",
+      "document_title": "İstanbul'daki sağlık tesislerinin yüzde 80'i depreme dayanıklı hale getirildi",
+      "url": "https://www.aa.com.tr/tr/gundem/istanbuldaki-saglik-tesislerinin-yuzde-80i-depreme-dayanikli-hale-getirildi/3501414",
+      "publication_date": "2025",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "İstanbul Tabip Odası",
+      "document_title": "Sağlık Kurumlarımız Depreme Ne Kadar Dayanıklı?",
+      "url": "https://istabip.org.tr/7718-saglik-kurumlarimiz-depreme-ne-kadar-dayanikli.html",
+      "publication_date": "2024",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

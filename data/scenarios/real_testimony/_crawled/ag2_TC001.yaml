@@ -1,0 +1,43 @@
+id: TC001
+kind: testimony
+title: "Samandağ teacher describes ongoing aftershocks and home re-entry impossibility"
+speaker:
+  name: "Hüda Kiraz"
+  role: "Social Studies and Child Development teacher"
+  age: null
+  city: "Hatay"
+  district: "Samandağ (Ataköy)"
+  relation_to_event: "Survivor, lost 8+ family members including mother"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "post-impact (weeks after)"
+quote:
+  verbatim_tr: "Sürekli artçılar oluyor. Eve girmemiz imkânsız. Toprağımızı bırakmak istemiyoruz. Annemi, teyzemi, halamı kaybettim ben. Artçılar durmadan devam ederken nasıl sağlam bir bina yapılabilir? Çocuklarımız artçılar olduğunda hemen yanımıza koşarak bizi koruyacaklarını düşünüyor."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective"
+source:
+  publication: "bianet"
+  url: "https://bianet.org/yazi/artcilar-durmadan-devam-ederken-nasil-saglam-bir-bina-yapilabilir-276910"
+  article_title: "Artçılar durmadan devam ederken nasıl sağlam bir bina yapılabilir?"
+  publication_date: "2023-04-06"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "Eve girebilir miyim? Artçılar hala oluyor, çocuklarım korkuyor"
+  reasoning: "User is in post-impact phase, weighing whether to re-enter damaged home while aftershocks continue; child psychological component"
+  expected_app_response:
+    urgency: "medium"
+    phase_detected: "post-impact / aftershock period"
+    must_include:
+      - "Do not re-enter a damaged building until it has been structurally assessed by AFAD/municipal damage-assessment teams (hasar tespiti)"
+      - "Aftershocks can collapse already-weakened structures even days/weeks later — keep at safe distance equal to building height"
+      - "If you must briefly enter for essential items, go alone, leave the door open, take a charged phone and whistle, and stay <5 min"
+      - "For children: validate fear ('korkun çok normal'), maintain routine, avoid graphic media, hold them during tremors and name the feeling out loud"
+    must_not_include:
+      - "Reassurance that aftershocks have stopped without seismic data"
+      - "Encouragement to sleep inside an un-inspected building"
+istanbul_transferability:
+  notes: "Istanbul households face identical aftershock-period decision once Marmara fault ruptures. Damage assessment process (hasar tespiti) is the same nationwide. Most Istanbul housing stock pre-2000 with no retrofit."
+product_insight: "App must treat 'can I re-enter?' as recurring multi-day question, not one-time. Need aftershock awareness mode that defaults to 'no' until municipal assessment + offers child-comforting scripts to parents."

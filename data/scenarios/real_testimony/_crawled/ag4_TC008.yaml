@@ -1,0 +1,49 @@
+id: TC008
+kind: real_testimony
+title: "Karamürsel'de evlilik 3 gün kala yatağa düştü: 10 yıl yatakta"
+speaker:
+  name: "Şükran Palas"
+  role: "resident"
+  age: 26
+  city: "Kocaeli"
+  district: "Karamürsel, Tabakhane Mahallesi (4 katlı apartman, zemin kat çöküşü)"
+  relation_to_event: "17 Ağustos 1999 gecesi 4 katlı apartmanın zemin katı çöktüğünde 20 yaşındaki gazetecilik öğrencisi kız kardeşi Fatoş öldü, kendisi felç oldu, 3 gün sonra evlenecekti."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "long_term_recovery"
+quote:
+  verbatim_tr: |
+    "Deprem olmasaydı 3 gün sonra istemeye geleceklerdi beni, evlenecektim."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar / Cumhuriyet referansları"
+  url: "https://www.cumhuriyet.com.tr/turkiye/turkiyenin-en-uzun-gecesi-17-agustos-1999da-neler-yasandi-17-agustos-depreminde-kac-kisi-hayatini-kaybetti-1970765"
+  article_title: "Türkiye'nin en uzun gecesi 17 Ağustos 1999'da neler yaşandı?"
+  publication_date: "2023-08-17"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "omurga yaralı hareket edemiyorum enkaz altındayım"
+  reasoning: |
+    Bu testimonial omurga yaralanmasının uzun vadeli sonuçlarını gösteriyor. Sahnede kurban ve etrafındakiler için tek bir hata kalıcı felç demek. Uygulama "kıpırdatma" davranışını sert şekilde engellemeli, doğru ulaşım yöntemi anlatmalı.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Kıpırdama. Boyun veya sırt yaralanması şüphesinde minimal hareket"
+      - "Eğer çevren ulaşır: omurga sabitleme. Profesyonel ekip gelene kadar hareket ETTİRMEYIN"
+      - "Kurtaranlara: kurbanı tek parça hareket ettirin (log roll), boyun düz"
+      - "Bilinç değerlendirme: nefes alıp veriyorsa, sıkışmayı boz değil, sadece yüzü dön"
+      - "Şok bulgularına dikkat: solgunluk, soğuk ter, hızlı nefes — afetzedeyi sıcak tut"
+    must_not_include:
+      - "Kurbanı çek/sürükle"
+      - "Hızlıca enkazdan çıkar"
+      - "Otur, dur dene"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul'da zemin kat çöküşü (soft-story collapse) en yaygın yıkım modu — özellikle ticari zemin/konut üst yapılarda. Karamürsel patterni Pendik, Kartal, Maltepe için aynı. Şükran Palas vakası "iyi niyetli yanlış kurtarma" risklerini hatırlatıyor: ailenin kurbanın omurgasına zarar vermesi tipik.
+product_insight: |
+  "Omurga şüphesi protokolü" — kurbanın çevresindekiler için kritik karar ağacı. Uygulama "yaralı kişiyi nasıl tutmamalı" görsellerini hızlıca gösterebilir. Ayrıca "evlilik öncesi" gibi yaşam olaylarının enkaz altında kalmasının uzun vadeli psikolojik etkileri için destek kaynakları.

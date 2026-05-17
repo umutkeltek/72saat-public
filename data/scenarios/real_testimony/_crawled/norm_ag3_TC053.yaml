@@ -1,0 +1,34 @@
+id: TC053
+kind: real_testimony
+title: "Eylem Şahle: Protezi kırıldı, aylarca tekerlekli sandalye tepesinde oturdu"
+speaker:
+  name: "Eylem Şahle"
+  role: "disabled"
+  age: 44
+  city: "Hatay"
+  district: "Harbiye Mahallesi"
+  relation_to_event: "Eylem Şahle was lying in bed during the earthquake when her prosthetic leg broke; she remained seated on her wheelchair for months due to lack of accessible facilities and was forced to enter her damaged home to meet her needs."
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş Mw7.7/7.6 earthquakes"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |-
+    Deprem olduğunda yataktaydım. Şiddetli sallantıda kalkamadım,
+    sağ protez bacağım kırıldı. Aylarca sandalye tepelerinde oturdum
+    protezim kırıldığı için. Engelliye uygun tuvalet ve banyo
+    yoktu, ihtiyaçlarımı görmek için hasarlı evime girmek zorunda kaldım.
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "9.Köy"
+  url: "https://9koy.org/engelliler-ve-depremde-yasananlar.html"
+  article_title: "Eylem Şahle: Protezi kırıldı, aylarca tekerlekli sandalye tepesinde oturdu"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "protezim kırık asansör çalışmıyor aşağı inmem gerekiyor tuvalet lazım"
+  reasoning: |
+    This testimony highlights the critical failure of vertical evacuation routes for wheelchair and prosthetic users when elevators are non‑functional after an earthquake. It also reveals the urgent need for accessible sanitation and rapid equipment repair services, which are often overlooked in generic disaster advice. Testing the app with this scenario ensures it prioritizes equipment‑dependent users, provides clear instructions

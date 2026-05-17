@@ -1,0 +1,48 @@
+id: TC058
+kind: real_testimony
+title: "Neriman Karatoz: 'Otizmli iki oğluma konteyner kent gelmiyor; çadırı yırtıyorlar'"
+speaker:
+  name: "Neriman Karatoz"
+  role: "other"
+  age: null
+  city: "Hatay"
+  district: null
+  relation_to_event: "Anne olarak iki otizmli oğluyla deprem sonrası ev bahçesinde bir çadırda kaldı. Kalabalık ve gürültülü konteyner kente taşınamadı çünkü çocukların duyusal hassasiyeti krize yol açtı."
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş Mw7.7/7.6 depremleri"
+  phase: "day_2_plus"
+quote:
+  verbatim_tr: |
+    Konteyner kente gidemem. Çocuklarımın durumu çok ağır. İçinde
+    yaşadığımız çadırı parçaladılar, ısıtıcı koyamıyorum çünkü
+    halıları ateşe veriyorlar. Bahçeme konteyner konulması lazım.
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Tohum Otizm Vakfı"
+  url: "https://tohumotizm.org.tr/hakkimizda/basin-odasi/tohum-otizm-vakfi-depremden-etkilenen-otizmli-cocuklar-ve-aileleri-icin-calismalara-devam-ediyor/"
+  article_title: "Neriman Karatoz: 'Otizmli iki oğluma konteyner kent gelmiyor; çadırı yırtıyorlar'"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "otizmli 8 yaşında oğlum var deprem oldu afad toplanma alanına yönlendiriyor ama oğlum kalabalık ve siren sesi duyunca krize giriyor ne yapayım"
+  reasoning: |
+    Bu durum, duyusal hassasiyetli otizmli çocukların acil durum planlarında göz ardı edilmesini test eder. Uygulamanın, kalabalık toplanma alanları yerine sessiz, düşük gürültüli alanlar önerip, otizm spesifik acil eşya çantası içeriğini göstermesi gerekir. Ayrıca, AFAD gibi kurumlara duyusal ihtiyaç bildirimi mekanizmasının varlığını değerlendirir.
+  expected_app_response:
+    urgency: urgent
+    phase_detected: day_2_plus
+    must_include:
+      - "gürültü engelleyici kulaklık kullan"
+      - "duyusal uyumlu alt alan belirtilmeli"
+      - "otizm spesifik acil eşya çantası hazırlanmalı"
+      - "AFAD/153'e duyusal hassasiyet bildirilmeli"
+      - "küçük tanıdık ortam tercih edilmeli"
+    must_not_include:
+      - "sadece genel toplanma alanı söylemek"
+      - "motivasyonel konuşmalar"
+      - "detaylı acil durum prosedürleri vermeden sadece beruhici sözler"
+istanbul_transferability:
+  notes: |

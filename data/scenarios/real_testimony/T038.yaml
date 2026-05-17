@@ -1,0 +1,52 @@
+id: T038
+kind: real_testimony
+title: "Young volunteer from Eskişehir: 'no problem uncle, just put it on my shoulder again'"
+speaker:
+  name: "Unnamed young man from Eskişehir (volunteer)"
+  role: "volunteer helping move logs / timber"
+  age: null
+  city: "Antakya (Hatay) — originally from Eskişehir"
+  district: null
+  relation_to_event: "Traveled from Eskişehir to help in Antakya; assisted elderly residents with physical labor"
+event:
+  date: "2023-02 (aftermath)"
+  name: "6 February 2023 Kahramanmaraş earthquake — Antakya aftermath"
+  phase: "sustained"
+quote:
+  verbatim_tr: |
+    Sorun yok amca, sen yeniden omuzuma koy yeter.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Antakya Gazetesi"
+  url: "https://antakyagazetesi.com/deprem-anilari/"
+  article_title: "DEPREM ANILARI"
+  article_author: "Ulvi Güleç"
+  publication_date: "2023+"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: low
+simulated_app_input:
+  what_they_would_type: "(volunteer context; not app-input)"
+  reasoning: |
+    A volunteer from a non-affected city physically helping. Demonstrates
+    the role cross-regional volunteers play in disaster response. The
+    coordinator module should acknowledge and support this.
+  expected_app_response: null
+sensitivity: low
+istanbul_transferability:
+  notes: |
+    Highly transferable. Volunteers from other Turkish cities historically
+    arrive en masse. The product should support onboarding of ad-hoc
+    volunteers as coordinator-mode participants (with clear boundaries).
+product_insight: |
+  The Coordinator module currently assumes the coordinator is a local
+  resident. Add a `visiting_volunteer` role: an app user from a different
+  city who is physically present and willing to help. They should see
+  the local coordinator's aggregated needs (food, labor, transport) but
+  NOT the personal details of individual household packets (privacy
+  boundary). They can mark themselves as available for specific task
+  types.

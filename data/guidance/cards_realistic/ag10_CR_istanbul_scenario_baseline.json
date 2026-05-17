@@ -1,0 +1,96 @@
+{
+  "id": "CR_istanbul_scenario_baseline",
+  "card_type": "realistic_context_card",
+  "domain": "mortality_breakdown",
+  "phase": "prepare",
+  "scope": "district:Istanbul",
+  "title_tr": "İstanbul senaryosu: M7.5 fayında 17%-stok ağır hasar, 30.000-194.000 bina yıkımlık",
+  "title_en": "Istanbul scenario: an M7.5 main Marmara rupture means 17% of stock heavy-damaged, 30,000-194,000 buildings to demolish",
+  "headline_claim_tr": "İstanbul İl Olası Deprem Kayıp Tahminleri Güncelleme Projesi'ne göre M7.5 Ana Marmara Fayı kırığında bina stoğunun ~%17'si orta-ağır hasar görür: yaklaşık 194.000 yapı; medyan/84-yüzdelik aralıkta 30.000-140.000 bina yıkılıp yeniden yapılmak zorunda kalır.",
+  "headline_claim_en": "Per the Istanbul Province Probable Earthquake Loss Estimates Update Project, an M7.5 Main Marmara rupture damages ~17% of the building stock — roughly 194,000 structures; the median/84th-percentile range is 30,000-140,000 buildings to demolish.",
+  "supporting_data": [
+    {
+      "metric": "building_stock_total",
+      "value": "1200000",
+      "unit": "buildings",
+      "scope": "Istanbul_province",
+      "year": "estimate",
+      "source_url": "https://www.archdaily.com/1029519/earthquake-in-istanbul-raises-questions-about-the-citys-seismic-preparedness",
+      "source_section": "Istanbul building stock figure"
+    },
+    {
+      "metric": "buildings_to_demolish_median",
+      "value": "30000",
+      "unit": "buildings",
+      "scope": "M7.5_Main_Marmara",
+      "year": "scenario",
+      "source_url": "https://www.archdaily.com/1029519/earthquake-in-istanbul-raises-questions-about-the-citys-seismic-preparedness",
+      "source_section": "Loss estimate scenario"
+    },
+    {
+      "metric": "buildings_to_demolish_84_pct",
+      "value": "140000",
+      "unit": "buildings",
+      "scope": "M7.5_Main_Marmara",
+      "year": "scenario",
+      "source_url": "https://www.archdaily.com/1029519/earthquake-in-istanbul-raises-questions-about-the-citys-seismic-preparedness",
+      "source_section": "84-percentile estimate"
+    },
+    {
+      "metric": "moderate_to_severe_damage_stock_share",
+      "value": "17",
+      "unit": "percent",
+      "scope": "Istanbul_province",
+      "year": "scenario",
+      "source_url": "https://www.turkiyetoday.com/nation/which-istanbul-districts-face-highest-earthquake-risk-new-study-reveals-3219767",
+      "source_section": "Istanbul Province Probable Earthquake Loss Estimates Update"
+    },
+    {
+      "metric": "deaths_baseline_post_1999_consensus",
+      "value": "30000",
+      "unit": "people_minimum",
+      "scope": "Istanbul_M7_scenario",
+      "year": "consensus",
+      "source_url": "https://www.preventionweb.net/news/turkeys-earthquake-warning-istanbul-which-would-face-even-more-deaths-quake",
+      "source_section": "Post-1999 academic consensus baseline"
+    }
+  ],
+  "body_tr": [
+    "İstanbul'da yaklaşık 1,2 milyon bina var; senaryoya göre en az 30.000, 84-yüzdelik tahminde 140.000 bina yıkım gerektirir.",
+    "İl çapında yapı stoğunun %17'si orta-ağır hasarlı — yaklaşık 194.000 yapı.",
+    "1999 sonrası akademik mutabakat: M7+ Marmara depreminde en az 30.000 ölü, 50.000+ bina çöküşü.",
+    "Bu rakamlar Antakya'nın 50-100 katı yıkım anlamına geliyor; bu nedenle 'AFAD gelir, hastaneye giderim, su musluktan akar' planı matematiksel olarak işlemez."
+  ],
+  "body_en": [
+    "Istanbul has roughly 1.2 million buildings; the scenario implies at least 30,000 — at the 84th percentile, 140,000 — must be demolished.",
+    "Across the province, 17% of the building stock would be moderate-to-severe-damaged — about 194,000 structures.",
+    "Post-1999 academic consensus: an M7+ Marmara quake brings at least 30,000 deaths and over 50,000 building collapses.",
+    "That is 50-100x the destruction of Antakya; mathematically, the 'AFAD will come, I'll go to a hospital, water will run' plan does not work."
+  ],
+  "actionable_implication_tr": "Bugün: binanızın deprem performans raporu (kentsel dönüşüm 6306 sayılı kanun kapsamında) çıkarılsın; ayrıca aileniz için 'hastane yok + su yok + AFAD yok + 7 gün' planını yazılı hale getirin.",
+  "actionable_implication_en": "Today: have your building's seismic performance report drawn up (under Law 6306 urban transformation); also write down a family plan for 'no hospital + no water + no AFAD + 7 days'.",
+  "framing_warning": "These are scenario projections (PROJECTION, not measurement). Some popular figures (e.g. '4 million dead') are upper-bound speculation, not in the official İBB/JICA range. Use 30,000-194,000 buildings as the credible band.",
+  "source_refs": [
+    {
+      "authority": "İBB",
+      "document_title": "Istanbul Province Probable Earthquake Loss Estimates Update Project (İBB / KOERI / Strategy Office)",
+      "url": "https://www.turkiyetoday.com/nation/which-istanbul-districts-face-highest-earthquake-risk-new-study-reveals-3219767",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "Earthquake in Istanbul Raises Questions About the City's Seismic Preparedness — ArchDaily (citing İBB/JICA scenario)",
+      "url": "https://www.archdaily.com/1029519/earthquake-in-istanbul-raises-questions-about-the-citys-seismic-preparedness",
+      "publication_date": "2024",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "UN_OCHA",
+      "document_title": "Turkey's earthquake is a warning for Istanbul — PreventionWeb (UNDRR)",
+      "url": "https://www.preventionweb.net/news/turkeys-earthquake-warning-istanbul-which-would-face-even-more-deaths-quake",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

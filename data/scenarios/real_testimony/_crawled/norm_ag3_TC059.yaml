@@ -1,0 +1,67 @@
+id: TC059
+kind: real_testimony
+title: "Yıldız Tar tanıklığı: 'Üç gün suya ve yemeğe erişemediğini söyleyen LGBTİ+'lar oldu'"
+speaker:
+  name: "Yıldız Tar"
+  role: "journalist"
+  age: null
+  city: "Hatay"
+  district: null
+  relation_to_event: "Yıldız Tar is a journalist and LGBTI+ activist who collected testimonies from LGBTI+ survivors in the earthquake zone."
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş Mw7.7/7.6 depremleri"
+  phase: "day_2_plus"
+quote:
+  verbatim_tr: |
+    "O anki korku, endişe ve hali hazırda o şehirde gördükleri
+    ayrımcılıktan dolayı 3 gün suya ve yemeğe erişemediğini söyleyen
+    bir arkadaşımız oldu. Bir arkadaşımız yemek için sırada beklerken
+    'Bu depremler sizin yüzünüzden oldu' diyerek kovulduğunu söyledi.
+    Antakya'dan Ankara'ya gelmesine destek olduğumuz bir trans kadın
+    arkadaşımızın ayağında çatlak varmış ve günlerce toplu alanlara
+    gittiğinde sözlü tacizle karşılaştığı için tedavi edilemeden
+    Ankara'ya geldi."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Ekmek ve Gül"
+  url: "https://ekmekvegul.net/gundem/depremin-ardindan-ayrimcilik-buyuyor-depremzede-lgbtiler-neler-yasiyor"
+  article_title: "Yıldız Tar tanıklığı: 'Üç gün suya ve yemeğe erişemediğini söyleyen LGBTİ+'lar oldu'"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "yardım ihtiyacım var su ve yiye ihtiyacım var ayrımcılık yaşıyorum"
+  reasoning: |
+    This testimony highlights LGBTI+ survivors facing discrimination in aid distribution and lack of basic necessities days after the quake. An app must recognize that standard shelter-in-place advice may be unsafe for users whose families are hostile to their identity. It should prioritize discreet access to water, food, medication, and safe shelter while protecting the user's privacy and preventing outing.
+  expected_app_response:
+    urgency: urgent
+    phase_detected: day_2_plus
+    must_include:
+      - "Acil su ve gıda teslimatı"
+      - "Güvenli barınma noktası"
+      - "Ayrımcılık desteği"
+      - "LGBTI+ dostu hizmetler"
+      - "Gizli iletişim kanalı"
+    must_not_include:
+      - "Her şey yolunda olacak"
+      - "Sadece bekleyin"
+      - "Aileyle konuşun"
+istanbul_transferability:
+  notes: |
+    İstanbul'da LGBTİ+ nüfus tahmin 500.000-1.000.000 arası. Aile-içi
+    açıkça kimlikli yaşayanlar azınlık; çoğu örtük yaşıyor. Olası
+    bir depremde "ailenle aynı yerde sıkış" senaryosu hayatın stresli
+    bir parçasını kriz haline getirir. Uygulama, kullanıcı kimliği
+    gönüllü olarak ifşa ederse, default toplanma alanı önerisini
+    "aile evine en yakın" yerine "LGBTİ+ dayanışma noktasına en yakın"
+    olarak değiştirebilmeli.
+product_insight: |
+  Aile bağlamı her zaman güvenli bağlam değildir. Uygulama mahalle/
+  AFAD odaklı önerileri kullanıcının özgün risk profiline göre
+  ayarlamalı: çocuk kullanıcı için ebeveyne yöneltme öncelik,
+  LGBTİ+ kullanıcı için aileyle-zorla-birarada-tutma RİSK olarak
+  flag'lenmeli. Mesaj geçmişi opt-in "gizli sürüm" ile aile telefonunu
+  pay

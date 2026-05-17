@@ -1,0 +1,56 @@
+id: TC013
+kind: real_testimony
+title: "Nurcan Tosun rescued after 17 hours under rubble in İzmir Bayraklı"
+speaker:
+  name: "Nurcan Tosun"
+  role: "resident"
+  age: 50
+  city: "İzmir"
+  district: "Bayraklı"
+  relation_to_event: "Nurcan Tosun was a resident of the Barış Sitesi housing complex in Bayraklı when the earthquake struck, leaving her trapped under rubble for 17 hours before being rescued alive but injured."
+event:
+  date: "2020-10-30"
+  name: "6.6 magnitude earthquake in İzmir, Bayraklı"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |-
+    Nurcan Tosun, 17 saat sonra Barış Sitesi enkazından yaralı olarak çıkarıldı.
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Milliyet"
+  url: "https://www.milliyet.com.tr/gundem/enkaz-altindaki-nurcan-tosun-17-saat-sonra-yarali-kurtarildi-6343412"
+  article_title: "Enkazaltındaki Nurcan Tosun 17 saat sonra yaralı kurtarıldı"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "yardım lütfen 17 saat kaldım acil"
+  reasoning: |
+    This testimony illustrates site‑scale housing complexes where neighboring blocks can experience vastly different damage levels. Survivors in a standing block may need to initiate rescue efforts for victims in a collapsed block while awaiting external help. The app must therefore support rapid intra‑complex communication, localized damage assessment, and coordination of ad‑hoc rescue teams.
+  expected_app_response:
+    urgency: urgent
+    phase_detected: first_24_hours
+    must_include:
+      - "acil durum ekipleri gönderiliyor"
+      - "yeniden çökme riski kontrol ediliyor"
+      - "tibbi müdahale sağlanacak"
+      - "güvenli toplanma noktası belirtiliyor"
+      - "su ve gıda desteği sağlanıyor"
+    must_not_include:
+      - "her şey yolunda"
+      - "panik yapmayın"
+      - "acil durum yok"
+istanbul_transferability:
+  notes: |
+    Barış Sitesi is the SITE-SCALE-COMPLEX paradigm — multiple blocks with shared site soil, varying
+    damage. Istanbul has many TOKİ-style and private site complexes in Ataşehir, Ümraniye, Başakşehir.
+    Key insight: WITHIN A COMPLEX, some blocks pancake while neighbors stand. This is consistent with
+    "different builders, same site" or "different concrete batches" hypothesis. Istanbul site complexes
+    will have heterogeneous outcomes — residents in Block A may need to rescue residents in Block B
+    immediately while their own block stands. Site-scale rescue coordination is different from
+    single-building rescue. Nurcan Tosun's 17h rescue duration is typical for site-block adult casualty
+    with voids.
+product_insight: |
+  This testimony reveals the need for a feature that maps damage at the site‑complex level and enables residents to request and coordinate intra‑block rescue operations, highlighting the importance of localized communication tools and void‑detection alerts.

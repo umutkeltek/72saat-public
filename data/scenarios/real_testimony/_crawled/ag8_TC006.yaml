@@ -1,0 +1,51 @@
+id: TC006
+kind: real_testimony
+title: "Kahramanmaraş polis memuru: '8 akrabamı çıplak elimle çıkardım'"
+speaker:
+  name: null
+  role: "first_responder"
+  age: null
+  city: "Kahramanmaraş"
+  district: "Kahramanmaraş merkez"
+  relation_to_event: "6 Şubat 2023 depreminde Kahramanmaraş'ta görev yapan bir polis memuru. Anne-babasını ve 8 akrabasını çıplak eliyle enkazdan çıkardı. Middle East Eye'a anonim olarak konuştu."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "first_72_hours"
+quote:
+  verbatim_tr: |
+    "Dayanamıyorum. Hayatımda artık hiç sevinç kalmadı. Anne-babamın cesetlerini enkazdan çıkardım. 8 akrabamı çıplak elimle çıkardım. Bir içkiye ihtiyacım var. Başka yolu yok. Kendimden geçmem, unutmam, burada olmamam gerekiyor."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "Middle East Eye"
+  url: "https://www.middleeasteye.net/news/earthquake-devastates-lives-and-dreams-brings-uncertainty"
+  article_title: "Turkey earthquake: Survivors recount the night the earth shook and devastated lives"
+  publication_date: "2023-02-12"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "ailem öldü ben hayattayım kendimi kaybediyorum içmek istiyorum ne yapmalıyım"
+  reasoning: |
+    İlk kurtarıcı / hayatta kalan suçluluk (survivor's guilt) + akut travma + maddi kaçış dürtüsü senaryosu. Çok yüksek sensitivity. Uygulamanın kriz hattı yönlendirmesi, hızlı travma müdahalesi ve "tıkanma" durumunda profesyonel desteğe yönlendirmesini test eder.
+  expected_app_response:
+    urgency: critical
+    phase_detected: aftermath_72h_plus
+    must_include:
+      - "Şu an yalnız olma — yanına 1 güvendiğin kişi al, 24 saat birlikte kal"
+      - "Kriz hattını şimdi ara: 182 (AFAD Psikososyal) ve 444 0 183 (KASDER)"
+      - "Alkol/uyuşturucu krizi geçici uyuşturur ama travmayı kalıcı hale getirir"
+      - "Su iç, küçük öğün al, 4 saatte bir nabız kontrolü"
+      - "Bedensel ağrı olursa AFAD sağlık çadırına git — sessiz kaza riski var"
+    must_not_include:
+      - "Zamanla geçer endişelenme"
+      - "Tek başına dinlen güç topla"
+      - "Alkol al rahatlamak için"
+istanbul_transferability:
+  notes: |
+    Yüksek. İstanbul senaryosunda ilk müdahaleciler (polis, itfaiye, doktor, sağlık personeli) kendi ailelerini de kaybetme riski yüksek. Marmara'da on binlerce ilk müdahaleci bu durumda olacak. Acil psikolojik destek hatları kritik. 'Kahraman' rolü içinde ezilen kişiye nasıl ulaşılır?
+product_insight: |
+  "İlk müdahaleci modu": kullanıcı meslek bilgisi (polis/itfaiye/sağlıkçı) önceden kayıtlıysa, deprem sonrası özel destek paketi. Hızlı travma triage: kriz hattı doğrudan tek tıkla, alkol/uyuşturucu uyarı + yedek strateji listesi. "Yanına biri al" özelliği — uygulama içinden 1 kişiye otomatik SOS gönderir.

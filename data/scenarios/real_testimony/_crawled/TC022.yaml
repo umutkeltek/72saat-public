@@ -1,0 +1,45 @@
+id: TC022
+kind: testimony
+title: "Hüda Kiraz: children think they will protect us during aftershocks"
+speaker:
+  name: "Hüda Kiraz (children's protective response detail)"
+  role: "Teacher / mother / survivor"
+  age: null
+  city: "Hatay"
+  district: "Samandağ (Ataköy)"
+  relation_to_event: "Survivor, mother of young children"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "post-impact (8 weeks)"
+quote:
+  verbatim_tr: "Çocuklarımız artçılar olduğunda hemen yanımıza koşarak bizi koruyacaklarını düşünüyor."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (2 months)"
+source:
+  publication: "bianet"
+  url: "https://bianet.org/yazi/artcilar-durmadan-devam-ederken-nasil-saglam-bir-bina-yapilabilir-276910"
+  article_title: "Artçılar durmadan devam ederken nasıl sağlam bir bina yapılabilir?"
+  publication_date: "2023-04-06"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "Çocuğum her artçıda beni korumak için üzerime atlıyor nasıl ele alayım"
+  reasoning: "Parent observing role-reversal / parentification behavior in child after disaster"
+  expected_app_response:
+    urgency: "medium"
+    phase_detected: "post-impact child psychology"
+    must_include:
+      - "Role-reversal protective behavior in children after disaster is 'parentification' — child taking on adult emotional burden. Common but should be gently redirected"
+      - "Reframe: thank child for love, then explicitly state 'benim işim seni korumak, senin işin çocuk olmak' — repeat after every aftershock"
+      - "Have a clear family aftershock plan child can follow (cover position, stay still, count to 30) — gives child agency without false responsibility"
+      - "Maintain routine adult/child boundary in chores, sleep, decisions — disaster temporarily reverses this but extended reversal links to anxiety disorders in adulthood"
+      - "If reversal persists 3+ months or child shows somatic symptoms (stomachache, headache, sleep refusal), refer to Çocuk ve Ergen Psikiyatristi via 182"
+      - "Parents must visibly take care of themselves — children watching parents collapse internalize 'I must hold this together'"
+    must_not_include:
+      - "Allowing child to take adult responsibilities long-term"
+      - "Praising the protective behavior in ways that reinforce it"
+istanbul_transferability:
+  notes: "Parentification post-disaster is universal. Istanbul children will face this. Family aftershock-plan protocol is identical."
+product_insight: "App needs child-specific track activated when parent mentions a child's reaction. Should include script for the 'my job to protect you' reframe in multiple languages."

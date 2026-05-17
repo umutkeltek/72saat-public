@@ -1,0 +1,45 @@
+id: TC018
+kind: testimony
+title: "Halide Özyiğit: 'where is our government?' in İskenderun"
+speaker:
+  name: "Halide Özyiğit"
+  role: "Survivor"
+  age: null
+  city: "Hatay"
+  district: "İskenderun"
+  relation_to_event: "Survivor with family/neighbors in collapsed building"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "first-72-hours"
+quote:
+  verbatim_tr: "Hani nerede devletimiz?"
+  direct_quote: true
+  realtime_vs_retrospective: "realtime"
+source:
+  publication: "Gazete Oksijen"
+  url: "https://gazeteoksijen.com/yazarlar/nimet-kirac/radyoda-bile-hatayin-adi-gecmedi-yalniz-birakildik-170188"
+  article_title: "Radyoda bile Hatay'ın adı geçmedi, yalnız bırakıldık"
+  publication_date: "2023-02-10"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "Resmi yardım gelmiyor mahallede kimse yok ne yapacağım"
+  reasoning: "Survivor in initial vacuum, no state presence, looking for what to do"
+  expected_app_response:
+    urgency: "high"
+    phase_detected: "first-72-hours (state absence)"
+    must_include:
+      - "Self-organize the immediate street: identify each building's residents door-by-door, build a list of who is accounted for and who is missing — this is the most useful artifact when teams arrive"
+      - "Establish a single information board (any wall, even spray paint) where any new arrival sees: missing persons, available skills (doctor, nurse, builder), water source, toilet location"
+      - "Pool fuel, water, generators — single-household survival fails after 48h; street-level survival lasts weeks"
+      - "Designate one phone with strongest signal as the street's outbound line; ration calls to keep battery for emergencies"
+      - "Network with adjacent streets — physically walk to neighbors, do not assume someone else is reporting your area"
+      - "Avoid mass gatherings near damaged buildings; meet in open spaces (school yard, park) only"
+    must_not_include:
+      - "Inflammatory anti-state framing in operational advice"
+      - "Suggestion to leave the area without coordinated transport"
+istanbul_transferability:
+  notes: "Mahalle Afet Gönüllüleri (MAG) and Kentsel Dayanışma networks are stronger in Istanbul than were in Hatay 2023. App should pre-link users to nearest such network."
+product_insight: "App must have 'street-level coordination' mode where users register their building before the event, and post-event surface neighborhood map of registered members + skills."

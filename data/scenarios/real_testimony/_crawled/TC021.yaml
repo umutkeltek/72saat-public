@@ -1,0 +1,45 @@
+id: TC021
+kind: testimony
+title: "Oğuz Kılıç İskenderun: relatives still inside, hope in God never fails"
+speaker:
+  name: "Oğuz Kılıç"
+  role: "Survivor, family member of trapped victims"
+  age: null
+  city: "Hatay"
+  district: "İskenderun"
+  relation_to_event: "Family awaiting rescue of trapped relatives"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "first-72-hours"
+quote:
+  verbatim_tr: "İçerideler. Hala bekliyoruz. Allah'tan ümit kesilmez."
+  direct_quote: true
+  realtime_vs_retrospective: "realtime"
+source:
+  publication: "Gazete Oksijen"
+  url: "https://gazeteoksijen.com/yazarlar/nimet-kirac/radyoda-bile-hatayin-adi-gecmedi-yalniz-birakildik-170188"
+  article_title: "Radyoda bile Hatay'ın adı geçmedi, yalnız bırakıldık"
+  publication_date: "2023-02-10"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "Üç gündür ailem enkaz altında ekipler çok yavaş hangi tarihe kadar canlı kalabilirler"
+  reasoning: "Family in late-72h window assessing survival probability of trapped relatives"
+  expected_app_response:
+    urgency: "critical"
+    phase_detected: "late first-72-hours window"
+    must_include:
+      - "Survival past 72h is documented in many cases: 9 days (216h) — Yeniar brothers; 8 days (202h) — Polat couple; 7+ days routine in cold weather. Do NOT abandon hope at hour 72"
+      - "Cold weather extends survival: lower metabolism reduces water/oxygen demand. Maraş Feb temps (~0°C) statistically extend survival window 30-50% vs warm-zone disasters"
+      - "Predictors of survival: access to air (any gap), cool temperature, conscious victim able to conserve, age 18-50, no major bleeding. If 2+ apply, continue active rescue"
+      - "Demand specific rescue resources by name: K9 ekibi for live-detection, IBES (concrete-listening device), thermal drone, hydraulic spreader — generic 'ekip' is insufficient at hour 72+"
+      - "Document presence/absence of contact every 2h; if you hear them at hour 72, that's evidence rescue must continue for at least 5 more days"
+      - "Rotate family members in shifts — exhaustion at the rubble undermines the very work it intends to support"
+    must_not_include:
+      - "Implication that 72h is a hard cutoff"
+      - "Religious-only resignation in the operational response"
+istanbul_transferability:
+  notes: "Istanbul Marmara winter scenario has similar cold-weather survival-extension dynamics. Public assumption of '72h cutoff' is a known myth that costs lives."
+product_insight: "App must explicitly destroy '72h myth' messaging; show survival curve with cold-weather correction; auto-escalate rescue request urgency past hour 72 rather than de-escalating."

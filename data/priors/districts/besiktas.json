@@ -1,0 +1,60 @@
+{
+  "district": "Beşiktaş",
+  "coastal": true,
+  "source_versions": [
+    "ibb_district_booklets_2019",
+    "ibb_social_vulnerability_2020",
+    "ibb_rubble_management_plan_2024",
+    "ibb_tsunami_research_2020",
+    "afad_action_guidance"
+  ],
+  "scope": "district_average_not_building_specific",
+  "physical_damage_band": "medium",
+  "infra_disruption_band": "medium",
+  "road_closure_band": "medium",
+  "shelter_pressure_band": "medium",
+  "social_vulnerability_band": "low",
+  "tsunami_exposure_band": "medium",
+  "lifeline_focus": [
+    "gas",
+    "water"
+  ],
+  "uncertainty_notes": [
+    "Coastal district per line 214 with no archetype call-out; R12 flags affluent/weak-risk-perception pattern, so social band tentatively \"low\" but tutum risk persists."
+  ],
+  "status": "seeded",
+  "provenance": [
+    {
+      "claim": "Coastal tsunami district scope",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/ilce-tsunami-bilgi-kitapciklari",
+      "section": "İlçe Tsunami Bilgi Kitapçıkları list",
+      "line_range": [
+        214,
+        214
+      ],
+      "language": "tr"
+    },
+    {
+      "claim": "Social vulnerability ranking from executive summary",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-afetler-karsisinda-sosyal-hasar-gorebilirlik-yonetici-ozeti-66866b8952173.pdf",
+      "section": "Yönetici Özeti, district ranking",
+      "page": 9,
+      "line_range": [
+        204,
+        204
+      ],
+      "language": "tr"
+    },
+    {
+      "claim": "District scenario loss bands derived from İBB district booklet archetypes",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari",
+      "section": "İlçe Kitapçıkları index",
+      "line_range": [
+        200,
+        201
+      ],
+      "language": "tr"
+    }
+  ],
+  "notes": []
+}

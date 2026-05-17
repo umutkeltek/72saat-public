@@ -1,0 +1,45 @@
+node_modules/
+dist/
+build/
+.pnpm-store/
+.turbo/
+*.tsbuildinfo
+coverage/
+.env
+.env.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+
+# Generated
+packages/contracts/generated/
+services/orchestrator/src/orchestrator/schemas.py.bak
+
+# Models
+models/adapters/*.safetensors
+models/adapters/*.bin
+models/weights/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Eval artifacts keep committed baselines only
+evals/results/run-*.json
+
+# Demo video sources (Remotion project + rendered MP4s + voice models — 2.6 GB)
+# Lives in its own deployment surface; not part of the model + kernel artifact.
+video/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

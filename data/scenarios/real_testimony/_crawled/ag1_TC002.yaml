@@ -1,0 +1,49 @@
+id: TC002
+kind: real_testimony
+title: "Antalya'da çöken bina enkazında 10 saat: telefonla babasına mesaj, betonla seramiğe vurarak sinyal"
+speaker:
+  name: "Orkun Turgay"
+  role: "resident"
+  age: null
+  city: "Antalya"
+  district: null
+  relation_to_event: "6 Şubat 2023 sabahı saat 04.20'de evi çökünce enkaz altında kaldı, yaklaşık 10 saat sıkışıp kurtarıldı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6) — felt and damaging in surrounding provinces"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Saat 04.20'den itibaren enkazdaydım. Saat 05.30'a kadar sesimi duyan var mı diye bağırdım. Bağırınca duyulmayacağımı biliyordum. 'Burası benim tabutum olacak galiba' dedim ve uyudum. Beni kurtaranlar, genç çocuklardı."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet"
+  url: "https://www.hurriyet.com.tr/gundem/enkaz-altinda-yasadiklarini-anlatti-bagirdim-ama-duyuramadim-42221634"
+  article_title: "Enkaz altında yaşadıklarını anlattı: Bağırdım ama duyuramadım"
+  publication_date: "2023-02-18"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "bağırıyorum kimse duymuyor ne yapayım enkaz altındayım"
+  reasoning: |
+    En yaygın enkaz hatası: panik halinde bağırarak ses iletmeye çalışmak. Orkun "bağırınca duyulmayacağımı biliyordum" diyor — bu zaten doğal bir reflekstir. Uygulama bu reflekse karşı durabilmeli ve sert cisimle vuruş, batarya yönetimi, ailenin SMS uyarısı patternlerini hızlıca devreye sokmalı.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Bağırmayı bırak — beton boru, duvar, seramik gibi sert yüzeylere ritmik vur (3 vuruş, dur, 3 vuruş)"
+      - "Telefonun varsa SMS at — internetten önce SMS hücresine ulaşır; konum paylaş"
+      - "Aile veya bir kişiye konumu mesaj at (en az bir kişinin senin nerede olduğunu bilmesi kritik)"
+      - "Uyku gelirse direnme — enerji koru ama her yarım saatte bir uyan ve sinyal ver"
+      - "Bağırma sadece kurtarıcının senin yakınında ses çıkardığını duyduğunda yapılmalı"
+    must_not_include:
+      - "Sürekli bağır"
+      - "Telefonu hep açık tut, fener olarak kullan"
+      - "Hareket et ve çıkış ara"
+istanbul_transferability:
+  notes: |
+    Yüksek. İstanbul Marmara senaryosunda 03-04 sularında deprem olursa uykudan çökme ile başlayan tabut algısı yaygın olacak. SMS hücreden çıkış, GSM yoğunluğu altında bile çalışabilen tek protokol.
+product_insight: |
+  "Sessiz Sinyal" özelliği: panik bağırması algılandığında uygulamanın titreşim ve büyük metin ile "BAĞIRMAYI BIRAK / VUR" diyebilen bir interrupt modülü olmalı. SMS-fallback batarya korunarak otomatik gönderilebilmeli.

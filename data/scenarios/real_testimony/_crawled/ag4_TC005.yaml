@@ -1,0 +1,49 @@
+id: TC005
+kind: real_testimony
+title: "Sakarya'da 3 evladını kaybetti: 'Elin ulaşmıyor'"
+speaker:
+  name: "Nurcan Kurşun"
+  role: "resident"
+  age: 21
+  city: "Sakarya (Adapazarı)"
+  district: "(Sakarya merkez)"
+  relation_to_event: "17 Ağustos 1999 gecesi 18 ve 15 yaşındaki iki çocuğu ile 14 yaşındaki misafirlerini enkaz altında kaybetti."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Depremde 3 evladımı kaybettim. Çocuklarının enkazın altında olduğunu biliyorsun, elin ulaşmıyor."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar / Cumhuriyet referansları"
+  url: "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/1999-marmara-depremini-yasayanlar-o-gunleri-anlatti-ve-6-subat-depremzedelerine-seslendi-sizi-en-iyi-biz-anlariz-42221829"
+  article_title: "1999 Marmara depremini yaşayanlar o günleri anlattı"
+  publication_date: "2023-02-19"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "çocuğum enkaz altında onu duyuyorum ama ulaşamıyorum kazmaya başladım"
+  reasoning: |
+    Bu testimonial, hayatta kalan ebeveynin enkaz üstünden çocuğuna ulaşmaya çalıştığı dönemi temsil ediyor. Ebeveynler bilinçsizce ek çökmeye neden olabilir veya kendilerini yaralayabilir. Uygulamanın "vakitli profesyonel ekibe bağlanma + yapısal güvenli kazma yöntemi" tavsiyesi vermesi gerekir.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Çocuğunla sesli temas kur: kısa, sakinleştirici tek kelimeler. Onun ses verirken nefes harcadığını unutma"
+      - "Enkaz üzerinde rastgele kazma. Önce konum sabitle: ses geldiği yere yakın işaret koy"
+      - "Üstteki betonu kaldırmayı deneme — alt cep daha çökerek çocuğu ezebilir"
+      - "AFAD/110/UMKE'ye lokasyon bildir, akustik sinyal cihazı isteyebilirsin"
+      - "Çocuğa: 'sessiz ol, ben buradayım, ekipler geliyor' — sürekli kontak kur"
+    must_not_include:
+      - "Hemen kazmaya başla"
+      - "Çocuğa sürekli bağırmasını söyle"
+      - "Komşulardan beton kaldırma yardımı iste (kontrolsüz)"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul'da çoklu çocuklu hane oranı yüksek, anne-babanın enkaz üstünden çocuğa ulaşma senaryosu kanonik. 1999'da kontrolsüz kazma çoklu sekonder çökmelere yol açtı. Uygulama "sevdiklerinizi yanlış kurtarmaya çalışırken kaybetmeyin" mesajını ön plana çıkarmalı. Sakarya 1999'da en yüksek yapı yıkım oranlarından birine sahipti — İstanbul Avcılar-Bağcılar hattı için doğrudan analog.
+product_insight: |
+  "Enkaz üstü kurtarma protokolü" — sivilin yapacağı/yapmayacağı şeyler için bir akış. Uygulamanın "ses lokalizasyonu" özelliği: telefon mikrofonunu enkazın üzerine koyup ses kaynağı yönü belirleme. Travma sonrası destek: çoklu çocuk kaybeden ebeveynler için psikolojik takip linki.

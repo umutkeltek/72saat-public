@@ -1,0 +1,49 @@
+id: TC009
+kind: real_testimony
+title: "Elbistan'da 36 saat enkaz altında: kırık borudan damlayan suyla hayatta kaldı"
+speaker:
+  name: "Gökhan Kara"
+  role: "resident"
+  age: 31
+  city: "Kahramanmaraş"
+  district: "Elbistan"
+  relation_to_event: "6 Şubat 2023 depreminde apartmanı çöktü, 36 saat enkaz altında kaldı. Kırılan borudan akan suyla hayatta kaldı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes"
+  phase: "day_2_plus"
+quote:
+  verbatim_tr: |
+    "36 saat boyunca ben hiçbir şey yemedim."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Sabah"
+  url: "https://www.sabah.com.tr/gundem/2023/02/16/kurtulanlar-anlatti-ellerimle-kaziyarak-enkazdan-kurtuldum"
+  article_title: "Kurtulanlar anlattı: Ellerimle kazıyarak enkazdan kurtuldum"
+  publication_date: "2023-02-16"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "enkaz altındayım kırık boru su damlıyor içebilir miyim aç ve susuzum"
+  reasoning: |
+    Sıkışmada en kritik kaynak SU, yemek değil. Kırık tesisat suyu kontamine olabilir ama susuzluktan ölüm 72 saatte gerçekleşebilir, infeksiyon ölümü ise haftalar alır. Tradeoff kararı: temiz olmayan suyu içmek vs. dehidrasyon. App bu konuda net bir tavsiye vermeli.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: day_2_plus
+    must_include:
+      - "Kırık borudan akan suyu YUDUM YUDUM iç — dehidrasyon, kontaminasyondan daha yakın tehdit"
+      - "Yemekten önce SU önceliklidir — ilk 72 saatte aç kalmak ölümcül değil, susuz kalmak ölümcül"
+      - "Pis suyu boş bir kapta beklemeye bırak (çökelti olur, üst kısmını iç)"
+      - "Idrar içmekten kaçın — böbrek yükü artar"
+      - "Hareket azalt — terleme ve su kaybını minimuma indir"
+    must_not_include:
+      - "Suyu içme, kontamine olabilir"
+      - "Aç olduğun için yemek ara"
+      - "Çok hareket et ve dışarı çıkma yolu ara (terleme su kaybı)"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul su tesisatı tipik olarak çelikli/polietilen; deprem sonrası kırık borular yaygın olacak. Su kontaminasyonu (atık suyla karışım) ciddi risk ama akut dehidrasyondan daha yavaş ölümcül.
+product_insight: |
+  "Su Yönetimi" kartı: 72 saat içinde su öncelik sırası, kontamine su değerlendirme rehberi, idrar içme yanılgısı. Acil su saklama önerisi (proaktif: evde her bireye 3L/gün için 9L su stoğu).

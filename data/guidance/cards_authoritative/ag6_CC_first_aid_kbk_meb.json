@@ -1,0 +1,40 @@
+{
+  "id": "CC_first_aid_kbk_meb",
+  "card_type": "static_safety_card",
+  "domain": "first_aid",
+  "phase": "first_hour",
+  "title_tr": "İlk yardımın temel uygulamaları: K-B-K",
+  "title_en": "Basic first aid actions: Protect, Notify, Rescue",
+  "steps_tr": [
+    "KORUMA: Kaza sonuçlarının ağırlaşmasını önlemek için olay yerini değerlendirin; olay yerinde oluşabilecek tehlikeleri belirleyerek güvenli bir çevre oluşturun.",
+    "BİLDİRME: Olay veya kazayı mümkün olduğu kadar hızlı bir şekilde telefonla 112 Acil Çağrı Merkezi'ne bildirin.",
+    "Operatörün tüm bilgileri aldığından emin olana kadar telefonu kapatmayın.",
+    "KURTARMA (Müdahale): Hasta/yaralılara hızlı ancak sakin bir şekilde müdahale edin.",
+    "Bilinç kontrol edin. Bilinç kapalı ise sırayla değerlendirin: A. Hava yolu açıklığı, B. Solunum (Bak-Dinle-Hisset), C. Dolaşım."
+  ],
+  "steps_en": [
+    "PROTECT: Assess the scene to prevent the situation worsening; identify hazards and create a safe environment.",
+    "NOTIFY: Notify 112 Emergency Call Centre by phone as quickly as possible.",
+    "Do not hang up until the operator confirms all information is received.",
+    "RESCUE (Intervene): Treat the patient/injured rapidly but calmly.",
+    "Check consciousness. If unconscious, assess in order: A. Airway, B. Breathing (Look-Listen-Feel), C. Circulation."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "İlk Yardım Uygulamaları — Genel İlk Yardım Bilgileri (Millî Eğitim Bakanlığı / Sağlık Bakanlığı onaylı, AFAD/Kızılay onaylı eğitim müfredatı)",
+    "url": "https://ilkyardim.meb.gov.tr/ilk-yardim-uygulamalari/genel-ilk-yardim-bilgileri/",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "İlk yardımın temel uygulamaları — KBK"
+  },
+  "applies_when": [
+    "user encounters injured person",
+    "no professional medical help on scene",
+    "112 still reachable or sms/AFAD Acil app usable"
+  ],
+  "do_not_use_when": [
+    "scene itself remains active (fire, collapse, gas) — secure scene first",
+    "user has not been trained on ABC and intervention would worsen injury"
+  ],
+  "evidence_note": "Verbatim from the Ministry of Education first-aid curriculum, which is the Sağlık Bakanlığı-approved curriculum used by AFAD and Kızılay for civilian first-aid certification. The KBK sequence (Koruma-Bildirme-Kurtarma) is also quoted on the Bursa AFAD basic first-aid page."
+}

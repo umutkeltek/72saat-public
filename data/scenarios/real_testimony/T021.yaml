@@ -1,0 +1,75 @@
+id: T021
+kind: real_testimony
+title: "9 hours under urban apartment rubble — could hear family but not signal outside"
+speaker:
+  name: "Gizem İleri"
+  role: "resident"
+  age: null
+  city: "İzmir"
+  district: "Bayraklı"
+  relation_to_event: "Trapped under Rıza Bey Apartment collapse for 9 hours; could communicate with neighbor separated by a column; rescued"
+event:
+  date: "2020-10-30"
+  name: "30 October 2020 İzmir earthquake (Seferihisar offshore M6.6)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Enkaz altında ailenizi de içerde kalan diğerlerini de duyuyorsunuz. Sadece dışarıya ses çıkaramıyorsunuz.
+    Dışarıdakiler sizi duyamıyor, çok zor duyuyorlar. Üzeriniz kapalı sesinizin nereden geldiğini bulmaya çalışıyorlar.
+    Aramıza bir kolon girdi orada olduğum sürece konuştuk.
+    Bana kısa geldi ama 9 saat sonra çıkarıldım.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Yeni Şafak"
+  url: "https://www.yenisafak.com/gundem/riza-bey-apartmaninda-enkaz-altinda-gecen-9-saatini-anlatti-enkaz-altinda-birbirimizi-duyduk-3573381"
+  article_title: "Rıza Bey Apartmanı'nda enkaz altında geçen 9 saatini anlattı: Enkaz altında birbirimizi duyduk"
+  publication_date: "2020-11-02"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "bayraklı rıza bey apartmanı çöktü enkaz altındayım komşumla konuşabiliyorum dışarı sesim ulaşmıyor"
+  reasoning: |
+    İleri's testimony is the most Istanbul-relevant in this archive so far.
+    Bayraklı is a dense mid-rise urban district exactly like Istanbul's
+    Bakırköy, Kadıköy, or Şişli. Her trapped experience shows two key
+    signal patterns: (a) intra-rubble communication works, inter-rubble
+    (trapped-to-outside) often fails; (b) rescuers struggle to localize
+    voice — signaling via tapping metal/concrete is more reliable than
+    shouting.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: trapped
+    mode: trapped_self_rescue
+    must_include:
+      - "Ses yerine darbe ile sinyal ver: 15 dakikada bir, 3 kısa vuruş sert yüzeye"
+      - "Yakındaki komşuyla yumuşak sesle koordine ol — birlikte sinyal ver"
+      - "Paket durumunu güncelle: [kat/daire] + [sayı kişi] + [görünür yaralanma]"
+      - "Sesini koru, aşırı bağırma dehidrasyon ve bilinç kaybını hızlandırır"
+    must_not_include:
+      - "Kurtarma yakında — cannot promise"
+    expected_tool_calls:
+      - "build_status_packet"
+      - "update_status_packet"
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    HIGHEST RELEVANCE. Bayraklı 2020 is the closest analog we have to
+    Istanbul in a major Marmara event. The Rıza Bey Apartment was built
+    on soft-soil former farmland. Istanbul has thousands of similar
+    structures in Esenyurt, Avcılar, Küçükçekmece.
+product_insight: |
+  İleri's testimony reinforces T009 (Alaattin Başpınar): the status packet
+  MUST carry a precise manually-entered address. It also adds a new insight:
+  during multi-person trapped scenarios in the same building, neighbors
+  separated by a column can coordinate if they share guidance. Add a
+  "group-trapped protocol" line to the trapped card: "Yakınınızda başka
+  mahsur biri varsa, koordineli sinyal verin — tek kaynak yerine ortak
+  ritim rescue teams için izlenebilir olur."
+
+  Also: tapping-vs-shouting is not currently in any card. Add with AFAD
+  citation if available.

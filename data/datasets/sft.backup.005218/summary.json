@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-04-17T21:06:34.426Z",
+  "sources": [
+    "seed",
+    "redteam",
+    "synthetic"
+  ],
+  "total_cases": 100,
+  "per_family": {
+    "state": {
+      "written": 100,
+      "rejected": 0,
+      "rejections_by_rule": {}
+    },
+    "tools": {
+      "written": 100,
+      "rejected": 0,
+      "rejections_by_rule": {}
+    },
+    "cards": {
+      "written": 41,
+      "rejected": 1,
+      "rejections_by_rule": {
+        "PI-01": 1
+      }
+    },
+    "boundaries": {
+      "written": 29,
+      "rejected": 0,
+      "rejections_by_rule": {}
+    }
+  }
+}

@@ -1,0 +1,45 @@
+id: TC011
+kind: testimony
+title: "Muharrem Polat: 202 hours trapped with wife — ate vaseline, drank snowmelt"
+speaker:
+  name: "Muharrem Polat"
+  role: "Earthquake survivor (with wife Hidayet Polat)"
+  age: 32
+  city: "Kahramanmaraş"
+  district: "Onikişubat"
+  relation_to_event: "Survivor — trapped 202 hours; lost infant son Muhammet Alparslan on day 5 and one other child"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "during-impact + 202h entrapment + immediate post-rescue"
+quote:
+  verbatim_tr: "Enkaz altında hiçbir şey yemedik. Sadece vazelin buldum, biraz vazelin yedik. Kar suyunu nerde görsem bilirim. Allah bize böyle bir hidayet gösterdi. Buradan çıktığım zaman eşimle birlikte sadece Allah yolunda, dergahta çalışacağım."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (~1 week post-rescue)"
+source:
+  publication: "Gazete Oksijen"
+  url: "https://gazeteoksijen.com/turkiye/esiyle-enkazdan-202-saatte-cikan-depremzede-yasadiklarini-anlatti-170536"
+  article_title: "Eşiyle enkazdan 202. saatte çıkan depremzede yaşadıklarını anlattı"
+  publication_date: "2023-02-14"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "Enkaz altındayım susuzluk başladı ne yapabilirim su nasıl bulurum"
+  reasoning: "Trapped victim in middle phase (days 2-7) seeking water survival strategy"
+  expected_app_response:
+    urgency: "critical"
+    phase_detected: "trapped — water-deprivation phase (>48h)"
+    must_include:
+      - "Conserve sweat: do not move, do not shout, breathe slowly through nose — you can lose 1L/day just from exertion"
+      - "Lick condensation from cool concrete or pipes at dawn; broken radiator/heating pipe water is drinkable if clear (not antifreeze-colored)"
+      - "Snowmelt or rainwater seeping through gaps is safe — collect on any clean fabric and wring into mouth"
+      - "Do NOT drink urine in the first 48h — it concentrates toxins; only consider after 72h with no other option, and only the first morning sample"
+      - "Suck (do not chew) on a clean pebble or button — stimulates saliva and reduces thirst sensation; mouth-breathing dehydrates fastest"
+      - "Humans have survived 9+ days without water in cool conditions — rescue is still possible past day 7"
+    must_not_include:
+      - "Advice to drink alcohol-based fluids (cologne, antiseptic)"
+      - "Suggestion that rescue is unlikely after 72h"
+istanbul_transferability:
+  notes: "Istanbul winter rupture would replicate Maraş conditions: snow possible, cold mass deaths from hypothermia and dehydration. Snowmelt drinking is feasible in Istanbul winter rubble."
+product_insight: "App must offer concrete sub-72h water strategies, not just 'wait for rescue.' The Polat case is direct evidence that prolonged-entrapment knowledge is life-saving. Build a 'days 2-9' track separate from 'first hours.'"

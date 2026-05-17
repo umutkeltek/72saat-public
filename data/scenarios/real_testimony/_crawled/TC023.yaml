@@ -1,0 +1,45 @@
+id: TC023
+kind: testimony
+title: "Tuğçe Özçelik: 'being trapped under rubble is class-based and patriarchal'"
+speaker:
+  name: "Tuğçe Özçelik"
+  role: "Mahalle Afet Gönüllüleri Derneği (MAG) search-rescue volunteer; feminist"
+  age: null
+  city: "Hatay (deployment), originally Istanbul-based"
+  district: "Antep/İslahiye + Hatay"
+  relation_to_event: "Volunteer rescuer"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "first-month active rescue + immediate aftermath"
+quote:
+  verbatim_tr: "Enkazın altında kalmak sınıfsal olduğu gibi patriyarkal. Kadınlar tıpkı hiçbir şey yokken ortada kadınlardan beklenen bütün herkesin bakımı, sorumluluğu, hayatta kalması gibi şeyleri deprem sırasında da yapmak zorundalar."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (2 weeks)"
+source:
+  publication: "bianet"
+  url: "https://bianet.org/bianet/yasam/274566-feminist-ozcelik-enkaz-altinda-kalmak-sinifsal-oldugu-gibi-patriyarkal"
+  article_title: "Feminist Özçelik: Enkaz altında kalmak sınıfsal olduğu gibi patriyarkal"
+  publication_date: "2023-02-21"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "Deprem sonrası eşim çocuklarla ilgilenmiyor her şeyi ben yapıyorum yıkıldım"
+  reasoning: "Survivor woman bearing disproportionate care load in disaster recovery"
+  expected_app_response:
+    urgency: "medium"
+    phase_detected: "post-impact gendered care burden"
+    must_include:
+      - "Disaster amplifies pre-existing care imbalance. This is documented, not personal failure. You are not 'weaker' for being overwhelmed"
+      - "Concrete redistribution: write a 'care list' with every task (food, child, elderly, paperwork, transport) and assign each to a specific person. Make the invisible visible"
+      - "Refuse to do tasks others can do — this feels harsh but is the only mechanism that breaks the default. Children of any age can fetch water"
+      - "Women's mental health post-disaster declines 2-3x more than men's per WHO data; if symptoms persist 2+ weeks, claim a 1-hour solo break daily — non-negotiable"
+      - "Connect with kadın dayanışma / women's cooperative if any exists nearby — peer support reduces burnout-driven depression. AFAD Psikososyal teams have gender-specific protocols"
+      - "Domestic violence rises after disasters — if your partner becomes more controlling, threatening, or violent, call 183 (ALO Şiddet Hattı), 24/7 free"
+    must_not_include:
+      - "Sole responsibility framing as 'you're strong'"
+      - "Generic 'self-care' advice without redistribution language"
+istanbul_transferability:
+  notes: "Same gendered care-burden dynamic will replicate post-Marmara. KADEM and Mor Çatı networks already mapped to Istanbul. ALO 183 nationwide."
+product_insight: "App needs gender-aware mode. Should detect care-overload language ('her şeyi ben yapıyorum') and surface redistribution scripts + ALO 183 + nearest kadın dayanışma."

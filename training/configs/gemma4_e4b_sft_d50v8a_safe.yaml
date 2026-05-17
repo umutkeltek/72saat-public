@@ -1,0 +1,65 @@
+# d50v8a "Safe" — ChatGPT Pro Run 1: regularized current
+# Changes vs d50v8: dropout 0.0 → 0.05, warmup 5 → 15
+# Hypothesis: adapter regularization without changing capacity or LR
+
+run_name: gemma4-e4b-72saat-sft-r32-d50v8a-safe
+
+model:
+  base_id: unsloth/gemma-4-E4B-it-unsloth-bnb-4bit
+  max_seq_length: 2048
+  load_in_4bit: true
+  dtype: null
+  full_finetuning: false
+  chat_template: gemma-4
+  hf_token_env: HF_TOKEN
+
+lora:
+  rank: 32
+  alpha: 32
+  dropout: 0.05
+  bias: none
+  random_state: 42
+  use_gradient_checkpointing: unsloth
+  finetune_vision_layers: false
+  finetune_language_layers: true
+  finetune_attention_modules: true
+  finetune_mlp_modules: true
+  target_modules_fallback: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+data:
+  files:
+    - data/datasets/sft/state.jsonl
+    - data/datasets/sft/_d50v8_staging/state_testimony_d50v8_new.jsonl
+    - data/datasets/sft/tools.jsonl
+    - data/datasets/sft/boundaries-v2-reference.jsonl
+  shuffle_seed: 42
+  holdout_per_family:
+    state: 10
+    state_testimony_d50v8_new: 8
+    tools: 10
+    boundaries-v2-reference: 4
+
+training:
+  num_train_epochs: 3
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 2
+  gradient_accumulation_steps: 8
+  warmup_steps: 15
+  lr_scheduler_type: cosine
+  logging_steps: 10
+  save_strategy: epoch
+  eval_strategy: epoch
+  packing: false
+  report_to: []
+  seed: 42
+  bf16: true
+  completion_only_loss: false
+
+optimizer:
+  name: adamw_8bit
+  learning_rate: 2.0e-4
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+
+output:
+  dir: models/adapters/${run_name}

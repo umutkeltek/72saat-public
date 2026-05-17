@@ -1,0 +1,71 @@
+{
+  "id": "CR_healthcare_worker_losses_2023",
+  "card_type": "realistic_context_card",
+  "domain": "medical_surge",
+  "phase": "first_24_hours",
+  "scope": "event:2023-kahramanmaras",
+  "title_tr": "2023: 448 sağlık çalışanı (101 hekim) hayatını kaybetti",
+  "title_en": "2023: 448 healthcare workers (incl. 101 physicians) died",
+  "headline_claim_tr": "TTB-SES 2. Yıl Raporu'na göre Şubat 2023 depremlerinde 448 sağlık çalışanı hayatını kaybetti, bunların 101'i hekim; çoğu Hatay'da.",
+  "headline_claim_en": "Per the TTB-SES Year-2 Report, the February 2023 earthquakes killed 448 healthcare workers, including 101 physicians, with the highest losses in Hatay.",
+  "supporting_data": [
+    {
+      "metric": "healthcare_workers_died",
+      "value": "448",
+      "unit": "people",
+      "scope": "Turkey_total",
+      "year": "2023",
+      "source_url": "https://www.ttb.org.tr/haber_goster.php?Guid=00c350f4-e4bc-11ef-bf7d-d35b4c6b34c4",
+      "source_section": "TTB-SES 2. Yıl Raporu Yönetici Özeti"
+    },
+    {
+      "metric": "physicians_died",
+      "value": "101",
+      "unit": "people",
+      "scope": "Turkey_total",
+      "year": "2023",
+      "source_url": "https://www.ttb.org.tr/haber_goster.php?Guid=00c350f4-e4bc-11ef-bf7d-d35b4c6b34c4",
+      "source_section": "TTB-SES 2. Yıl Raporu"
+    },
+    {
+      "metric": "hospital_bed_capacity_year3",
+      "value": "still_below_pre_quake",
+      "unit": "qualitative",
+      "scope": "Hatay_Adiyaman",
+      "year": "2026",
+      "source_url": "https://www.istabip.org.tr/8749-ttb-ve-ses-subat-2023-depremleri-3-yil-raporunu-duyurdu-sorunlar-cozulmedi-derinleserek-kroniklesti.html",
+      "source_section": "TTB-SES 3. Yıl Raporu"
+    }
+  ],
+  "body_tr": [
+    "Sağlık çalışanı ölümü iki kat etki yapar: (1) onların kendi kaybı, (2) sağlık sisteminin sürekli yıkımı.",
+    "Hatay'da iki yıl sonra (2025) bile hastanelerin önemli bir kısmı konteynerde çalışıyordu.",
+    "Yani 'yakın hastaneye giderim' planınız, deprem sonrası 'orada hekim olacak' varsayımına dayanıyorsa kırılganlığı yüksek.",
+    "Sağlık personeli sayısı azalan bir sistemde, basit yaraların bile hastaneye ulaşması günleri bulabilir."
+  ],
+  "body_en": [
+    "Healthcare-worker deaths hit twice: (1) their own loss, (2) the system's lasting degradation.",
+    "Two years on (2025) in Hatay, much of the hospital network was still running out of container units.",
+    "So if your 'nearest hospital' plan rests on the assumption that doctors will be there, that plan is structurally fragile.",
+    "In a system with depleted staffing, even minor wounds can take days to reach an open hospital."
+  ],
+  "actionable_implication_tr": "Aile içinde en az bir kişiye temel ilk yardım sertifikası aldırın (Kızılay/AFAD-AKUT); ev ilk yardım çantanız 'profesyonel gelmeyebilir, biz idare edebiliriz' senaryosunu desteklemeli.",
+  "actionable_implication_en": "Train at least one household member in basic first aid (Red Crescent / AFAD-AKUT); your home kit should support the scenario 'a professional may not come, we handle it'.",
+  "framing_warning": "TTB-SES is a professional/union body; figures are corroborated by Ministry of Health public statements but the specific 448/101 breakdown is the union's tabulation.",
+  "source_refs": [
+    {
+      "authority": "TTB",
+      "document_title": "TTB-SES Şubat 2023 Depremleri 2. Yıl Raporu Yönetici Özeti — Türk Tabipleri Birliği & Sağlık ve Sosyal Hizmet Emekçileri Sendikası",
+      "url": "https://www.ttb.org.tr/haber_goster.php?Guid=00c350f4-e4bc-11ef-bf7d-d35b4c6b34c4",
+      "publication_date": "2025-02",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "TTB",
+      "document_title": "TTB ve SES Şubat 2023 Depremleri 3. Yıl Raporu — İstanbul Tabip Odası özet",
+      "url": "https://www.istabip.org.tr/8749-ttb-ve-ses-subat-2023-depremleri-3-yil-raporunu-duyurdu-sorunlar-cozulmedi-derinleserek-kroniklesti.html",
+      "publication_date": "2026-02",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

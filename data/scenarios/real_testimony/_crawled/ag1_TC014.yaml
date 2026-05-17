@@ -1,0 +1,49 @@
+id: TC014
+kind: real_testimony
+title: "Elbistan'da 40 günlük bebeğiyle enkaz altında: 'O gün evimizde son akşam yemeğimizi yedik'"
+speaker:
+  name: "Bedia Kılınç"
+  role: "resident"
+  age: null
+  city: "Kahramanmaraş"
+  district: "Elbistan"
+  relation_to_event: "6 Şubat 2023 depreminde 40 günlük bebeğiyle birlikte enkaz altında kaldı, kurtarıldı. Bebek 'Umut' Kızılay sevgi evine emanet edildi, anne iyileşene kadar baktılar."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Enkazdan çıktıktan sonra devlet hastanesine geçtik. Depremden bu yana hayatımda birçok şey değişti. O gün evimizde son akşam yemeğimizi yedik. Umut bebeğime sevgi evi sahip çıktı ve ben ayağa kalkana kadar tüm bakımını üstlendiler."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "NTV"
+  url: "https://www.ntv.com.tr/galeri/turkiye/40-gunluk-bebegiyle-enkaz-altinda-kalmisti-depremden-sag-kurtulan-kadin-yasadiklarini-gozyaslari-icinde-anlatti,2GHm1SBLMkOJSw9_0ZlOSg"
+  article_title: "40 günlük bebeğiyle enkaz altında kalmıştı: Depremden sağ kurtulan kadın yaşadıklarını gözyaşları içinde anlattı"
+  publication_date: "2025-02-05"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "yeni doğan bebeğim var enkaz altındayım soğuk nasıl sıcak tutarım"
+  reasoning: |
+    Yenidoğan ile sıkışma akut hipotermi senaryosudur (40 günlük bebeklerde termoregülasyon eksik). Bebeğin emzirilmesi de annenin dehidrasyon durumuna bağlı. Bu senaryo uygulamanın "korunmasız bağımlı + ana bakıcı" protokolünü test ediyor.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Bebeği doğrudan ten temasıyla tutarken sarıl — anne göğsü en iyi ısı kaynağıdır (kangaroo care)"
+      - "Bebeğin yüzünü TOZ'dan korumak için anne tişörtü/bezi ile ört, hava akışı bırak"
+      - "Annenin yeterli su içmesi şart — emzirme için"
+      - "Bebek ağlamaya başladıysa sinyal değil, ihtiyaç — emzir veya sallayarak rahatlat"
+      - "Bebek sessizleşirse acil — uyandırmaya çalış, kontrol et (hipotermi)"
+    must_not_include:
+      - "Bebeği ayrı bir alana koy"
+      - "Bebeğin yüzünü tamamen kapat (boğulma)"
+      - "Bebeğe formula süt vermek için kalk"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul nüfusunda 0-1 yaş bebek sayısı yüksek (200,000+). Marmara depremi senaryosunda yenidoğan sıkışma vakası ciddi olasılık.
+product_insight: |
+  "Bebekle Sıkışma" özel modu: anne-bebek aynı kullanıcıda; kangaroo care talimatı, anne dehidrasyonu öncelik, bebek hipotermi alarmı. Pediatrik kart Türkçe.

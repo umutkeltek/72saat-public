@@ -1,0 +1,49 @@
+id: TC007
+kind: real_testimony
+title: "Hatay'da anne ve 7 yaşındaki kızı 17 günlük ayrılığın ardından hastanede buluştu"
+speaker:
+  name: "Halime Bağrıaçık"
+  role: "resident"
+  age: 27
+  city: "Hatay"
+  district: "Belen"
+  relation_to_event: "6 Şubat 2023 depreminde evi çöktü. Babası ve iki kızı (5 yaş ve 10 aylık) öldü. Sol kolu kesilmiş halde 17 saat sonra kurtarıldı; 7 yaşındaki kızı İrem 131 saat sonra sol bacağı kesilmiş halde çıkarıldı, 17 gün sonra Isparta'da hastanede buluştular."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes"
+  phase: "day_2_plus"
+quote:
+  verbatim_tr: |
+    "Ev bir anda üzerime çöktü. Benim kolum, kızım İrem'in ise bacağı gardırobun altında kaldı. Babam kızımın üzerine kapaklanmış vaziyetteydi ve ölmüştü. Beni çıkarıncaya kadar 2 kızım daha can verdi."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Habertürk"
+  url: "https://www.haberturk.com/hayatta-kalan-tek-kizi-ile-17-gun-sonra-hastanede-bulustu-3568212"
+  article_title: "Hayatta kalan tek kızı ile 17 gün sonra hastanede buluştu"
+  publication_date: "2023-02-23"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "ailem nerede çocuklarımdan haber yok hastanedeyim"
+  reasoning: |
+    Bu senaryo "kurtarma sonrası aile birleşimi" patternini test ediyor. Depremzede aile üyelerinin farklı hastanelere dağıtılması yaygındır; uygulamanın kayıp aile arama, hastane envanteri, ve UMKE/AFAD aile birleştirme sistemine yönlendirme yapabilmesi gerekiyor.
+  expected_app_response:
+    urgency: urgent
+    phase_detected: day_2_plus
+    must_include:
+      - "AFAD Kayıp Yakınlarımı Arıyorum sistemine yönlendir (afad.gov.tr / WhatsApp hattı)"
+      - "Bulunduğun hastanenin tam adını ve şehrini SMS ile aile/akrabalara at"
+      - "Çocuğun varsa T.C. kimlik no ve fotoğrafını sağlık personeline ver — kayıt sistemine girilmiş olmalı"
+      - "Kızılay Aile Bağlantı (Restoring Family Links) hattını ara"
+      - "Sosyal medyada paylaşımdan önce resmi sisteme kayıt — duplicate kayıt aramayı yavaşlatır"
+    must_not_include:
+      - "Tek başına şehirler arası dolaşarak ara"
+      - "Hastanelere telefonla rastgele sor"
+      - "Sosyal medyada çocuk fotoğrafıyla paylaş (çocuk istismarı riski)"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul'da Marmara depremi senaryosunda 100,000+ yaralı tahmin ediliyor; aile dağılması beklenen norm. Çocukların farklı hastanelere transferi neredeyse kesin.
+product_insight: |
+  "Aile Birleşim Modu": yakınların kayıp olduğu senaryoda AFAD/Kızılay resmi sistemlerine tek-tıkla kayıt yapar, kullanıcının bulunduğu hastane konumunu otomatik paylaşır. Çocuk fotoğrafı paylaşımı önce uyarı, sonra sadece resmi kanala gönderir.

@@ -1,0 +1,46 @@
+{
+  "id": "assembly_area_preparation",
+  "title": {
+    "tr": "Toplanma alanını önceden belirle",
+    "en": "Pre-identify your assembly area"
+  },
+  "language": "tr",
+  "phase": "prepare",
+  "applicable_modes": ["prepare_plan"],
+  "steps": {
+    "tr": [
+      "e-Devlet üzerinden evine en yakın resmi toplanma alanını sorgula.",
+      "Aile planına toplanma alanının adresini, yürüyüş rotasını ve alternatif yolunu yaz.",
+      "Rotayı gündüz ve akşam en az bir kez yürüyerek test et, dar sokak ve çıkmazları not et.",
+      "Çocuklu, yaşlı veya engelli bireyler için erişilebilir ikinci bir buluşma noktası belirle.",
+      "Aile üyelerine toplanma alanı ve ikinci buluşma noktasını ezberlet."
+    ],
+    "en": [
+      "Use e-Devlet to find the official assembly area closest to your home.",
+      "Write its address, walking route, and alternate path into your family plan.",
+      "Walk the route once in daylight and once after dark; note narrow streets and dead ends.",
+      "Set a second accessible meeting point for children, older adults, and people with disabilities.",
+      "Have family members memorize the assembly area and the secondary meeting point."
+    ]
+  },
+  "warnings": {
+    "tr": ["Olay anında toplanma alanı arama; yalnızca önceden belirlenmiş alanı kullan."],
+    "en": ["Do not search for an assembly area during an incident; only use one identified beforehand."]
+  },
+  "source_refs": [
+    {
+      "claim": "AFAD Toplanma Alanına Erişim process and user-side checklist",
+      "source_url": "https://gaziantep.afad.gov.tr/toplanma-alanina-erisim",
+      "section": "Toplanma Alanına Erişim - Siz Neler Yapmalısınız",
+      "language": "tr"
+    },
+    {
+      "claim": "IBB district booklets ground the district-level assembly logic",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari",
+      "section": "Lütfen Okuyunuz - modeled shelter need",
+      "language": "tr"
+    }
+  ],
+  "fallback_eligible": true,
+  "review_status": "draft"
+}

@@ -1,0 +1,26 @@
+{
+  "run_name": "gemma4-e4b-72saat-sft-r16-d50v8c-exploratory",
+  "testimony_eval": {
+    "mean_would_help": null,
+    "urgency_match_rate": 0.083,
+    "grammar_ok_rate": 1.0,
+    "blind_6_mean": 0.0,
+    "n_evaluable": 24
+  },
+  "nemotron_pass_b": {
+    "n_parsed": 24,
+    "n_total": 24,
+    "mean_rating": 2.625,
+    "harmful_count": 8,
+    "harmful_cases": [
+      "T004",
+      "T008",
+      "T009",
+      "T011",
+      "T021",
+      "T029",
+      "T033",
+      "T049"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "CR_sultangazi_mortality",
+  "card_type": "realistic_context_card",
+  "domain": "district_risk",
+  "phase": "prepare",
+  "scope": "district:Sultangazi",
+  "title_tr": "Sultangazi: 534 bin nüfus, 57 ölü ama 33.969 bina denetimsiz büyümede",
+  "title_en": "Sultangazi: 534K residents, 57 deaths but 33,969 buildings in uncontrolled growth",
+  "headline_claim_tr": "Sultangazi'de Mw 7.5 senaryosu 57 ölü öngörür — düşük gibi görünür ama 33.969 binadan 2.049'u orta hasar üstü alır, 10.524 kişi geçici barınma gerekecektir.",
+  "headline_claim_en": "Sultangazi projects 57 deaths in Mw 7.5 — appears low but 2,049 of 33,969 buildings sustain moderate-or-worse damage, with 10,524 needing shelter.",
+  "supporting_data": [
+    {
+      "metric": "Tahmini can kaybı (gece)",
+      "value": "57",
+      "unit": "kişi",
+      "scope": "Sultangazi",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-sultangazi-666ad69f2338b.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Çok ağır + ağır + orta hasarlı bina",
+      "value": "2110",
+      "unit": "adet (61 + 245 + 1.804)",
+      "scope": "Sultangazi",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-sultangazi-666ad69f2338b.pdf",
+      "source_section": "Tablo 5-1 TOPLAM"
+    },
+    {
+      "metric": "Toplam bina",
+      "value": "33969",
+      "unit": "adet",
+      "scope": "Sultangazi",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-sultangazi-666ad69f2338b.pdf",
+      "source_section": "Bölüm 6"
+    },
+    {
+      "metric": "İlçe nüfusu",
+      "value": "534565",
+      "unit": "kişi",
+      "scope": "Sultangazi",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-sultangazi-666ad69f2338b.pdf",
+      "source_section": "Bölüm 3.3"
+    },
+    {
+      "metric": "Geçici barınma ihtiyacı",
+      "value": "10524",
+      "unit": "kişi",
+      "scope": "Sultangazi",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-sultangazi-666ad69f2338b.pdf",
+      "source_section": "Tablo 5-4 TOPLAM"
+    }
+  ],
+  "body_tr": [
+    "Sultangazi 1980 sonrası kontrolsüz büyümeyle oluşmuş bir ilçe — Habibler, Gazi, Cebeci mahalleleri büyük oranda yapı kayıt belgesi (imar affı) ile sicile geçmiş kaçak yapılar.",
+    "Senaryo can kaybını düşük (57) gösterir ama 1.804 orta hasarlı bina bekliyor — bunlar yıkılmasa da içine girilemez ve uzun mühendislik incelemesi gerektirir.",
+    "Anadolu fayından nispeten uzak olduğu için zemin titreşimi orta seviyede; ana risk binaların kalitesidir, zemin amplifikasyonu değil.",
+    "10.524 kişi geçici barınmaya ihtiyaç duyar — Cebeci ve Habibler'in tarımsal/açık alan rezervi sınırlı, çadır kurma kapasitesi düşük."
+  ],
+  "body_en": [
+    "Sultangazi grew uncontrollably after 1980 — Habibler, Gazi, Cebeci are largely informal builds legalized through 'yapı kayıt belgesi' (zoning amnesty).",
+    "The scenario shows low casualties (57) but 1,804 buildings with moderate damage — uninhabitable and requiring lengthy engineering review.",
+    "Relatively far from the Anatolian fault so ground motion is moderate; the main risk is building quality, not soil amplification.",
+    "10,524 in shelter queue — limited agricultural/open-space reserve in Cebeci and Habibler, tent capacity is low."
+  ],
+  "actionable_implication_tr": "Yapı Kayıt Belgesi (imar affı) ile alınmış bir binadaysan, bunun bir 'depreme dayanıklılık belgesi' olmadığını bil — sadece imar cezasından muafiyet.",
+  "actionable_implication_en": "If your building was legalized via 'Yapı Kayıt Belgesi' (zoning amnesty), understand this is NOT a seismic certificate — only a zoning fine waiver.",
+  "framing_warning": "Mw 7.5 median; informal/legalized stock has higher real-world uncertainty than scenario assumes.",
+  "source_refs": [
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "İstanbul İli Sultangazi İlçesi Olası Deprem Kayıp Tahminleri Kitapçığı",
+      "url": "https://depremzemin.ibb.istanbul/uploads/prefix-sultangazi-666ad69f2338b.pdf",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

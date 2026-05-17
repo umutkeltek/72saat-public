@@ -1,0 +1,100 @@
+{
+  "id": "CR_population_density_risk",
+  "card_type": "realistic_context_card",
+  "domain": "population_density",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "Esenyurt'ta 1 km²'ye 25.000 kişi düşüyor, Beşiktaş'ta 5.500 — risk eşitsizdir",
+  "title_en": "Esenyurt has 25,000 people per km², Beşiktaş 5,500 — risk is unequal",
+  "headline_claim_tr": "Esenyurt'ta nüfus yoğunluğu km² başına 25.000 kişi (954.579 kişi / 38 km²); Beşiktaş'ta 5.500 (182.649 / 33 km²). Aynı M7.5 depreminde Esenyurt'ta enkaz altına gömülme olasılığı 4-5 kat yüksek.",
+  "headline_claim_en": "Esenyurt density is ~25,000 people/km² (954,579 in 38 km²); Beşiktaş is ~5,500 (182,649 in 33 km²). In the same M7.5 quake, Esenyurt's burial-under-rubble probability is 4-5x higher.",
+  "supporting_data": [
+    {
+      "metric": "Esenyurt yoğunluk",
+      "value": "~25120",
+      "unit": "kişi/km² (954.579 / 38 km²)",
+      "scope": "Esenyurt",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-esenyurt-666ad596d349c.pdf",
+      "source_section": "Bölüm 3 ilçe genel bilgileri"
+    },
+    {
+      "metric": "Bağcılar yoğunluk",
+      "value": "~31200",
+      "unit": "kişi/km² (745.125 / ~23.9 km²)",
+      "scope": "Bağcılar",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bagcilar-666ad4feb95c2.pdf",
+      "source_section": "Bölüm 3"
+    },
+    {
+      "metric": "Küçükçekmece yoğunluk",
+      "value": "~21000",
+      "unit": "kişi/km² (792.821 / 37.75 km²)",
+      "scope": "Küçükçekmece",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kucukcekmece-666ad605a10e5.pdf",
+      "source_section": "Bölüm 3"
+    },
+    {
+      "metric": "Fatih yoğunluk",
+      "value": "~28800",
+      "unit": "kişi/km² (443.090 / ~15.4 km²)",
+      "scope": "Fatih",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Bölüm 3"
+    },
+    {
+      "metric": "Beşiktaş yoğunluk",
+      "value": "~5500",
+      "unit": "kişi/km² (182.649 / ~33 km²)",
+      "scope": "Beşiktaş",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-besiktas-666ad538c669f.pdf",
+      "source_section": "Bölüm 3"
+    },
+    {
+      "metric": "Kadıköy yoğunluk",
+      "value": "~19800",
+      "unit": "kişi/km² (482.713 / ~24.4 km²)",
+      "scope": "Kadıköy",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kadikoy-666ad5d8d1e4c.pdf",
+      "source_section": "Bölüm 3"
+    },
+    {
+      "metric": "Zeytinburnu yoğunluk",
+      "value": "~25900",
+      "unit": "kişi/km² (293.574 / 11.31 km²)",
+      "scope": "Zeytinburnu",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-zeytinburnu-666ad70384c4c.pdf",
+      "source_section": "Bölüm 3"
+    }
+  ],
+  "body_tr": [
+    "Bağcılar km² başına 31.200 kişiyle İstanbul'un en yoğun ilçesi. Aynı şiddetteki deprem yoğun ilçede ölü/m² oranını exponential olarak artırır.",
+    "Yoğunluk = enkaz altında kalan kişi başına kurtarma süresi anlamı: 1 vinç, 1 itfaiye ekibi binayı kurtarırken yandaki binadaki yaralılar bekler.",
+    "Beşiktaş ve Sarıyer gibi düşük yoğunluklu yeşil alan rezervli ilçeler bir 'tampon' işlevi görür — gerek geçici barınma, gerek hastane sevkiyatı bakımından kritik.",
+    "İlçenin yoğunluğunu bilmek, sahaya gelecek arama-kurtarma sıralamasını öngörmenizi sağlar — yüksek yoğunluk + yumuşak zemin + eski stok = en uzun bekleme süresi."
+  ],
+  "body_en": [
+    "Bağcılar at 31,200/km² is Istanbul's densest district. The same quake produces an exponentially higher death-per-m² rate in dense areas.",
+    "Density means: per rubble-trapped person, rescue time grows. One crane and one fire crew working on Building A means trapped victims in Building B wait.",
+    "Lower-density districts with green reserves (Beşiktaş, Sarıyer) function as buffers — for temporary shelter, for hospital transfers, both critical.",
+    "Knowing your district's density helps you predict your position in the search-and-rescue queue: high density + soft soil + old stock = longest wait."
+  ],
+  "actionable_implication_tr": "Yoğunluk × yapı yaşı × zemin sınıfı = bekleme süresi. Sen bu üç değişkende kötüysen, kurtarma 72 saatten uzun sürebilir — kendi hazırlığın hayatın temeli.",
+  "actionable_implication_en": "Density × building age × soil class = your wait time. If you score badly on all three, rescue may exceed 72 hours — your own preparation is the baseline of survival.",
+  "framing_warning": "Density is approximate; some districts have informal residents not in TÜİK counts, real density may be higher.",
+  "source_refs": [
+    {
+      "authority": "İBB / TÜİK",
+      "document_title": "İlçe Kayıp Tahminleri Kitapçıkları, Bölüm 3 İlçe Genel Bilgileri",
+      "url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

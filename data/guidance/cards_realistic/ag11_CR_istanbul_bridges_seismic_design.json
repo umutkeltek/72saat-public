@@ -1,0 +1,37 @@
+{
+  "id": "CR_istanbul_bridges_seismic_design",
+  "card_type": "realistic_context_card",
+  "domain": "bridge_vulnerability",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "Boğaz Köprüleri: Tasarım Sismik İzolasyon Var — Ama Protokol Kapanmadır",
+  "title_en": "Bosphorus Crossings: Seismic Isolation Exists — But Protocol Is Closure",
+  "headline_claim_tr": "Yavuz Sultan Selim Köprüsü pendulum izolatörlü olarak tasarlandı, Marmaray ve Avrasya Tüneli Mw 7.5/7.25 senaryosuna göre yapıldı — ama tüm bu yapılar büyük depremde otomatik trafik kesimine girer, hemen yeniden açılmaz.",
+  "headline_claim_en": "Yavuz Sultan Selim Bridge was built with pendulum isolators; Marmaray and Eurasia Tunnel were designed for Mw 7.5/7.25 scenarios — but all these structures auto-close traffic in a major quake; they do not reopen immediately.",
+  "supporting_data": [
+    {"label_tr": "Marmaray tasarım DBE", "label_en": "Marmaray design basis earthquake", "value": "Mw 7.5", "unit": "Marmara"},
+    {"label_tr": "Avrasya Tüneli tasarım", "label_en": "Eurasia Tunnel design", "value": "Mw 7.25", "unit": "(500-yıl servis, 2500-yıl güvenlik)"},
+    {"label_tr": "Yavuz Sultan Selim Köprüsü izolasyon", "label_en": "YSS Bridge isolation", "value": "Pendulum izolatör", "unit": "(cylindrical, açılış 2016)"},
+    {"label_tr": "Marmaray sismik sarsıntı alarm seviyesi", "label_en": "Marmaray alarm levels", "value": "3 (sarı/turuncu/kırmızı)", "unit": "7/24 izleme"},
+    {"label_tr": "Boğaz geçişi sayısı", "label_en": "Bosphorus crossing count", "value": "5", "unit": "(3 köprü + Avrasya + Marmaray)"}
+  ],
+  "body_tr": [
+    "Wikipedia ve KGM kaynaklarına göre Yavuz Sultan Selim Köprüsü, açıldığı 2016'da silindirik pendulum izolatörlerle tasarlandı; ScienceDirect makalesine göre Marmaray Mw 7.5 ve Avrasya Tüneli Mw 7.25 tasarım depremi için projelendirildi.",
+    "AA haber bültenine göre tüneller, sarsıntı sırasında otomatik alarm verir ve operasyonel kontrolden geçene kadar kapalı kalır — Marmaray'da sarı/turuncu/kırmızı üç seviyeli alarm sistemi 7/24 izlenir.",
+    "Eski iki köprü (Boğaziçi 1973, FSM 1988) modern sismik izolasyon olmadan inşa edildi; Japon Köprü ve Yapı Enstitüsü (JBSI) için 'Istanbul Büyük Köprülerin Sismik Güçlendirilmesi' projesi çalışmaları yapıldı. Detaylı performans değerlendirmeleri kamuya açık değil."
+  ],
+  "body_en": [
+    "Per Wikipedia and KGM sources, Yavuz Sultan Selim Bridge was built (2016) with cylindrical pendulum isolators; per a ScienceDirect article, Marmaray was designed for an Mw 7.5 and Eurasia Tunnel for an Mw 7.25 design earthquake.",
+    "Per Anadolu Agency, the tunnels auto-trigger alarms during shaking and stay closed pending operational control — Marmaray uses a 3-tier alarm (yellow/orange/red) monitored 24/7.",
+    "The two older bridges (Bosphorus 1973, FSM 1988) were built without modern seismic isolation; the Japan Bridge & Structure Institute conducted 'Seismic Reinforcement of Large Scale Bridges in Istanbul' work, but detailed post-earthquake performance estimates are not public."
+  ],
+  "actionable_implication_tr": "M7.5 sonrası ilk 24-72 saatte Boğaz geçişlerinin (özellikle Marmaray + Avrasya Tüneli) hizmet vermesini beklemeyin. Aile buluşma planınızı 'Boğaz'ı geçmeyen' bir noktayla yapın.",
+  "actionable_implication_en": "In the first 24–72 hours after an M7.5, do not expect Bosphorus crossings (especially Marmaray + Eurasia Tunnel) to be in service. Make your family reunification plan on a single side of the strait.",
+  "framing_warning": "Bu, tüneller veya köprülerin yıkılacağını söylemez — tasarımları sağlamdır. Söylediği şudur: protokol, can güvenliği için trafiği keser.",
+  "source_refs": [
+    {"name_tr": "Wikipedia — Yavuz Sultan Selim Bridge", "url": "https://en.wikipedia.org/wiki/Yavuz_Sultan_Selim_Bridge", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "Wikipedia — Marmaray", "url": "https://en.wikipedia.org/wiki/Marmaray", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "Wikipedia — Eurasia Tunnel", "url": "https://en.wikipedia.org/wiki/Eurasia_Tunnel", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "Anadolu Ajansı — Marmaray ve Avrasya Tüneli en büyük depreme göre tasarlandı", "url": "https://www.aa.com.tr/tr/gundem/marmaray-ve-avrasya-tunelinde-tedbirler-olasi-en-buyuk-depreme-gore-alindi/3549847", "year": 2024, "confidence": "HIGH"}
+  ]
+}

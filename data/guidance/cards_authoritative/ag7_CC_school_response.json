@@ -1,0 +1,42 @@
+{
+  "id": "CC_school_response",
+  "card_type": "static_safety_card",
+  "domain": "vulnerable_populations",
+  "phase": "first_10_minutes",
+  "title_tr": "Okulda deprem: 'Yere Eğil, Korunak Altına Gir, Tutun' — 45 saniye",
+  "title_en": "Earthquake at School: Drop, Cover, Hold On — 45 Seconds",
+  "steps_tr": [
+    "Deprem riskleri varsa, 'YERE EĞİL, KORUNAK ALTINA GİR, TUTUN' (drop, cover, hold on) tatbikatı yap; öğrencilerin 45 saniye boyunca pozisyonu korumasını sağla.",
+    "Tüm güvenlik bilgilerini bilimsel kanıtlara dayandır. Tehlikelerin nedenleri veya etkileri hakkında söylenti veya temelsiz mitler yayma. Birçok popüler hikâye bilimsel verilerle desteklenmemektedir.",
+    "Tahliye yollarını gözden geçir. Yolun açık olduğundan emin olmak için arkadaş gibi çalışacak ve önderlik edecek dört izleyici hazırla. Bu özellikle ikinci kattaki sınıflar veya açık alana kolayca erişimi olmayan sınıflar için önemlidir.",
+    "Erişim veya işlevsel ihtiyacı olan her çocuğun dahil edildiğinden ve hiç kimsenin dışarıda bırakılmadığından emin olmak için değişiklikler yap.",
+    "Personel, öğrenci ve veliler veya vasilerle birlikte sorun çöz; erişim veya işlevsel ihtiyacı olan her çocuğun dahil edildiğinden ve hiç kimsenin dışarıda bırakılmadığından emin ol.",
+    "Bir artçı şok sırasında: İlk sarsıntıdaki koruyucu önlemleri al."
+  ],
+  "steps_en": [
+    "If you face earthquake risks, practice the drop, cover, and hold on drill, having students hold their position for 45 seconds.",
+    "Do not be misled by misinformation, myths or rumours. Base safety information on the available scientific evidence. Do not spread rumours or unfounded myths about causes or effects of hazards. Many popular anecdotes are not supported by scientific data.",
+    "Review the emergency evacuation routes. Prepare four monitors who will work as buddies and lead the way, carefully checking to make sure that the route is clear. This is particularly of importance for classes on second floor or without easy access to open space outdoors.",
+    "Make modifications to be sure that every child with specific access or functional needs is included, and no one is left out.",
+    "Problem-solve with staff, students and parents or guardians, to be sure that every child with specific access or functional needs is included, and no one is left out.",
+    "During an aftershock: Take the same protective measures as during the initial shaking."
+  ],
+  "source": {
+    "authority": "IFRC + Save the Children",
+    "document_title": "Public awareness and public education for disaster risk reduction: Action-oriented key messages for households and schools (2nd edition), School Safety chapter",
+    "url": "https://www.ifrc.org/sites/default/files/PAPE-2.0-English.pdf",
+    "publication_date": "2018-05-19",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "School Safety chapter, including aftershock protective behaviour and inclusive evacuation drills"
+  },
+  "applies_when": [
+    "School-aged children at school during earthquake",
+    "Teacher training on earthquake protocol",
+    "Inclusive evacuation for students with disabilities"
+  ],
+  "do_not_use_when": [
+    "Adult-only workplace (different evacuation dynamics)",
+    "Home setting — see CC_drop_cover_hold"
+  ],
+  "evidence_note": "IFRC + Save the Children verbatim. The '45-second drop-cover-hold' duration is a global standard for school drills. The 'four monitors as buddies' technique is from Save the Children's Comprehensive School Safety Framework — directly addresses the Turkish gap of large class sizes and narrow stairwell evacuation."
+}

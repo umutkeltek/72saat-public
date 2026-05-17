@@ -1,0 +1,37 @@
+{
+  "id": "CC_reunification_183_lost_child",
+  "card_type": "static_safety_card",
+  "domain": "reunification",
+  "phase": "first_24_hours",
+  "title_tr": "Kayıp veya bulunan çocuk için 183'ü arayın",
+  "title_en": "Lost or found child — call 183",
+  "steps_tr": [
+    "Deprem bölgesinde çocuğunu kaybedenler ve kayıp çocuk bulanlar, Aile ve Sosyal Hizmetler Bakanlığı'na bağlı 183 nolu hattı arayın.",
+    "Çocuğun adı, yaşı, kıyafeti, son görüldüğü yer ve sizinle iletişim bilgilerinizi hazırda bulundurun.",
+    "Yanınızda olan ama ailesinden ayrı düşmüş bir çocuk varsa, çocuğu güvenli bir yetişkin yanında tutun ve 183'e bildirin.",
+    "Sosyal medyada paylaşırken çocuğun açık kişisel bilgilerini koruyun; resmi kanal 183'tür."
+  ],
+  "steps_en": [
+    "If you have lost a child or found a lost child in the disaster area, call 183 — the Ministry of Family and Social Services hotline.",
+    "Have ready: the child's name, age, clothing, place last seen, and your contact information.",
+    "If you have a child separated from their family with you, keep the child with a trusted adult and report to 183.",
+    "When posting on social media, protect the child's personal details; the official channel is 183."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Aile ve Sosyal Hizmetler Bakanlığı — Afet ve Acil Durumlarda Psikososyal Destek",
+    "url": "https://www.aile.gov.tr/sss/afet-ve-acil-durumlarda-psikososyal-destek/",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Sıkça Sorulan Sorular — Kayıp Çocuk"
+  },
+  "applies_when": [
+    "child separated from family during evacuation",
+    "user has located a child without guardians",
+    "post-disaster phase, after immediate physical safety secured"
+  ],
+  "do_not_use_when": [
+    "child has acute medical emergency — call 112 first, then 183"
+  ],
+  "evidence_note": "Verbatim source: Ministry of Family and Social Services (Aile ve Sosyal Hizmetler Bakanlığı). 183 is the official national child/family/woman/disabled support hotline used as the canonical child-reunification channel by AFAD during 2023 Kahramanmaraş quakes (1718 children successfully reunified)."
+}

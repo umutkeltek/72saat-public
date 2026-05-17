@@ -1,0 +1,125 @@
+{
+  "id": "CR_kucukcekmece_mortality",
+  "card_type": "realistic_context_card",
+  "domain": "district_risk",
+  "phase": "prepare",
+  "scope": "district:Küçükçekmece",
+  "title_tr": "Küçükçekmece: 1.515 ölü, 3.856 yıkık bina, 72.774 evsiz",
+  "title_en": "Küçükçekmece: 1,515 dead, 3,856 collapsed buildings, 72,774 displaced",
+  "headline_claim_tr": "Mw 7.5 senaryosunda Küçükçekmece'de 1.515 kişi ölür, 3.856 bina onarılamaz şekilde yıkılır, 72.774 kişi geçici barınma kuyruğuna girer.",
+  "headline_claim_en": "In the Mw 7.5 scenario Küçükçekmece loses 1,515 lives, 3,856 buildings damaged beyond repair, 72,774 people queued for emergency shelter.",
+  "supporting_data": [
+    {
+      "metric": "Tahmini can kaybı (gece)",
+      "value": "1515",
+      "unit": "kişi",
+      "scope": "Küçükçekmece",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kucukcekmece-666ad605a10e5.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Ağır yaralı",
+      "value": "925",
+      "unit": "kişi",
+      "scope": "Küçükçekmece",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kucukcekmece-666ad605a10e5.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Hastane gerektiren yaralı",
+      "value": "4079",
+      "unit": "kişi",
+      "scope": "Küçükçekmece",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kucukcekmece-666ad605a10e5.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Çok ağır + ağır hasarlı bina",
+      "value": "3856",
+      "unit": "adet (1.240 + 2.616)",
+      "scope": "Küçükçekmece",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kucukcekmece-666ad605a10e5.pdf",
+      "source_section": "Tablo 5-1 TOPLAM"
+    },
+    {
+      "metric": "Toplam analiz edilen bina",
+      "value": "40136",
+      "unit": "adet",
+      "scope": "Küçükçekmece",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kucukcekmece-666ad605a10e5.pdf",
+      "source_section": "Bölüm 6"
+    },
+    {
+      "metric": "1980-2000 arası inşa edilmiş bina",
+      "value": "20621",
+      "unit": "adet (%51)",
+      "scope": "Küçükçekmece",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kucukcekmece-666ad605a10e5.pdf",
+      "source_section": "Şekil 3-2"
+    },
+    {
+      "metric": "2000 yılı öncesi bina (kentsel dönüşüm hedefi)",
+      "value": "28156",
+      "unit": "adet",
+      "scope": "Küçükçekmece",
+      "year": "2024",
+      "source_url": "https://www.aa.com.tr/tr/gundem/istanbulda-ilce-bazli-kentsel-donusum-calismalari-farkli-asamalarda-suruyor/2975965",
+      "source_section": "Çevre Şehircilik Bakanlığı ilçe dönüşüm açıklaması"
+    },
+    {
+      "metric": "İlçe nüfusu",
+      "value": "792821",
+      "unit": "kişi",
+      "scope": "Küçükçekmece",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kucukcekmece-666ad605a10e5.pdf",
+      "source_section": "Bölüm 3.3"
+    },
+    {
+      "metric": "Geçici barınma ihtiyacı",
+      "value": "72774",
+      "unit": "kişi",
+      "scope": "Küçükçekmece",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kucukcekmece-666ad605a10e5.pdf",
+      "source_section": "Tablo 5-4 TOPLAM"
+    }
+  ],
+  "body_tr": [
+    "Küçükçekmece, İstanbul'un alüvyon zemin kuşağında — 1999 İzmit depreminde Avcılar ve Küçükçekmece sahili, ana fay merkezinden ~90 km uzakta olmasına rağmen yıkım yaşadı.",
+    "Bakanlık verisine göre ilçedeki 28.156 binadan büyük bölümü 2000 öncesi. İBB envanterindeki 40.136 binanın %51'i 1980-2000 arasında, kötü zemin + zayıf yönetmelik birleşimi.",
+    "Senaryo: 3.856 bina onarılamaz — 1.240'ı çok ağır, 2.616'sı ağır. Bu, Fatih'in yıkık bina sayısının %70'ine eşit, ama Küçükçekmece'nin bina stoğu daha küçük.",
+    "72.774 kişi geçici barınma kuyruğuna girecek — Küçükçekmece nüfusunun %9.2'si. İlçenin sahili boyunca tüm Sefaköy-Halkalı-Cennet aksı kritik risk altında."
+  ],
+  "body_en": [
+    "Küçükçekmece sits on Istanbul's alluvial coastal belt — in the 1999 İzmit earthquake the Avcılar-Küçükçekmece coast was damaged despite being ~90 km from the epicenter.",
+    "Per the ministry, 28,156 of the district's buildings are pre-2000. The IBB inventory shows 40,136 buildings with 51% built 1980-2000 — bad soil + weak code combined.",
+    "Scenario: 3,856 buildings beyond repair (1,240 very heavy + 2,616 heavy). That's 70% of Fatih's collapsed count from a smaller building stock.",
+    "72,774 people queued for emergency shelter — 9.2% of the district. The entire Sefaköy-Halkalı-Cennet coastal corridor is critical risk."
+  ],
+  "actionable_implication_tr": "Sefaköy, Halkalı, Cennet, Atakent mahallelerinde 2000 öncesi 5+ katlı bir binadaysan zemin etüdü olmadan tahliye planı yapma — kaçış rotanı yıkım dalgalarına göre planla.",
+  "actionable_implication_en": "If you live in Sefaköy/Halkalı/Cennet/Atakent in a pre-2000 5+ floor building, do not plan evacuation without soil data — your route must account for collapse zones.",
+  "framing_warning": "Mw 7.5 deterministic median; coastal alluvial zones may exceed scenario PGA per 1999 İzmit data.",
+  "source_refs": [
+    {
+      "authority": "İBB",
+      "document_title": "İstanbul İli Küçükçekmece İlçesi Olası Deprem Kayıp Tahminleri Kitapçığı",
+      "url": "https://depremzemin.ibb.istanbul/uploads/prefix-kucukcekmece-666ad605a10e5.pdf",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "Çevre Şehircilik ve İklim Değişikliği Bakanlığı",
+      "document_title": "İstanbul İlçe Bazlı Kentsel Dönüşüm Durumu",
+      "url": "https://www.aa.com.tr/tr/gundem/istanbulda-ilce-bazli-kentsel-donusum-calismalari-farkli-asamalarda-suruyor/2975965",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

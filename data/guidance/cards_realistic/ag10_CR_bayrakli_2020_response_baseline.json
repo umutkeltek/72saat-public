@@ -1,0 +1,96 @@
+{
+  "id": "CR_bayrakli_2020_response_baseline",
+  "card_type": "realistic_context_card",
+  "domain": "rescue_timeline",
+  "phase": "first_24_hours",
+  "scope": "event:2020-izmir",
+  "title_tr": "İzmir Bayraklı 2020: 9 bina çöktü, 107 kişi sağ çıkarıldı, 117 ölü",
+  "title_en": "İzmir Bayraklı 2020: 9 buildings collapsed, 107 pulled out alive, 117 dead",
+  "headline_claim_tr": "30 Ekim 2020 İzmir depreminde Bayraklı'da 9 bina yıkıldı; AFAD koordinasyonunda ~108 saat süren kurtarma çalışmasında 107 kişi sağ çıkarıldı, toplam 117 kişi öldü.",
+  "headline_claim_en": "In the 30 October 2020 İzmir earthquake, 9 buildings collapsed in Bayraklı; an AFAD-coordinated ~108-hour rescue effort pulled out 107 survivors. Total deaths: 117.",
+  "supporting_data": [
+    {
+      "metric": "buildings_collapsed",
+      "value": "9",
+      "unit": "buildings",
+      "scope": "district:Bayrakli",
+      "year": "2020",
+      "source_url": "https://tr.wikipedia.org/wiki/2020_Ege_Denizi_depremi",
+      "source_section": "Hasar bölümü"
+    },
+    {
+      "metric": "rescue_operation_duration",
+      "value": "108",
+      "unit": "hours",
+      "scope": "district:Bayrakli",
+      "year": "2020",
+      "source_url": "https://www.aa.com.tr/tr/gundem/izmiri-sarsan-depremin-uzerinden-iki-yil-gecti/2724651",
+      "source_section": "AFAD özet"
+    },
+    {
+      "metric": "people_rescued_alive",
+      "value": "107",
+      "unit": "people",
+      "scope": "district:Bayrakli",
+      "year": "2020",
+      "source_url": "https://www.aa.com.tr/tr/gundem/izmir-depreminin-uzerinden-uc-yil-gecti/3036673",
+      "source_section": "Arama kurtarma sonuç"
+    },
+    {
+      "metric": "total_deaths",
+      "value": "117",
+      "unit": "people",
+      "scope": "Turkey_total",
+      "year": "2020",
+      "source_url": "https://www.aa.com.tr/tr/gundem/izmirde-117-kisinin-yasamini-yitirdigi-depremin-uzerinden-4-yil-gecti/3377806",
+      "source_section": "Bilanço"
+    },
+    {
+      "metric": "injuries",
+      "value": "1034",
+      "unit": "people",
+      "scope": "Turkey_total",
+      "year": "2020",
+      "source_url": "https://www.afad.gov.tr/izmir-seferihisar-depremi-duyuru-63-03112020---0020",
+      "source_section": "AFAD Duyuru 63"
+    }
+  ],
+  "body_tr": [
+    "2020 Ege depremi büyüklüğü Mw 6.6-6.9 aralığında, sadece 9 binanın çökmesine yol açtı — buna rağmen 117 kişi öldü.",
+    "Bu, 'çalışan' bir AFAD operasyonunun ölçeği: 9 yıkık binada 108 saat boyunca 107 sağ kurtarma.",
+    "İstanbul senaryosu için bu sayıları çarpın: 9 bina değil binlerce, 108 saat değil haftalar. Bayraklı bir başarı değil, küçük ölçek için baseline.",
+    "Bina başına ortalama kurtarma süresi ~12 saat; binlerce bina düşerse ekipler matematiksel olarak yetişmez."
+  ],
+  "body_en": [
+    "The 2020 Aegean Sea quake (Mw 6.6-6.9) collapsed only 9 buildings — yet still killed 117 people.",
+    "This is the scale at which AFAD can 'work': 9 collapsed buildings, 108 hours, 107 survivors extracted.",
+    "Multiply for an Istanbul scenario: not 9 buildings but thousands; not 108 hours but weeks. Bayraklı is not a success — it is the baseline for the small case.",
+    "Average rescue time per building was ~12 hours; if thousands collapse, teams cannot mathematically reach them in time."
+  ],
+  "actionable_implication_tr": "Kendinizi 'AFAD gelir' garantisinin altında planlamayın: 9 binada bile 108 saat süren bir operasyon, İstanbul'da sizin binanıza 7. günde yetişebilir.",
+  "actionable_implication_en": "Do not plan under an 'AFAD will arrive' guarantee: an operation that took 108 hours for just 9 buildings could reach your building in Istanbul on day 7.",
+  "framing_warning": "2020 İzmir is a relatively well-resourced small-scale event. Istanbul's Marmara scenario forecasts 14-194k collapses (JICA/IBB) — orders of magnitude beyond this baseline.",
+  "source_refs": [
+    {
+      "authority": "AFAD",
+      "document_title": "İzmir Seferihisar Depremi-Duyuru 63 (04.11.2020) — AFAD",
+      "url": "https://www.afad.gov.tr/izmir-seferihisar-depremi-duyuru-63-03112020---0020",
+      "publication_date": "2020-11-04",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "İzmir'i sarsan depremin üzerinden iki yıl geçti — Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/izmiri-sarsan-depremin-uzerinden-iki-yil-gecti/2724651",
+      "publication_date": "2022-10-30",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "İzmir'de 117 kişinin yaşamını yitirdiği depremin üzerinden 4 yıl geçti — Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/izmirde-117-kisinin-yasamini-yitirdigi-depremin-uzerinden-4-yil-gecti/3377806",
+      "publication_date": "2024-10-30",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

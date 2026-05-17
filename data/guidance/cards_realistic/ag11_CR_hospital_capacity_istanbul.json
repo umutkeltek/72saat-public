@@ -1,0 +1,38 @@
+{
+  "id": "CR_hospital_capacity_istanbul",
+  "card_type": "realistic_context_card",
+  "domain": "medical_surge",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "Hastane Yatak Sayısı: 16 Milyon Kişiye 48 Bin Yatak",
+  "title_en": "Hospital Beds: 48,000 Beds for 16 Million People",
+  "headline_claim_tr": "İstanbul'da toplam ≈47.968 hastane yatağı var (2022); yaklaşık 16 milyon nüfus için kişi başı 3 yatak/1000, OECD ortalamasının altında — ve %70'i özel sektörde, 2 ilçede (Kağıthane, Güngören) devlet hastanesi yok.",
+  "headline_claim_en": "Istanbul has ~47,968 total hospital beds (2022); for ~16 million people that's ~3 beds per 1,000 — below the OECD mean — and 70% are private; 2 districts (Kağıthane, Güngören) have no state hospital.",
+  "supporting_data": [
+    {"label_tr": "Toplam hastane yatağı (2022)", "label_en": "Total hospital beds (2022)", "value": "47,968", "unit": "yatak"},
+    {"label_tr": "Özel hastanelerdeki yatak", "label_en": "Private-hospital beds", "value": "16,477", "unit": "yatak (≈%34)"},
+    {"label_tr": "Toplam hastane sayısı (2022)", "label_en": "Total hospitals (2022)", "value": "234", "unit": "hastane"},
+    {"label_tr": "Özel hastane oranı (İstanbul)", "label_en": "Private hospital share (Istanbul)", "value": "≈70", "unit": "% (Türkiye geneli %36.78)"},
+    {"label_tr": "Şehir hastaneleri toplam yatak", "label_en": "City hospital beds total", "value": "≈5,687", "unit": "(4 şehir hastanesi)"},
+    {"label_tr": "Devlet hastanesi olmayan ilçe", "label_en": "Districts with no state hospital", "value": "2", "unit": "(Kağıthane, Güngören)"},
+    {"label_tr": "İstanbul nüfusu (2023)", "label_en": "Istanbul population (2023)", "value": "15,655,924", "unit": "kişi"}
+  ],
+  "body_tr": [
+    "soL haber ve Medimagazin'in T.C. Sağlık Bakanlığı verilerine dayanarak yayımladığı raporlara göre İstanbul'da 2022'de toplam 47.968 hastane yatağı, 234 hastane (54 Sağlık Bakanlığı, 16 üniversite, 164 özel) var.",
+    "Özel hastane oranı %70'e ulaşmış — Türkiye ortalamasının (%36.78) iki katı; özel yataklar afet anında kamu acil servisine sınırlı erişim sunar. Şişli, Kadıköy, Üsküdar, Bakırköy yüksek; Kağıthane ve Güngören'de hiç devlet hastanesi yok.",
+    "Başakşehir Çam ve Sakura Şehir Hastanesi (2.682 yatak), Kartal Lütfi Kırdar (1.205), Cemil Taşcıoğlu (1.000), Göztepe Süleyman Yalçın (800) — 4 şehir hastanesi 5.687 yatak. Bunlar deprem sonrası ana triyaj noktalarıdır."
+  ],
+  "body_en": [
+    "Per soL haber and Medimagazin (citing Health Ministry data), Istanbul had 47,968 hospital beds across 234 hospitals in 2022 (54 Health Ministry, 16 university, 164 private).",
+    "Private-hospital share is ~70% — twice Turkey's national mean (36.78%); private beds offer limited public-emergency access in a disaster. Şişli, Kadıköy, Üsküdar, Bakırköy are over-served; Kağıthane and Güngören have no state hospital at all.",
+    "Four 'city hospitals' (şehir hastanesi) hold 5,687 beds combined: Başakşehir Çam-Sakura (2,682), Kartal Lütfi Kırdar (1,205), Cemil Taşcıoğlu (1,000), Göztepe Süleyman Yalçın (800). These will be the principal post-quake triage nodes."
+  ],
+  "actionable_implication_tr": "İlçenizde en yakın devlet hastanesini ve şehir hastanesini şimdi haritalandırın. Telekoms hatlar düşecek; aile ile fiziksel buluşma noktası olarak hastane değil, mahalle toplanma alanı kullanın.",
+  "actionable_implication_en": "Map your nearest state hospital and city hospital now. Telecom lines will drop; use the neighborhood gathering area, not a hospital, as family rendezvous.",
+  "framing_warning": "47.968 yatak çok değil, ama hepsi de aynı anda boşalmaz — çağrı için zaman planlayın, gerçek hastane gerçek hastanın yatağıdır.",
+  "source_refs": [
+    {"name_tr": "soL haber — İstanbul'da özel hastane oranı %70, 2 ilçede devlet hastanesi yok", "url": "https://haber.sol.org.tr/haber/istanbulda-ozel-hastane-orani-yuzde-70e-ulasti-iki-ilcede-devlet-hastanesi-yok-392049", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "Sağlık İstatistikleri Yıllığı 2023 Haber Bülteni", "url": "https://ohsad.org/wp-content/uploads/2024/10/Saglik-Istatistikleri-Yilligi-2023-Haber-Bulteni.pdf", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "Sağlık İstatistikleri Yıllığı 2022 (USHAŞ)", "url": "https://www.ushas.com.tr/wp-content/uploads/2024/05/Saglik-Istatistikleri-Yilligi-2022-TR.pdf", "year": 2024, "confidence": "HIGH"}
+  ]
+}

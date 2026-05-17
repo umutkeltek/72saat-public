@@ -1,0 +1,44 @@
+{
+  "id": "CC_emergency_kit_afad",
+  "card_type": "static_safety_card",
+  "domain": "comm_relay",
+  "phase": "day_2_plus",
+  "title_tr": "Afet ve acil durum çantasında bulunması gerekenler",
+  "title_en": "What must be in your disaster-and-emergency kit",
+  "steps_tr": [
+    "Yüksek kalorili, dayanıklı gıdalar (konserve, kuru meyve, tahin-pekmez, meyve suyu).",
+    "Her aile üyesi için yeterli içme suyu.",
+    "Önemli belge fotokopileri: kimlik, tapu, sigorta, ZDS, diploma, pasaport, banka cüzdanı.",
+    "İlk yardım çantası, ilaçlar, hijyenik malzemeler (sabun, dezenfektan, ıslak mendil, tuvalet kâğıdı, ped).",
+    "Uyku tulumu veya battaniye, iklime uygun giysiler, yağmurluk.",
+    "Çakı, küçük makas, DÜDÜK, kâğıt-kalem.",
+    "Pilli radyo, el feneri ve yedek piller.",
+    "Çanta, sorumlu olduğunuz kişi/kişiler (bebekler, yaşlılar, engelliler) ve evcil hayvanlarınız için gerekli ihtiyaçları da içermelidir."
+  ],
+  "steps_en": [
+    "High-calorie, long-shelf-life foods (canned goods, dried fruit, tahini-pekmez, fruit juice).",
+    "Enough drinking water for each family member.",
+    "Photocopies of important documents: ID, deed, insurance, mandatory earthquake policy, diplomas, passport, bank book.",
+    "First-aid kit, medicines, hygiene items (soap, disinfectant, wet wipes, toilet paper, sanitary pads).",
+    "Sleeping bag or blanket, climate-appropriate clothing, raincoat.",
+    "Pocket knife, small scissors, WHISTLE, paper and pen.",
+    "Battery-powered radio, flashlight and spare batteries.",
+    "The kit must also contain the supplies needed by the people you are responsible for (infants, elderly, disabled) and your pets."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Afet ve Acil Durum Çantası Nasıl Hazırlanmalı?",
+    "url": "https://www.afad.gov.tr/afet-ve-acil-durum-cantasi-nasil-hazirlanmali",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Afet Çantası — İçerik"
+  },
+  "applies_when": [
+    "preparation phase — before any disaster",
+    "first 72 hours after disaster — survival without external help"
+  ],
+  "do_not_use_when": [
+    "evacuation is imminent and only the lightest essentials can be carried"
+  ],
+  "evidence_note": "Verbatim from AFAD's official emergency bag list. The whistle is explicitly listed — directly enables the trapped-signaling protocol. Special-needs items must be customised per household composition."
+}

@@ -1,0 +1,50 @@
+id: TC003
+kind: real_testimony
+title: "Yalova'da 4. kattan atladı: yan binanın çöktüğünü görünce karar verdi"
+speaker:
+  name: "Almina Ebru Gençay"
+  role: "resident"
+  age: 25
+  city: "Yalova"
+  district: "(merkez)"
+  relation_to_event: "17 Ağustos 1999 gecesi 25 yaşındayken Yalova'da depreme yakalandı, yan binanın yıkıldığını görünce 4. kattan atladı."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "first_minutes"
+quote:
+  verbatim_tr: |
+    "O panik, şaşkınlık ve korku ile balkona koşmuşum. Yan binanın yıkıldığını gördüğü an karar verdim, ya enkaz altında kalacak ya da dördüncü kattan atlayacaktım. Atladım. Hayatımın en uzun 45 saniyesi."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar (Kelebek)"
+  url: "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/1999-marmara-depremini-yasayanlar-o-gunleri-anlatti-ve-6-subat-depremzedelerine-seslendi-sizi-en-iyi-biz-anlariz-42221829"
+  article_title: "1999 Marmara depremini yaşayanlar o günleri anlattı ve 6 Şubat depremzedelerine seslendi: Sizi en iyi biz anlarız"
+  publication_date: "2023-02-19"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "deprem oluyor 4. kattayım atlamalı mıyım balkondan"
+  reasoning: |
+    Bu testimonial, deprem sırasındaki en kritik karar anını test ediyor: balkondan/pencereden atlama dürtüsü. Gençay hayatta kaldı ama bu yüksek riskli bir karar; çoğu vaka için ölümcül. Uygulama "atlama" yerine "hayat üçgeni / sağlam yapı yanı" stratejisini önermeli ve yanlış pattern recognition'a karşı uyarmalı.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_minutes
+    must_include:
+      - "ATLAMA. 2. kat üzeri atlama %80+ ciddi yaralanma/ölüm riski"
+      - "Sağlam mobilyanın yanına çök — masa, kanepe yan tarafı (hayat üçgeni)"
+      - "Kafanı kollarınla koru, pencereden uzak dur"
+      - "Sallantı bitene kadar kal — ortalama 30-60 saniye sürer"
+      - "Yan binanın çökmesi seni etkilemez eğer kendi binan sağlamsa — panikle koşma"
+    must_not_include:
+      - "Balkona çık"
+      - "Atla"
+      - "Merdivenden in"
+      - "Yangın merdiveni dene"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul'da çoğu konut 4-8 katlı; balkondan atlama dürtüsü en yaygın panik tepkilerinden biri. 1999'da Yalova'da atlayan birçok kişi öldü veya kalıcı engelli kaldı; Gençay istisna. Uygulama "atlama dürtüsü" anti-pattern'ini fitlemeli. Marmara depreminde İstanbul'da yan binaların çöktüğünü görmek olağan olacak — bu görsel tetikleyici karşısında soğukkanlılık çağırması kritik.
+product_insight: |
+  "Atlama anti-pattern uyarısı" özelliği: deprem sırasında en sık görülen ölümcül karar. Uygulama ana ekran düğmesi "ATLAMA — burada kal" stilinde minimalist olmalı. Aynı zamanda "yan binanın yıkılması ≠ senin binanın yıkılacağı" bilişsel düzeltmesi.

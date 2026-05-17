@@ -1,0 +1,41 @@
+{
+  "id": "CC_during_dropcoverhold_afad",
+  "card_type": "static_safety_card",
+  "domain": "movement",
+  "phase": "first_10_minutes",
+  "title_tr": "Deprem anında bina içinde: ÇÖK-KAPAN-TUTUN",
+  "title_en": "During the earthquake, indoors: Drop-Cover-Hold",
+  "steps_tr": [
+    "Güvenli bir yer bulup, diz üstü ÇÖK, baş ve enseyi koruyacak şekilde KAPAN, düşmemek için sabit bir yere TUTUN hareketini yapın.",
+    "Kesinlikle panik yapmayınız.",
+    "Sarsıntı durana kadar olduğunuz yerde kalın.",
+    "Cam, pencere, dışarıya bakan duvar ve kapılardan, aydınlatma tesisatı veya armatürü gibi üzerinize düşecek her tür eşyadan uzak durun.",
+    "Merdivenlere ya da çıkışlara doğru koşmayın. Sarsıntı sırasında binayı terk etmeye çalışmayın.",
+    "Asansörü kullanmayın, balkondan atlamayın."
+  ],
+  "steps_en": [
+    "Find a safe spot — DROP onto your knees, COVER your head and neck, HOLD ON to a fixed object so you do not fall.",
+    "Do not panic under any circumstances.",
+    "Stay in place until shaking stops.",
+    "Stay away from glass, windows, external walls, doors, lighting fixtures and anything that could fall on you.",
+    "Do not run towards stairs or exits. Do not attempt to leave the building during shaking.",
+    "Do not use the elevator. Do not jump from a balcony."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Deprem Anında Neler Yapmalısınız?",
+    "url": "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Bina içindeyseniz"
+  },
+  "applies_when": [
+    "earthquake shaking is in progress",
+    "user is inside a building"
+  ],
+  "do_not_use_when": [
+    "user is in open ground — different protocol applies",
+    "user is in a vehicle — pull over instead"
+  ],
+  "evidence_note": "Verbatim from AFAD. ÇÖK-KAPAN-TUTUN is the official Turkish version of Drop-Cover-Hold On. Running for exits during shaking is the leading cause of indoor stairwell collapse fatalities."
+}

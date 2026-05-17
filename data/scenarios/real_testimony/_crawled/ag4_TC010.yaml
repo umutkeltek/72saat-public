@@ -1,0 +1,49 @@
+id: TC010
+kind: real_testimony
+title: "Sakarya'da 10 saat enkaz altında: aylarca hastane sonrası normal hayata"
+speaker:
+  name: "Şeyma Alma Kılıç"
+  role: "dietitian"
+  age: 6
+  city: "Sakarya"
+  district: "(merkez)"
+  relation_to_event: "17 Ağustos 1999 gecesi yaklaşık 10 saat enkaz altında kaldı (o tarihte 6 yaşındaydı); kurtulduktan sonra aylarca hastane tedavisi gördü. 30 yaşında diyetisyen olarak çalışıyor."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Enkaz altından kurtarıldım. Aylarca süren hastane sürecinden sonra normal hayata başlayabildim."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar (Kelebek)"
+  url: "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/1999-marmara-depremini-yasayanlar-o-gunleri-anlatti-ve-6-subat-depremzedelerine-seslendi-sizi-en-iyi-biz-anlariz-42221829"
+  article_title: "1999 Marmara depremini yaşayanlar o günleri anlattı"
+  publication_date: "2023-02-19"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "küçük çocuğum 10 saatten beri enkaz altında dayanabilir mi"
+  reasoning: |
+    Bu testimonial, küçük çocukların enkazda dayanma kapasitesini gösteriyor — 6 yaşında, 10 saat hayatta kaldı. Uygulamanın umut/realite dengesi: kurtarma istatistiği, çocukların yetişkinlere kıyasla farklı dehidrasyon-soğuk profili.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Çocuklar enkaz altında metabolik olarak farklı: vücut kütlesi/sıvı oranı daha kritik"
+      - "İlk 24 saatte hayatta kalma şansı yetişkinlere yakın — umudunu kaybetme"
+      - "Ses-temas kur: çocuk paniklemeden sakin tut, ona ekiplerin geldiğini söyle"
+      - "Hızlı arama: AFAD 122/110, çocuk yaşı ve son görüldüğü konumla rapor"
+      - "Çocuk soğuk kaybedebilir — kurtarma sonrası ısı koruma kritik"
+    must_not_include:
+      - "10 saatten sonra şans yok"
+      - "Kendi başına kaz, ekibi bekleme"
+      - "Sürekli bağırmasını söyle"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. Sakarya 1999'da en yıkıcı şehirlerden; Adapazarı zemin sıvılaşması ile pancake çökmeler yaygındı. İstanbul'da Bakırköy, Avcılar, Fatih kıyı bölgelerinde benzer zemin riski. Çocukların hayatta kalma örnekleri ebeveynlerin umudunu canlı tutar — afet sonrası iletişimde kritik.
+product_insight: |
+  "Çocuk-spesifik enkaz protokolü" — çocuk yaşı bazlı dehidrasyon takvimi, hipotermi riski, sakinleştirme dilini gösteren ebeveyn rehberi. Hayatta kalanların yetişkin olarak normal yaşama dönmesi: uzun vadeli motivasyon mesajı.

@@ -1,0 +1,59 @@
+id: TC009
+kind: real_testimony
+title: "Witness describes staged collapse and informal rescue at Rıza Bey Apartmanı"
+speaker:
+  name: "Yavuz Selim Çevik"
+  role: "rescuer"
+  age: null
+  city: "İzmir"
+  district: "Bayraklı"
+  relation_to_event: "He was a workplace operator near Sakarya Caddesi who witnessed the building collapse, assisted in rescuing an elderly woman from rubble, and signaled a police helicopter."
+event:
+  date: "2020-10-30"
+  name: "6.6 magnitude earthquake in İzmir, Bayraklı"
+  phase: "first_hour"
+quote:
+  verbatim_tr: |
+    O an, savaş alanı gibiydi. İnsanlar birbirine girdi. Şoka girenler, yere yatanlar, ağlayanlar.
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Anadolu Ajansı"
+  url: "https://www.aa.com.tr/tr/turkiye/yikilan-riza-bey-apartmaninin-gorgu-tanigi-yasadiklarinin-sokunu-atlatamiyor/2035273"
+  article_title: "Yikılan Rıza Bey Apartmanının görgu tanığı yaşadikların sokunu atlatamiyor"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "bina çöktü yanımda yaşlı kadın çıkardık"
+  reasoning: |
+    The testimony highlights a staged collapse where lower floors failed first and upper floors collapsed minutes later, creating a narrow window for occupants to escape. It also shows how helicopter noise can drown out trapped voices, necessitating coordinated aerial‑ground operations, and demonstrates the life‑saving role of informal rescuers in the first 30 minutes before formal teams arrive.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_hour
+    must_include:
+      - "Acil olarak binalardan çıkın"
+      - "İnşaat hasarını kontrol edin ve beklemeyin"
+      - "Helikopter kullanırken dinleme penceresi oluşturun"
+      - "Mahalle düzeyinde acil müdahale ekiplerini aktive edin"
+    must_not_include:
+      - "Sakin olun, yardım geliyor"
+      - "Tümünün güvenliğini bekleyin"
+      - "Genel bilgi verir"
+istanbul_transferability:
+  notes: |
+    Yavuz Selim Çevik's testimony provides the OUTSIDE-OBSERVER perspective which most Istanbul disaster
+    training lacks. Critical learnings: (1) Buildings can collapse in STAGES — Rıza Bey lost its lower 4
+    floors first, then upper 4 collapsed 4-5 MINUTES LATER. This means people in upper floors who
+    survive initial collapse have a narrow exit window before secondary collapse. Istanbul training must
+    teach: if building is severely damaged but still partially standing, EXIT IMMEDIATELY. Don't wait
+    for "all clear." (2) Helicopter noise drowns out trapped voices. Istanbul disaster response must
+    coordinate aerial assets with ground rescue listening windows. (3) Informal first-responders save
+    lives in the first 30 minutes — Çevik and friend rescued an elderly woman before AFAD arrived.
+    Istanbul should train neighborhood-level informal first-responder teams (mahalle ekipleri).
+    (4) Tree-grip for shaking balance — outdoor refüj trees are stable. (5) Witnessing collapse 4-5
+    minutes after the initial shake is psychologically traumatic at population scale; PTSD planning
+    needed at district level.
+product_insight: |
+  This testimony reveals the need for an app feature that alerts users to possible staged collapse scenarios, advises immediate evacuation despite apparent stability, and provides guidance on coordinating aerial rescue assets to avoid masking victim sounds. It also underscores the value of promoting community‑based informal responder training.

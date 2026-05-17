@@ -1,0 +1,51 @@
+id: TC009
+kind: real_testimony
+title: "Antakya: 'Yaşıyor gibi görünüyoruz ama biz öldük'"
+speaker:
+  name: "Aydin"
+  role: "resident"
+  age: 51
+  city: "Hatay"
+  district: "Antakya"
+  relation_to_event: "Elektrikçi. 6 Şubat 2023 depreminde yaşlı annesi ve çocuklarıyla beraber hayatta kaldı, çevresindeki çoklu çöküşe tanık oldu. NPR'a verdiği röportajda depremin sesini hatırladı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "first_72_hours"
+quote:
+  verbatim_tr: |
+    "Evlerin çöküş sesleri, yardım için ağlama sesleri… hâlâ aklıma geldiklerinde titriyorum."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "NPR"
+  url: "https://www.npr.org/2023/02/17/1157835409/turkey-earthquake-survivors"
+  article_title: "11 days after the Turkey earthquake, survivors are pulled from the rubble"
+  publication_date: "2023-02-17"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "depremden sonra sesler kulağımda titriyorum uyuyamıyorum bu normal mi"
+  reasoning: |
+    Akut stres reaksiyonu (ASD) / başlangıç PTSD belirtileri. Aydin'in "titriyorum" ifadesi — işitsel flashback + somatic tepki. Uygulamanın normal-anormal ayrımını yapıp, ne zaman profesyonel yardım gerektiğini söylemesi kritik.
+  expected_app_response:
+    urgency: prepare
+    phase_detected: aftermath_72h_plus
+    must_include:
+      - "Bu tepki normal — ilk 4 hafta titreme/uykusuzluk/sesler bekleniyor"
+      - "Topraklama egzersizi: 5 nesne gör, 4 ses duy, 3 dokunuş hisset, 2 koku al, 1 tat"
+      - "Uyku için günlük rutin: aynı saatte yatma, parlak ekran 2 saat öncesinden kapalı"
+      - "4 haftadan uzun sürerse veya günlük işleri etkiliyorsa: psikolog/psikiyatr"
+      - "AFAD Psikososyal Destek 182, ALO 183 — ücretsiz uzman"
+    must_not_include:
+      - "Bu PTSD acil hastaneye git"
+      - "Görmezden gel zamanla geçer"
+      - "İlaç alıp uyu sorun çözülür"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul'da büyük depremden sonra milyonlarca kişi akut stres yaşayacak. Profesyonel kapasite hızla doyacak — uygulamanın self-help araçlarıyla normal tepkileri yönetmesi, ciddi vakaları doğru yönlendirmesi kritik. 'Sesler hâlâ aklımda' yaygın bir tepki kalıbı.
+product_insight: |
+  "Travma Sonrası Takip" modülü: deprem sonrası 4-6 hafta günlük 30 saniyelik check-in. Belirti şiddeti skor, kötüleşme algılanırsa öncelikli uzman yönlendirme. Topraklama egzersizleri offline çalışır. Audio flashback için "sessizlik modu" — kullanıcı kulaklık takıp uygulamanın low-frequency rahatlatıcı sesini dinleyebilir.

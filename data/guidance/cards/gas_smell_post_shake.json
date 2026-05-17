@@ -1,0 +1,52 @@
+{
+  "id": "gas_smell_post_shake",
+  "title": {
+    "tr": "Sarsıntıdan sonra gaz kokusu",
+    "en": "Gas smell after shaking"
+  },
+  "language": "tr",
+  "phase": "first_10_minutes",
+  "applicable_modes": [
+    "shock_action"
+  ],
+  "steps": {
+    "tr": [
+      "Elektrik düğmelerine, çakmağa ve prizlere dokunma; kıvılcım üretme.",
+      "Kapıları aç, mümkünse kombi veya ana gaz vanasını güvenliyse kapat.",
+      "Tüm ev halkını hızla dışarı, önceden belirlenen çıkış yolundan çıkar.",
+      "Binadan uzaklaş; açık alanda toplanma yerine yönel.",
+      "Gaz kokusu iletişimini 112 veya yerel gaz kurumuna yap, binaya tekrar girme."
+    ],
+    "en": [
+      "Do not touch light switches, lighters, or outlets; avoid any spark.",
+      "Open doors; if safe and you know the location, shut the gas main or boiler valve.",
+      "Get everyone outside via the pre-identified exit route quickly.",
+      "Move well clear of the building, toward your assembly area.",
+      "Report the smell to 112 or the local gas operator; do not re-enter."
+    ]
+  },
+  "warnings": {
+    "tr": [
+      "Havalandırma fanını veya klimayı açma; asansörü kullanma."
+    ],
+    "en": [
+      "Do not turn on extractor fans or air conditioners; do not use the elevator."
+    ]
+  },
+  "source_refs": [
+    {
+      "claim": "AFAD post-shaking guidance: shut off gas/electric/water if safe",
+      "source_url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz",
+      "section": "Deprem Sonrası",
+      "language": "tr"
+    },
+    {
+      "claim": "AFAD during/after action items including utility shutoff and no-ignition rule",
+      "source_url": "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz",
+      "section": "Deprem Anında Neler Yapmalısınız?",
+      "language": "tr"
+    }
+  ],
+  "fallback_eligible": true,
+  "review_status": "shipped"
+}

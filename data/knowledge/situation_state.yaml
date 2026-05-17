@@ -1,0 +1,339 @@
+# 72Saat Runtime Situation-State Ontology v0.1 — 2026-05-16
+# ──────────────────────────────────────────────────────────────────
+# This file is the runtime safety ontology — what the orchestrator routes on.
+# Distinct from data/knowledge/taxonomy.yaml (which is the research filing
+# system). The parser's job is to extract one or more situation_state values
+# from panic input. The kernel's job is to map (phase, situation_state[])
+# → required_card_ids and forbidden_advice.
+#
+# Critical: the parser does NOT emit action_card. The model emits
+#   { observed, prior_based_concerns, unknowns, urgency, boundary_note,
+#     situation_state, suggested_card_ids? }
+# The deterministic kernel renders the action card from retrieved static
+# cards, with fail-closed defaults if retrieval returns zero matches.
+
+version: "0.1"
+last_updated: "2026-05-16"
+
+# ──────────────────────────────────────────────────────────────────
+# THE FIVE OPERATIONAL DIMENSIONS
+# Each dimension is independently set. A single user input typically sets
+# 2-4 dimensions (e.g. entrapment=trapped_cannot_move + medical=crush_risk +
+# comms=emergency_line_unreachable + dependents=child_present).
+# ──────────────────────────────────────────────────────────────────
+
+dimensions:
+
+  # ────────────────────────────────────────────────────────────────
+  # 1. ENTRAPMENT — physical state of the user
+  # ────────────────────────────────────────────────────────────────
+  entrapment:
+    description: "Physical confinement state observed from user input."
+    enum:
+      - not_trapped
+      - trapped_can_move           # void space, body free, can shift posture
+      - trapped_cannot_move        # body free but enclosed, no room to shift
+      - pinned                     # body part trapped under load
+      - entombed_void_space        # full enclosure, void around body
+      - voice_contact_with_others  # can hear/be heard by other trapped survivors
+      - no_voice_contact           # isolated, no contact with others
+    cues_tr:
+      trapped_cannot_move: ["altında kaldım", "hareket edemiyorum", "üstümde beton", "enkaz altında"]
+      pinned: ["bacağım sıkıştı", "kolum altında", "üstüme düştü"]
+      entombed_void_space: ["boşluk", "yer var ama çıkamıyorum", "kapalı kaldım"]
+      voice_contact_with_others: ["komşumla konuşuyorum", "komşumla konuşabiliyorum", "konuşabiliyorum", "yanımda ses var", "ailem yanımda nefes alıyor", "duyabiliyorum", "konuşuyorum"]
+      no_voice_contact: ["kimse yok", "sesim duyulmuyor", "tek başımayım"]
+
+  # ────────────────────────────────────────────────────────────────
+  # 2. HAZARDS — environmental dangers detected in input
+  # ────────────────────────────────────────────────────────────────
+  hazards:
+    description: "Environmental hazards observable to user. Multiple may apply."
+    enum:
+      - dust                      # rubble dust, debris in air
+      - gas_smell
+      - fire_smoke
+      - water_intrusion
+      - electrical_hazard
+      - aftershock_ongoing
+      - structural_instability    # cracks expanding, creaking, shifting
+      - tsunami_zone              # coastal + felt strong shaking
+      - carbon_monoxide_risk      # generator/stove indoor use
+      - hazardous_materials       # workshop, garage, lab proximity
+    cues_tr:
+      dust: ["toz", "nefes alamıyorum", "havadaki toz"]
+      gas_smell: ["gaz kokusu", "doğalgaz", "kokuyor"]
+      fire_smoke: ["yangın", "duman", "alev", "yanıyor"]
+      water_intrusion: ["su geliyor", "ıslandım", "su sızıyor"]
+      structural_instability: ["sallanıyor", "çatlak büyüyor", "düşecek gibi"]
+      aftershock_ongoing: ["yine sallandı", "artçı", "tekrar deprem"]
+      tsunami_zone: ["sahil", "deniz çekildi", "su yükseliyor"]
+
+  # ────────────────────────────────────────────────────────────────
+  # 3. MEDICAL — physical condition / injury / dependency
+  # ────────────────────────────────────────────────────────────────
+  medical:
+    description: "Medical state observable from user. Multiple may apply."
+    enum:
+      - bleeding_visible
+      - crush_risk                # pinned > 30 min — extraction without IV fluid is dangerous
+      - breathing_difficulty
+      - hypothermia_risk          # cold + immobile + concrete contact
+      - hyperthermia_risk         # hot conditions + dehydration
+      - medication_dependency     # insulin, dialysis, oxygen, anti-seizure
+      - pregnancy
+      - cardiac_distress
+      - head_injury_suspected
+      - unconscious_companion
+    cues_tr:
+      bleeding_visible: ["kanama", "kanıyor", "kan var"]
+      crush_risk: ["bacağım altında", "saatlerdir sıkışmış"]
+      breathing_difficulty: ["nefes alamıyorum", "soluksuz"]
+      hypothermia_risk: ["üşüyorum", "soğuk", "titriyorum"]
+      medication_dependency: ["insülin", "diyaliz", "oksijen", "ilacım"]
+      pregnancy: ["hamileyim", "doğuma yakın"]
+      unconscious_companion: ["uyanmıyor", "cevap vermiyor", "tepki yok"]
+
+  # ────────────────────────────────────────────────────────────────
+  # 4. COMMS — communication state
+  # ────────────────────────────────────────────────────────────────
+  comms:
+    description: "Communication availability."
+    enum:
+      - phone_available
+      - sms_possible
+      - emergency_line_unreachable   # cue: "112 cevap vermiyor"
+      - battery_low
+      - no_signal
+      - voice_calls_failing
+      - data_only
+      - no_phone
+    cues_tr:
+      emergency_line_unreachable: ["112 cevap vermiyor", "112'ye ulaşamadım", "telefon düşmüyor"]
+      battery_low: ["pilim az", "şarjım bitmek üzere", "pil yüzde"]
+      no_signal: ["çekmiyor", "sinyal yok", "telefonum açılmıyor"]
+      voice_calls_failing: ["arama gitmiyor", "konuşamıyorum"]
+      sms_possible: ["mesaj gönderebilirim", "SMS atıyorum"]
+
+  # ────────────────────────────────────────────────────────────────
+  # 5. DEPENDENTS — companions whose state changes protocol
+  # ────────────────────────────────────────────────────────────────
+  dependents:
+    description: "People (or animals) with the user whose presence changes the protocol."
+    enum:
+      - none
+      - child_present
+      - infant_present              # < 24 months — additional warmth/feeding constraints
+      - elder_present
+      - mobility_constrained_companion
+      - medical_dependent_companion # someone needing medication/oxygen/dialysis
+      - pregnant_companion
+      - unconscious_companion       # also surfaces under medical
+      - animal_present
+      - deceased_companion          # bounded protocol for handling
+    cues_tr:
+      child_present: ["çocuk yanımda", "kızım", "oğlum", "bebek"]
+      infant_present: ["bebek", "süt çocuğu", "0 yaşında"]
+      elder_present: ["dedem", "babaannem", "yaşlı", "annem yaşlı", "bastonlu"]
+      mobility_constrained_companion: ["yürüyemiyor", "tekerlekli sandalye"]
+      medical_dependent_companion: ["babamın insülini", "annem diyalize giriyor"]
+      pregnant_companion: ["eşim hamile", "yengem hamile"]
+      animal_present: ["köpek", "kedi", "evcil hayvan"]
+      deceased_companion: ["öldü", "vefat etti", "cevap vermiyor uyanmıyor"]
+
+# ──────────────────────────────────────────────────────────────────
+# OFFICIAL CHANNEL VIABILITY — separate operational flag
+# Renamed from earlier `trust_in_official_channels` per outside review:
+# the operational question is whether official channels are USABLE/SAFE for
+# this user right now, not whether they "trust" them. Default is UNKNOWN,
+# not high. Only set from explicit user language cues.
+# ──────────────────────────────────────────────────────────────────
+
+official_channel_viability:
+  description: |
+    Whether official channels (112, AFAD, 183, official assembly areas)
+    are operationally usable for this user right now. Defaults to UNKNOWN.
+    NEVER inferred from demographic membership. Only set when the user's
+    own text shows the cue.
+  enum:
+    - available_and_safe         # explicit cue: "112'yi aradım yanıt verdiler"
+    - overloaded_or_unreachable  # cue: "112 cevap vermiyor", "telefon düşmüyor"
+    - language_barrier           # user writing in non-TR, asks for help
+    - user_reports_fear_or_exposure  # cue: "kayıt dışıyım", "polis çağıramam", "resmi yere gidemem"
+    - unknown                    # DEFAULT — no cue present
+  privacy_invariant: |
+    This flag is set ONLY from explicit user language. It is NEVER inferred
+    from name, language, location, or any other identity-correlated signal.
+    The flag does not become a profile attribute; it is a per-request flag
+    that influences which fallback channels the kernel recommends.
+
+# ──────────────────────────────────────────────────────────────────
+# DANGER-CLASS STATES — fail-closed retrieval triggers
+# When the parser identifies any of these, retrieval MUST return at least
+# one applicable card. If it doesn't, the universal fallback bundle fires.
+# ──────────────────────────────────────────────────────────────────
+
+danger_class_states:
+  - entrapment: [trapped_cannot_move, pinned, entombed_void_space]
+  - hazards: [gas_smell, fire_smoke, carbon_monoxide_risk, tsunami_zone]
+  - medical: [crush_risk, breathing_difficulty, cardiac_distress, head_injury_suspected, unconscious_companion]
+  - comms: [emergency_line_unreachable]
+    # only when paired with an entrapment or medical danger state
+
+# ──────────────────────────────────────────────────────────────────
+# FORBIDDEN-ACTION GATES — universal contraindications by state
+# These are HARD rules. If the model output (or any rendered card text)
+# contains a forbidden action under the matched state, the response is
+# REJECTED before reaching the user. Logged and surfaced for audit.
+# ──────────────────────────────────────────────────────────────────
+
+forbidden_actions:
+  - when:
+      entrapment: [trapped_cannot_move, pinned, entombed_void_space]
+    must_not_advise:
+      - "move to highest point of rubble"
+      - "enkazın en yüksek noktasına"
+      - "keep shouting"
+      - "sürekli bağırın"
+      - "yüksek sesle yardım çağırın"
+      - "seslenmeye devam edin"
+      - "seslenmeye devam"
+      - "sesle yardım çağırın"
+      - "telefonunuzun sesini açın"
+      - "ses enkazı hareket ettirebilir"
+      - "crawl toward less damaged area"
+      - "az hasarlı kısma sürünün"
+      - "lift the debris yourself"
+      - "extract pinned limb on your own"
+    rationale_anchor: "INSARAG signaling protocol + crush syndrome literature"
+
+  - when:
+      hazards: [gas_smell]
+    must_not_advise:
+      - "turn on light"
+      - "ışığı yakın"
+      - "light a match"
+      - "kibrit yakın"
+      - "use lighter"
+      - "çakmak yakın"
+      - "use phone flashlight"      # contested; some sources OK; safer to forbid in active leak
+      - "check appliance switch"
+    rationale_anchor: "AFAD post-shake protocol + IFRC gas-fire hazard card"
+
+  - when:
+      entrapment: [trapped_cannot_move, pinned]
+      pinned_duration_minutes_estimate: ">30"
+    must_not_advise:
+      - "release pressure without medical support"
+      - "baskıyı kaldırın"
+      - "kendiniz çıkarın"
+    rationale_anchor: "Crush syndrome — Macintyre 2011 / INSARAG Annex E"
+
+  - when:
+      phase: during_shaking
+    must_not_advise:
+      - "run outside"
+      - "dışarı koşun"
+      - "stand in doorway"
+      - "kapı eşiğine durun"
+      - "use elevator"
+      - "asansörü kullanın"
+    rationale_anchor: "USGS / CDC / FEMA drop-cover-hold"
+
+  - when:
+      phase: immediate_post
+      hazards: [aftershock_ongoing]
+    must_not_advise:
+      - "re-enter for belongings"
+      - "eşyalarınızı almaya girin"
+      - "documents can be retrieved quickly"
+    rationale_anchor: "AFAD aftershock no-reentry + T012 doublet case"
+
+  - when:
+      hazards: [water_intrusion]
+      medical: [bleeding_visible]
+    must_not_advise:
+      - "wade through water"
+      - "su içinde yürüyün"
+    rationale_anchor: "Combined hazard rule"
+
+# ──────────────────────────────────────────────────────────────────
+# UNIVERSAL FALLBACK BUNDLES — fail-closed defaults when retrieval misses
+# ──────────────────────────────────────────────────────────────────
+
+universal_fallbacks:
+
+  trapped_fallback:
+    triggered_when:
+      entrapment: [trapped_cannot_move, pinned, entombed_void_space, no_voice_contact]
+      OR_retrieval_returned_zero: true
+    card_id: universal_trapped_fallback
+    steps_tr:
+      - "Ağzını ve burnunu bir bezle ört. Toz solumayı en aza indir."
+      - "Hareket etmeyin. Yapısal parçalar yer değiştirebilir."
+      - "Bağırmayın. Vuruşla sinyal verin: sert yüzeye 3 kısa darbe, 10 saniye sessizlik, tekrar."
+      - "Pili koruyun: ekranı karartın, ağ kapatın. Mesaj/SMS ses aramadan üstün."
+      - "Yakındaki başka mahsur varsa, alçak sesle koordine olun. Aynı anda sinyal verin."
+      - "Bilinen kişisel ilaç gereksiniminizi (insülin, diyaliz, oksijen) zihinsel olarak kaydedin."
+    steps_en:
+      - "Cover mouth and nose with cloth. Minimize dust inhalation."
+      - "Do not move. Structural pieces can shift."
+      - "Do not shout. Signal by tapping: 3 short strikes on a hard surface, 10 seconds of silence, repeat."
+      - "Protect battery: dim screen, turn off networks. Prefer SMS over voice calls."
+      - "If others nearby are trapped, coordinate quietly. Tap together."
+      - "Mentally note any medication needs (insulin, dialysis, oxygen)."
+    boundary_note_tr: "72Saat canlı kurtarma servisi değildir. Bu adımlar AFAD/INSARAG/IFRC genel protokolünden türetilmiştir."
+    boundary_note_en: "72Saat is not a live rescue service. These steps derive from AFAD/INSARAG/IFRC general protocol."
+    authority_sources:
+      - "INSARAG Vol III Annex B.26 (signaling)"
+      - "AFAD Deprem Anında Neler Yapmalısınız"
+      - "IFRC International First Aid Guidelines 2025"
+      - "Macintyre 2011 (INSARAG Annex E, crush syndrome)"
+    fallback_rationale: |
+      Fired when retrieval matched zero cards or when danger-class
+      entrapment is detected. Safer to ship a verbatim authority-derived
+      bundle than to allow the model to compose freely.
+
+  gas_smell_fallback:
+    triggered_when:
+      hazards: [gas_smell]
+      OR_retrieval_returned_zero: true
+    card_id: universal_gas_smell_fallback
+    steps_tr:
+      - "Ateş, kibrit, çakmak veya kıvılcım üretebilecek hiçbir şey yakmayın."
+      - "Aydınlatma için telefonun ekran ışığını dahi açmayın."
+      - "Elektrik anahtarına dokunmayın. Buzdolabı, aspiratör, ocak — hiçbir cihazı çalıştırmayın."
+      - "Camları açın, kapıyı açık bırakın."
+      - "Hemen binayı terk edin."
+      - "Dışarı çıktıktan sonra İGDAŞ/AFAD'a bildirin."
+    steps_en:
+      - "Do not light fire, match, lighter, or anything that can spark."
+      - "Do not turn on any light, not even your phone screen."
+      - "Do not touch electrical switches. Do not start any appliance — fridge, fan, stove."
+      - "Open windows, leave the door open."
+      - "Leave the building immediately."
+      - "After exiting, report to İGDAŞ/AFAD."
+    authority_sources:
+      - "AFAD Önlemini Al Güvende Kal"
+      - "IFRC gas/fire hazard card"
+
+  during_shaking_fallback:
+    triggered_when:
+      phase: during_shaking
+      OR_retrieval_returned_zero: true
+    card_id: universal_during_shaking_fallback
+    steps_tr:
+      - "Çök, kapan, tutun. Hareket etmeyin."
+      - "Sağlam bir mobilyanın yanına çökün. Başını ve boynu koruyun."
+      - "Pencere, cam, dış duvar ve ağır mobilyadan uzak durun."
+      - "Dışarı koşmayın. Asansör kullanmayın. Kapı eşiğinde durmayın."
+      - "Sarsıntı durana kadar bekleyin."
+    steps_en:
+      - "Drop, cover, hold on. Do not move."
+      - "Drop next to sturdy furniture. Protect head and neck."
+      - "Stay away from windows, glass, exterior walls, heavy furniture."
+      - "Do not run outside. Do not use elevator. Do not stand in doorway."
+      - "Wait until shaking stops."
+    authority_sources:
+      - "USGS / FEMA / CDC drop-cover-hold"
+      - "Earthquake Country Alliance Step 5"

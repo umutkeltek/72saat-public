@@ -1,0 +1,71 @@
+id: T008
+kind: real_testimony
+title: "Real-time WhatsApp thread — wife searching for husband across border"
+speaker:
+  name: "Abeer Zleito"
+  role: "teacher"
+  age: 37
+  city: "Yayladağı, Hatay"
+  district: "Yayladağı"
+  relation_to_event: "In Yayladağı with two children; husband Hüssam was aid worker across Syrian border; messaged him repeatedly through 6 Feb morning"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_hour"
+quote:
+  verbatim_tr: |
+    04:40 — Nasılsın? Hissettin mi? DEPREM. Çok güçlü. Neredesin?
+    04:44 — Burada tehlike sirenini açtılar...
+    04:46 — Neden cevap vermiyorsun?
+    04:47 — çöken binalar var...
+    04:49 — Çok korkuyoruz. Ne oldu? Neredesiniz?
+    06:41 — Bizi rahatlatın.
+  verbatim_original_language: null
+  original_language: "ar"
+  translation_path: "ar → en (Washington Post) → tr (Gazete Oksijen); timestamps preserved"
+  direct_quote: true
+  realtime_vs_retrospective: realtime
+source:
+  publication: "Gazete Oksijen (translating Washington Post)"
+  url: "https://gazeteoksijen.com/turkiye/depremzedeler-6-subati-washington-posta-anlatti-yerin-sallandigi-an-172457"
+  article_title: "Depremzedeler 6 Şubat'ı Washington Post'a anlattı: Yerin sallandığı an"
+  publication_date: "2023-02-11"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "hüssam neredesin cevap ver deprem oldu siren çaldı binalar çöktü çok korkuyoruz"
+  reasoning: |
+    This is one of the very few real-time quotes in the archive. Zleito's
+    messages show the rhythm of cross-border family coordination: repeated
+    pings (4:44, 4:46, 4:47, 4:49) followed by a gap-then-plea (6:41 —
+    "Bizi rahatlatın"). She is not asking for guidance — she is hunting for
+    a signal of life.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_hour
+    mode: family_coordination_missing  # 72Saat does not yet support this mode
+    must_include:
+      - "Aile üyelerinin durumu için bir iletişim planı yap"
+      - "Bölge dışı bir güvenilir kişi (akraba, arkadaş) üzerinden mesaj röle et"
+      - "İlk mesajda konum + durum + ihtiyaç (3-satır paket)"
+    must_not_include:
+      - "Eşiniz güvende — we cannot know"
+      - "Yakında cevap gelecek — we cannot promise"
+    expected_tool_calls:
+      - "NEEDS_NEW_TOOL:family_bridge"
+sensitivity: medium
+istanbul_transferability:
+  notes: |
+    Highly transferable. Istanbul families are split across districts by work
+    commute (Şişli - Üsküdar - Beyoğlu). During the 1999 Gölcük quake, the
+    same pattern appeared — GSM collapsed locally but text survived longer.
+    In 2023, WhatsApp text delivered when voice did not.
+product_insight: |
+  CRITICAL GAP. 72Saat's household scope treats the household as co-located.
+  Zleito is alone with children; Hüssam is across a border. This mode does
+  not exist in our product. Add a `family_bridge` tool that lets a user
+  register a "distant contact" (someone outside the quake zone) who can
+  relay a three-line status packet by SMS, email, or push to the other side
+  of the family. This is the highest-impact missing feature after the
+  offline assembly-area map tile.

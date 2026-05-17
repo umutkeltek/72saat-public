@@ -1,0 +1,36 @@
+{
+  "id": "CR_gas_grid_seismic_valve_truth",
+  "card_type": "realistic_context_card",
+  "domain": "gas_grid",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "İGDAŞ Doğal Gazı: 110 İstasyon Otomatik Kapatır — Ama Eviniz Manuel",
+  "title_en": "İGDAŞ Natural Gas: 110 Stations Auto-Shut — But Your House Is Manual",
+  "headline_claim_tr": "İGDAŞ 110 stratejik bölge istasyonunda otomatik sismik kapatma sistemi (2013'ten beri) işletir, ancak 6.5 milyon abonenin ev içi vanaları manuel — herkes evdeki ana vananın yerini bilmek zorunda.",
+  "headline_claim_en": "İGDAŞ runs auto-shutoff at 110 district regulator stations (since 2013), but the in-home valves of its 6.5 million subscribers are manual — everyone must know where their household main valve is.",
+  "supporting_data": [
+    {"label_tr": "İGDAŞ abone sayısı", "label_en": "İGDAŞ subscribers", "value": "≈6,500,000", "unit": "kullanıcı"},
+    {"label_tr": "Otomatik kapatma istasyonu", "label_en": "Auto-shutoff stations", "value": "110", "unit": "kritik bölge regülatör"},
+    {"label_tr": "Sistem devreye girişi", "label_en": "System activated", "value": "2013", "unit": "yıl"},
+    {"label_tr": "Boğaziçi Kandilli'den uyarı süresi", "label_en": "Warning lead time from Kandilli", "value": "5–10", "unit": "saniye"},
+    {"label_tr": "1999 sonrası satın alınan sismik vana ihalesi", "label_en": "Post-1999 seismic valve tender", "value": "20,000", "unit": "valve"},
+    {"label_tr": "Toplam kapatılabilir vana (potansiyel)", "label_en": "Total shut-off-capable valves (potential)", "value": "450,251", "unit": "vana"}
+  ],
+  "body_tr": [
+    "İGDAŞ, ResearchGate'te yayımlanan IGRAS (Istanbul Natural Gas Network Rapid Response System) çalışmasına göre 2013'ten bu yana 110 kritik bölge regülatörüne yerleştirilen güçlü hareket ivmeölçerleri ile otomatik kapatma sistemi işletiyor.",
+    "Sistem Boğaziçi Üniversitesi Kandilli Rasathanesi'nden 5-10 saniye önce sinyal alabiliyor. Toplam 450.251 vana potansiyel olarak kapatılabilir.",
+    "Önemli farklılık: bu otomatik kapatma sokak/ana hat düzeyindedir; evinizin ana vanası manueldir. Yangın/kaçak durumunda evi ve binayı kurtarmak için ailenin herkesi vana yerini bilmek ve kapatmayı öğrenmek zorundadır."
+  ],
+  "body_en": [
+    "Per the IGRAS (Istanbul Natural Gas Network Rapid Response System) paper on ResearchGate, İGDAŞ has operated an auto-shutoff system since 2013 with 110 strong-motion accelerometers placed at critical district regulators.",
+    "The system receives signals from Boğaziçi University's Kandilli Observatory 5–10 seconds before shaking arrives. A total of 450,251 valves are potentially shut-capable.",
+    "Critical caveat: this auto-shutoff is at street/main-line level; your home's main valve is manual. To prevent fire/leak after a quake, every household member must know its location and how to close it."
+  ],
+  "actionable_implication_tr": "BUGÜN evdeki doğalgaz ana vananızın yerini herkese gösterin; nasıl kapatılacağını fiziksel olarak prova edin. Yangın/kaçak sonrası 'arıyorum' demek geç olur.",
+  "actionable_implication_en": "TODAY, show every household member where the main gas valve is and physically practice closing it. After a leak/fire it is too late to look it up.",
+  "framing_warning": "İGDAŞ sisteminin işlemesi ev içi yangın riskini ortadan kaldırmaz — sokak hattı kapatılsa bile borularda kalan gaz dakikalarca yanmaya devam edebilir.",
+  "source_refs": [
+    {"name_tr": "ResearchGate — Istanbul natural gas network rapid response and risk mitigation system (Zülfikar 2016)", "url": "https://www.researchgate.net/publication/305356969_Istanbul_natural_gas_network_rapid_response_and_risk_mitigation_system", "year": 2016, "confidence": "HIGH"},
+    {"name_tr": "İGDAŞ resmi sitesi", "url": "https://www.igdas.istanbul/", "year": 2024, "confidence": "HIGH"}
+  ]
+}

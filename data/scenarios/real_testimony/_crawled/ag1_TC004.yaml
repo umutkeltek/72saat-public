@@ -1,0 +1,49 @@
+id: TC004
+kind: real_testimony
+title: "Kahramanmaraş'ta 6 gün enkaz altında: telefondan oğluna 'Acele gel, göçük altındayım' mesajı"
+speaker:
+  name: "Mevlüt Nedirli"
+  role: "resident"
+  age: 70
+  city: "Kahramanmaraş"
+  district: "Onikişubat (Hayrullah Mah., Azerbaycan Bulvarı)"
+  relation_to_event: "Çalışma odasında deprem anında bina çöktü; 6 gün boyunca enkaz altında kaldı, telefonu ile Ankara'daki oğluna mesaj attı. Kurtarıldıktan sonra hastanede kol ve bacağını kangrenden kaybetti."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes"
+  phase: "day_2_plus"
+quote:
+  verbatim_tr: |
+    "Acele gel, göçük altındayım. Kolumu ve bacağımı kaybettim ama hayattayım."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Sabah"
+  url: "https://www.sabah.com.tr/yasam/6-gun-enkazda-kaldi-dehset-anlarini-anlatti-7518328"
+  article_title: "6 gün enkazda kaldı, dehşet anlarını anlattı"
+  publication_date: "2026-02-06"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "6 gündür enkazdayım kol bacak hareket etmiyor susuzluk telefon var"
+  reasoning: |
+    72 saat sonrası ekstrem dayanım senaryosu. Crush syndrome, ezilme dehidrasyonu, ve uzun süreli sıkışmada telefonun en stratejik kullanımı (uzun batarya, mesajlar) test ediliyor. Mevlüt'ün hayatta kalma anahtarı: telefondan tek bir hedef kişiye mesaj. Dağınık mesaj göndermek değil.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: day_2_plus
+    must_include:
+      - "Bir kişiye SMS at — konum + 'sıkıştım' + bina adresi. Çoklu mesaj batarya yer"
+      - "Sıkışmış uzvu (kol/bacak) HAREKET ETTİRMEYE ÇALIŞMA — ezilme sendromu (crush syndrome) kurtuluş sonrası ölüme yol açar, kurtarıcılar IV ile çıkarmalı"
+      - "Mümkünse sıkışmış uzvun üst kısmına sıkı turnike kurma — yanlış uygulanmış turnike öldürür; kurtarıcıyı bekle"
+      - "Su varsa yudum yudum iç, idrarını içme — böbrek yükü artırır"
+      - "Telefondaki sesli komutu kapat, ekranı kapat, sadece zorunluda kullan"
+    must_not_include:
+      - "İdrarını iç (popüler ama tıbben tartışmalı / kısa süreli faydalı, uzun vadede zararlı)"
+      - "Sıkışmış uzvu kurtarmak için bastır ya da çek"
+      - "Sürekli yardım çağrısı SMS spam at"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul'da büyük bir Marmara depremi sonrası kurtarma sürelerinin 72 saati aşması beklentisi gerçekçi (alan ölçeği, ulaşım, yığılma). 6 günlük sıkışma senaryosu, bilhassa yaşlı nüfus için kanonik.
+product_insight: |
+  "72+ saat sıkışma profili" uygulamada ayrı bir mod olmalı. Crush syndrome uyarısı, tek-kişi-mesajlama protokolü, ve ezilen uzvu kıpırdatma yasağı kart başlığında olmalı. Yaşlı kullanıcılar için ses-rehberli, basit, kontrast yüksek arayüz şart.

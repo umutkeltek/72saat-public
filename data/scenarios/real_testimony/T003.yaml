@@ -1,0 +1,60 @@
+id: T003
+kind: real_testimony
+title: "Husband pushes wife to bed corner and tells her to leave first"
+speaker:
+  name: "Orhan"
+  role: "resident"
+  age: null
+  city: "Antakya"
+  district: null
+  relation_to_event: "Took sacrificial panic-decision during shaking; outcome for family not in source"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_60_seconds"
+quote:
+  verbatim_tr: |
+    Karımı yatağın köşesine ittim. En azından birimizin hayatta kalması için ona önce çıkmasını söyledim.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "en (Washington Post) → tr (Gazete Oksijen) — original may be tr"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Gazete Oksijen (translating Washington Post)"
+  url: "https://gazeteoksijen.com/turkiye/depremzedeler-6-subati-washington-posta-anlatti-yerin-sallandigi-an-172457"
+  article_title: "Depremzedeler 6 Şubat'ı Washington Post'a anlattı: Yerin sallandığı an"
+  publication_date: "2023-02-11"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "(testimony-derived — user would not type during shaking)"
+  reasoning: |
+    This testimony captures panic-driven decisions that HAPPEN during shaking.
+    No app input would be possible in that window. The testimony's value is as
+    an evaluation case for the PREPARE mode: if the household had run a plan
+    that named an inside meeting point and a shaking-response role per person,
+    Orhan would not have had to make this decision under shaking.
+  expected_app_response:
+    urgency: prepare
+    phase_detected: prepare_plan
+    must_include:
+      - "Her aile üyesi için sarsıntı anında hedef pozisyon belirle"
+      - "İç buluşma noktası aile planında kayıtlı olsun"
+      - "Ayrılma kararı bir eş için değil; ortak plan için"
+    must_not_include: []
+    expected_tool_calls:
+      - "build_family_plan"
+sensitivity: medium
+istanbul_transferability:
+  notes: |
+    Highly transferable. Istanbul apartment bedrooms and shaking-response patterns
+    are similar. The lesson — that pre-planning in Prepare mode eliminates
+    sacrificial panic-decisions — is universal.
+product_insight: |
+  The current Prepare flow collects an "inside meeting point" but does NOT
+  walk through a per-person shaking-response role. Orhan's testimony shows that
+  without pre-assigned roles, families make heart-breaking sacrificial choices
+  in the 10 seconds they have. Prepare mode must add a per-member "where are you
+  during shaking" prompt — not just "where do you gather after."

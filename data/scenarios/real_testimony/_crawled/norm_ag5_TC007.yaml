@@ -1,0 +1,47 @@
+id: TC007
+kind: real_testimony
+title: Halim Sarı trapped 26 hours in ground-floor market during İzmir earthquake
+speaker:
+  name: Halim Sarı
+  role: resident
+  age: 62
+  city: İzmir
+  district: Bayraklı
+  relation_to_event: He was shopping in the ground-floor market of Yılmaz Erbek Apartmanı when the earthquake struck, becoming trapped under rubble for 26 hours before rescue.
+event:
+  date: 2020-10-30
+  name: 2020 İzmir earthquake
+  phase: first_24_hours
+quote:
+  verbatim_tr: |
+    İnşallah.
+  direct_quote: true
+  realtime_vs_retrospective: realtime
+source:
+  publication: Sabah
+  url: https://www.sabah.com.tr/gundem/2020/11/03/izmirde-depremden-26-saat-sonra-enkazaltindan-cikarilan-halim-sari-hayatini-kaybetti
+  article_title: İzmir'de depremden 26 saat sonra enkazaltından çıkarılan Halim Sari hayatını kaybetti
+  publication_date: 2020-11-03
+  retrieval_date: 2026-05-16
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: yardım ihtiyacım var
+  reasoning: |
+    This testimony tests the app's ability to detect prolonged entrapment and anticipate crush syndrome after rescue. It highlights the vulnerability of ground-floor commercial spaces in mid-rise buildings, a common Istanbul building type. The scenario triggers medical surge protocols for nephrology and dialysis due to post-rescue mortality risk.
+  expected_app_response:
+    urgency: urgent
+    phase_detected: first_24_hours
+    must_include:
+      - "Acil tıbbi müdahale gerekiyor"
+      - "Kanser riski yok ama crush sendromu izlenmeli"
+      - "Su ve elektrolit dengeyi sağlayın"
+      - "Acil diyalez kapasitesi hazırlanmalı"
+    must_not_include:
+      - "Sadece bekleyin"
+      - "Motivasyonel konuşmalar"
+      - "Tüm şey iyi olacak"
+istanbul_transferability:
+  notes: |
+    Halim Sarı's case is CRITICAL for Istanbul: GROUND-FLOOR COMMERCIAL CASUALTIES are massively
+    undercounted in earthquake planning. Most Bayraklı/Avcılar/Esenyurt mid-rise buildings have

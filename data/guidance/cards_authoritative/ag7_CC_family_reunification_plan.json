@@ -1,0 +1,46 @@
+{
+  "id": "CC_family_reunification_plan",
+  "card_type": "static_safety_card",
+  "domain": "family_reunification",
+  "phase": "before",
+  "title_tr": "Aile birleşme planı: iki buluşma noktası ve şehir-dışı bağlantı",
+  "title_en": "Family Reunification Plan: Two Meeting Places and an Out-of-Area Contact",
+  "steps_tr": [
+    "Üç buluşma noktası belirle: (1) evin içinde, (2) evin hemen dışında (mahalle), (3) mahalle dışında — bölgeyi tahliye etmek zorunda kalırsanız.",
+    "Okul ve kreşten çocuk almak için yetkili acil temas kişilerini önceden belirleyin ve okula bildirin.",
+    "Aileniz için bilgi merkezi olarak hareket edecek birincil ve yedek 'bölge-dışı' bağlantı kişisi seçin. Yerel telefon hatları çökerse bölge-dışı kontak çoğunlukla erişilebilir kalır.",
+    "Her hane üyesi için acil iletişim ve sağlık bilgisi kartları hazırlayın; her zaman üzerlerinde taşınacak şekilde — özellikle çocuklar evden veya okuldan uzaktayken ve özel ihtiyaçları olan kişiler için.",
+    "Mobil telefonu yanında tut; pili korumak için kullanımı en aza indir.",
+    "Sesli arama yerine kısa metin mesajı kullan, ve yalnızca kritik acil bilgileri iletmek için — meraktan değil.",
+    "Bölge-dışı bağlantına durumunu bildirmek için mobil telefondan yalnızca tek bir kısa mesaj gönder. Acil durum hashtag'lerini öğren.",
+    "Aileden ayrı düşersen ve iletişim kurulamıyorsa: ICRC Restoring Family Links sistemine başvur (familylinks.icrc.org). ICRC, doğal afet, silahlı çatışma ve zorunlu göç nedeniyle birbirini kaybeden aileleri bulmak için ücretsiz hizmet veriyor."
+  ],
+  "steps_en": [
+    "Agree on safe meeting places inside the house, outside the house and outside the neighbourhood.",
+    "Pre-authorize emergency contacts for school and childcare pick-ups.",
+    "Decide on primary and back-up out-of-area contacts to act as an information centre for your household or family.",
+    "Make emergency contact and health information cards for each household member, to be carried at all times (especially for children when they are away from home or school, and for anyone with particular access or functional needs).",
+    "Keep your mobile phone with you. Minimize use to conserve batteries.",
+    "Use short text messaging rather than voice, and only to convey vital emergency information rather than to satisfy curiosity.",
+    "Send just one short message via mobile phone to report your status to your out-of-area contact. Learn emergency hash tags for emergency social messaging.",
+    "Every year we help to account for, restore contact between, trace or reunite thousands of family members who lost contact or went missing because of armed conflict, situations of violence or disasters or in the context of migration. (ICRC Restoring Family Links — familylinks.icrc.org)"
+  ],
+  "source": {
+    "authority": "IFRC and ICRC",
+    "document_title": "IFRC PAPE 2nd ed., All-hazards household chapter (meeting places, out-of-area contact, communication); ICRC Restoring Family Links service (familylinks.icrc.org)",
+    "url": "https://www.ifrc.org/sites/default/files/PAPE-2.0-English.pdf",
+    "publication_date": "2018-05-19",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "All-hazards household chapter → 'Make plans to reunite', 'Keep emergency contact and health information available', 'Communications' subsections; ICRC RFL page"
+  },
+  "applies_when": [
+    "Pre-disaster family planning",
+    "Family is currently separated and local phone networks are saturated",
+    "Cross-border separation (refugee, migrant)"
+  ],
+  "do_not_use_when": [
+    "Member is unaccounted for inside a confirmed building collapse — first call AFAD / national rescue coordination",
+    "Sensitive situations where one family member is hiding from another for safety reasons"
+  ],
+  "evidence_note": "Two-source authoritative card: IFRC for the household-side plan, ICRC for the international tracing service. The 'out-of-area contact' technique is a well-validated pattern from the 1989 Loma Prieta and 1994 Northridge earthquakes — long-distance circuits stay up when local cellular saturates. ICRC RFL is the UN-recognized neutral channel; the 2023 Türkiye-Syria earthquake triggered ICRC RFL activation."
+}

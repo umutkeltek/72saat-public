@@ -1,0 +1,36 @@
+{
+  "id": "CC_vulnerable_pop_general_afad",
+  "card_type": "static_safety_card",
+  "domain": "vulnerable_pop",
+  "phase": "first_hour",
+  "title_tr": "Hassas gruplara destek olun — yaşlı, engelli, hamile, bebek",
+  "title_en": "Support vulnerable groups — elderly, disabled, pregnant, infants",
+  "steps_tr": [
+    "Özel ilgiye ihtiyacı olan afetzedelere — yaşlılar, bebekler, hamileler, engelliler — yardımcı olun.",
+    "Deprem sonrası yardıma ihtiyaç duyabilecek bebek, çocuk, yaşlı, engelli ve hamilelere destek olun.",
+    "Çanta, sorumlu olduğunuz kişi/kişiler (bebekler, yaşlılar, engelliler) ve varsa evcil hayvanlarınız için gerekli ihtiyaçları da içermelidir.",
+    "Engelli bireylerin özel ihtiyaçlarıyla alakalı çantanızın içine eklemeniz gerekenleri de unutmamalısınız."
+  ],
+  "steps_en": [
+    "Help disaster victims who need special attention — elderly, infants, pregnant women, disabled persons.",
+    "After the earthquake, support infants, children, elderly, disabled and pregnant persons who may need assistance.",
+    "The emergency kit must also contain the supplies needed by the people you are responsible for (infants, elderly, disabled) and your pets if you have any.",
+    "Do not forget to add the items required for the special needs of disabled family members."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Deprem Öncesi, Anı ve Sonrası Alabileceğiniz Önlemleri Biliyor Musunuz? + Afet ve Acil Durum Çantası Nasıl Hazırlanmalı?",
+    "url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Açık alandaysanız + Afet Çantası — Özel İhtiyaçlar"
+  },
+  "applies_when": [
+    "household contains infant, child, elderly, disabled or pregnant member",
+    "bystander encounters someone from a vulnerable group after disaster"
+  ],
+  "do_not_use_when": [
+    "rescuer themselves is critically injured — secure own safety first"
+  ],
+  "evidence_note": "Verbatim from AFAD. The protocol is two-fold: (1) bystanders must prioritise these groups when assisting; (2) household kits must pre-stock their specific medications, baby formula, mobility aids, etc. Quoted from two separate AFAD pages."
+}

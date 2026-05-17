@@ -1,0 +1,51 @@
+id: TC004
+kind: real_testimony
+title: "İzmir Bayraklı süpermarket çöküşü: 15.5 saat enkaz altında"
+speaker:
+  name: "Fadimana Tolu"
+  role: "resident"
+  age: 53
+  city: "İzmir"
+  district: "Bayraklı"
+  relation_to_event: "30 Ekim 2020 Samos-İzmir depreminde (Mw 7.0) Bayraklı'da bir süpermarkette alışveriş yaparken bina çöktü. 15.5 saat enkaz altında kaldı. Emekli sağlık meslek lisesi öğretmeni. Aynı boşlukta sıkışan iki kadına bilinçli kalmaları için talimat verdi."
+event:
+  date: "2020-10-30"
+  name: "30 October 2020 Aegean Sea earthquake (Mw 7.0)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Enkaz altındaki 15.5 saat boyunca uyanık kalma motivasyonum için çocuklarımı ve eşimi düşünüyordum. Hayatta kalsam bile, kaybolan bir parçam var. Müteahhitler bu kadar insanın canına mal oldu. Fiziksel şeyleri geri kazanabilirsin ama hayat geri getirilemez."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish (survivor Türk, TRT World İngilizce röportaj)"
+source:
+  publication: "TRT World"
+  url: "https://www.trtworld.com/magazine/in-photos-izmir-aftermath-i-survived-but-a-part-of-me-was-lost-41197"
+  article_title: "In photos: Izmir aftermath — 'I survived, but a part of me was lost'"
+  publication_date: "2020-11-03"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "süpermarket alışverişte deprem oldu bina çöktü içerideyim ne yapayım"
+  reasoning: |
+    Ev/iş yeri dışı (kamusal alan) deprem senaryosunu test eder. Süpermarket, AVM, ofis gibi yerlerde toplu sıkışma + yabancılarla iletişim + raf/eşya tehlikesi farklı bir konfigürasyon. Fadimana'nın diğer iki kadına talimat vererek 'küçük grup lideri' olması — uygulamanın kollektif hayatta kalma desteği yönü.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Etrafındaki diğer sıkışan kişilere konuş — gruplaşma morali yükseltir"
+      - "Sırayla 'yaşıyor musun' rolesi yap, ses gelmeyen olursa rapor et"
+      - "Hareket etme: süpermarkette rafların altında pin/sandık riski yüksek"
+      - "Yakındaki şişe/paket suyu varsa kontrollü iç, paylaş"
+      - "Telefon kameranın LED'i yerine ekran ışığını minimum açıkla, batarya koru"
+    must_not_include:
+      - "Sadece kendine odaklan, diğerlerini umursama"
+      - "Raf altından kıvrılarak çıkmaya çalış"
+      - "Telefonu fener olarak sürekli kullan"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul'da AVM, market, ofis çöküşü senaryoları büyük olasılık. Bayraklı 2020 örneği — yapı stoku, zayıf zemin, çoklu blok çöküşü — Marmara ile birebir eşleşiyor. Kamusal alan + yabancılarla grup hayatta kalma davranışı kritik bir senaryo.
+product_insight: |
+  "Kamusal alan" modu: kullanıcının nerede olduğunu otomatik algılar (AVM/market/ofis), o ortama özel risk haritası sunar (raf devrilmesi, vitrin, asansör). Grup koordinasyon özelliği: aynı binada sıkışan kullanıcılar Bluetooth-mesh ile birbirini bulup koordine olur. PTSD takibi: "kayıp bir parça" hissi, uygulama içi destek yönlendirme.

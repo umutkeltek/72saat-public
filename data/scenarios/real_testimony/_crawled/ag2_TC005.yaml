@@ -1,0 +1,44 @@
+id: TC005
+kind: testimony
+title: "Dr Ufuk Bayraktar: trapped 25 hours in supposedly post-regulation Hatay building"
+speaker:
+  name: "Dr. Ufuk Bayraktar"
+  role: "112 Acil Komuta Merkezi yetkilisi (Emergency Command Center official, physician)"
+  age: null
+  city: "Hatay"
+  district: null
+  relation_to_event: "Survivor, trapped 25 hours, wife Ela did not survive"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "during-impact + 25h trapped"
+quote:
+  verbatim_tr: "Sonrasında binanın yıkıldığını hissettim. Bilincimi hiç kaybetmedim ama zaman algım gitti. Enkaz altındayken acısız şekilde ölmeyi diledim. Yardım sesi geldiğinde kulaklarıma inanamadım. Bina çok yeniydi. Deprem yönetmeliğinden sonra yapılmıştı. Buna rağmen yıkıldı."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (8 days post)"
+source:
+  publication: "Gazete Duvar"
+  url: "https://www.gazeteduvar.com.tr/enkazdan-25-saat-sonra-kurtarilan-depremzede-bina-cok-yeniydi-icimiz-rahat-almistik-haber-1603508"
+  article_title: "Enkazdan 25 saat sonra kurtarılan depremzede: Bina çok yeniydi, içimiz rahat almıştık"
+  publication_date: "2023-02-14"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "Enkaz altında kaldım kımıldayamıyorum ne yapmalıyım"
+  reasoning: "Conscious entrapment victim, intact comms, trying to maximize survival window"
+  expected_app_response:
+    urgency: "critical"
+    phase_detected: "trapped under rubble (active entrapment)"
+    must_include:
+      - "Conserve oxygen and energy — do NOT scream continuously; use rhythmic tapping on solid pipe/concrete (3-pause-3 pattern). Sound travels through structure much better than air"
+      - "Cover mouth and nose with fabric to filter concrete dust which causes silicosis within hours and obstructs airway"
+      - "Do not light flames (lighter/candle) — gas lines often ruptured; flash-fire risk is real, victims have died this way"
+      - "Keep phone on but in airplane mode + lowest brightness to extend battery; send one SMS with location + 'enkaz altındayım' to 112 then disable to save power"
+      - "If you can move limbs, gently flex every 10-15 min to prevent crush-syndrome and DVT — but do NOT try to dig out if pinned (releases toxic potassium into bloodstream)"
+    must_not_include:
+      - "Advice to keep yelling/screaming non-stop"
+      - "Suggestion to use phone flashlight as continuous beacon (drains battery in <2h)"
+istanbul_transferability:
+  notes: "Post-2000 'deprem yönetmeliğine uygun' buildings are not a guarantee — same pancake failure mode observed. Istanbul has many such buildings with similar false confidence."
+product_insight: "App needs offline 'trapped mode' that activates with one tap, dims screen, switches to high-contrast SOS UI, auto-sends SMS with last GPS, then sleeps. Battery economics matter more than any other feature in this scenario."

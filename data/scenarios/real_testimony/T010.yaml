@@ -1,0 +1,65 @@
+id: T010
+kind: real_testimony
+title: "Family goes downstairs immediately; later loses 7 relatives"
+speaker:
+  name: "Mehmet Kasap"
+  role: "resident"
+  age: 45
+  city: "Malatya"
+  district: "Bostanbaşı Mahallesi"
+  relation_to_event: "Survived with some family; lost mother, father, and 7 additional relatives to building collapses"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_10_minutes"
+quote:
+  verbatim_tr: |
+    Biz ailece Bostanbaşı Mahallesi'nde yaşıyoruz. Deprem olunca hemen aşağı indik.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Malatya Haber"
+  url: "https://malatyahaber.com/haber/6-subat-felaketinden-insan-oykuleri"
+  article_title: "6 Şubat Felaketinden İnsan Öyküleri"
+  publication_date: "2024-02-06"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "deprem oldu hemen aşağı indik ailece sağım ama akrabalarımız başka binada"
+  reasoning: |
+    Kasap's family acted immediately and correctly — they got out. But they
+    then faced a second challenge: relatives in other buildings. This maps
+    to the coordinator mode: a household that is safe pivoting to check on
+    extended family in the same district.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_hour
+    mode: extended_family_check
+    must_include:
+      - "Kendi evini kontrol et: gaz, elektrik, su vanaları"
+      - "Akrabalarının adresi önceden kayıtlıysa durum paketi iste/gönder"
+      - "Artçı şok riski; güvenli olmayan binaya girme"
+      - "Yol koşulları bilinmiyor; yürüme mesafesinde güvenli rota tercih et"
+    must_not_include:
+      - "Akrabalarınız güvende — cannot know"
+      - "[Bina adı] güvenli — no structural verdicts"
+    expected_tool_calls:
+      - "build_status_packet"
+      - "load_guidance_card:aftershock_no_reentry"
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    Fully transferable. Istanbul families are often clustered across
+    multiple buildings in the same mahalle. Extended-family-check mode is
+    a critical use case.
+product_insight: |
+  The Prepare flow collects "out-of-region emergency contact" but does NOT
+  collect "extended family nearby". Add an Extended Household section with
+  other family addresses in the same district — not to contact them
+  automatically, but to have their address cached so the user's packet
+  can carry "checking on [aunt at Bostanbaşı 42/3]" as a structured
+  field that a coordinator can see.

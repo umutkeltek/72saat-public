@@ -1,0 +1,37 @@
+{
+  "id": "CC_voice_pacing_afad",
+  "card_type": "static_safety_card",
+  "domain": "voice_conservation",
+  "phase": "trapped",
+  "title_tr": "Sesi tasarruflu kullanma — sürekli bağırmayın",
+  "title_en": "Pace your voice — do not shout continuously",
+  "steps_tr": [
+    "Sesinizi kullanabiliyorsanız kurtarma ekiplerinin seslerini duymaya ve onlara seslenmeye çalışınız. Ancak enerjinizi kontrollü kullanın.",
+    "Bağırmayı son çare olarak kullanın. Çünkü bağırmak tehlikeli boyutlarda toz yutmanıza neden olabilir.",
+    "Borulara ya da duvarlara vurarak yerinizi arama kurtarma ekiplerine bildirmeye çalışın ve ıslık çalın.",
+    "Enerjinizi en tasarruflu şekilde kullanmak için hareketlerinizi kontrol altında tutun."
+  ],
+  "steps_en": [
+    "If you can use your voice, listen for rescue teams and call out to them — but use your energy in a controlled way.",
+    "Use shouting only as a last resort, because shouting can cause you to inhale dangerous amounts of dust.",
+    "Tap on pipes or walls to signal your location to search and rescue teams, and blow a whistle.",
+    "Keep your movements under control in order to use your energy in the most efficient way."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Deprem Anında Neler Yapmalısınız? + AFADEM Deprem Eğitim Sayfası",
+    "url": "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Enkaz altında kaldıysanız + Yıkıntı altında mahsur kaldıysanız"
+  },
+  "applies_when": [
+    "user is trapped",
+    "rescue may take many hours",
+    "limited water and air"
+  ],
+  "do_not_use_when": [
+    "you can hear rescuers immediately above you — call out then"
+  ],
+  "evidence_note": "Verbatim from AFAD. Doctrine: listen-first, signal mechanically (tap, whistle), shout only when targeted (last resort). Two reasons: dust inhalation and energy depletion over multi-day survival windows."
+}

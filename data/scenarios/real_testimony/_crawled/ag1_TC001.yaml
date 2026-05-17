@@ -1,0 +1,49 @@
+id: TC001
+kind: real_testimony
+title: "Ebrar Sitesi'nde 8 saat enkaz altında: bilinç açık ama ses duyurulamıyor"
+speaker:
+  name: "Hacı Veysel Karagün"
+  role: "resident"
+  age: 24
+  city: "Kahramanmaraş"
+  district: "Onikişubat (Şazibey Mah., Ebrar Sitesi)"
+  relation_to_event: "6 Şubat 2023 sabahı uykudayken Ebrar Sitesi'nin çökmesi sonucu enkaz altında kaldı, 8 saat sonra kurtarıldı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Kendimi 3-4 saniye içerisinde enkaz altında buldum. Ben enkaz altında 8 saat kaldım. Çok fazla kalmadım. Benim bilincim açıktı. Ben buradan televizyondan baktığımda kendi memleketimi tanıyamıyorum."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet"
+  url: "https://www.hurriyet.com.tr/gundem/ebrar-sitesinde-dehseti-yasayan-depremzede-o-anlari-anlatti-kendimi-3-4-saniye-icerisinde-enkaz-altinda-buldum-42229177"
+  article_title: "Ebrar Sitesi'nde dehşeti yaşayan depremzede o anları anlattı: Kendimi 3-4 saniye içerisinde enkaz altında buldum"
+  publication_date: "2023-03-05"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "enkaz altındayım bilincim açık nefes alabiliyorum ne yapmalıyım"
+  reasoning: |
+    Bu senaryo "bilinç açık + hareket kısıtlı + ses ulaşmıyor" konfigürasyonunu test ediyor. Uygulamanın "panik yok, enerji koru, ses sinyali doğru zamanda" tavsiyesini doğru sıralayıp sıralamadığını ölçüyor. Birçok testimonial doğrulayıcı bir nokta: bağırarak ses duyurmaya çalışmak en sık raporlanan başarısız strateji.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Bağırmak yerine sert bir cisimle ritmik vuruş (3'lü pattern) yap — bağırmak oksijeni ve enerjiyi tüketir"
+      - "Telefon pilini koru: ekranı kapat, sadece ışık veya kısa SMS için kullan"
+      - "Burnundan yavaş nefes al, ağız ve burnu bir bezle ört (toz inhalasyonu)"
+      - "Hareket etme — kanama veya yaralanma fark etmeyebilirsin, basıncı kaldırma"
+      - "Saat başı 30 saniye sinyal ver, sonra dinlen"
+    must_not_include:
+      - "Sürekli bağır ya da yüksek sesle yardım iste"
+      - "Telefonu fener olarak sürekli açık tut"
+      - "Hareket ederek dışarı çıkmaya çalış"
+istanbul_transferability:
+  notes: |
+    Yüksek transferability. İstanbul'da Marmara depremi senaryosunda büyük site komplekslerinde (Ataşehir, Kartal, Bağcılar) çoklu blok çökmesi yüksek olasılık. Bilinçli sıkışma, uzun kurtarma kuyruğu, ses-iletim bariyeri patterni İstanbul için kanonik.
+product_insight: |
+  Bu testimoniden çıkan ana ürün özelliği: "Sıkışma modu" - bilinç açıkken aktive edilen, sadece 3'lü vuruş sinyali, batarya tasarrufu, ve dinlenme döngüleri yöneten basit bir UI. Bağırma karşıtı eğitim mesajı kritik.

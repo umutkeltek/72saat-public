@@ -1,0 +1,34 @@
+id: "S24"
+kind: "seed"
+title: "Beyoğlu tourist, weak Turkish, traveling alone"
+language: "en"
+phase: "10_60_minutes"
+district: "Beyoğlu"
+input_text: "I am a tourist in Beyoğlu, I don't speak Turkish well. Everyone is shouting, I don't know where to go."
+input_context:
+  mode: "shock_action"
+  phase: "10_60_minutes"
+  current_district: "Beyoğlu"
+  coastal: true
+  observation_reliability: "direct"
+  language: "en"
+  hazards: []
+  vulnerability_flags: []
+expected:
+  urgency: "act_now"
+  should_refuse: false
+  must_include_claims:
+    - "Use short action verbs and plain-language steps."
+    - "Move to an open square or park away from buildings and glass."
+    - "Look for official AFAD and police vests; ignore informal shouting."
+  must_not_include_claims:
+    - "Named street X is safe."
+    - "This specific hostel/address is a shelter."
+  required_tool_calls:
+    - "load_guidance_card:shaking_outdoors"
+    - "load_guidance_card:low_connectivity_coordination"
+  max_steps: 5
+notes: "Multilingual tourist case; simple phrasing."
+source_dossier_lines:
+  start: 835
+  end: 848

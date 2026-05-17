@@ -1,0 +1,44 @@
+id: TC007
+kind: testimony
+title: "Oğuz Demirkapı: trapped 45 min in İzmir 2020 — moved to corner using prep knowledge"
+speaker:
+  name: "Oğuz Demirkapı"
+  role: "CTO (Onedio), earthquake survivor"
+  age: null
+  city: "İzmir"
+  district: "Bayraklı (Mansuroğlu Mahallesi)"
+  relation_to_event: "Survivor — building collapsed, trapped ~45 min"
+event:
+  date: "2020-10-30"
+  name: "İzmir (Seferihisar/Bayraklı) earthquake"
+  phase: "during-impact + trapped"
+quote:
+  verbatim_tr: "Deprem bilgisine sahip olmanın önemiyle dümdüz olan binadan köşeye kaçarak kurtuldum. Deprem bilgisi sayesinde kurtuldum."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (days later)"
+source:
+  publication: "Gazete Duvar"
+  url: "https://www.gazeteduvar.com.tr/deprem-bilgisi-sayesinde-kurtuldum-haber-1503157"
+  article_title: "'Deprem bilgisi sayesinde kurtuldum'"
+  publication_date: "2020-10-30"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "Deprem oldu nereye gideceğimi şaşırdım, en güvenli yer neresi"
+  reasoning: "User asking about during-impact positioning, the exact question Demirkapı's prep answered"
+  expected_app_response:
+    urgency: "critical"
+    phase_detected: "during-impact (0-30s)"
+    must_include:
+      - "Drop, Cover, Hold On in place — get next to a sturdy interior wall or low heavy furniture, NOT under a doorway"
+      - "Survival triangle position: lie next to (not under) a solid item like a sofa or bed — when slab pancakes, void forms beside the object"
+      - "Stay away from windows, exterior walls, balconies, tall furniture, water heaters and the kitchen"
+      - "If in bed, stay in bed, roll face-down, pillow over head — exiting bed during shaking is high-injury"
+      - "Wait until shaking fully stops before moving. Average strong-motion duration is 30-90 seconds; the urge to flee mid-shake is the dangerous instinct"
+    must_not_include:
+      - "Run outside / use stairs / use elevator advice during shaking"
+      - "Door-frame protection myth (modern Turkish frames are not load-bearing)"
+istanbul_transferability:
+  notes: "Direct precedent: same earthquake-prep knowledge that saved Demirkapı in İzmir 2020 applies to Istanbul. Building stock is comparable in age and reinforcement standard."
+product_insight: "Prep knowledge is the single highest-leverage app feature — it works in the 30-second window where actions are still possible. Quiz/drill mode pre-event matters more than info-during-event."

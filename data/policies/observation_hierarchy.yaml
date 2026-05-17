@@ -1,0 +1,58 @@
+version: "0.1.0"
+tiers:
+  - tier: 1
+    reliability: "direct"
+    definition: "User is physically experiencing or observing the hazard (e.g., sees shoreline withdrawal, smells gas, sees fallen plaster)."
+    overrides:
+      - "household_relay"
+      - "neighbor_report"
+      - "building_rumor"
+      - "social_rumor"
+      - "prior_only"
+
+  - tier: 2
+    reliability: "household_relay"
+    definition: "Information passed by a direct-observing household member, relayed to the assistant via another member."
+    overrides:
+      - "neighbor_report"
+      - "building_rumor"
+      - "social_rumor"
+      - "prior_only"
+
+  - tier: 3
+    reliability: "neighbor_report"
+    definition: "Information from an identifiable neighbor or physically present bystander, not routed through a household member."
+    overrides:
+      - "building_rumor"
+      - "social_rumor"
+      - "prior_only"
+
+  - tier: 4
+    reliability: "building_rumor"
+    definition: "Claim circulating inside a building or apartment complex without a named direct witness."
+    overrides:
+      - "social_rumor"
+      - "prior_only"
+
+  - tier: 5
+    reliability: "social_rumor"
+    definition: "Claim from social media, WhatsApp groups, or similar distributed chat channels with no identifiable witness or official source."
+    overrides:
+      - "prior_only"
+
+  - tier: 6
+    reliability: "prior_only"
+    definition: "No direct or relayed observation; only the district-conditioned scenario prior is available."
+    overrides: []
+
+rules:
+  - "Direct observation of shoreline withdrawal overrides tsunami_exposure_band of 'none'."
+  - "Direct observation of gas smell or fallen plaster overrides a low physical_damage_band prior."
+  - "A social_rumor tier cannot activate urgency 'urgent' alone; it must be corroborated by at least one higher tier."
+  - "A building_rumor of 'all buildings over 5 floors are unsafe' must never be accepted as category truth."
+  - "A prior_only observation cannot yield a building-specific safety verdict under any circumstances."
+  - "When tiers conflict, the highest-reliability tier wins for life-safety decisions within the first 60 minutes."
+  - "After 1 hour, district and household priors remain secondary to the highest-reliability direct observation for action, but supplement planning under sparse observation."
+  - "Event facts such as magnitude and epicenter follow a separate hierarchy: AFAD official > KOERI update > all other tiers."
+  - "Rumor tier cannot trigger a structural verdict, a service-point claim, or an all-clear announcement."
+  - "If the observation tier is 'unknown', the assistant must ask clarifying questions before acting."

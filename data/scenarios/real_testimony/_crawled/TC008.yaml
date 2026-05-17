@@ -1,0 +1,51 @@
+id: TC008
+kind: real_testimony
+title: "Gaziantep Nurdağı: '4 dakika koştum, kalan sadece moloz vardı'"
+speaker:
+  name: "Yusuf Turan"
+  role: "resident"
+  age: null
+  city: "Gaziantep"
+  district: "Nurdağı"
+  relation_to_event: "6 Şubat 2023 depreminde Nurdağı'da bir dükkan sahibi. Depremde anne ve babası hayatını kaybetti. Binadan kaçmayı başardı, 'Herkes dışarı, şimdi!' diye bağırarak komşularını uyardı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Herkes dışarı, şimdi! Binadan birkaç dakika uzaktaydım ama oraya ulaşmak yıllar gibi geldi. Geldiğimde geriye kalan sadece molozdu. Dükkana 1 milyon liradan fazla harcamıştım ama umurumda değil. Peki annem ve babam, diğerleri ne olacak? Onları sonsuza kadar kaybettim."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "Middle East Eye"
+  url: "https://www.middleeasteye.net/news/earthquake-devastates-lives-and-dreams-brings-uncertainty"
+  article_title: "Turkey earthquake: Survivors recount the night the earth shook and devastated lives"
+  publication_date: "2023-02-12"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "deprem oldu evimden uzaktayım aileme ulaşamıyorum koşmalı mıyım ne yapmalı"
+  reasoning: |
+    Erken safhada evden uzakta olan kişinin karar verme senaryosu. Yusuf'un "yıllar gibi geldi" ifadesi — koşma + telefonla iletişim + tehlikeli alanlara girme dengesinin doğru yönetilmesi gerekiyor. Yoğun kayıpta artçı + iletişim ağı çöküşü kombinasyonu.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Aile WhatsApp/SMS grubu kontrol et — sesli aramayı en az 1 saat erteleyebilirsin (şebeke yoğun)"
+      - "Yolda koşma, hızlı yürü — düşen cam/cephe kaplaması riski"
+      - "Eve giderken artçı için açık alan/duraklar belirle"
+      - "Binaya yaklaştığında durum değerlendir: çatlak, yan yatma, alev → içeri girme"
+      - "AFAD/itfaiyeye ulaşana kadar yakın komşulara seslen, organize ol"
+    must_not_include:
+      - "Koş gel hızlıca eve gir"
+      - "Telefonla 50 defa ara yanıt al"
+      - "Tek başına molozlu bina içine gir"
+istanbul_transferability:
+  notes: |
+    Yüksek. İstanbul iş saatleri içinde sallanma olursa, milyonlarca insan ev/iş ayrı durumda olacak. Köprü, metro, tünel hatları kapanmış durumda 'eve nasıl dönerim' krizi. Yusuf'un Nurdağı senaryosu küçük ölçekli; İstanbul'da 10x ölçeklenmiş hali olacak.
+product_insight: |
+  "Konum Ayrı Mod": kullanıcı ailesinden uzaktayken, uygulama otomatik tetikler. Aile fertlerinin son bilinen konumu, en uygun ulaşım rotası (yürüyüş optimize), tehlike bölgeleri (köprü/tünel), aile ile iletişim için SMS-öncelik modu. "Yıllar gibi geldi" hissini azaltan tahmini varış süresi + check-in dakikaları.

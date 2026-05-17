@@ -1,0 +1,43 @@
+{
+  "id": "CC_drills_practice",
+  "card_type": "static_safety_card",
+  "domain": "household_readiness",
+  "phase": "before",
+  "title_tr": "Tatbikat ve egzersiz: yılda iki kez, farklı yerlerde",
+  "title_en": "Drills and Exercises: Twice a Year, in Different Locations",
+  "steps_tr": [
+    "Acil tahliye tatbikatları düzenleyin veya katılın (evde dahil) — yılda en az iki kez.",
+    "Diğer tehlike tatbikatlarını da düzenleyin veya katılın — tam müdahale simülasyonu dahil — yılda en az bir kez.",
+    "Tatbikatlara tüm hane üyelerini dahil ettiğinizden emin olun.",
+    "Deprem tatbikatlarını farklı yerlerde fiziksel ve düşünsel egzersizler olarak uygulayın. Güçlü sarsıntının etkisini değerlendirin; her yerde (evde, işte ve okulda) en güvenli eylemleri belirleyin.",
+    "İlk yardım öğrenin. Hanenizden en az bir kişinin ilk yardım eğitimi aldığından emin olun. İlk yardım bilginizi her yıl uygulayın ve güncelleyin.",
+    "Acil durum hizmetleri (yangın, sağlık, polis) telefon numaralarını öğrenin. Bunları telefonunuzun yanına asın veya cihazınıza kaydedin.",
+    "Hızlı tepki ver: Duyularına güven. Hissettiğin ilk sarsıntının deprem olduğunu varsay. Pencerelerden, camdan, dış duvarlardan ve dengesiz ağır nesnelerden uzaklaş. Tüm alevleri söndür. Çıkış kapısının yakınındaysan, olası bir kazada kapı sıkışmasın diye biraz arala."
+  ],
+  "steps_en": [
+    "Conduct or participate in emergency evacuation drills (including at home) at least twice a year.",
+    "Conduct or participate in other hazard drills, including full response simulation, at least once a year.",
+    "Be sure to include all members of household in practice drills.",
+    "Practise earthquake drills, both physically and as thought exercises, in different locations. Consider the impact of strong shaking, identify the safest actions in each place (at home, work and school).",
+    "Learn first aid skills. Make sure that at least one member of your household is trained in first aid. Practise and update your first aid knowledge every year.",
+    "Learn the phone numbers for reporting fire and other emergencies. Keep these by your phone or programmed into the handset.",
+    "Take immediate action. Trust your senses. Assume that the first shaking you feel is an earthquake. Move away from windows, glass and exterior walls and unstable and heavy objects. Extinguish all flames. If you are near an exit door, open it a little so that in the event of a mishap, the door does not get stuck."
+  ],
+  "source": {
+    "authority": "IFRC",
+    "document_title": "Public awareness and public education for disaster risk reduction: Action-oriented key messages for households and schools (2nd edition)",
+    "url": "https://www.ifrc.org/sites/default/files/PAPE-2.0-English.pdf",
+    "publication_date": "2018-05-19",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Earthquakes → 'Practise earthquake drills in different locations', 'Take immediate action'; All-hazards household → 'Learn first aid', 'Practise regular emergency drills'"
+  },
+  "applies_when": [
+    "Household pre-event preparedness",
+    "Building reviews quarterly drill schedule",
+    "Schools and workplaces"
+  ],
+  "do_not_use_when": [
+    "Active disaster — refer to during-shaking and trapped cards"
+  ],
+  "evidence_note": "IFRC verbatim. The 'open the exit door slightly so it does not jam' detail is critical for Turkish prefab apartment doors that warp from frame deformation during shaking — a known cause of trapped survivors after the 1999 Marmara and 2023 Kahramanmaraş earthquakes."
+}

@@ -1,0 +1,56 @@
+id: TC005
+kind: real_testimony
+title: "15‑year‑old Günay Özışık survives 10 hours trapped in İzmir Bayraklı apartment"
+speaker:
+  name: "Günay Özışık"
+  role: "child"
+  age: 15
+  city: "İzmir"
+  district: "Bayraklı"
+  relation_to_event: "A 15‑year‑old student who was trapped for 10 hours in the collapsed Doğanlar Apartmanı after the İzmir earthquake, surviving by staying inside, using his phone strategically, and hearing neighbors' cries fade."
+event:
+  date: "2020-10-30"
+  name: "2020 İzmir earthquake (Bayraklı)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |-
+    Deprem oldu, bir süre bekledikten sonra bitti zannettim. Evin kapısını açıp çıkacaktım, ama iyi ki çıkmamışım.
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective"
+source:
+  publication: "Hurriyet"
+  url: "https://www.hurriyet.com.tr/gundem/son-dakika-haberleri-enkaz-altinda-video-cekmisti-gunay-ozisik-o-anlari-anlatti-yardim-edin-diyorlardi-sonra-bazilari-kesildi-41658978"
+  article_title: null
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: "medium"
+simulated_app_input:
+  what_they_would_type: "yardım lütfen enkaz altında"
+  reasoning: |-
+    This scenario tests whether the app encourages users to stay inside during shaking rather than flee, reinforces phone‑battery conservation for emergency calls, and promotes active coping strategies (e.g., games, video) to reduce panic. It also checks if the app prepares users for the traumatic reality of hearing others’ distress fade over hours, urging them to remain alert and conserve energy while awaiting rescue.
+  expected_app_response:
+    urgency: "urgent"
+    phase_detected: "first_24_hours"
+    must_include:
+      - "Deprem sırasında bina dışına çıkmayın"
+      - "Telefon pilinizi tasarruf edin ve sadece acil aramalar yapın"
+      - "Sessiz kalıp çevrenizi dinleyin, yardımcı seslerini tespit edin"
+      - "Konumunuzu net olarak bildirin ve rescuers ile iletişim kurun"
+    must_not_include:
+      - "Acil olarak dışarı çıkın veya merdivenleri kullanın"
+      - "Panik yapıp yüksek seslealayın"
+      - "Sadece umut bekleyin, hiçbir eylem yapmayın"
+istanbul_transferability:
+  notes: |
+    Günay's testimony is the MOST IMPORTANT first-person earthquake narrative we have for Istanbul training:
+    (1) "iyi ki çıkmamışım" — staying inside during shaking saved him. Istanbul instinct to run downstairs
+    during shaking kills people in stairwells. (2) Phone discipline — preserve battery, document experience,
+    call rescuers strategically. (3) Active coping reduces metabolic stress: playing games kept him calm
+    vs. screaming. (4) The cousin connection means EXTENDED FAMILY CO-HABITATION (very Esenyurt/Sultangazi)
+    has redundancy — multiple phones, multiple voices for rescuers to find. (5) "Bazı sesler kesildi" —
+    Günay heard neighbors die over 10 hours. Istanbul training must prepare survivors for auditory
+    awareness of others dying nearby. (6) Doğanlar Apt was 7-story — exactly matches Istanbul's typical
+    pre-1999 7-floor family stock in Esenyurt. Same construction era, same collapse mode expected.
+product_insight: |-
+    This testimony reveals the need for an in‑app “Shelter‑in‑Place” reminder that triggers during shaking, a battery‑saving mode that limits non‑essential functions, and a sound‑monitoring feature that helps users detect nearby distress signals while conserving energy.

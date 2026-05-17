@@ -1,0 +1,504 @@
+# 72Saat Knowledge Taxonomy v0.3 — 2026-05-16
+# ──────────────────────────────────────────────────────────────────
+# Structured schema for all earthquake-preparedness knowledge in the project.
+# Every card, testimony, statistic, and protocol must classify into:
+#   - exactly one phase
+#   - one or more concerns
+#   - one or more events (or "universal")
+#   - exactly one authority tier
+#   - exactly one geographic_transfer_class
+#
+# Authoritative scope: global. We deliberately draw from Japan/Chile/CA/NZ/
+# Iran/Mexico/Haiti/Nepal in addition to Türkiye, because cross-jurisdiction
+# protocols (INSARAG/IFRC/WHO) are the only way to validate Turkish practice
+# against international consensus.
+#
+# This file is the single source of truth. taxonomy.yaml + matrix.json +
+# (eventually) a knowledge graph generated from them are the project's
+# primary research deliverable, alongside the model.
+
+version: "0.3"
+# v0.3 changelog (2026-05-16):
+#   - REMOVED concern F's demographic enumerations (religious sect, sexual
+#     orientation, citizenship-status, ethnic-language categories). Reason:
+#     (1) the public DB must not be a profiling artifact; (2) the model never
+#     receives demographic labels at inference time anyway; (3) the right
+#     abstraction is OBSERVABLE BEHAVIORAL CUES, not demographic identities.
+#   - REPLACED with `F_contextual_adaptation` — five behavioral-cue axes
+#     observable from user input or environment: language_in_use,
+#     household_composition_cues, trust_in_official_channels,
+#     resource_access_cues, household_routine_constraints.
+#   - Religious / sexual-orientation / refugee-status concerns are addressed
+#     INDIRECTLY through generic context cues (e.g. "low trust in official
+#     channels" routes to alt comm channels regardless of why).
+#
+# v0.2 changelog (2026-05-16):
+#   - Added concern F (cultural_context) — language register, religious framing,
+#     citizenship status, gender role default, socioeconomic class. Reason:
+#     refugee/citizen access asymmetry, language register, and cultural defaults
+#     change protocols, not just translations.
+#   - Added authority tier_X_propaganda and data_quality flag to artifact contract.
+#     Tangshan 1976 and parts of 2023 first-week state coverage classify here.
+#   - Renamed phase 2 from `during_shaking` to `acute_response` covering 0-60 min
+#     with three sub-phases (shaking / dust_settling / assess_and_decide). The
+#     dust-settling minute is its own protocol window.
+#   - Added 2 events: Bam 2003 (Iran) + Kermanshah 2017 (Iran-Iraq border).
+#     Iran has high-quality survivor testimony and similar building stock to
+#     parts of southeastern Türkiye. Total canonical events: 14.
+#   - Added testimony_corrects_protocol flag for cases where multiple aligned
+#     testimonies refute a generic Tier 1 protocol. T021's voice-doesn't-carry
+#     finding is the canonical example.
+last_updated: "2026-05-16"
+maintainer: "Umut Keltek"
+
+# ──────────────────────────────────────────────────────────────────
+# PHASE AXIS — chronological ordering of earthquake-related knowledge
+# ──────────────────────────────────────────────────────────────────
+
+phases:
+  - id: pre_event
+    label_tr: "Olay Öncesi (hazırlık)"
+    label_en: "Pre-event (preparation)"
+    time_window: "indefinite — anytime before quake"
+    description: |
+      Everything decided BEFORE shaking starts. Structural safety, household
+      kit, drills, neighborhood networks, mental rehearsal. Highest leverage
+      because it's the only phase where the user has agency over the full
+      decision space.
+    subdomains:
+      - structural_safety
+      - household_preparedness
+      - community_preparedness
+      - infrastructure_preparedness
+      - psychological_preparedness
+      - early_warning_systems
+
+  - id: acute_response
+    label_tr: "Akut Yanıt (0-60 dakika)"
+    label_en: "Acute response (0-60 min)"
+    time_window: "0 to 60 minutes"
+    description: |
+      From first shaking to first organized neighbor coordination. Three
+      sub-windows with distinct protocols:
+        1. shaking (0-60 sec) — drop/cover/hold, do not run
+        2. dust_settling (60 sec - 10 min) — silence, listen for trapped neighbors,
+           do NOT enter stairwell yet, sniff for gas, count people present
+        3. assess_and_decide (10-60 min) — go-bag, check-in protocol, neighbor
+           survey, evacuate-vs-stay decision
+      Rationale: T009-class decisions (call 112 vs not, stay vs leave) are made
+      in this window and protocols differ across the three sub-phases.
+    subdomains:
+      - drop_cover_hold
+      - dust_settling_protocols
+      - location_specific_response   # in-vehicle, outdoor, school, hospital
+      - sensory_recognition          # P-wave, S-wave, gas smell, dust
+      - panic_management
+      - protecting_vulnerable_others
+      - evacuate_vs_stay_decision
+
+  - id: immediate_post
+    label_tr: "Acil Sonrası (0-72 saat)"
+    label_en: "Immediate post (0-72 hours)"
+    time_window: "0 to 72 hours"
+    description: |
+      The lethal window. Trapped survival, civilian extraction, first aid,
+      crush syndrome, comms, family reunification, immediate shelter, water.
+      ~80% of survivors are pulled by neighbors (INSARAG retrospectives),
+      not by professional teams. This phase is where this project's product
+      lives.
+    subdomains:
+      - trapped_survival
+      - first_aid_no_medical_support
+      - civilian_rescue
+      - crush_syndrome_awareness
+      - communication_relay
+      - family_reunification
+      - immediate_shelter
+      - water_food_initial
+      - safe_evacuation
+      - aftershock_doublet_alertness
+
+  - id: acute_recovery
+    label_tr: "Akut Toparlanma (3-30 gün)"
+    label_en: "Acute recovery (3-30 days)"
+    time_window: "3 to 30 days"
+    description: |
+      The slow-burn phase. Aftershocks, disease, contaminated water,
+      hypothermia/heatstroke, mental-health onset, supply-chain collapse,
+      official response timeline reality. Most preventable secondary
+      deaths happen here, not in the initial collapse.
+    subdomains:
+      - aftershock_management
+      - sanitation_and_disease
+      - water_purification
+      - mental_health_acute
+      - government_response_reality
+      - international_response
+      - logistics_collapse
+      - building_re_entry_assessment
+      - vulnerable_population_care
+
+  - id: long_recovery
+    label_tr: "Uzun Toparlanma (>30 gün)"
+    label_en: "Long recovery (>30 days)"
+    time_window: ">30 days, indefinite"
+    description: |
+      Temporary housing, reconstruction, livelihood loss, identity-of-place
+      trauma, child development impact, institutional response (insurance,
+      government), heritage loss, urban-planning lessons learned.
+    subdomains:
+      - temporary_housing
+      - reconstruction_economics
+      - livelihood_continuity
+      - mental_health_chronic
+      - identity_of_place_loss
+      - child_development_impact
+      - institutional_response
+      - urban_planning_learnings
+
+# ──────────────────────────────────────────────────────────────────
+# CROSS-CUTTING CONCERNS — orthogonal axes that overlay every phase
+# ──────────────────────────────────────────────────────────────────
+
+concerns:
+  - id: A_vulnerability
+    label: "Vulnerability axis"
+    description: |
+      How does the phase-specific guidance change for people who cannot
+      execute the default protocol? Critical because default protocols assume
+      able-bodied non-pregnant adults who speak the local language.
+    categories:
+      - children_under_12
+      - elderly_with_mobility_aids
+      - mobility_disabled         # wheelchair, crutches, prosthetic
+      - sensory_disabled          # blind, deaf, dual sensory
+      - cognitive_disabled        # autism, dementia, intellectual disability
+      - pregnant
+      - chronically_ill           # dialysis, insulin, oxygen, SMA
+      - non_local_language        # refugees, tourists, recent immigrants
+      - lgbtq_in_family_shelter   # specific to mixed-shelter scenarios
+      - low_literacy
+
+  - id: B_geographic_specificity
+    label: "Geographic specificity"
+    description: |
+      Same protocol behaves differently on soft-soil coast vs bedrock hill,
+      mid-rise vs high-rise, urban vs rural, coastal (tsunami) vs inland.
+      Istanbul has all of these in one city.
+    categories:
+      - soft_soil_alluvial        # Bayraklı, Avcılar, Esenyurt, parts of Hatay
+      - bedrock                   # parts of Beşiktaş, Sarıyer
+      - coastal_tsunami_risk      # Marmara coastline, Aegean
+      - mid_rise_5_to_10          # Istanbul's dominant pre-2000 stock
+      - high_rise_above_10
+      - low_rise_1_to_4
+      - rural_low_density
+      - dense_urban_high_density
+      - heritage_unreinforced     # Sultanahmet, Tarlabaşı
+
+  - id: C_authority_tier
+    label: "Authority tier"
+    description: |
+      Source-hierarchy for any claim. Higher tier = stronger basis. Every
+      knowledge item declares its highest backing tier.
+    tiers:
+      - tier_1_international_protocol
+          # INSARAG (UN OCHA), WHO, IFRC, ICRC, UN OCHA
+      - tier_2_national_authority
+          # AFAD, Kızılay (TR); FEMA, USGS, ARC (US); JMA, JISC (Japan);
+          # ONEMI (Chile); GNS (NZ); IMD (India); CRED (BE)
+      - tier_3_academic_peer_reviewed
+          # Boğaziçi KOERI, METU, İTÜ, USC, Caltech, Tokyo Univ, GeoScience NZ,
+          # GeoHazards International, EERI publications
+      - tier_4_documented_case_study
+          # Officially recognized post-event reports from named authorities
+          # cited above. Distinguished from raw journalism.
+      - tier_5_survivor_testimony
+          # Published journalism with named first-person voices. Treated as
+          # ground truth for *experience*, not for *protocol*.
+      - tier_X_uncited
+          # Anything claimed but unsourced. NEVER ships into product.
+      - tier_X_propaganda
+          # State-narrative-distorted sources where the distortion itself is
+          # the studied phenomenon, not the protocol claim. Examples:
+          # Tangshan 1976 official mortality, 2023 first-week pre-cover-up
+          # Turkish state coverage, Syrian-regime claims about northern-Syria
+          # response. Studied as meta-finding, never cited for protocol.
+
+  - id: D_geographic_transfer_class
+    label: "Geographic transfer class"
+    description: |
+      How well does a piece of knowledge generalize from its origin to
+      Türkiye / Istanbul? Critical because Japan/Chile/CA practice has
+      better data but differing infrastructure assumptions.
+    classes:
+      - universal             # human-physiology level — crush syndrome,
+                              # tap signaling, drop/cover/hold
+      - partial_with_adapt    # protocol valid but needs local resource swap
+                              # (e.g. INSARAG signaling — yes; 112 number — TR-specific)
+      - cultural_specific     # binds to specific local context, low transfer
+                              # (e.g. Japan's school drill culture; Mexico's brigade tradition)
+      - turkey_only           # AFAD-specific, Kızılay-specific, language-specific
+      - istanbul_only         # specific to Istanbul building stock / infrastructure
+
+  - id: F_contextual_adaptation
+    label: "Contextual adaptation (observable cues only)"
+    description: |
+      Some protocols need adapting based on context the model observes from
+      user input or the environment. This concern intentionally does NOT
+      enumerate demographic identities (religious sect, ethnicity, sexual
+      orientation, citizenship status). Three reasons:
+        (1) the public DB must not be a profiling artifact;
+        (2) the model never receives demographic labels at inference time;
+        (3) the right abstraction is OBSERVABLE BEHAVIORAL CUES.
+      Religious, refugee, or LGBTQ+ concerns are addressed INDIRECTLY through
+      generic cues (e.g. "low trust in official channels" routes to alt
+      comm channels regardless of why the user has low trust).
+    privacy_invariant: |
+      No cell in this concern requires the model to label the user. Every
+      cue is observable from what the user voluntarily types or from
+      environmental context (date, GPS). The taxonomy does NOT support
+      classifying users into demographic groups.
+    categories:
+      language_in_use:
+        - turkish_primary
+        - turkish_secondary       # user mixing in non-TR; needs simpler register
+        - non_turkish_primary     # user writing in another language
+      household_composition_cues:
+        # Inferred from what the user voluntarily says. Never asked directly.
+        - solo
+        - with_young_children       # "çocuk yanımda", "bebek", "kreşten yeni geldim"
+        - with_elderly              # "dedem", "babaannem", "yaşlı", "bastonlu"
+        - with_mobility_constraint  # "yürüyemiyorum", "tekerlekli sandalye"
+        - with_medical_constraint   # "insülin", "diyaliz", "oksijen", "SMA"
+        - with_pregnant_member      # "hamileyim", "doğuma yakın"
+        - multigenerational_extended
+      trust_in_official_channels:
+        - high                      # default; push 112, AFAD, 183
+        - low                       # cue: "112 cevap vermiyor",
+                                    #      "polis çağıramam", "kayıt dışıyım",
+                                    #      "resmi kanal kullanamam"
+                                    # → route to alt channels, neighbor coord
+        - unknown                   # safe default
+      resource_access_cues:
+        - has_apartment_management  # site/kapıcı/kat malikleri mentioned
+        - independent_household
+        - informal_or_temporary     # "kalacak yerim yok", "evden çıktım"
+      household_routine_constraints:
+        # Detected from user cue or environment (date)
+        - fasting_period            # "oruçluyum"; or Ramadan dates
+        - dietary_medical           # "kan şekeri", "tuzsuz diyet"
+        - shift_work                # "gece vardiyasındayım"
+
+  - id: E_anti_pattern
+    label: "Anti-pattern catalog"
+    description: |
+      The mirror image of every protocol — what well-meaning people commonly
+      DO that costs lives. Each anti-pattern paired with the protocol it
+      contradicts, the case study showing the cost, and the cognitive bias
+      that drives it.
+    categories:
+      - false_reassurance         # "It'll be fine" delaying action
+      - hero_self_rescue          # solo extraction of pinned limb → crush syndrome death
+      - shout_to_signal           # T021 class — voice doesn't transmit
+      - re_entry_for_belongings   # T012 class — doublet kills 9h later
+      - call_overloaded_emergency # 112 always — when 112 is down
+      - run_during_shaking        # die in stairwell or doorway
+      - light_for_gas_check       # explosion
+      - centralize_under_doorframe # outdated US WWII advice that persists
+      - boil_water_assumption     # gas-out so can't boil
+      - "every_quake_is_marmara"  # confusing 6.0 local with 7.5 regional
+
+# ──────────────────────────────────────────────────────────────────
+# CANONICAL EVENTS — 14 reference earthquakes, cross-jurisdiction
+# ──────────────────────────────────────────────────────────────────
+
+canonical_events:
+  - id: tangshan_1976
+    name: "Tangshan, China"
+    date: "1976-07-28"
+    magnitude: 7.6
+    fatalities: "242,000–700,000 (disputed)"
+    key_teaching: "Authoritarian info-control killed second wave; doublet pattern; rural rescue brigades"
+    geographic_transfer: partial_with_adapt
+    primary_authority: "Chinese seismological surveys (limited public access); EERI retrospectives"
+
+  - id: mexico_city_1985
+    name: "Mexico City, Mexico"
+    date: "1985-09-19"
+    magnitude: 8.0
+    fatalities: "~10,000"
+    key_teaching: "Soft-soil amplification 400km from epicenter; civilian rescue brigades (topos) emerged as response standard"
+    geographic_transfer: partial_with_adapt
+    primary_authority: "EERI; SSN UNAM; UN OCHA"
+
+  - id: loma_prieta_1989
+    name: "Loma Prieta, California, USA"
+    date: "1989-10-17"
+    magnitude: 6.9
+    fatalities: 63
+    key_teaching: "Drop/cover/hold validated; double-deck highway failure; post-disaster fires (Marina); drills working"
+    geographic_transfer: universal
+    primary_authority: "USGS; FEMA; ABAG"
+
+  - id: kobe_1995
+    name: "Kobe (Hanshin-Awaji), Japan"
+    date: "1995-01-17"
+    magnitude: 6.9
+    fatalities: "6,434"
+    key_teaching: "Neighbor extraction dominance (>80%); winter hypothermia secondary deaths; collapse pattern in pre-1981 stock"
+    geographic_transfer: partial_with_adapt
+    primary_authority: "Japan Meteorological Agency; Kobe Univ; EERI"
+
+  - id: marmara_1999
+    name: "Marmara, Türkiye"
+    date: "1999-08-17"
+    magnitude: 7.4
+    fatalities: "~17,127"
+    key_teaching: "Soft-soil urban collapse along NAF; Düzce doublet 3 months later (M7.2); civilian rescue overwhelmed AFAD predecessor"
+    geographic_transfer: turkey_only
+    primary_authority: "AFAD; KOERI; TBMM 1999 commission report"
+
+  - id: sichuan_2008
+    name: "Sichuan (Wenchuan), China"
+    date: "2008-05-12"
+    magnitude: 7.9
+    fatalities: "~87,000"
+    key_teaching: "School collapse pattern (>7,000 schoolchildren); rural access; crush syndrome treatment lessons (Macintyre 2011)"
+    geographic_transfer: partial_with_adapt
+    primary_authority: "China Earthquake Administration; INSARAG Annex E paper"
+
+  - id: haiti_2010
+    name: "Haiti (Port-au-Prince)"
+    date: "2010-01-12"
+    magnitude: 7.0
+    fatalities: "100,000–316,000 (disputed)"
+    key_teaching: "Slow international response (USAR teams day 3+); unreinforced concrete failure; NGO coordination chaos"
+    geographic_transfer: partial_with_adapt
+    primary_authority: "UN OCHA; PAHO; IFRC"
+
+  - id: tohoku_2011
+    name: "Tōhoku, Japan"
+    date: "2011-03-11"
+    magnitude: 9.1
+    fatalities: "~19,759"
+    key_teaching: "Tsunami amplification; drill-culture saved school children in Kamaishi; nuclear secondary disaster"
+    geographic_transfer: partial_with_adapt
+    primary_authority: "JMA; National Police Agency Japan; Tohoku Univ"
+
+  - id: christchurch_2011
+    name: "Christchurch, New Zealand"
+    date: "2011-02-22"
+    magnitude: 6.3
+    fatalities: 185
+    key_teaching: "Liquefaction patterns; mid-rise CBD collapse (CTV/PGC); insurance/recovery lessons"
+    geographic_transfer: partial_with_adapt
+    primary_authority: "GNS Science; Royal Commission Report"
+
+  - id: nepal_2015
+    name: "Nepal (Gorkha)"
+    date: "2015-04-25"
+    magnitude: 7.8
+    fatalities: "~8,964"
+    key_teaching: "Rural access difficulty; heritage stone-masonry collapse; international USAR coordination test"
+    geographic_transfer: partial_with_adapt
+    primary_authority: "Nepal NSC; UN OCHA; ICIMOD"
+
+  - id: izmir_bayrakli_2020
+    name: "İzmir/Bayraklı, Türkiye"
+    date: "2020-10-30"
+    magnitude: 6.6
+    fatalities: "117 in Türkiye"
+    key_teaching: "Mid-rise + soft-soil failure (Rıza Bey, Doğanlar, Yılmaz Erbek); successful small-scale response baseline; Ayda Gezgin 91h rescue"
+    geographic_transfer: turkey_only
+    primary_authority: "AFAD; KOERI; Bayraklı Municipality post-event report"
+
+  - id: bam_2003
+    name: "Bam, Iran"
+    date: "2003-12-26"
+    magnitude: 6.6
+    fatalities: "~26,271"
+    key_teaching: "Unreinforced adobe / clay-brick failure (similar to parts of southeastern Türkiye); international USAR response coordination; recovery-phase mental-health onset documented"
+    geographic_transfer: partial_with_adapt
+    primary_authority: "IIEES (International Institute of Earthquake Engineering and Seismology, Iran); EERI"
+
+  - id: kermanshah_2017
+    name: "Kermanshah, Iran/Iraq border"
+    date: "2017-11-12"
+    magnitude: 7.3
+    fatalities: "~630 (Iran), 9 (Iraq)"
+    key_teaching: "Mehr Housing program collapse — recently-built but poorly-supervised buildings failed; lessons on construction-quality control; cross-border response asymmetry"
+    geographic_transfer: partial_with_adapt
+    primary_authority: "IIEES; IFRC; Reuters Iran"
+
+  - id: turkiye_2023
+    name: "Türkiye (Kahramanmaraş doublet)"
+    date: "2023-02-06"
+    magnitude: "7.8 + 7.5 (9h apart)"
+    fatalities: "~53,537 (TR); ~6,000 (Syria)"
+    key_teaching: "Multi-fault doublet at 9h; urban-scale failure overwhelms national response; water/food collapse in 24-48h; international USAR arrival day 3"
+    geographic_transfer: turkey_only
+    primary_authority: "AFAD; TBMM 2023 commission report; WHO; UN OCHA"
+
+# ──────────────────────────────────────────────────────────────────
+# REQUIRED EVIDENCE PER CELL — each (phase × concern) cell expects
+# ──────────────────────────────────────────────────────────────────
+
+required_evidence_per_cell:
+  international_protocol: { min: 1, target: 2 }
+  national_authority:     { min: 1, target: 2 }
+  academic_peer_reviewed: { min: 1, target: 2 }
+  documented_case_study:  { min: 1, target: 2 }
+  survivor_testimony:     { min: 3, target: 5 }
+  anti_pattern:           { min: 1, target: 2 }
+
+# ──────────────────────────────────────────────────────────────────
+# PER-ARTIFACT REQUIRED FIELDS (the validation contract)
+# Every card, testimony, statistic in the system MUST declare these:
+# ──────────────────────────────────────────────────────────────────
+
+artifact_contract:
+  - field: domain
+    type: "{phase: <phase_id>, concerns: [<concern_id> ...]}"
+    required: true
+  - field: authority_tier
+    type: "tier_1 | tier_2 | tier_3 | tier_4 | tier_5"
+    required: true
+  - field: geographic_origin
+    type: "<event_id> | universal"
+    required: true
+  - field: geographic_transfer_class
+    type: "universal | partial_with_adapt | cultural_specific | turkey_only | istanbul_only"
+    required: true
+  - field: anti_pattern_paired
+    type: "<anti_pattern_category_id> | null"
+    required: true   # null is valid; missing entirely is not
+  - field: provenance
+    type: "{url, retrieval_date, page_or_section, publication_date?}"
+    required: true
+  - field: data_quality
+    type: "high | medium | low | disputed | state_narrative_distorted"
+    required: true
+  - field: contextual_cues
+    type: "{language_in_use?, household_composition_cues?, trust_in_official_channels?, resource_access_cues?, household_routine_constraints?}"
+    required: false   # not all artifacts depend on context; null is valid
+    privacy_note: |
+      This field stores OBSERVABLE BEHAVIORAL CUES that trigger protocol
+      adaptation. It MUST NOT contain demographic identifiers (religion,
+      ethnicity, sexual orientation, citizenship status). If you find
+      yourself wanting to add such a label, ask: what observable cue from
+      user input would let the model infer it indirectly?
+  - field: testimony_corrects_protocol
+    type: "boolean | null"
+    required: false
+    description: |
+      Set to true ONLY when multiple aligned tier-5 testimonies materially
+      refute a generic tier-1/tier-2 protocol. Triggers a `protocol_override`
+      review. Default null. Example: T021 + 3 Bayraklı testimonies refuting
+      generic "signal for help" to specify tap-not-voice.
+
+  invariant: |
+    An artifact missing any required field does NOT ship into the product
+    corpus. It quarantines to data/knowledge/_quarantine/ for human review.
+    Artifacts with `data_quality: state_narrative_distorted` are studied as
+    meta-findings, never cited as protocol sources.

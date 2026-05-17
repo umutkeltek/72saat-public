@@ -1,0 +1,100 @@
+{
+  "id": "CR_esenyurt_mortality",
+  "card_type": "realistic_context_card",
+  "domain": "district_risk",
+  "phase": "prepare",
+  "scope": "district:Esenyurt",
+  "title_tr": "Esenyurt: 1.003 ölü, 67.410 evsiz — İstanbul'un en kalabalık ilçesi",
+  "title_en": "Esenyurt: 1,003 dead, 67,410 displaced — Istanbul's most populous district",
+  "headline_claim_tr": "954.579 nüfuslu Esenyurt'ta Mw 7.5 senaryosu: 1.003 ölü, 2.331 onarılamayan bina, 67.410 kişi geçici barınma kuyruğunda. Hızlı ve denetimsiz büyümenin doğrudan sonucu.",
+  "headline_claim_en": "Esenyurt (954,579 residents) in Mw 7.5 scenario: 1,003 dead, 2,331 buildings beyond repair, 67,410 people queued for emergency shelter. Direct result of fast, uninspected growth.",
+  "supporting_data": [
+    {
+      "metric": "Tahmini can kaybı (gece)",
+      "value": "1003",
+      "unit": "kişi",
+      "scope": "Esenyurt",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-esenyurt-666ad596d349c.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Ağır yaralı",
+      "value": "543",
+      "unit": "kişi",
+      "scope": "Esenyurt",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-esenyurt-666ad596d349c.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Çok ağır + ağır hasarlı bina",
+      "value": "2331",
+      "unit": "adet (563 + 1.768)",
+      "scope": "Esenyurt",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-esenyurt-666ad596d349c.pdf",
+      "source_section": "Tablo 5-1 TOPLAM"
+    },
+    {
+      "metric": "Toplam bina",
+      "value": "38685",
+      "unit": "adet",
+      "scope": "Esenyurt",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-esenyurt-666ad596d349c.pdf",
+      "source_section": "Bölüm 6"
+    },
+    {
+      "metric": "1980-2000 arası inşa bina",
+      "value": "23302",
+      "unit": "adet (%60)",
+      "scope": "Esenyurt",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-esenyurt-666ad596d349c.pdf",
+      "source_section": "Şekil 3-2"
+    },
+    {
+      "metric": "İlçe nüfusu",
+      "value": "954579",
+      "unit": "kişi",
+      "scope": "Esenyurt",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-esenyurt-666ad596d349c.pdf",
+      "source_section": "Bölüm 3.3"
+    },
+    {
+      "metric": "Geçici barınma ihtiyacı",
+      "value": "67410",
+      "unit": "kişi",
+      "scope": "Esenyurt",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-esenyurt-666ad596d349c.pdf",
+      "source_section": "Tablo 5-4 TOPLAM"
+    }
+  ],
+  "body_tr": [
+    "Esenyurt İstanbul'un en kalabalık ilçesi: 954.579 kişi, 43 mahalle, 38.685 bina. Kontrolsüz büyüme döneminde (1980-2000) inşa edilmiş bina oranı %60.",
+    "Senaryoya göre 2.331 bina onarılamayacak şekilde yıkılır — bu rakamın altında 700 binin üzerinde aile gömülü kalır.",
+    "67.410 kişi geçici barınma kuyruğuna girer — Bursa'nın bir ilçe nüfusu büyüklüğünde insan tek seferde evsiz kalır.",
+    "Hızlı büyüme + zayıf denetim + kalabalık nüfus = arama-kurtarmanın geç ulaşacağı yer. 72 saat ilkesi burada en geç işler."
+  ],
+  "body_en": [
+    "Esenyurt is Istanbul's most populous district: 954,579 people, 43 neighborhoods, 38,685 buildings. 60% built during the unregulated boom (1980-2000).",
+    "Scenario: 2,331 buildings beyond repair — meaning 700+ families trapped under rubble.",
+    "67,410 people in the shelter queue — a population the size of a Bursa borough goes homeless in a single event.",
+    "Fast growth + weak inspection + dense population = the last place rescue teams will reach. 72-hour rescue window applies worst here."
+  ],
+  "actionable_implication_tr": "Esenyurt'taysan ailenle bir 'buluşma noktası' belirle ve onun GPS koordinatını telefonsuz da bilebileceğin bir yere yaz; sokak adları enkazda kullanılmaz.",
+  "actionable_implication_en": "If you live in Esenyurt, define a family meet-up point and memorize its GPS coordinates — street names are useless under rubble.",
+  "framing_warning": "Mw 7.5 deterministic median; uncertainty bands wide given the size and recency of building stock.",
+  "source_refs": [
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "İstanbul İli Esenyurt İlçesi Olası Deprem Kayıp Tahminleri Kitapçığı",
+      "url": "https://depremzemin.ibb.istanbul/uploads/prefix-esenyurt-666ad596d349c.pdf",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

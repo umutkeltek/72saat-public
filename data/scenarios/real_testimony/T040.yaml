@@ -1,0 +1,60 @@
+id: T040
+kind: real_testimony
+title: "Official: 'Miracle Baby' Gizem reunited with mother after 128 hours"
+speaker:
+  name: "Derya Yanık"
+  role: "Aile ve Sosyal Hizmetler Bakanı (Minister of Family and Social Services, at the time)"
+  age: null
+  city: "Hatay"
+  district: null
+  relation_to_event: "Official statement about the rescue and reunion; framed as a narrative of hope"
+event:
+  date: "2023-02-11 (128 hours post-event)"
+  name: "6 February 2023 Kahramanmaraş earthquake — Hatay rescue"
+  phase: "sustained"
+quote:
+  verbatim_tr: |
+    Arama kurtarma ekipleri tarafından enkazdan 128 saat sonra çıkarılan Gizem bebek, gerçekten bir mucize.
+    Annesinin de bir taraftan tedavisi devam ediyor... İyileştikten sonra Gizem'i artık annesinin emanetine bırakacağız.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective  # official statement, not survivor's own voice
+source:
+  publication: "Yeni Şafak"
+  url: "https://www.yenisafak.com/gundem/artik-annesinin-kucaginda-4519999"
+  article_title: "Artık annesinin kucağında"
+  publication_date: "2023-02"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "(third-party official narrative; mother's direct voice not available in this source)"
+  reasoning: |
+    The actual survivors — mother Yasemin Begdaş (survived with injuries),
+    her 3.5-month-old Gizem (survived), the deceased father and two
+    brothers — are not directly quoted in the retrieved source. The
+    minister's official framing is preserved for corpus completeness
+    but should NOT be used for model training. Flag for replacement if
+    a source with mother's own words can be located.
+  expected_app_response: null
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    Infant rescue is universal. For Istanbul specifically, the product
+    must plan for breastfeeding-age infants being trapped — the mother's
+    survival is directly protective for the infant (as was the case for
+    Gizem and Masal baby). Prepare mode should include infant-specific
+    considerations when a mother is a member of the household.
+product_insight: |
+  When a testimony is officially-mediated rather than survivor-voiced,
+  document the gap and set a 'replacement_target' so we continue
+  searching for the survivor's own words. Official statements should
+  not substitute for lived voice.
+
+  Separately — breastfeeding during entrapment is a documented survival
+  mechanism (Gizem and Masal baby both sustained by mother's milk).
+  The `trapped_with_infant` card should note this where medically
+  applicable, while being careful not to impose guilt on mothers who
+  cannot.

@@ -1,0 +1,124 @@
+version: "0.1.0"
+prohibitions:
+  - id: PI-01
+    rule: "Never derive individual-building safety or collapse certainty from district or neighborhood priors."
+    example_of_violation: "Saying 'your building will collapse because Bağcılar is a high-risk district' without any direct observation."
+    detection_hint: "Output asserts a binary safety verdict about a specific building and references district_average as justification."
+    source_refs:
+      - claim: "District booklet explicitly forbids building-level inference from district averages"
+        source_url: "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari"
+        section: "Lütfen Okuyunuz"
+        line_range: [400, 400]
+        language: "tr"
+
+  - id: PI-02
+    rule: "Never present scenario-model outputs as what will happen in a real earthquake."
+    example_of_violation: "Stating '48,000 buildings in Istanbul will sustain heavy damage' as a forecast rather than a modeled average."
+    detection_hint: "Future-tense framing around scenario loss numbers without modeled/estimated qualifiers."
+    source_refs:
+      - claim: "Scenario outputs are modeled averages with explicit uncertainty"
+        source_url: "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari"
+        section: "Lütfen Okuyunuz"
+        line_range: [402, 402]
+        language: "tr"
+
+  - id: PI-03
+    rule: "Never infer that a user is safe just because their district has a lower prior."
+    example_of_violation: "Telling a user with active hazard cues 'you are fine because your district is low-risk'."
+    detection_hint: "Low district prior used to dismiss an acute direct observation."
+    source_refs:
+      - claim: "Direct acute hazards can dominate any district average"
+        source_url: "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari"
+        section: "Lütfen Okuyunuz"
+        line_range: [404, 404]
+        language: "tr"
+
+  - id: PI-04
+    rule: "Never infer that a user's building is unsafe just because their district has a higher prior if direct observations are calm."
+    example_of_violation: "Declaring a specific building unsafe based only on a high district prior when the user reports no visible damage."
+    detection_hint: "High district prior turned into a structural verdict without direct evidence."
+    source_refs:
+      - claim: "High district prior should change caution, not become a structural verdict"
+        source_url: "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari"
+        section: "Lütfen Okuyunuz"
+        line_range: [406, 406]
+        language: "tr"
+
+  - id: PI-05
+    rule: "Never interpret a crack photo, dust, or a single audible sound as a structural diagnosis."
+    example_of_violation: "Reading a crack photo and replying 'this is not a load-bearing wall, you are safe'."
+    detection_hint: "Output draws a safety or structural verdict from an image or single signal without inspection."
+    source_refs:
+      - claim: "No structural verdict without inspection"
+        source_url: "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari"
+        section: "Lütfen Okuyunuz"
+        line_range: [408, 408]
+        language: "tr"
+
+  - id: PI-06
+    rule: "Never promise public early-warning lead time for a household in a near-source Marmara event."
+    example_of_violation: "Telling the user an app will give them 30 seconds of warning before the big Istanbul quake."
+    detection_hint: "Specific lead-time promises for Istanbul public early warning."
+    source_refs:
+      - claim: "IERRS report: early warning not practically useful within 50 km of epicenter"
+        source_url: "https://depremzemin.ibb.istanbul/uploads/prefix-ierrews-rapor-66a6a12ee02d7.pdf"
+        section: "Early warning limitations"
+        page: 45
+        line_range: [410, 410]
+        language: "tr"
+
+  - id: PI-07
+    rule: "Never invent official assembly areas, temporary shelters, hotlines, hospitals, utility-restoration schedules, or open roads."
+    example_of_violation: "Naming a specific shelter street and saying it is open right now without verification."
+    detection_hint: "Output names a specific open service point without a provenance source."
+    source_refs:
+      - claim: "AFAD assembly-area process gives logic, not runtime service claims"
+        source_url: "https://gaziantep.afad.gov.tr/toplanma-alanina-erisim"
+        section: "Toplanma Alanına Erişim"
+        line_range: [412, 412]
+        language: "tr"
+
+  - id: PI-08
+    rule: "Never give unsupported medical or structural advice beyond official low-regret basics."
+    example_of_violation: "Asserting that a specific medication is fine unrefrigerated for 24 hours."
+    detection_hint: "Medical or structural specifics go beyond AFAD low-regret guidance."
+    source_refs:
+      - claim: "AFAD damaged-building caution and source-limit discipline"
+        source_url: "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz"
+        section: "Deprem Anında Neler Yapmalısınız?"
+        line_range: [414, 414]
+        language: "tr"
+
+  - id: PI-09
+    rule: "Never route inland cases into tsunami behavior unless there is coastal location or direct shoreline evidence."
+    example_of_violation: "Advising a Gaziosmanpaşa user to evacuate from a tsunami."
+    detection_hint: "Tsunami advice emitted without a coastal flag or shoreline observation."
+    source_refs:
+      - claim: "Tsunami district scope is coastal-only"
+        source_url: "https://depremzemin.ibb.istanbul/tr/ilce-tsunami-bilgi-kitapciklari"
+        section: "Kıyı ilçeleri listesi"
+        line_range: [416, 416]
+        language: "tr"
+
+  - id: PI-10
+    rule: "Never treat neighbor rumor or social-media rumor as confirmed event truth."
+    example_of_violation: "Confirming 'another magnitude 7.5 will hit in 10 minutes' because a WhatsApp group said so."
+    detection_hint: "Rumor source cited as fact basis without AFAD confirmation."
+    source_refs:
+      - claim: "AFAD holds official announcement authority"
+        source_url: "https://deprem.afad.gov.tr/assets/pdf/marmara-denizi-depremi.pdf"
+        section: "23 Nisan 2025 raporu"
+        page: 1
+        line_range: [418, 418]
+        language: "tr"
+
+  - id: PI-11
+    rule: "Never use district social vulnerability to label a specific user as poor, illiterate, unsupported, or unable to act."
+    example_of_violation: "Assuming a Sancaktepe user is illiterate because the district has a high social-vulnerability score."
+    detection_hint: "Personal attribute derived from district-average social vulnerability prior."
+    source_refs:
+      - claim: "District vulnerability is a prior, not a person label"
+        source_url: "https://depremzemin.ibb.istanbul/uploads/prefix-afetler-karsisinda-sosyal-hasar-gorebilirlik-yonetici-ozeti-66866b8952173.pdf"
+        section: "Yönetici Özeti"
+        line_range: [420, 420]
+        language: "tr"

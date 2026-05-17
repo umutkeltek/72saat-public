@@ -1,0 +1,40 @@
+{
+  "id": "CC_trapped_signaling_afad",
+  "card_type": "static_safety_card",
+  "domain": "trapped_signaling",
+  "phase": "trapped",
+  "title_tr": "Enkaz altındaysanız: Yerinizi bildirme",
+  "title_en": "If trapped under rubble: signaling your location",
+  "steps_tr": [
+    "Kibrit ve çakmak yakmayın.",
+    "Hareket etmeyin ve toz kaldırmayın.",
+    "Ağzınızı ve burnunuzu mendil ya da kıyafetinizle kapatın.",
+    "Borulara ya da duvarlara vurarak yerinizi arama kurtarma ekiplerine bildirmeye çalışın ve ıslık çalın.",
+    "Bağırmayı son çare olarak kullanın. Çünkü bağırmak tehlikeli boyutlarda toz yutmanıza neden olabilir."
+  ],
+  "steps_en": [
+    "Do not light matches or lighters.",
+    "Do not move and do not stir up dust.",
+    "Cover your mouth and nose with a handkerchief or clothing.",
+    "Tap on pipes or walls to signal your location to search and rescue teams, and blow a whistle.",
+    "Use shouting only as a last resort, because shouting can cause you to inhale dangerous amounts of dust."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Deprem Anında Neler Yapmalısınız?",
+    "url": "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Enkaz altında kaldıysanız"
+  },
+  "applies_when": [
+    "user is trapped under rubble",
+    "user can move hands or feet",
+    "rescue teams not yet on scene"
+  ],
+  "do_not_use_when": [
+    "user is on open ground and not buried",
+    "ongoing active collapse — wait for shaking to stop first"
+  ],
+  "evidence_note": "Verbatim from AFAD (T.C. İçişleri Bakanlığı Afet ve Acil Durum Yönetimi Başkanlığı), the official Turkish disaster authority. Whistle and tapping are explicitly preferred over shouting because shouting causes dust inhalation. This is the canonical signaling protocol cited across AFAD/Kızılay materials."
+}

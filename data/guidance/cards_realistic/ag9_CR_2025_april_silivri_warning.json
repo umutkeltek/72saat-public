@@ -1,0 +1,80 @@
+{
+  "id": "CR_2025_april_silivri_warning",
+  "card_type": "realistic_context_card",
+  "domain": "mortality_projection",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "Nisan 2025 Silivri Mw 6.2: 'küçük uyarı' — büyük deprem hâlâ bekleniyor",
+  "title_en": "April 2025 Silivri Mw 6.2: 'small warning' — the big one is still pending",
+  "headline_claim_tr": "23 Nisan 2025 Silivri açıkları Mw 6.2 depremi İstanbul'a 30 km uzaktaydı; az hasar yarattı ama Marmara fayındaki gerilimin azalmadığını gösterdi. KOERI: büyük deprem hâlâ bekleniyor.",
+  "headline_claim_en": "The 23 April 2025 Silivri offshore Mw 6.2 was 30 km from Istanbul; caused minor damage but showed Marmara-fault stress has NOT eased. KOERI: the major earthquake is still pending.",
+  "supporting_data": [
+    {
+      "metric": "23 Nisan 2025 depremi büyüklüğü",
+      "value": "6.2",
+      "unit": "Mw",
+      "scope": "Silivri açıkları, Marmara",
+      "year": "2025-04-23",
+      "source_url": "https://www.preventionweb.net/news/april-2025-magnitude-62-earthquake-near-istanbul-highlights-strengths-and-weaknesses-seismic",
+      "source_section": "PreventionWeb / AFAD"
+    },
+    {
+      "metric": "Epicenter İstanbul'a mesafe",
+      "value": "~30",
+      "unit": "km",
+      "scope": "Silivri-İstanbul",
+      "year": "2025",
+      "source_url": "https://www.preventionweb.net/news/april-2025-magnitude-62-earthquake-near-istanbul-highlights-strengths-and-weaknesses-seismic",
+      "source_section": "AFAD epicenter koordinatları"
+    },
+    {
+      "metric": "İTÜ raporu sonucu (Nisan 2025 sonrası)",
+      "value": "Tehlike geçmedi; büyük deprem stres olarak hâlâ birikiyor",
+      "unit": "değerlendirme",
+      "scope": "Istanbul",
+      "year": "2025",
+      "source_url": "https://www.hurriyet.com.tr/gundem/buyuk-istanbul-depremi-icin-tehlike-gecti-mi-6-2lik-deprem-sonrasi-ituden-kritik-rapor-42791715",
+      "source_section": "İTÜ Deprem Mühendisliği Bölümü raporu"
+    },
+    {
+      "metric": "30 yıllık deprem olasılığı (KOERI/JICA)",
+      "value": "62 ± 12",
+      "unit": "%",
+      "scope": "Istanbul Marmara",
+      "year": "2002 baz alındı",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-sismik-mikro-bolgeleme-dahil-afet-onlemeazaltma-temel-plani-calismasi-jica-2002",
+      "source_section": "JICA tehlike analizi"
+    }
+  ],
+  "body_tr": [
+    "23 Nisan 2025'te Silivri açıklarında Mw 6.2 deprem oldu. İstanbul hissedildi, hafif hasar yarattı ama yıkıcı boyutta değildi.",
+    "Yanlış yorum: 'Marmara'da bir şey oldu, gerilim boşaldı, büyük deprem ertelendi.' Doğru yorum: 6.2 enerji olarak 7.5'ten ~30 kat daha küçüktür. Büyük deprem hâlâ kapıda.",
+    "İTÜ Deprem Mühendisliği Bölümü Nisan 2025 sonrası: 'Tehlike geçmedi. Marmara fayında batı segmenti hâlâ stres altında.' KOERI aynı değerlendirmeyi sürdürüyor.",
+    "Sonuç: 2025 Nisan depremi bir 'uyarı'ydı, sona erme işareti değil. Tüm hazırlığını bu deprem öncesi gibi sürdür."
+  ],
+  "body_en": [
+    "On 23 April 2025, an Mw 6.2 quake occurred off Silivri. Felt in Istanbul, caused minor damage, was not catastrophic.",
+    "Wrong interpretation: 'Something happened in Marmara, stress released, the big one is postponed.' Correct interpretation: 6.2 in energy is ~30x smaller than 7.5. The big one is still pending.",
+    "İTÜ Earthquake Engineering after April 2025: 'The danger has NOT passed. The western Marmara segment is still under stress.' KOERI maintains the same view.",
+    "Conclusion: April 2025 was a warning, not a release. Maintain all preparations as if the major event has not yet happened."
+  ],
+  "actionable_implication_tr": "'Deprem oldu, geçti' yanılsamasına düşme — 2025 Nisan depremi sonrası alınan önlemleri 1-2 ay sonra terk etme. Acil çantanı, tahliye planını, su deposunu koruma.",
+  "actionable_implication_en": "Do not fall into the 'we had the quake, it's over' illusion — don't abandon the preparations you made after April 2025 within 1-2 months. Keep your go-bag, evacuation plan, water stores intact.",
+  "framing_warning": "Earthquake probability is statistical; smaller events do not deterministically release the strain accumulated for a larger event.",
+  "source_refs": [
+    {
+      "authority": "PreventionWeb / UNDRR",
+      "document_title": "April 2025 magnitude 6.2 earthquake near Istanbul highlights strengths and weaknesses in seismic mitigation",
+      "url": "https://www.preventionweb.net/news/april-2025-magnitude-62-earthquake-near-istanbul-highlights-strengths-and-weaknesses-seismic",
+      "publication_date": "2025-04",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "İTÜ Deprem Mühendisliği",
+      "document_title": "Büyük İstanbul depremi için tehlike geçti mi? 6.2'lik deprem sonrası İTÜ'den kritik rapor",
+      "url": "https://www.hurriyet.com.tr/gundem/buyuk-istanbul-depremi-icin-tehlike-gecti-mi-6-2lik-deprem-sonrasi-ituden-kritik-rapor-42791715",
+      "publication_date": "2025",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

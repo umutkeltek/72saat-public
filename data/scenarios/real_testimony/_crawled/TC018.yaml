@@ -1,0 +1,51 @@
+id: TC018
+kind: real_testimony
+title: "Antakya köyü annesi: 'Çadırdayken acının beni öldüreceğini hissediyorum'"
+speaker:
+  name: "Bedia Yüksek"
+  role: "resident"
+  age: null
+  city: "Hatay"
+  district: "Antakya kırsalı (köy)"
+  relation_to_event: "Antakya yakınlarında bir köyde. 6 Şubat 2023 depreminde kızı Huliya'yı kaybetti. Çadır şehirde yaşamaya devam ediyor."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "aftermath_72h_plus"
+quote:
+  verbatim_tr: |
+    "Çadırın içinde olduğum zaman, acının beni öldüreceğini hissediyorum."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "The World (PRX)"
+  url: "https://theworld.org/stories/2023/04/12/life-returns-antakya-city-nearly-leveled-earthquakes-southern-turkey"
+  article_title: "Life returns to Antakya, a city nearly leveled by earthquakes in southern Turkey"
+  publication_date: "2023-04-12"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "çadırda yalnızken nefes alamıyorum içime sıkışıyorum bunalıyorum"
+  reasoning: |
+    Kapalı/küçük alan + akut yas + sosyal izolasyon. Bedia'nın deneyimi — çadır içinin tetikleyici olması (boğulma hissi, claustrophobia-like). Uygulamanın anlık panik atak yönetimi + alan değiştirme tavsiyesi vermesi şart.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: aftermath_72h_plus
+    must_include:
+      - "ŞU AN çadırın dışına çık — açık havada nefes al, gökyüzü gör"
+      - "4-7-8 nefes egzersizi: 4 saniye al, 7 saniye tut, 8 saniye ver — 4 tekrar"
+      - "Yanına bir komşu çağır, beraber otur — yalnızken panik artar"
+      - "Panik atak normaldir — birkaç dakika içinde geçer, sen ölmüyorsun"
+      - "Devamlı tekrar ediyorsa: 182 AFAD Psikososyal acil hat"
+    must_not_include:
+      - "Çadırda kal kendini topla"
+      - "Hastaneye koş şu an"
+      - "İlaç al rahatla"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul'da deprem sonrası çadır/konteyner ortamında milyonlarca kişi uzun süre kalacak. Kapalı alan + yas + izolasyon kombinasyonu panik atak ve agorafobi-benzeri belirtileri tetikleyebilir. Anlık müdahale teknikleri kritik.
+product_insight: |
+  "Anlık Panik Müdahale" özelliği: kullanıcı 'bunalıyorum' diye yazar veya panik butonuna basar, ses asistanı 4-7-8 nefesi sayar, açık havaya çıkma talimatı verir, en yakın gönüllü/komşu konumunu paylaşır. Sürekli tekrarlarsa uzman yönlendirme. Çadır/konteyner ortamında çevre-temelli risk uyarısı.

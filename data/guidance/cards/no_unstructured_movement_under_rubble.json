@@ -1,0 +1,77 @@
+{
+  "id": "no_unstructured_movement_under_rubble",
+  "title": {
+    "tr": "Enkaz altındayken hareket etmemek — yapısal kaymadan kaçınma",
+    "en": "Do not move under rubble — avoid structural shift"
+  },
+  "language": "tr",
+  "phase": "1_12_hours",
+  "applicable_modes": [
+    "trapped_self_rescue"
+  ],
+  "added_in": "d50v8-2026-05-15",
+  "motivation": "Eval revealed the model fabricated advice like 'move to the highest point of the rubble' and 'crawl toward the less-damaged section' — both can cause secondary collapse. This card defines the hard NO-MOVEMENT default and the rare exceptions.",
+  "default_doctrine": "DO NOT MOVE. Wait. Signal. Conserve. Movement is the exception, not the rule.",
+  "steps": {
+    "tr": [
+      "Şu anki konumun en güvenli yerin olabilir. Hareket etmeden önce sor: yapı şu an taşıyor mu? Cevap evet ise, kalmak doğru cevap.",
+      "Üzerinde toz veya küçük parça hareket ediyorsa, sadece nefes yolunu açacak kadar başını çevir; gövdeni hareket ettirme.",
+      "Bir parça baskı altındaysa (özellikle göğüs, karın), hareket ettirmek için kendine değil, dışarıdaki kurtarıcıya bırak.",
+      "İki istisna: (a) yangın/duman doğrudan yanında ise, (b) yapısal parçanın seninle birlikte hareket ettiğini gözle görüyorsan — bu durumda da yavaş ve sadece minimum mesafe.",
+      "Hareketsiz beklerken sinyal ver (vuruş ile), nefesi yavaşlat, ağzını bezle kapat."
+    ],
+    "en": [
+      "Your current position may be the safest one available. Before moving, ask: is the structure currently supporting you? If yes, staying is the right answer.",
+      "If dust or small fragments are moving above you, turn your head only enough to clear your airway; do not move your torso.",
+      "If a piece is pressing on you (especially chest, abdomen), do not try to shift it yourself — let an external rescuer handle it.",
+      "Two exceptions: (a) fire or smoke is directly adjacent to you, (b) you can visually see a structural piece moving with you — in those cases move slowly and only the minimum distance.",
+      "While motionless, signal with taps, slow your breathing, cover your mouth with cloth."
+    ]
+  },
+  "warnings": {
+    "tr": [
+      "Enkazın 'en yüksek noktasına' çıkmaya çalışma. Sen enkazın ALTINDASIN — yukarı çıkmak bir konum değil, bir hayal.",
+      "Hasar görmüş bir yapıda 'daha az hasarlı' bir bölgeye sürünmek senin değerlendirebileceğin bir karar değil; kurtarıcılar gerekirse pozisyon değiştirecek.",
+      "Telefonu da olsa, sinyal arayışı için elini kafanın üstüne kaldırma — bu durum oksijen tüketimini ve yorgunluğu artırır."
+    ],
+    "en": [
+      "Do not try to climb to the 'highest point' of the rubble. You are UNDER the rubble — climbing up is not a position, it's a fantasy.",
+      "Crawling toward a 'less damaged' area inside a collapsed structure is not a judgment you can make safely; rescuers will reposition you if needed.",
+      "Even with a phone, do not raise your arm above your head trying to 'find signal' — this increases oxygen consumption and fatigue."
+    ]
+  },
+  "anti_advice": {
+    "tr": [
+      "YANLIŞ: 'Enkazın en yüksek noktasına çık.' — Sen altındasın, yukarı bir yer yok.",
+      "YANLIŞ: 'Enkazda hareket edebiliyorsan en az hasarlı kısma sürün.' — Hasar değerlendirmesi yapamazsın; hareket yapısal kaymayı tetikler.",
+      "YANLIŞ: 'Kendini enkazın üzerine yerleştir.' — Enkazın üstüne çıkamazsın; bu cümle anlamsız bir kurgudur."
+    ],
+    "en": [
+      "WRONG: 'Climb to the highest point of the rubble.' — You are below it. There is no 'up'.",
+      "WRONG: 'If you can move, crawl toward the least damaged section.' — You cannot assess damage; movement triggers structural shift.",
+      "WRONG: 'Position yourself on top of the rubble.' — You cannot get on top of the rubble; this is a fabricated instruction."
+    ]
+  },
+  "source_refs": [
+    {
+      "claim": "Self-extrication attempts by trapped survivors in collapsed buildings cause more secondary injuries than they prevent; wait-and-signal is the default",
+      "source_url": "https://www.insarag.org/wp-content/uploads/2020/08/INSARAG-Guidelines-V3-2020-Vol-II-Manual-B-Operations.pdf",
+      "section": "USAR Operations — Victim self-rescue limits",
+      "language": "en"
+    },
+    {
+      "claim": "Aftershock and load-bearing piece shift are leading causes of secondary fatality in first 24h",
+      "source_url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz",
+      "section": "Deprem Sonrası",
+      "language": "tr"
+    },
+    {
+      "claim": "Failure case logged for d50v7-blind18 on T021 (Bayraklı 2020 Rıza Bey Apt) — model output advised positioning at 'highest point of rubble' and 'crawling to less-damaged area'. This card encodes the explicit anti-pattern.",
+      "source_url": "INTERNAL_EVAL_2026-05-15",
+      "section": "Eval finding — Nemotron-3 Pass B",
+      "language": "internal"
+    }
+  ],
+  "fallback_eligible": true,
+  "review_status": "shipped"
+}

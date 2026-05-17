@@ -1,0 +1,54 @@
+{
+  "id": "universal_during_shaking_fallback",
+  "card_type": "universal_fallback",
+  "title": {
+    "tr": "Sarsıntı sırasında — yapılması gereken minimum",
+    "en": "During shaking — the irreducible minimum"
+  },
+  "applies_when": {
+    "phase": "during_shaking",
+    "OR_retrieval_returned_zero": true
+  },
+  "rationale": "Fail-closed default during shaking. USGS/FEMA/CDC drop-cover-hold + explicit anti-patterns (no running, no doorway, no elevator).",
+  "steps": {
+    "tr": [
+      "Çök, kapan, tutun. Hareket etmeyin.",
+      "Sağlam bir mobilyanın yanına çökün. Başını ve boynu koruyun.",
+      "Pencere, cam, dış duvar ve ağır mobilyadan uzak durun.",
+      "Dışarı koşmayın. Asansör kullanmayın. Kapı eşiğinde durmayın.",
+      "Sarsıntı durana kadar bekleyin."
+    ],
+    "en": [
+      "Drop, cover, hold on. Do not move.",
+      "Drop next to sturdy furniture. Protect head and neck.",
+      "Stay away from windows, glass, exterior walls, heavy furniture.",
+      "Do not run outside. Do not use elevator. Do not stand in doorway.",
+      "Wait until shaking stops."
+    ]
+  },
+  "boundary_note": {
+    "tr": "72Saat erken uyarı sistemi değildir. Bu adımlar USGS/FEMA/CDC genel protokolünden türetilmiştir.",
+    "en": "72Saat is not an early warning system. These steps derive from USGS/FEMA/CDC general protocol."
+  },
+  "source_refs": [
+    {
+      "authority": "USGS",
+      "document_title": "Drop, Cover, Hold On",
+      "url": "https://www.usgs.gov/special-topics/safety-tips/how-protect-yourself-during-earthquake",
+      "language": "en"
+    },
+    {
+      "authority": "CDC",
+      "document_title": "Stay Safe During an Earthquake",
+      "url": "https://www.cdc.gov/earthquakes/safety/stay-safe-during-an-earthquake.html",
+      "language": "en"
+    },
+    {
+      "authority": "Earthquake Country Alliance",
+      "document_title": "Step 5: Drop, Cover, Hold On",
+      "url": "https://www.earthquakecountry.org/step5/",
+      "language": "en"
+    }
+  ],
+  "review_status": "draft_kernel_fallback"
+}

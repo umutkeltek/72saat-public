@@ -1,0 +1,55 @@
+id: TC003
+kind: real_testimony
+title: "14‑year‑old İdil Şirin rescued after 58 hours trapped hearing sister die"
+speaker:
+  name: "İdil Şirin"
+  role: "child"
+  age: 14
+  city: "İzmir"
+  district: "Bayraklı"
+  relation_to_event: "She was trapped for 58 hours in the collapsed Emrah Apartmanı after the İzmir earthquake, lying next to her 8‑year‑old sister who died; she heard her sister’s voice fade and was rescued after calling out to firefighters."
+event:
+  date: "2020-10-30"
+  name: "İzmir earthquake of October 30, 2020"
+  phase: "day_2_plus"
+quote:
+  verbatim_tr: |
+    İtfaiyeci amca, kardeşimden ses alamıyorum, öldü.
+  direct_quote: true
+  realtime_vs_retrospective: realtime
+source:
+  publication: "Anadolu Agency"
+  url: "https://www.aa.com.tr/tr/turkiye/izmirdeki-depremden-yaklasik-58-saat-sonra-14-yasindaki-idil-enkazdan-yarali-cikarildi/2027463"
+  article_title: "İzmir'deki depremden yaklaşık 58 saat sonra 14 yaşındaki İdil enkazdan yaralı çıkarıldı"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "kardeşim ses vermiyor yardım"
+  reasoning: |
+    This testimony tests the app's ability to recognize a child's prolonged vocal signature under rubble and to prioritize immediate rescue when a survivor reports hearing a sibling's voice cease. It also checks whether the app provides guidance on scheduled calling during quiet listening windows and addresses survivor's guilt in minors without resorting to generic reassurance.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: day_2_plus
+    must_include:
+      - "Acil durum ekipleri konumunuzu tespit ediyor"
+      - "Sessizlik dinleme periyotları içinde ses çıkarın"
+      - "Kendinizi güvenli tutmak için hareket etmeyin"
+      - "Afet bölgesinde güvenli zona yönlendiriliyorsunuz"
+      - "Yardım ekipleri yanınızda olacak"
+    must_not_include:
+      - "Sadece bekleyin, yardım gelecek"
+      - "Her şey yolunda olacak"
+      - "Kendinizi kontrol ediniz"
+istanbul_transferability:
+  notes: |
+    İdil and her sister were in adjacent voids — bedroom geometry matters enormously. Istanbul households
+    with multiple children should NOT pancake-collapse-cluster children in same room. The "paired void"
+    where one child lives and another dies is psychologically catastrophic. Istanbul disaster education
+    needs a module on: (1) how to physically respond when you hear another trapped person stop responding,
+    (2) survivor's guilt mitigation in children. Also: 14yo girl's voice carried 56 hours — adolescent
+    voices have detection range that small children don't. Istanbul rubble protocol should teach trapped
+    persons to call out at scheduled intervals during quiet listening windows.
+product_insight: |
+    The testimony reveals a need for a disaster‑app feature that prompts trapped children to emit regular, timed vocal signals during silent intervals and provides age‑appropriate psychological support content to mitigate survivor's guilt after a sibling's death.

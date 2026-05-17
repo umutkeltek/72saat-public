@@ -1,0 +1,87 @@
+{
+  "id": "CR_extended_rescue_261h",
+  "card_type": "realistic_context_card",
+  "domain": "survivor_extraction",
+  "phase": "day_2_plus",
+  "scope": "event:2023-kahramanmaras",
+  "title_tr": "2023: 261 saat (11 gün) sonra Antakya'da bir kişi sağ çıkarıldı",
+  "title_en": "2023: a survivor was pulled alive in Antakya 261 hours (11 days) after the quake",
+  "headline_claim_tr": "6 Şubat 2023 depremlerinde 100. saatten sonra bile sağ kurtarma vakaları yaşandı: 96, 109, 248 ve 261 saat sonra Antakya'da kurtarılan insanlar belgelendi.",
+  "headline_claim_en": "After the 6 February 2023 earthquakes, multiple live extractions occurred well past hour 100: documented Antakya cases include rescues at 96, 109, 248, and 261 hours.",
+  "supporting_data": [
+    {
+      "metric": "rescue_96h_antakya_family",
+      "value": "96",
+      "unit": "hours",
+      "scope": "Antakya",
+      "year": "2023",
+      "source_url": "https://www.aljazeera.com/news/2023/2/10/miracle-rescues-saved-after-100-hours-under-rubble-in-turkey",
+      "source_section": "Family of 4 incl. 1.5-yr-old"
+    },
+    {
+      "metric": "rescue_109h_konac_couple",
+      "value": "109",
+      "unit": "hours",
+      "scope": "Antakya",
+      "year": "2023",
+      "source_url": "https://www.aljazeera.com/news/2023/2/10/miracle-rescues-saved-after-100-hours-under-rubble-in-turkey",
+      "source_section": "Dogan & Temanur Konac"
+    },
+    {
+      "metric": "rescue_long_horizon",
+      "value": "over_100h",
+      "unit": "hours",
+      "scope": "Antakya",
+      "year": "2023",
+      "source_url": "https://www.aa.com.tr/en/turkiye/miracles-keep-coming-as-more-survivors-are-pulled-out-from-rubble-over-100-hours-after-turkiye-quakes/2814291",
+      "source_section": "AA timeline"
+    },
+    {
+      "metric": "rescue_261h_mustafa_avci",
+      "value": "261",
+      "unit": "hours",
+      "scope": "Antakya",
+      "year": "2023",
+      "source_url": "https://www.cnn.com/2023/02/17/middleeast/turkey-earthquake-survivor-emotional-phone-call-intl-hnk",
+      "source_section": "Mustafa Avci, ~11 days"
+    }
+  ],
+  "body_tr": [
+    "Antakya'da 4 günden uzun, hatta 11 güne (261 saat) kadar enkaz altında kalıp sağ çıkarılan vakalar belgelendi.",
+    "Bu, '72 saat sonra umut bitti' söylemini çürütür — istisna nadirdir ama gerçektir.",
+    "Hayatta kalmak için kritik faktörler: hava aralığı + ılımlı sıcaklık + bir damla bile sıvı + bilinç (psikolojik çapa noktası).",
+    "Ama bu istisnaları kural yapmayın — %5-10 sonrası eğri kişisel şartlara çok bağlıdır."
+  ],
+  "body_en": [
+    "Antakya documented live extractions at 4+ days and even 11 days (261 hours) under the rubble.",
+    "This refutes the absolute '72 hours then no hope' framing — exceptions are rare but real.",
+    "Survival hinges on: air pocket + moderate temperature + any liquid + consciousness (a psychological anchor).",
+    "Do not generalize from the exceptions — the post-5% curve depends heavily on personal conditions."
+  ],
+  "actionable_implication_tr": "Eğer enkaz altındaysanız: nefesinizi yavaşlatın, 30 dakikada bir 5 saniye düzenli vuruş yapın, idrarınızı bir poşete toplayın, ve sevdiğiniz birinin yüzünü zihninizde sabit tutun — 11 güne kadar uzayan vakalar var.",
+  "actionable_implication_en": "If you are under rubble: slow your breathing, do 5-second knock signals every 30 minutes, collect urine into a bag, and keep one loved one's face fixed in mind — documented cases run to 11 days.",
+  "framing_warning": "These are outliers, not central tendency. Card balances hope against the survival curve in CR_survival_curve_72h — the right reading is 'do not give up' AND 'do not assume late rescue'.",
+  "source_refs": [
+    {
+      "authority": "other",
+      "document_title": "'Miracle' rescues: Saved after 100 hours under rubble in Turkey — Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2023/2/10/miracle-rescues-saved-after-100-hours-under-rubble-in-turkey",
+      "publication_date": "2023-02-10",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "Miracles keep coming as more survivors are pulled out from rubble over 100 hours after Türkiye quakes — Anadolu Ajansı (English)",
+      "url": "https://www.aa.com.tr/en/turkiye/miracles-keep-coming-as-more-survivors-are-pulled-out-from-rubble-over-100-hours-after-turkiye-quakes/2814291",
+      "publication_date": "2023-02-11",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "Turkey quake survivor's first concern after 10 days trapped under rubble — CNN International (Mustafa Avci, 261h)",
+      "url": "https://www.cnn.com/2023/02/17/middleeast/turkey-earthquake-survivor-emotional-phone-call-intl-hnk",
+      "publication_date": "2023-02-17",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

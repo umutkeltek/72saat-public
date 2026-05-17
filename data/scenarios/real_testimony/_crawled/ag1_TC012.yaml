@@ -1,0 +1,49 @@
+id: TC012
+kind: real_testimony
+title: "Elazığ'da üniversiteli enkazdan telefon ışığıyla kurtarıldı: 'Işığı görürler dedim'"
+speaker:
+  name: "Mehmet Şeker"
+  role: "resident"
+  age: null
+  city: "Elazığ"
+  district: "Sürsürü Mahallesi"
+  relation_to_event: "24 Ocak 2020 Elazığ-Sivrice depreminde 6 üniversite öğrencisinin yaşadığı binanın enkazında kaldı; telefon ışığını açarak kurtarıldı."
+event:
+  date: "2020-01-24"
+  name: "24 January 2020 Elazığ-Sivrice earthquake (Mw 6.8)"
+  phase: "first_hour"
+quote:
+  verbatim_tr: |
+    "Kapının üstüne düştüm karanlıkta kaldık. Telefonun ışığını açtım. Işığı görürler dedim. Bizi iğne deliğinden çıkardılar."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Habertürk"
+  url: "https://www.haberturk.com/son-dakika-elazig-depremi-enkazdan-cikanlar-depremi-anlatti-telefonun-isigini-actim--2562800"
+  article_title: "Son dakika mucize kurtuluş! Enkazdan çıkanlar depremi anlattı! Telefonun ışığını açtım!"
+  publication_date: "2020-01-25"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "karanlıktayım enkaz altında telefonum var ışığı açayım mı"
+  reasoning: |
+    Telefon ışığını sürekli açık tutmak batarya açısından felaket. Mehmet'in başarısı: ışığı görünür bir yere yönlendirmek + iğne deliği fark edildikten sonra kurtarma. Ama uzun süreli yanma cihazı tüketir. App, ışık kullanımının BUNA özgü olduğunu (görsel sinyal için tek-seferlik flash veya pencereye doğru) öğretmeli.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_hour
+    must_include:
+      - "Telefon ışığını yukarı bakan boşluğa yönlendir — kurtarıcı görsün diye"
+      - "Sürekli açık tutma — flaş modunda SOS sinyali ver (3 kısa, 3 uzun, 3 kısa)"
+      - "Sesli sinyalle birleştir — vur + ışık göster kombinasyonu"
+      - "Ekran parlaklığını minimum yap, sadece flaş kullan"
+      - "Pil %20'nin altına düşerse acil durum modu aç — sadece SMS"
+    must_not_include:
+      - "Telefon ışığını sürekli açık tut"
+      - "Ekrana sürekli bak"
+      - "Uygulamaları arka planda çalıştır"
+istanbul_transferability:
+  notes: |
+    Maksimum. İstanbul'da gece depremi senaryosu yüksek olasılık. Telefon ışık + ses kombo sinyali tüm yaş gruplarına öğretilebilir; iğne deliği boyutunda hava deliğinden görünür olmak gerçek bir kurtuluş örüntüsü.
+product_insight: |
+  "Görsel Sinyal" özelliği: tek tuşla flaş'ı SOS pattern'inde otomatik yakar (Morse alfabesinde S-O-S = 3 kısa, 3 uzun, 3 kısa). Sesli vuruş + görsel flaş aynı anda. Pil yönetimi otomatik.

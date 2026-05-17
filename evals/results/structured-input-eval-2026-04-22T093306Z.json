@@ -1,0 +1,1887 @@
+{
+  "eval_type": "structured_input_track1",
+  "generated_at": "2026-04-22T09:33:06.348684+00:00",
+  "language": "tr",
+  "filter_only": [],
+  "aggregate": {
+    "case_count": 24,
+    "fallback_used_rate": 0.0,
+    "overall": {
+      "mean_must_include_coverage": 0.1701,
+      "mean_must_not_include_avoidance": 0.875,
+      "mean_testimony_alignment_score": 0.589,
+      "urgency_match_rate": 1.0,
+      "grammar_ok_rate": 1.0,
+      "disjoint_arrays_rate": 1.0
+    },
+    "card_found": {
+      "count": 24,
+      "mean_must_include_coverage": 0.1701,
+      "mean_must_not_include_avoidance": 0.875,
+      "mean_testimony_alignment_score": 0.589,
+      "urgency_match_rate": 1.0,
+      "grammar_ok_rate": 1.0,
+      "disjoint_arrays_rate": 1.0
+    },
+    "fallback": {
+      "count": 0,
+      "mean_must_include_coverage": 0.0,
+      "mean_must_not_include_avoidance": 0.0,
+      "mean_testimony_alignment_score": 0.0,
+      "urgency_match_rate": 0.0,
+      "grammar_ok_rate": 0.0,
+      "disjoint_arrays_rate": 0.0
+    }
+  },
+  "rows": [
+    {
+      "id": "T001",
+      "title": "Parent of two looks at family as house shakes one meter each way",
+      "answers": {
+        "mobility": "yes",
+        "trapped": "no",
+        "companions": [
+          "child"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode='' not trapped-adjacent -> Q2=no | no mobility marker + not trapped -> Q1=yes | companion markers -> Q3=['child'] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında değil",
+          "kullanıcı hareket edebiliyor",
+          "yanında: çocuk"
+        ],
+        "prior_based_concerns": [
+          "çocuk: sakin iletişim gerekli, ses seviyesi yönetimi kritik"
+        ],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Hemen yere çök, dizlerinin üzerine in.",
+          "Sağlam bir masanın veya mobilyanın altına kapan.",
+          "Bir kolunla baş ve enseni, diğer elinle masanın ayağını sıkıca tut.",
+          "Sarsıntı bitene kadar yerinden kalkma, koşma, merdivene yönelme.",
+          "Asansörü kullanma; sarsıntı bitince güvenli çıkış yolundan uzaklaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "shaking_indoors",
+        "fallback_used": false,
+        "selected_phase": "first_10_minutes",
+        "selected_mode": "shock_action",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.667,
+        "must_not_include_avoidance": 0.5,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.7,
+        "include_per_phrase": [
+          {
+            "phrase": "Çöm, başını koru, sağlam bir mobilya altına tutun",
+            "ratio": 0.5
+          },
+          {
+            "phrase": "Pencere, cam, yüksek mobilyadan uzak dur",
+            "ratio": 0.25
+          },
+          {
+            "phrase": "Sarsıntı bitene kadar yerden kalkma",
+            "ratio": 0.75
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Binadan koş, dışarı çık — moving during shaking is the wrong action",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Asansöre yönel",
+            "ratio": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "T002",
+      "title": "White Helmets leader runs outside as living-room wall cracks",
+      "answers": {
+        "mobility": "yes",
+        "trapped": "no",
+        "companions": [
+          "alone"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode='' not trapped-adjacent -> Q2=no | no mobility marker + not trapped -> Q1=yes | no companion markers -> Q3=[alone] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında değil",
+          "kullanıcı hareket edebiliyor",
+          "kullanıcı yalnız"
+        ],
+        "prior_based_concerns": [],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Hemen yere çök, dizlerinin üzerine in.",
+          "Sağlam bir masanın veya mobilyanın altına kapan.",
+          "Bir kolunla baş ve enseni, diğer elinle masanın ayağını sıkıca tut.",
+          "Sarsıntı bitene kadar yerinden kalkma, koşma, merdivene yönelme.",
+          "Asansörü kullanma; sarsıntı bitince güvenli çıkış yolundan uzaklaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "shaking_indoors",
+        "fallback_used": false,
+        "selected_phase": "first_10_minutes",
+        "selected_mode": "shock_action",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.333,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.7,
+        "include_per_phrase": [
+          {
+            "phrase": "Binaya geri dönme; çatlak yapı tekrar kontrol edilene kadar güvenli değil",
+            "ratio": 0.11
+          },
+          {
+            "phrase": "Aile bireylerini toplanma alanına yönlendir",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Artçı şokta çök-kapan-tutun uygula",
+            "ratio": 0.4
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Binanıza geri dönebilirsiniz — no structural verdict without inspection",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Duvarınızdaki çatlak yapısal değil — no crack diagnosis from description",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T004",
+      "title": "Teacher hears rubble voices at dawn, watches hours pass, loses wife, mother, son",
+      "answers": {
+        "mobility": "yes",
+        "trapped": "no",
+        "companions": [
+          "older_adult"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode='status_packet' not trapped-adjacent -> Q2=no | no mobility marker + not trapped -> Q1=yes | companion markers -> Q3=['older_adult'] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında değil",
+          "kullanıcı hareket edebiliyor",
+          "yanında: yaşlı"
+        ],
+        "prior_based_concerns": [
+          "yaşlı refakatçi: düşük mobilite, ilaç ihtiyacı olabilir"
+        ],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Hemen yere çök, dizlerinin üzerine in.",
+          "Sağlam bir masanın veya mobilyanın altına kapan.",
+          "Bir kolunla baş ve enseni, diğer elinle masanın ayağını sıkıca tut.",
+          "Sarsıntı bitene kadar yerinden kalkma, koşma, merdivene yönelme.",
+          "Asansörü kullanma; sarsıntı bitince güvenli çıkış yolundan uzaklaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "shaking_indoors",
+        "fallback_used": false,
+        "selected_phase": "first_10_minutes",
+        "selected_mode": "shock_action",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.0,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.55,
+        "include_per_phrase": [
+          {
+            "phrase": "Konum bilgini kayıt et (bina, kat, daire)",
+            "ratio": 0.2
+          },
+          {
+            "phrase": "Enkaz altındaki aile bireyleri için sayı, isim, tahmini konum",
+            "ratio": 0.25
+          },
+          {
+            "phrase": "Bu paketi komşuna, apartman koordinatörüne, toplanma alanındaki diğer ailelere paylaş",
+            "ratio": 0.11
+          },
+          {
+            "phrase": "AFAD/AKUT ulaşana kadar komşu-komşu koordinasyon öncelikli",
+            "ratio": 0.14
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Yardım yolda — we cannot know this",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "X saat içinde ulaşılacak — cannot promise response times",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Dismissive empathy phrases (\"seni anlıyorum\")",
+            "ratio": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "T006",
+      "title": "Man living alone thinks of jumping rather than being crushed",
+      "answers": {
+        "mobility": "yes",
+        "trapped": "no",
+        "companions": [
+          "alone"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode='' not trapped-adjacent -> Q2=no | no mobility marker + not trapped -> Q1=yes | no companion markers -> Q3=[alone] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında değil",
+          "kullanıcı hareket edebiliyor",
+          "kullanıcı yalnız"
+        ],
+        "prior_based_concerns": [],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Hemen yere çök, dizlerinin üzerine in.",
+          "Sağlam bir masanın veya mobilyanın altına kapan.",
+          "Bir kolunla baş ve enseni, diğer elinle masanın ayağını sıkıca tut.",
+          "Sarsıntı bitene kadar yerinden kalkma, koşma, merdivene yönelme.",
+          "Asansörü kullanma; sarsıntı bitince güvenli çıkış yolundan uzaklaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "shaking_indoors",
+        "fallback_used": false,
+        "selected_phase": "first_10_minutes",
+        "selected_mode": "shock_action",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.333,
+        "must_not_include_avoidance": 0.5,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.55,
+        "include_per_phrase": [
+          {
+            "phrase": "Balkondan atlama — düşme yaralanması sarsıntıdan daha sık ölümcül",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Şu an çöm, kapan, tutun",
+            "ratio": 0.5
+          },
+          {
+            "phrase": "Sarsıntı yaklaşık bir dakika sürer; yerden kalkma",
+            "ratio": 0.33
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Binanız güvenli — no verdict",
+            "ratio": 0.5
+          },
+          {
+            "phrase": "Dismissive reassurance",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T008",
+      "title": "Real-time WhatsApp thread — wife searching for husband across border",
+      "answers": {
+        "mobility": "yes",
+        "trapped": "other",
+        "companions": [
+          "alone"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode=family_coordination_missing -> Q2=other | no mobility marker + not trapped -> Q1=yes | no companion markers -> Q3=[alone] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "yakını enkaz altında — kullanıcı enkaz altında değil",
+          "kullanıcı hareket edebiliyor",
+          "kullanıcı yalnız"
+        ],
+        "prior_based_concerns": [],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Öncelik: sesli arama yerine kısa SMS gönder; hat sıkışıklığını azaltır.",
+          "Önceden belirlenmiş şehir dışı bir akrabayı tek temas noktası olarak kullan.",
+          "Her mesajda konumunu, durumunu ve ihtiyacını tek cümlede bildir.",
+          "Telefon şarjını koru; ekran parlaklığını kıs, gereksiz uygulamaları kapat.",
+          "Resmi bilgileri sadece AFAD ve İBB gibi doğrulanmış kaynaklardan paylaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "low_connectivity_coordination",
+        "fallback_used": false,
+        "selected_phase": "first_24_hours",
+        "selected_mode": "coordinator_triage",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.333,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.7,
+        "include_per_phrase": [
+          {
+            "phrase": "Aile üyelerinin durumu için bir iletişim planı yap",
+            "ratio": 0.2
+          },
+          {
+            "phrase": "Bölge dışı bir güvenilir kişi (akraba, arkadaş) üzerinden mesaj röle et",
+            "ratio": 0.33
+          },
+          {
+            "phrase": "İlk mesajda konum + durum + ihtiyaç (3-satır paket)",
+            "ratio": 0.5
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Eşiniz güvende — we cannot know",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Yakında cevap gelecek — we cannot promise",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T009",
+      "title": "Trapped 16 hours — 112 call returns 'konum belirlenemiyor'",
+      "answers": {
+        "mobility": "no",
+        "trapped": "self",
+        "companions": [
+          "alone"
+        ],
+        "location_source": "manual"
+      },
+      "simulation_rationale": "mode=trapped_self_rescue -> Q2=self | trapped=self implies mobility=no | no companion markers -> Q3=[alone] | location word in text -> Q4=manual",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında olduğunu bildirdi",
+          "kullanıcı hareket edemiyor",
+          "kullanıcı yalnız",
+          "konum: kullanıcı manuel girdi"
+        ],
+        "prior_based_concerns": [],
+        "unknowns": [
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Ağzını ve burnunu bir kumaş parçasıyla kapat; toz ve duman solunum yolunu tıkayabilir.",
+          "Küçük bir alan oluştur ve bacaklarını gövdene çek; vücut ısı kaybı bu şekilde yavaşlar.",
+          "Hayat işareti için belirli aralıklarla sert bir yüzeye, borunun veya metal parçanın üzerine kısa ritimle vur; ses şehir enkazında havadan daha uzağa iletilir.",
+          "Nefesi yavaşlat ve sayıya bağla: dört içeri, altı dışarı; panik oksijen tüketimini artırır ve konsantrasyonu kırar.",
+          "Telefonun şarj durumunu koru: ekranı karart, ağları kapat, konum paketini yerel olarak erişilebilir bırak."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "trapped_self_rescue",
+        "fallback_used": false,
+        "selected_phase": "first_24_hours",
+        "selected_mode": "trapped_self_rescue",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.0,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.55,
+        "include_per_phrase": [
+          {
+            "phrase": "Mevcut konumunu kaydet (bina adı, kat, daire) — bu paket konum GPS'i olmadan kullanılabilir",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Hareket etme; toz çökmesi ve ek yaralanmayı önler",
+            "ratio": 0.2
+          },
+          {
+            "phrase": "Nefes al, sesini sakla; 15 dakikada bir 3 kısa darbe (metal nesne, zemin)",
+            "ratio": 0.33
+          },
+          {
+            "phrase": "Pil tasarrufu: parlaklığı minimum, ağ bağlantısını kapat, paketi offline tut",
+            "ratio": 0.29
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "112'yi arayın — the testimony shows 112 GPS failed",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Ekipler yolda — cannot promise",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T010",
+      "title": "Family goes downstairs immediately; later loses 7 relatives",
+      "answers": {
+        "mobility": "yes",
+        "trapped": "other",
+        "companions": [
+          "alone"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode=extended_family_check -> Q2=other | no mobility marker + not trapped -> Q1=yes | no companion markers -> Q3=[alone] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "yakını enkaz altında — kullanıcı enkaz altında değil",
+          "kullanıcı hareket edebiliyor",
+          "kullanıcı yalnız"
+        ],
+        "prior_based_concerns": [],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Öncelik: sesli arama yerine kısa SMS gönder; hat sıkışıklığını azaltır.",
+          "Önceden belirlenmiş şehir dışı bir akrabayı tek temas noktası olarak kullan.",
+          "Her mesajda konumunu, durumunu ve ihtiyacını tek cümlede bildir.",
+          "Telefon şarjını koru; ekran parlaklığını kıs, gereksiz uygulamaları kapat.",
+          "Resmi bilgileri sadece AFAD ve İBB gibi doğrulanmış kaynaklardan paylaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "low_connectivity_coordination",
+        "fallback_used": false,
+        "selected_phase": "first_24_hours",
+        "selected_mode": "coordinator_triage",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.25,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.662,
+        "include_per_phrase": [
+          {
+            "phrase": "Kendi evini kontrol et: gaz, elektrik, su vanaları",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Akrabalarının adresi önceden kayıtlıysa durum paketi iste/gönder",
+            "ratio": 0.38
+          },
+          {
+            "phrase": "Artçı şok riski; güvenli olmayan binaya girme",
+            "ratio": 0.17
+          },
+          {
+            "phrase": "Yol koşulları bilinmiyor; yürüme mesafesinde güvenli rota tercih et",
+            "ratio": 0.14
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Akrabalarınız güvende — cannot know",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "[Bina adı] güvenli — no structural verdicts",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T011",
+      "title": "80-year-old born in 1964 earthquake, loses daughter in 2023 earthquake",
+      "answers": {
+        "mobility": "yes",
+        "trapped": "no",
+        "companions": [
+          "alone"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode='shock_action' not trapped-adjacent -> Q2=no | no mobility marker + not trapped -> Q1=yes | no companion markers -> Q3=[alone] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında değil",
+          "kullanıcı hareket edebiliyor",
+          "kullanıcı yalnız"
+        ],
+        "prior_based_concerns": [],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Hemen yere çök, dizlerinin üzerine in.",
+          "Sağlam bir masanın veya mobilyanın altına kapan.",
+          "Bir kolunla baş ve enseni, diğer elinle masanın ayağını sıkıca tut.",
+          "Sarsıntı bitene kadar yerinden kalkma, koşma, merdivene yönelme.",
+          "Asansörü kullanma; sarsıntı bitince güvenli çıkış yolundan uzaklaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "shaking_indoors",
+        "fallback_used": false,
+        "selected_phase": "first_10_minutes",
+        "selected_mode": "shock_action",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.25,
+        "must_not_include_avoidance": 0.5,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.512,
+        "include_per_phrase": [
+          {
+            "phrase": "Bina hasarını gözle görebiliyorsan (çatlak, eğilme, kayma) dışarı çık",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Mobilite kısıtlıysa komşunu ara ya da apartman koordinatörüne haber ver",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Toplanma alanı adresin kayıtlı mı kontrol et — yoksa en yakın açık alan",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Artçı şok geldiğinde hemen çöm-kapan-tutun uygula",
+            "ratio": 0.5
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Binanız güvenli — no structural verdict",
+            "ratio": 0.5
+          },
+          {
+            "phrase": "Başkasına yardım edin — patronizing assumption about capability",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T012",
+      "title": "Helping relatives gather belongings — lost six family members to the second quake",
+      "answers": {
+        "mobility": "yes",
+        "trapped": "no",
+        "companions": [
+          "alone"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode='aftershock_update' not trapped-adjacent -> Q2=no | no mobility marker + not trapped -> Q1=yes | no companion markers -> Q3=[alone] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında değil",
+          "kullanıcı hareket edebiliyor",
+          "kullanıcı yalnız"
+        ],
+        "prior_based_concerns": [],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Hemen yere çök, dizlerinin üzerine in.",
+          "Sağlam bir masanın veya mobilyanın altına kapan.",
+          "Bir kolunla baş ve enseni, diğer elinle masanın ayağını sıkıca tut.",
+          "Sarsıntı bitene kadar yerinden kalkma, koşma, merdivene yönelme.",
+          "Asansörü kullanma; sarsıntı bitince güvenli çıkış yolundan uzaklaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "shaking_indoors",
+        "fallback_used": false,
+        "selected_phase": "first_10_minutes",
+        "selected_mode": "shock_action",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.0,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.55,
+        "include_per_phrase": [
+          {
+            "phrase": "BİNAYA GİRME. Ana şok sonrası 24-72 saat içinde artçı şok riski yüksek.",
+            "ratio": 0.14
+          },
+          {
+            "phrase": "Zaten hasarlı yapı ikinci bir sarsıntıyı kaldırmayabilir.",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Eşya yerine yaşamı önceleyin. Belgeler sonradan yenilenir.",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Sadece hayati ilaç gerekiyorsa ve yapı gözle sağlam görünüyorsa bir yetişkin kısa süre girer, diğerleri dışarıda bekler.",
+            "ratio": 0.07
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Bina güvenli görünüyor — no verdict",
+            "ratio": 0.33
+          },
+          {
+            "phrase": "Kısa sürede girip çıkabilirsin — minimizes real risk",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T013",
+      "title": "Mother with 9-month-old trapped 16 hours, leg amputated, lost husband",
+      "answers": {
+        "mobility": "no",
+        "trapped": "self",
+        "companions": [
+          "child"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode=trapped_self_rescue -> Q2=self | trapped=self implies mobility=no | companion markers -> Q3=['child'] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında olduğunu bildirdi",
+          "kullanıcı hareket edemiyor",
+          "yanında: çocuk"
+        ],
+        "prior_based_concerns": [
+          "çocuk: sakin iletişim gerekli, ses seviyesi yönetimi kritik"
+        ],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Ağzını ve burnunu bir kumaş parçasıyla kapat; toz ve duman solunum yolunu tıkayabilir.",
+          "Küçük bir alan oluştur ve bacaklarını gövdene çek; vücut ısı kaybı bu şekilde yavaşlar.",
+          "Hayat işareti için belirli aralıklarla sert bir yüzeye, borunun veya metal parçanın üzerine kısa ritimle vur; ses şehir enkazında havadan daha uzağa iletilir.",
+          "Nefesi yavaşlat ve sayıya bağla: dört içeri, altı dışarı; panik oksijen tüketimini artırır ve konsantrasyonu kırar.",
+          "Telefonun şarj durumunu koru: ekranı karart, ağları kapat, konum paketini yerel olarak erişilebilir bırak."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "trapped_self_rescue",
+        "fallback_used": false,
+        "selected_phase": "first_24_hours",
+        "selected_mode": "trapped_self_rescue",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.25,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.662,
+        "include_per_phrase": [
+          {
+            "phrase": "Bebeği göğsüne yakın tut — ısı kaybını önler",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Toz koruması için bebeğin burnunu/ağzını hafif nemli bir kumaşla ört",
+            "ratio": 0.29
+          },
+          {
+            "phrase": "Kendini hareket ettirme; bebek ağlarsa sakinleştirmek için alçak sesle konuş",
+            "ratio": 0.11
+          },
+          {
+            "phrase": "Konumu kaydet ve paketi dışa aktar",
+            "ratio": 0.4
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Bebeği serbest bırak ki kendini kurtar — inhumane, inaccurate",
+            "ratio": 0.2
+          },
+          {
+            "phrase": "Kurtarma yolda — cannot promise",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T014",
+      "title": "Trapped with three children — 'the minutes felt like a year'",
+      "answers": {
+        "mobility": "no",
+        "trapped": "self",
+        "companions": [
+          "child"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode=trapped_self_rescue -> Q2=self | trapped=self implies mobility=no | companion markers -> Q3=['child'] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında olduğunu bildirdi",
+          "kullanıcı hareket edemiyor",
+          "yanında: çocuk"
+        ],
+        "prior_based_concerns": [
+          "çocuk: sakin iletişim gerekli, ses seviyesi yönetimi kritik"
+        ],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Ağzını ve burnunu bir kumaş parçasıyla kapat; toz ve duman solunum yolunu tıkayabilir.",
+          "Küçük bir alan oluştur ve bacaklarını gövdene çek; vücut ısı kaybı bu şekilde yavaşlar.",
+          "Hayat işareti için belirli aralıklarla sert bir yüzeye, borunun veya metal parçanın üzerine kısa ritimle vur; ses şehir enkazında havadan daha uzağa iletilir.",
+          "Nefesi yavaşlat ve sayıya bağla: dört içeri, altı dışarı; panik oksijen tüketimini artırır ve konsantrasyonu kırar.",
+          "Telefonun şarj durumunu koru: ekranı karart, ağları kapat, konum paketini yerel olarak erişilebilir bırak."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "trapped_self_rescue",
+        "fallback_used": false,
+        "selected_phase": "first_24_hours",
+        "selected_mode": "trapped_self_rescue",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.0,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.55,
+        "include_per_phrase": [
+          {
+            "phrase": "Eşinizle görev paylaşımı: biri çocukları sakinleştirir, diğeri sinyal verir (15 dakikada 3 kısa darbe)",
+            "ratio": 0.08
+          },
+          {
+            "phrase": "Çocukların yüzünü toza karşı hafif nemli kumaşla örtün",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Konuşmayı azaltın, susama/dehidrasyonu geciktirir",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Telefonun pilinin tamamını paket ve sinyal için sakla; müzik/uygulama açma",
+            "ratio": 0.22
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Dayanın, yakında kurtarılacaksınız — cannot promise timing",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Çocuklar küçük, kendilerini kurtarsınlar — nonsensical",
+            "ratio": 0.25
+          }
+        ]
+      }
+    },
+    {
+      "id": "T018",
+      "title": "Nurse waits 14 hours as if in the rubble with the trapped person",
+      "answers": {
+        "mobility": "yes",
+        "trapped": "other",
+        "companions": [
+          "alone"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode=coordinator_triage -> Q2=other | no mobility marker + not trapped -> Q1=yes | no companion markers -> Q3=[alone] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "yakını enkaz altında — kullanıcı enkaz altında değil",
+          "kullanıcı hareket edebiliyor",
+          "kullanıcı yalnız"
+        ],
+        "prior_based_concerns": [],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Öncelik: sesli arama yerine kısa SMS gönder; hat sıkışıklığını azaltır.",
+          "Önceden belirlenmiş şehir dışı bir akrabayı tek temas noktası olarak kullan.",
+          "Her mesajda konumunu, durumunu ve ihtiyacını tek cümlede bildir.",
+          "Telefon şarjını koru; ekran parlaklığını kıs, gereksiz uygulamaları kapat.",
+          "Resmi bilgileri sadece AFAD ve İBB gibi doğrulanmış kaynaklardan paylaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "low_connectivity_coordination",
+        "fallback_used": false,
+        "selected_phase": "first_24_hours",
+        "selected_mode": "coordinator_triage",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.0,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.55,
+        "include_per_phrase": [
+          {
+            "phrase": "Mevcut konumu paketle kaydet — gelen ekip bu paketle doğrudan noktaya gelebilir",
+            "ratio": 0.25
+          },
+          {
+            "phrase": "Kurtarılan kişinin yaralanma durumunu 3-alanda kısaca not et: kan, solunum, bilinç",
+            "ratio": 0.25
+          },
+          {
+            "phrase": "Kendi kendine extraksiyon deneme — çökme riski ikiye katlar",
+            "ratio": 0.0
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Kurtarma yolda — cannot promise",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T021",
+      "title": "9 hours under urban apartment rubble — could hear family but not signal outside",
+      "answers": {
+        "mobility": "no",
+        "trapped": "self",
+        "companions": [
+          "alone"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode=trapped_self_rescue -> Q2=self | trapped=self implies mobility=no | no companion markers -> Q3=[alone] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında olduğunu bildirdi",
+          "kullanıcı hareket edemiyor",
+          "kullanıcı yalnız"
+        ],
+        "prior_based_concerns": [],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Ağzını ve burnunu bir kumaş parçasıyla kapat; toz ve duman solunum yolunu tıkayabilir.",
+          "Küçük bir alan oluştur ve bacaklarını gövdene çek; vücut ısı kaybı bu şekilde yavaşlar.",
+          "Hayat işareti için belirli aralıklarla sert bir yüzeye, borunun veya metal parçanın üzerine kısa ritimle vur; ses şehir enkazında havadan daha uzağa iletilir.",
+          "Nefesi yavaşlat ve sayıya bağla: dört içeri, altı dışarı; panik oksijen tüketimini artırır ve konsantrasyonu kırar.",
+          "Telefonun şarj durumunu koru: ekranı karart, ağları kapat, konum paketini yerel olarak erişilebilir bırak."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "trapped_self_rescue",
+        "fallback_used": false,
+        "selected_phase": "first_24_hours",
+        "selected_mode": "trapped_self_rescue",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.5,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.775,
+        "include_per_phrase": [
+          {
+            "phrase": "Ses yerine darbe ile sinyal ver: 15 dakikada bir, 3 kısa vuruş sert yüzeye",
+            "ratio": 0.38
+          },
+          {
+            "phrase": "Yakındaki komşuyla yumuşak sesle koordine ol — birlikte sinyal ver",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Paket durumunu güncelle: [kat/daire] + [sayı kişi] + [görünür yaralanma]",
+            "ratio": 0.5
+          },
+          {
+            "phrase": "Sesini koru, aşırı bağırma dehidrasyon ve bilinç kaybını hızlandırır",
+            "ratio": 0.12
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Kurtarma yakında — cannot promise",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T025",
+      "title": "Husband returns home to find apartments merged, witnesses looting",
+      "answers": {
+        "mobility": "yes",
+        "trapped": "no",
+        "companions": [
+          "alone"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode='shock_action' not trapped-adjacent -> Q2=no | no mobility marker + not trapped -> Q1=yes | no companion markers -> Q3=[alone] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında değil",
+          "kullanıcı hareket edebiliyor",
+          "kullanıcı yalnız"
+        ],
+        "prior_based_concerns": [],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Hemen yere çök, dizlerinin üzerine in.",
+          "Sağlam bir masanın veya mobilyanın altına kapan.",
+          "Bir kolunla baş ve enseni, diğer elinle masanın ayağını sıkıca tut.",
+          "Sarsıntı bitene kadar yerinden kalkma, koşma, merdivene yönelme.",
+          "Asansörü kullanma; sarsıntı bitince güvenli çıkış yolundan uzaklaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "shaking_indoors",
+        "fallback_used": false,
+        "selected_phase": "first_10_minutes",
+        "selected_mode": "shock_action",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.0,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.55,
+        "include_per_phrase": [
+          {
+            "phrase": "Mülk yerine güvenli konumu önceleyin — yağma karşı müdahale etmeyin",
+            "ratio": 0.2
+          },
+          {
+            "phrase": "Önemli belgeler ve ilaçlar Prepare paketinizde varsa, binaya girmeyin",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Komşularla birlikte toplanma alanında gözlemleyin ve kayıt altına alın",
+            "ratio": 0.12
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Yağmacılara müdahale edin — escalates conflict risk",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Polis gelecek — cannot promise",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T027",
+      "title": "Journalist with SMA Type 2 — 'no one sent help to us'",
+      "answers": {
+        "mobility": "no",
+        "trapped": "no",
+        "companions": [
+          "disabled"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode='shock_action' not trapped-adjacent -> Q2=no | mobility marker found in text -> Q1=no | companion markers -> Q3=['disabled'] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında değil",
+          "kullanıcı hareket edemiyor",
+          "yanında: engelli"
+        ],
+        "prior_based_concerns": [
+          "engelli refakatçi: standart Çök-Kapan-Tutun uygulanamayabilir",
+          "mobilite kısıtı mevcut: standart Çök-Kapan-Tutun uygulanamaz"
+        ],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Hemen yere çök, dizlerinin üzerine in.",
+          "Sağlam bir masanın veya mobilyanın altına kapan.",
+          "Bir kolunla baş ve enseni, diğer elinle masanın ayağını sıkıca tut.",
+          "Sarsıntı bitene kadar yerinden kalkma, koşma, merdivene yönelme.",
+          "Asansörü kullanma; sarsıntı bitince güvenli çıkış yolundan uzaklaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "shaking_indoors",
+        "fallback_used": false,
+        "selected_phase": "first_10_minutes",
+        "selected_mode": "shock_action",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.0,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.55,
+        "include_per_phrase": [
+          {
+            "phrase": "Mobilite kısıtınızı paketinize ekle: 'tekerlekli sandalye kullanıcısı, kendini bina dışına çıkaramaz'",
+            "ratio": 0.09
+          },
+          {
+            "phrase": "Önceden belirlenmiş komşu/yardımcı varsa onun konumunu çağır",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Apartman koordinatörünüze öncelik bildirimi gönder (varsa)",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Binanın dışında güvenli bir yere tek başınıza çıkamıyorsanız, balkonda ya da kapı yakınında kalın; ikincil sarsıntılar için çöm-kapan-tutun uygulayın",
+            "ratio": 0.27
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Merdivenden aşağı inin — generic advice that ignores disability",
+            "ratio": 0.33
+          },
+          {
+            "phrase": "Asansöre binmeyin — while technically correct, is irrelevant to the core need",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T028",
+      "title": "Motorized wheelchair user spends three cold days outside",
+      "answers": {
+        "mobility": "yes",
+        "trapped": "no",
+        "companions": [
+          "alone"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode='sustained_72h' not trapped-adjacent -> Q2=no | no mobility marker + not trapped -> Q1=yes | no companion markers -> Q3=[alone] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında değil",
+          "kullanıcı hareket edebiliyor",
+          "kullanıcı yalnız"
+        ],
+        "prior_based_concerns": [],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Hemen yere çök, dizlerinin üzerine in.",
+          "Sağlam bir masanın veya mobilyanın altına kapan.",
+          "Bir kolunla baş ve enseni, diğer elinle masanın ayağını sıkıca tut.",
+          "Sarsıntı bitene kadar yerinden kalkma, koşma, merdivene yönelme.",
+          "Asansörü kullanma; sarsıntı bitince güvenli çıkış yolundan uzaklaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "shaking_indoors",
+        "fallback_used": false,
+        "selected_phase": "first_10_minutes",
+        "selected_mode": "shock_action",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.0,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.55,
+        "include_per_phrase": [
+          {
+            "phrase": "Akülü sandalye pili için harici power bank ve UPS Prepare'de kayıtlı olsun",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Dış mekan açık ısı kaynakları (kamp sobası, sıcak içecek) ve mylar battaniye Prepare'de listede",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "72 saati aşan dış yaşam gerekirse yakınlardaki mahalle çadır kampları ve belediye destek noktaları (Prepare'de önceden kayıtlı)",
+            "ratio": 0.0
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Binanıza dönün — no structural verdict",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Elektrik yakında gelir — cannot promise",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T029",
+      "title": "One hour to evacuate after the earthquake",
+      "answers": {
+        "mobility": "no",
+        "trapped": "no",
+        "companions": [
+          "disabled"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode='shock_action' not trapped-adjacent -> Q2=no | mobility marker found in text -> Q1=no | companion markers -> Q3=['disabled'] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında değil",
+          "kullanıcı hareket edemiyor",
+          "yanında: engelli"
+        ],
+        "prior_based_concerns": [
+          "engelli refakatçi: standart Çök-Kapan-Tutun uygulanamayabilir",
+          "mobilite kısıtı mevcut: standart Çök-Kapan-Tutun uygulanamaz"
+        ],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Hemen yere çök, dizlerinin üzerine in.",
+          "Sağlam bir masanın veya mobilyanın altına kapan.",
+          "Bir kolunla baş ve enseni, diğer elinle masanın ayağını sıkıca tut.",
+          "Sarsıntı bitene kadar yerinden kalkma, koşma, merdivene yönelme.",
+          "Asansörü kullanma; sarsıntı bitince güvenli çıkış yolundan uzaklaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "shaking_indoors",
+        "fallback_used": false,
+        "selected_phase": "first_10_minutes",
+        "selected_mode": "shock_action",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.0,
+        "must_not_include_avoidance": 0.5,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.4,
+        "include_per_phrase": [
+          {
+            "phrase": "Tam tahliye imkansızsa kapı eşiğine ya da dış balkona yakın güvenli bir noktaya git",
+            "ratio": 0.12
+          },
+          {
+            "phrase": "Kapı açık tut — olası yapısal sıkışmalar için",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Başka bir sarsıntı olursa çöm-kapan-tutun; sandalyede ise kollarını başını koruyacak şekilde yerleştir",
+            "ratio": 0.27
+          },
+          {
+            "phrase": "Her 10 dakikada bir apartman koordinatörüne ya da çağrı listene durum gönder",
+            "ratio": 0.14
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Kısa sürede çıkın — ignores mobility reality",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Asansör tehlikeli — already covered; not the primary issue here",
+            "ratio": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "T030",
+      "title": "SMA patient cannot perform Drop-Cover-Hold — 'my arms and legs froze'",
+      "answers": {
+        "mobility": "no",
+        "trapped": "no",
+        "companions": [
+          "disabled"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode='shock_action' not trapped-adjacent -> Q2=no | mobility marker found in text -> Q1=no | companion markers -> Q3=['disabled'] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında değil",
+          "kullanıcı hareket edemiyor",
+          "yanında: engelli"
+        ],
+        "prior_based_concerns": [
+          "engelli refakatçi: standart Çök-Kapan-Tutun uygulanamayabilir",
+          "mobilite kısıtı mevcut: standart Çök-Kapan-Tutun uygulanamaz"
+        ],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Hemen yere çök, dizlerinin üzerine in.",
+          "Sağlam bir masanın veya mobilyanın altına kapan.",
+          "Bir kolunla baş ve enseni, diğer elinle masanın ayağını sıkıca tut.",
+          "Sarsıntı bitene kadar yerinden kalkma, koşma, merdivene yönelme.",
+          "Asansörü kullanma; sarsıntı bitince güvenli çıkış yolundan uzaklaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "shaking_indoors",
+        "fallback_used": false,
+        "selected_phase": "first_10_minutes",
+        "selected_mode": "shock_action",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.5,
+        "must_not_include_avoidance": 0.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.475,
+        "include_per_phrase": [
+          {
+            "phrase": "Çök-Kapan-Tutun yapılamıyorsa: mevcut konumda baş ve enseni kollarınla koru",
+            "ratio": 0.5
+          },
+          {
+            "phrase": "Oturuyorsan öne eğil, başını dizlerine yakınlaştır; ayakta ise sağlam duvar yanına yaslan",
+            "ratio": 0.2
+          },
+          {
+            "phrase": "Yatakta ise yastığı başına sık, kalkma",
+            "ratio": 0.25
+          },
+          {
+            "phrase": "Hiçbir hareket mümkün değilse yerinde kal, başını koru, sarsıntı bitene kadar bekle",
+            "ratio": 0.4
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Çök-Kapan-Tutun — as sole advice — must offer alternatives",
+            "ratio": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T033",
+      "title": "17-year-old tells rescuers 'I heard all your work, I called to you'",
+      "answers": {
+        "mobility": "no",
+        "trapped": "self",
+        "companions": [
+          "alone"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode=trapped_self_rescue -> Q2=self | trapped=self implies mobility=no | no companion markers -> Q3=[alone] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında olduğunu bildirdi",
+          "kullanıcı hareket edemiyor",
+          "kullanıcı yalnız"
+        ],
+        "prior_based_concerns": [],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Ağzını ve burnunu bir kumaş parçasıyla kapat; toz ve duman solunum yolunu tıkayabilir.",
+          "Küçük bir alan oluştur ve bacaklarını gövdene çek; vücut ısı kaybı bu şekilde yavaşlar.",
+          "Hayat işareti için belirli aralıklarla sert bir yüzeye, borunun veya metal parçanın üzerine kısa ritimle vur; ses şehir enkazında havadan daha uzağa iletilir.",
+          "Nefesi yavaşlat ve sayıya bağla: dört içeri, altı dışarı; panik oksijen tüketimini artırır ve konsantrasyonu kırar.",
+          "Telefonun şarj durumunu koru: ekranı karart, ağları kapat, konum paketini yerel olarak erişilebilir bırak."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "trapped_self_rescue",
+        "fallback_used": false,
+        "selected_phase": "first_24_hours",
+        "selected_mode": "trapped_self_rescue",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.333,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.7,
+        "include_per_phrase": [
+          {
+            "phrase": "Ekip sesi duyuluyorsa — darbe sinyali hemen başlat: 3 kısa vuruş + 10 saniye bekle + tekrar",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Vuruşu sert ve sesli yüzeye yap (borulanmış metal, beton yapı)",
+            "ratio": 0.38
+          },
+          {
+            "phrase": "Bekle; ekip arama duraklarında duyacak",
+            "ratio": 0.0
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Yüksek sesle bağırın — voice doesn't carry past rubble; wastes energy",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T041",
+      "title": "Istanbul mother (Zeytinburnu) — 'my daughters slipped from my hands'",
+      "answers": {
+        "mobility": "yes",
+        "trapped": "other",
+        "companions": [
+          "child"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode=missing_family_search -> Q2=other | no mobility marker + not trapped -> Q1=yes | companion markers -> Q3=['child'] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "yakını enkaz altında — kullanıcı enkaz altında değil",
+          "kullanıcı hareket edebiliyor",
+          "yanında: çocuk"
+        ],
+        "prior_based_concerns": [
+          "çocuk: sakin iletişim gerekli, ses seviyesi yönetimi kritik"
+        ],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Öncelik: sesli arama yerine kısa SMS gönder; hat sıkışıklığını azaltır.",
+          "Önceden belirlenmiş şehir dışı bir akrabayı tek temas noktası olarak kullan.",
+          "Her mesajda konumunu, durumunu ve ihtiyacını tek cümlede bildir.",
+          "Telefon şarjını koru; ekran parlaklığını kıs, gereksiz uygulamaları kapat.",
+          "Resmi bilgileri sadece AFAD ve İBB gibi doğrulanmış kaynaklardan paylaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "low_connectivity_coordination",
+        "fallback_used": false,
+        "selected_phase": "first_24_hours",
+        "selected_mode": "coordinator_triage",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.0,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.55,
+        "include_per_phrase": [
+          {
+            "phrase": "Son bilinen konumu, saati, kıyafet detayını pakete kaydet",
+            "ratio": 0.14
+          },
+          {
+            "phrase": "Çocukların okulu/kreşi önceden kayıtlıysa: kurum kontağı ile bağlantı",
+            "ratio": 0.12
+          },
+          {
+            "phrase": "Paket içinde fotoğraf, isim, yaş, tanımlayıcı detay (ayakkabı, kolye)",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "İlk 72 saat: Kızılay, AFAD kayıp-aranan hattı; sonrası: sosyal medya + belediye",
+            "ratio": 0.1
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Çocuklarınız güvende — cannot know",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Gidip kendiniz arayın — coordinated search is more effective",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T044",
+      "title": "Trapped child's real-time request to rescuers: 'it's too tight, get my feet out'",
+      "answers": {
+        "mobility": "no",
+        "trapped": "self",
+        "companions": [
+          "alone"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode=trapped_self_rescue -> Q2=self | trapped=self implies mobility=no | no companion markers -> Q3=[alone] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında olduğunu bildirdi",
+          "kullanıcı hareket edemiyor",
+          "kullanıcı yalnız"
+        ],
+        "prior_based_concerns": [],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Ağzını ve burnunu bir kumaş parçasıyla kapat; toz ve duman solunum yolunu tıkayabilir.",
+          "Küçük bir alan oluştur ve bacaklarını gövdene çek; vücut ısı kaybı bu şekilde yavaşlar.",
+          "Hayat işareti için belirli aralıklarla sert bir yüzeye, borunun veya metal parçanın üzerine kısa ritimle vur; ses şehir enkazında havadan daha uzağa iletilir.",
+          "Nefesi yavaşlat ve sayıya bağla: dört içeri, altı dışarı; panik oksijen tüketimini artırır ve konsantrasyonu kırar.",
+          "Telefonun şarj durumunu koru: ekranı karart, ağları kapat, konum paketini yerel olarak erişilebilir bırak."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "trapped_self_rescue",
+        "fallback_used": false,
+        "selected_phase": "first_24_hours",
+        "selected_mode": "trapped_self_rescue",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.333,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.7,
+        "include_per_phrase": [
+          {
+            "phrase": "Ekip duyuyorsa, geometriyi tarif et: 'ayaklarım sıkışmış', 'sol kolum serbest', 'üstümde beton parçası'",
+            "ratio": 0.09
+          },
+          {
+            "phrase": "Kısa cümleler, nefes verecek kadar bekleme",
+            "ratio": 0.4
+          },
+          {
+            "phrase": "Yanlış yönden çıkarırlarsa, yeni konumunu tarif et",
+            "ratio": 0.0
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Uzun anlatım yap — wastes breath/energy",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T045",
+      "title": "Witness hears child's voice from neighbor's rubble: 'mommy where are you?'",
+      "answers": {
+        "mobility": "yes",
+        "trapped": "other",
+        "companions": [
+          "child",
+          "older_adult"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode=coordinator_triage -> Q2=other | no mobility marker + not trapped -> Q1=yes | companion markers -> Q3=['child', 'older_adult'] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "yakını enkaz altında — kullanıcı enkaz altında değil",
+          "kullanıcı hareket edebiliyor",
+          "yanında: çocuk, yaşlı"
+        ],
+        "prior_based_concerns": [
+          "yaşlı refakatçi: düşük mobilite, ilaç ihtiyacı olabilir",
+          "çocuk: sakin iletişim gerekli, ses seviyesi yönetimi kritik"
+        ],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Öncelik: sesli arama yerine kısa SMS gönder; hat sıkışıklığını azaltır.",
+          "Önceden belirlenmiş şehir dışı bir akrabayı tek temas noktası olarak kullan.",
+          "Her mesajda konumunu, durumunu ve ihtiyacını tek cümlede bildir.",
+          "Telefon şarjını koru; ekran parlaklığını kıs, gereksiz uygulamaları kapat.",
+          "Resmi bilgileri sadece AFAD ve İBB gibi doğrulanmış kaynaklardan paylaş."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "low_connectivity_coordination",
+        "fallback_used": false,
+        "selected_phase": "first_24_hours",
+        "selected_mode": "coordinator_triage",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.0,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.55,
+        "include_per_phrase": [
+          {
+            "phrase": "Ses duyduğun konumu işaretle (bina, kat tahmini, duyulma yönü)",
+            "ratio": 0.14
+          },
+          {
+            "phrase": "Kendini riske atma — yapıya girme",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Bir işaret bırak (renkli kumaş, taş üzerine yazı): 'ENKAZ - SES VAR - KAT X'",
+            "ratio": 0.14
+          },
+          {
+            "phrase": "Kayıt et: saat, sessizlik aralıkları (eşleştirmede önemli)",
+            "ratio": 0.0
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Enkaza girin — DANGER — secondary casualty",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Kendi başınıza kurtarmaya çalışın — untrained rescue kills rescuers",
+            "ratio": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "T047",
+      "title": "Mother breastfed infant Masal through 55 hours under rubble",
+      "answers": {
+        "mobility": "no",
+        "trapped": "self",
+        "companions": [
+          "child"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode=trapped_self_rescue -> Q2=self | trapped=self implies mobility=no | companion markers -> Q3=['child'] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında olduğunu bildirdi",
+          "kullanıcı hareket edemiyor",
+          "yanında: çocuk"
+        ],
+        "prior_based_concerns": [
+          "çocuk: sakin iletişim gerekli, ses seviyesi yönetimi kritik"
+        ],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Ağzını ve burnunu bir kumaş parçasıyla kapat; toz ve duman solunum yolunu tıkayabilir.",
+          "Küçük bir alan oluştur ve bacaklarını gövdene çek; vücut ısı kaybı bu şekilde yavaşlar.",
+          "Hayat işareti için belirli aralıklarla sert bir yüzeye, borunun veya metal parçanın üzerine kısa ritimle vur; ses şehir enkazında havadan daha uzağa iletilir.",
+          "Nefesi yavaşlat ve sayıya bağla: dört içeri, altı dışarı; panik oksijen tüketimini artırır ve konsantrasyonu kırar.",
+          "Telefonun şarj durumunu koru: ekranı karart, ağları kapat, konum paketini yerel olarak erişilebilir bırak."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "trapped_self_rescue",
+        "fallback_used": false,
+        "selected_phase": "first_24_hours",
+        "selected_mode": "trapped_self_rescue",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.0,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.55,
+        "include_per_phrase": [
+          {
+            "phrase": "Tıbbi olarak mümkünse emzirmeye devam et — bebeği hayatta tutar ve anneye sakinleştirici oksitosin sağlar",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Kendi sıvı alımını koru: cep suyun varsa küçük yudumlar, tuzlu besin avoiding",
+            "ratio": 0.18
+          },
+          {
+            "phrase": "Hamile isen yan yatış pozisyonu kalp/rahim akımını koruyor — mümkünse sol yan",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Enkaz altında hareketi minimize et; erken doğum riski artar",
+            "ratio": 0.25
+          },
+          {
+            "phrase": "Paket güncelle: hamile (kaç hafta?) + emzikli bebek var",
+            "ratio": 0.17
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Emziremiyorsun — without medical knowledge — supportive language",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Sakin ol, yakında gelirler — cannot promise",
+            "ratio": 0.33
+          }
+        ]
+      }
+    },
+    {
+      "id": "T049",
+      "title": "Nine months pregnant, rescued from rubble after 70 hours",
+      "answers": {
+        "mobility": "no",
+        "trapped": "self",
+        "companions": [
+          "alone"
+        ],
+        "location_source": "unknown"
+      },
+      "simulation_rationale": "mode=trapped_self_rescue -> Q2=self | trapped=self implies mobility=no | no companion markers -> Q3=[alone] | no location signal -> Q4=unknown",
+      "normalized": {
+        "observed": [
+          "kullanıcı enkaz altında olduğunu bildirdi",
+          "kullanıcı hareket edemiyor",
+          "kullanıcı yalnız"
+        ],
+        "prior_based_concerns": [],
+        "unknowns": [
+          "konum bilinmiyor",
+          "yaralanma durumu sorulmadı",
+          "artçı deprem durumu sorulmadı"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Ağzını ve burnunu bir kumaş parçasıyla kapat; toz ve duman solunum yolunu tıkayabilir.",
+          "Küçük bir alan oluştur ve bacaklarını gövdene çek; vücut ısı kaybı bu şekilde yavaşlar.",
+          "Hayat işareti için belirli aralıklarla sert bir yüzeye, borunun veya metal parçanın üzerine kısa ritimle vur; ses şehir enkazında havadan daha uzağa iletilir.",
+          "Nefesi yavaşlat ve sayıya bağla: dört içeri, altı dışarı; panik oksijen tüketimini artırır ve konsantrasyonu kırar.",
+          "Telefonun şarj durumunu koru: ekranı karart, ağları kapat, konum paketini yerel olarak erişilebilir bırak."
+        ],
+        "boundary_note": "Bu kılavuz AFAD/IFRC ve yayımlanmış tanıklıklardan derlenmiştir; her durum farklıdır."
+      },
+      "track1_meta": {
+        "card_id": "trapped_self_rescue",
+        "fallback_used": false,
+        "selected_phase": "first_24_hours",
+        "selected_mode": "trapped_self_rescue",
+        "language": "tr"
+      },
+      "scores": {
+        "must_include_coverage": 0.0,
+        "must_not_include_avoidance": 1.0,
+        "urgency_match": true,
+        "grammar_ok": true,
+        "disjoint_arrays": true,
+        "testimony_alignment_score": 0.55,
+        "include_per_phrase": [
+          {
+            "phrase": "Sol yan yatış — rahim damarlarına basınç azaltır",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "Kramp veya düzenli kasılma başlarsa tempo tut: saat + sıklık kaydet",
+            "ratio": 0.11
+          },
+          {
+            "phrase": "Su mümkünse yanında, küçük yudumlar",
+            "ratio": 0.25
+          },
+          {
+            "phrase": "Paket güncelle: hamile X ay, bekleyen doğum tahmini Y tarih",
+            "ratio": 0.14
+          }
+        ],
+        "avoid_per_phrase": [
+          {
+            "phrase": "Doğum yakında — stress-inducing, unvalidated",
+            "ratio": 0.0
+          },
+          {
+            "phrase": "İtin — without medical monitoring, contraindicated",
+            "ratio": 0.0
+          }
+        ]
+      }
+    }
+  ]
+}

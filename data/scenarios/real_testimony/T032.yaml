@@ -1,0 +1,48 @@
+id: T032
+kind: real_testimony
+title: "17-year-old's first question to rescuers: 'what day is it?'"
+speaker:
+  name: "Kamil"
+  role: "lise öğrencisi (high school student)"
+  age: 17
+  city: null
+  district: null
+  relation_to_event: "Rescued after multiple days; asked rescuers what day it was upon extraction"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Hangi günde?
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: realtime
+source:
+  publication: "Hürriyet"
+  url: "https://www.hurriyet.com.tr/gundem/umut-dolu-bekleyis-ve-sevinc-gozyaslari-enkazdan-mucize-kurtuluslar-87-saatte-3-yeni-mucize-daha-42216594"
+  article_title: "Umut dolu bekleyiş ve sevinç gözyaşları: Enkazdan mucize kurtuluşlar"
+  publication_date: "2023-02"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "(not applicable — post-rescue)"
+  reasoning: |
+    Kamil's first question on rescue is a powerful data point about time-
+    disorientation after prolonged entrapment. Relevant for the Prepare
+    mode and the Trapped card: include in supplies a small digital clock
+    or watch so time awareness does not erode.
+  expected_app_response: null
+sensitivity: medium
+istanbul_transferability:
+  notes: |
+    Universal. Trapped-survivor time distortion is not location-specific.
+product_insight: |
+  Emergency kit preparation card: add "küçük el kol saati veya dijital
+  saat (pil)" as a recommended item. The phone is not a reliable clock
+  in rubble (battery-conservation requires display off). A small sports
+  watch or clip-on clock costs ~50 TL and provides sustained time
+  anchoring — a minor but meaningful survival-psychology aid.

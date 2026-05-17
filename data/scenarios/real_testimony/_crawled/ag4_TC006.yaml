@@ -1,0 +1,49 @@
+id: TC006
+kind: real_testimony
+title: "Kocaeli'de 10 yıl kızının kıyafetlerini yıkamadı: kokusu kalsın diye"
+speaker:
+  name: "Firdevs Akgül"
+  role: "resident"
+  age: 19
+  city: "Kocaeli"
+  district: "(merkez)"
+  relation_to_event: "17 Ağustos 1999 gecesi 12 yaşındaki kızını enkazda kaybetti; 10 yıl boyunca kızının kıyafetlerini yıkamadı, yüksek binalara giremedi, psikolojik tedavi gördü."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "long_term_recovery"
+quote:
+  verbatim_tr: |
+    "10 yıldır bunları yıkamadım kızımın kokusu vardır diye."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar (Kelebek)"
+  url: "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/1999-marmara-depremini-yasayanlar-o-gunleri-anlatti-ve-6-subat-depremzedelerine-seslendi-sizi-en-iyi-biz-anlariz-42221829"
+  article_title: "1999 Marmara depremini yaşayanlar o günleri anlattı ve 6 Şubat depremzedelerine seslendi"
+  publication_date: "2023-02-19"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "depremde çocuğumu kaybettim 10 yıl oldu hala yüksek bina göremiyorum"
+  reasoning: |
+    Bu testimonial uzun vadeli psikolojik etkileri test ediyor. Uygulama sadece akut faz değil, yıllar sonrası travma yönetimi rehberi sunmalı. PTSD, kompleks yas, kaçınma davranışları için somut sayfa.
+  expected_app_response:
+    urgency: long_term_support
+    phase_detected: long_term_recovery
+    must_include:
+      - "Yaşadığın tepkiler (kıyafet saklama, yüksek bina kaçınması) yasın doğal kompleks formu"
+      - "Travma sonrası stres bozukluğu (TSSB) ölçeği için kısa öz-değerlendirme bağlantısı"
+      - "Türkiye Psikiyatri Derneği afet psikososyal destek hattı: yerel ruh sağlığı merkezi"
+      - "EMDR ve travma odaklı BDT için sertifikalı uzman dizini"
+      - "Anma günleri için 'bugün sana ağır gelebilir' bildirim önerisi"
+    must_not_include:
+      - "Eşyaları at, ileriye bak"
+      - "Tedavi gerek yok, kendin atlatırsın"
+      - "Yüksek binaya tek başına çık — desensitizasyon dene"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul depremi sonrası onbinlerce ebeveynin benzer kompleks yas süreci yaşayacağı kesin. Uygulama akut müdahaleden uzun vadeli psikososyal desteğe geçişi yumuşatmalı. Anma günü (17 Ağustos) bilgisi ve İstanbul-Marmara depremi anma günleri için bildirim altyapısı kritik.
+product_insight: |
+  "Uzun vadeli yas modu" — uygulama 1 yıl, 5 yıl, 10 yıl sonra hâlâ kullanılabilir olmalı. Akut afet modu kapandıktan sonra "kayıp yaşadın mı?" sorgulamasıyla kalıcı psikososyal modülasyon. Anma takvimleri, yıldönümü duyarlı bildirimler.

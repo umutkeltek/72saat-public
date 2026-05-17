@@ -1,0 +1,61 @@
+{
+  "id": "CC_72hr_household_supplies",
+  "card_type": "static_safety_card",
+  "domain": "household_readiness",
+  "phase": "before",
+  "title_tr": "Hane hazırlığı: en az 3 günlük (72 saat) acil malzeme",
+  "title_en": "Household Preparedness: Minimum 3-Day (72-Hour) Supplies",
+  "steps_tr": [
+    "Kişi başı günlük 1 galon (~4 litre) su; üç gün için. Son kullanma tarihlerini her altı ayda bir kontrol et.",
+    "Bozulmayan, hazır gıda; üç gün için. Bebek maması, bebek bezi ve evdeki diğer kişilerin (yaşlı, kronik hastalık, evcil hayvan/hizmet hayvanı) özel beslenme ihtiyaçları dahil.",
+    "İlk yardım çantası ve reçeteli ilaçlar.",
+    "Kirli havayı süzecek toz maskesi.",
+    "El feneri — güneş enerjili, kurmalı veya yedek piller ile; ekstra piller.",
+    "Çok amaçlı çakı ve çok-fonksiyonlu alet.",
+    "Kibrit (su geçirmez kapta).",
+    "Yardım istemek için düdük.",
+    "Yedek bataryalı veya enerji depolayan telefon.",
+    "Yağmurluk, iç çamaşır değişimi, sağlam ayakkabı ve iş eldiveni dahil giysi ve kişisel bakım eşyaları.",
+    "Yatak takımı ve havlu.",
+    "Her hane üyesinin kişisel ihtiyaçları — gözlük gibi yardımcı cihazlar dahil.",
+    "Kişisel hijyen için plastik torba ve bağ; suyu arıtmak için ağartıcı; tehlikeli madde sızıntısında pencere ve kapıları kapatmak için plastik örtü ve koli bandı.",
+    "Güneş enerjili, kurmalı veya yedek pilli portatif radyo.",
+    "Önemli kişisel belgelerin kopyaları: tahliye çantanda, ev-dışı bağlantında, kasada ve elektronik (bulut, sabit disk, USB) ortamda saklanmalı."
+  ],
+  "steps_en": [
+    "This includes one gallon of water per person per day and food for three days, prescription medications, water, high energy food, flashlight, battery, first aid kit, cash, change of clothing, toiletries and special provisions we need for ourselves, including for older persons, differently abled people, small children, and animals.",
+    "First aid kit and prescription medications.",
+    "Dust mask to filter contaminated air.",
+    "Torch/flashlight – either solar or wind-up, or with extra batteries.",
+    "Plastic bags and ties for personal sanitation.",
+    "Liquid bleach for water purification.",
+    "Plastic sheeting and duct tape to seal windows and doors for hazardous materials release.",
+    "Multi-purpose pocket knife tool.",
+    "Matches.",
+    "A whistle, to signal for help.",
+    "A telephone with extra battery or power storage.",
+    "Clothing and toiletries, including rain gear, a change of underclothing, sturdy shoes and work gloves.",
+    "Bedding and towels.",
+    "Personal items to meet the needs of each household member including assistive devices such as spectacles.",
+    "Communication equipment such as a portable radio (solar wind up, or with extra batteries).",
+    "Keep copies of important personal documents in your evacuation bag, with your out-of-area-contact, in a safe deposit box, and electronically (for example, on a cloud, hard disk or memory stick)."
+  ],
+  "source": {
+    "authority": "IFRC",
+    "document_title": "Public awareness and public education for disaster risk reduction: Action-oriented key messages for households and schools (2nd edition), All-hazards household and family disaster prevention chapter",
+    "url": "https://www.ifrc.org/sites/default/files/PAPE-2.0-English.pdf",
+    "publication_date": "2018-05-19",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "All-hazards → 'Store provisions for survival' and 'Pack a household emergency go-bag' sections; verified checklist self-assessment statements (p. 35)"
+  },
+  "applies_when": [
+    "Household preparedness phase (before disaster)",
+    "User asks 'what should I have ready?'",
+    "Reviewing supplies every 6 months"
+  ],
+  "do_not_use_when": [
+    "Disaster is already in progress — supply card is for pre-event; redirect to evacuation/trapped cards",
+    "Apartment with no storage space — adapt water quantity proportionally (still prioritize 4 L/person/day)"
+  ],
+  "evidence_note": "IFRC + Save the Children international consensus, drawn from harmonized national-society guidance. The '1 gallon per person per day' (~3.8 L) and 'food for three days' are the global anchor numbers. Turkey's AFAD recommendation is consistent. The 'whistle to signal for help' inclusion is critical for the trapped-survivor scenario in this app — pair this card with CC_tapping_protocol."
+}

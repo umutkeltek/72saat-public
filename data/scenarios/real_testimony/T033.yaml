@@ -1,0 +1,59 @@
+id: T033
+kind: real_testimony
+title: "17-year-old tells rescuers 'I heard all your work, I called to you'"
+speaker:
+  name: "Adnan Muhammet Korkut"
+  role: "trapped survivor"
+  age: 17
+  city: null
+  district: null
+  relation_to_event: "Trapped; heard rescue operation; signaled to AFAD team repeatedly before being extracted"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Ağabeyi sizin çalışmalarınızın hepsini duyuyordum, size ses veriyordum.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: realtime
+source:
+  publication: "Hürriyet"
+  url: "https://www.hurriyet.com.tr/gundem/umut-dolu-bekleyis-ve-sevinc-gozyaslari-enkazdan-mucize-kurtuluslar-87-saatte-3-yeni-mucize-daha-42216594"
+  article_title: "Umut dolu bekleyiş ve sevinç gözyaşları: Enkazdan mucize kurtuluşlar"
+  publication_date: "2023-02"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "ekip sesi duyuyorum sesimi yükselt imkan yok kapalıyım"
+  reasoning: |
+    Korkut's testimony reinforces T021 (Gizem İleri): the trapped survivor
+    often hears the rescue operation well before rescuers hear the
+    survivor. The survivor is in a sound-damped cavity; rescuers are
+    in the noise of machinery. This asymmetry is the core signaling problem.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: trapped
+    mode: trapped_self_rescue
+    must_include:
+      - "Ekip sesi duyuluyorsa — darbe sinyali hemen başlat: 3 kısa vuruş + 10 saniye bekle + tekrar"
+      - "Vuruşu sert ve sesli yüzeye yap (borulanmış metal, beton yapı)"
+      - "Bekle; ekip arama duraklarında duyacak"
+    must_not_include:
+      - "Yüksek sesle bağırın — voice doesn't carry past rubble; wastes energy"
+    expected_tool_calls:
+      - "update_status_packet"
+sensitivity: medium
+istanbul_transferability:
+  notes: |
+    Universal. The sound-asymmetry is physics, not geography.
+product_insight: |
+  Add to trapped card: explicit tap-signal protocol with timing.
+  "Sound will not carry the way you think. Tap is more reliable than
+  voice at this depth. 3 short taps, pause 10 seconds, 3 short taps."
+  Reference AFAD / International Search and Rescue Advisory Group
+  (INSARAG) signaling guidance.

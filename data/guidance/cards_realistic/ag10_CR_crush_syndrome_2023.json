@@ -1,0 +1,80 @@
+{
+  "id": "CR_crush_syndrome_2023",
+  "card_type": "realistic_context_card",
+  "domain": "medical_surge",
+  "phase": "day_2_plus",
+  "scope": "event:2023-kahramanmaras",
+  "title_tr": "Enkazdan çıkanın %12'sinde böbrek hasarı, %9'u diyaliz oldu (2023)",
+  "title_en": "12% of pulled-out survivors had kidney failure; ~9% needed dialysis (2023)",
+  "headline_claim_tr": "2023 Türkiye-Suriye depremlerinde Sever ve arkadaşlarının çok-merkezli verisine göre yatırılan ezilme yaralılarının %12'sinde böbrek bozukluğu, %8.9'unda diyaliz ihtiyacı gelişti.",
+  "headline_claim_en": "In the 2023 Turkey-Syria earthquakes, Sever et al.'s multi-center cohort found 12.0% of admitted crush patients developed impaired kidney function and 8.9% required dialysis.",
+  "supporting_data": [
+    {
+      "metric": "kidney_impairment_rate",
+      "value": "12.0",
+      "unit": "percent",
+      "scope": "crush_patients_admitted",
+      "year": "2023",
+      "source_url": "https://link.springer.com/article/10.1007/s40620-024-02051-1",
+      "source_section": "Sever et al., Journal of Nephrology — Epidemiological analysis"
+    },
+    {
+      "metric": "dialysis_rate",
+      "value": "8.9",
+      "unit": "percent",
+      "scope": "crush_patients_admitted",
+      "year": "2023",
+      "source_url": "https://link.springer.com/article/10.1007/s40620-024-02051-1",
+      "source_section": "Sever et al., dialysis treatment subset"
+    },
+    {
+      "metric": "pediatric_aki_in_crush",
+      "value": "36",
+      "unit": "percent",
+      "scope": "pediatric_crush_referral_center",
+      "year": "2023",
+      "source_url": "https://link.springer.com/article/10.1007/s00467-024-06307-7",
+      "source_section": "Pediatric Nephrology — crush-AKI cohort"
+    },
+    {
+      "metric": "pediatric_crush_aki_deaths",
+      "value": "20",
+      "unit": "patients_of_22_deaths",
+      "scope": "pediatric_cohort_first_4_days",
+      "year": "2023",
+      "source_url": "https://link.springer.com/article/10.1007/s00467-024-06307-7",
+      "source_section": "Mortality breakdown"
+    }
+  ],
+  "body_tr": [
+    "Crush sendromu (ezilme sendromu): bir uzuv saatlerce ağır yük altında kalınca kas hücreleri yıkılır, kanı toksinlerle doldurur; çıkarıldıktan sonra böbrek aniden durabilir.",
+    "Sever ve ark. 2023 çok-merkezli verisinde hastanede yatan ezilme yaralılarının %12'sinde böbrek yetmezliği, %9'unda diyaliz gereksinimi gelişti.",
+    "Çocuk hastalarda ölüm vakalarının 22 tanesinden 20'si crush-AKI olanlardan, çoğu ilk 4 günde gerçekleşti.",
+    "Yani enkazdan çıkmak hayatta kalmak demek değil — sonraki adım hemodiyaliz erişimi."
+  ],
+  "body_en": [
+    "Crush syndrome: when a limb is pinned under heavy weight for hours, muscle cells lyse and flood the bloodstream with toxins; once released, kidneys can fail suddenly.",
+    "Sever et al.'s 2023 multi-center data: 12% of admitted crush patients developed kidney failure, 8.9% needed dialysis.",
+    "In pediatric cohorts, 20 of 22 deaths were among crush-AKI patients, most within the first 4 days.",
+    "So being pulled out does not mean surviving — the next critical step is access to hemodialysis."
+  ],
+  "actionable_implication_tr": "Bir uzvunuz saatlerce ağır yük altında kaldıysa, kurtulduktan sonra mümkün olan ilk imkanla bir nefroloji ünitesi olan büyük hastaneye yönelin; küçük sahra hastanesi yeterli olmayabilir.",
+  "actionable_implication_en": "If a limb was crushed under heavy weight for hours, after extraction head to a large hospital with a nephrology unit as fast as possible; a small field hospital may not be enough.",
+  "framing_warning": "Rates vary widely by cohort and admission criteria — some studies report 23.7% AKI among crush cases. Use Sever et al. as a conservative central estimate.",
+  "source_refs": [
+    {
+      "authority": "other",
+      "document_title": "Sever, M. S. et al. — Epidemiological analysis of the victims with crush syndrome in earthquakes of southeastern Turkey, Journal of Nephrology (2024)",
+      "url": "https://link.springer.com/article/10.1007/s40620-024-02051-1",
+      "publication_date": "2024",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "The 2023 Türkiye-Syria earthquakes: analysis of pediatric victims with crush syndrome and acute kidney injury — Pediatric Nephrology",
+      "url": "https://link.springer.com/article/10.1007/s00467-024-06307-7",
+      "publication_date": "2024",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

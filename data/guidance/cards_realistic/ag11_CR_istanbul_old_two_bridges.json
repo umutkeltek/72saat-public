@@ -1,0 +1,36 @@
+{
+  "id": "CR_istanbul_old_two_bridges",
+  "card_type": "realistic_context_card",
+  "domain": "bridge_vulnerability",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "İlk İki Boğaz Köprüsü: 1973 ve 1988 — Modern Sismik İzolasyonsuz İnşa Edildi",
+  "title_en": "First Two Bosphorus Bridges: 1973 and 1988 — Built Without Modern Seismic Isolation",
+  "headline_claim_tr": "Boğaziçi Köprüsü (1973) ve Fatih Sultan Mehmet Köprüsü (1988) modern sismik izolasyon teknolojileri öncesinde inşa edildi; Japon Bridge & Structure Institute güçlendirme çalışmaları yürüttü, ama detaylı kamu raporu sınırlı.",
+  "headline_claim_en": "The Bosphorus Bridge (1973) and Fatih Sultan Mehmet Bridge (1988) were built before modern seismic isolation technology; the Japan Bridge & Structure Institute has carried out reinforcement work, but public reports are limited.",
+  "supporting_data": [
+    {"label_tr": "Boğaziçi Köprüsü açılış", "label_en": "Bosphorus Bridge opened", "value": "1973", "unit": "asma köprü"},
+    {"label_tr": "Fatih Sultan Mehmet Köprüsü açılış", "label_en": "FSM Bridge opened", "value": "1988", "unit": "asma köprü"},
+    {"label_tr": "Yavuz Sultan Selim Köprüsü açılış", "label_en": "YSS Bridge opened", "value": "2016", "unit": "(pendulum izolatörlü)"},
+    {"label_tr": "Boğaziçi Köprüsü günlük araç (yaklaşık)", "label_en": "Bosphorus Bridge daily vehicles (approx)", "value": "≈180,000", "unit": "araç/gün"},
+    {"label_tr": "FSM Köprüsü günlük araç (yaklaşık)", "label_en": "FSM Bridge daily vehicles (approx)", "value": "≈200,000", "unit": "araç/gün"}
+  ],
+  "body_tr": [
+    "KGM ve Wikipedia kayıtlarına göre Boğaziçi Köprüsü 1973, FSM 1988'de açıldı; her ikisi de modern pendulum izolatör/sismik isolation teknolojisi öncesi tasarlandı.",
+    "Boğaziçi Üniversitesi Deprem Mühendisliği bölümü ve Japon Bridge & Structure Institute her iki köprüde sismik analiz ve güçlendirme çalışmaları yürüttü ('Seismic Reinforcement of Large Scale Bridges in Istanbul'). Detaylı performans değerlendirmeleri kamuoyuna açık değil.",
+    "Pratik anlam: M7.5 sonrası KGM ve AFAD trafik kontrol protokolünü uygulayacak. Mühendislik denetimi tamamlanana kadar her iki köprüde tek-şeritli/yavaş trafik veya tam kapatma seçilebilir."
+  ],
+  "body_en": [
+    "Per KGM and Wikipedia, Bosphorus Bridge opened 1973, FSM 1988 — both predate modern pendulum/seismic-isolation technology.",
+    "Boğaziçi University Earthquake Engineering and the Japan Bridge & Structure Institute have conducted seismic analyses and reinforcement work on both ('Seismic Reinforcement of Large Scale Bridges in Istanbul'); detailed performance assessments are not public.",
+    "Practical meaning: after an M7.5, KGM and AFAD will enforce traffic protocols. Until engineering inspection completes, both bridges may be operated single-lane/slow or fully closed."
+  ],
+  "actionable_implication_tr": "Boğaz'ı 'gerek olunca' geçeceğinizi varsaymayın. Marmaray + Avrasya + her iki eski köprü, deprem sonrası ilk saatlerde aynı anda hizmet dışı kalabilir.",
+  "actionable_implication_en": "Don't assume you'll cross the Bosphorus 'if needed.' Marmaray + Eurasia Tunnel + both older bridges could simultaneously be out of service in the first hours.",
+  "framing_warning": "Bu, köprülerin yıkılacağı anlamına gelmez. Söylediği: protokol gereği kapatılma riski yüksektir; planınızı bu varsayım üzerine kurmayın.",
+  "source_refs": [
+    {"name_tr": "KGM — Yavuz Sultan Selim Bridge (proje sayfası)", "url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteEng/Projeler/ProjelerDetay.aspx?q=24", "year": 2024, "confidence": "MED"},
+    {"name_tr": "Wikipedia — Yavuz Sultan Selim Bridge", "url": "https://en.wikipedia.org/wiki/Yavuz_Sultan_Selim_Bridge", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "Boğaziçi Üniversitesi — Earthquake Engineering Dept", "url": "http://www.koeri.boun.edu.tr/depremmuh/Projeler-Bilgi/IBB-IDMP-ENG.pdf", "year": 2003, "confidence": "MED"}
+  ]
+}

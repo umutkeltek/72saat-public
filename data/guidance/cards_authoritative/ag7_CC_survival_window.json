@@ -1,0 +1,43 @@
+{
+  "id": "CC_survival_window",
+  "card_type": "static_safety_card",
+  "domain": "self_rescue_limits",
+  "phase": "trapped",
+  "title_tr": "Enkaz altında hayatta kalma süresi: katı zaman sınırı yoktur",
+  "title_en": "Survival Interval Under Rubble: No Absolute Time Limit",
+  "steps_tr": [
+    "Enkaz altında 'şu saatten sonra kimse yaşamaz' diye kesin bir süre yoktur. Belgelenmiş canlı kurtarmalar 5-6 günden 14 güne kadar uzanır; Filipinler 1990'da bir kişi 14 gün sonra çıkarıldı.",
+    "Acil bilgi olarak 'dörtler kuralı' hatırlanabilir: havasız ortalama 4 dakika, susuz yaklaşık 4 gün, yemeksiz yaklaşık 4 hafta. Bunlar mutlak değil, kaba sınırlardır.",
+    "Hayatta kalma şansını belirleyen tek en önemli etken 'boşluk' (void space) varlığıdır: çevrendeki enkaz arasında nefes alıp hareket edebileceğin bir cep oluşmuş mu?",
+    "Mümkünse merdiven boşluğu, asansör boşluğu, büyük buzdolabı/çamaşır makinesi gibi büyük eşyaların yakınında veya altında olduğun pozisyona geç; bu noktalar tipik olarak boşluk oluşturur.",
+    "Vücut sıvını koru: bağırma, fazla hareket etme. Ulaşabildiğin temiz su varsa ölçülü iç; yağmur suyu, kırık su borusu sızıntısı, hatta üzerine düşen damlalar değerlidir.",
+    "Kurtarıldıktan sonra hızla kötüleşebilirsin (ezilme sendromu / crush syndrome): uzun süre sıkıştırılmış uzvun aniden serbest kalması böbrek yetmezliğine yol açabilir. Kurtarıcılara 'sıkıştığım uzuv var' bilgisini ver; serbest bırakmadan ÖNCE damar yolu sıvı tedavisi isteyebilirler."
+  ],
+  "steps_en": [
+    "The available medical and engineering data demonstrate a wide variety in survival 'time to rescue,' arguing against the acceptance of a single time interval applicable to all incidents.",
+    "Some international rescue teams adhere to a 'rule of fours,' which assumes that entrapped individuals can survive 4 minutes without air, 4 days without water, and 4 weeks without food.",
+    "Perhaps the most critical factor in survival during structural collapse is the formation of a viable void space (i.e., a 'pocket' or 'survival space' so the survivor escapes fatal injury as the rubble settles). A survivor entrapped in a void large enough to move freely will likely survive longer than one pinned by rubble.",
+    "It is well known in the rescue community that location next to stairwells, elevator shafts, or large appliances can increase the chance of survivability.",
+    "Conscious survivors can access fluids for hydration from a range of sources, such as broken water lines, rainwater, or even fluids externally furnished by bystanders.",
+    "Crush syndrome: patients can have compressed muscle tissue that results in 'crush syndrome' when a compressed body area is released. This phenomenon has been demonstrated repeatedly, causing seemingly stable patients to rapidly deteriorate shortly after rescue. Vigorous fluid resuscitation prerelease and during rescue is indicated."
+  ],
+  "source": {
+    "authority": "INSARAG (peer-reviewed reference)",
+    "document_title": "Macintyre AG, Barbera JA, Petinaux BP. Survival Interval in Earthquake Entrapments: Research Findings Reinforced During the 2010 Haiti Earthquake Response. Disaster Medicine and Public Health Preparedness, 2011 (hosted on insarag.org as official reference Annex E)",
+    "url": "https://insarag.org/wp-content/uploads/2018/12/Annex_E_Survival_Interval_in_Earthquake_Entrapments_-_Published.pdf",
+    "publication_date": "2011-02-25",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Pages E1-E8, especially Factors Contributing To Or Compromising Survival"
+  },
+  "applies_when": [
+    "Trapped survivor wondering whether rescue is still possible after many hours/days",
+    "Family members of missing persons asking whether to continue search",
+    "Civilian responder deciding whether to keep digging at a site"
+  ],
+  "do_not_use_when": [
+    "Active fire, smoke or hazardous-material exposure inside the void (these aggressively shorten survival)",
+    "Confirmed total catastrophic collapse with no void formation (unreinforced masonry pancake collapse with no voids)",
+    "Should NOT be used to motivate untrained civilians to dig with bare hands into unstable rubble — that endangers both rescuer and victim"
+  ],
+  "evidence_note": "Authoritative INSARAG-hosted reference. The 14-day Philippines (1990) entrapment and the 7-day-plus rescues from Haiti 2010 (Fairfax County USAR data) directly refute the popular myth of a fixed 72-hour cutoff. The 'rule of fours' (4 min air / 4 days water / 4 weeks food) is named as a rescuer heuristic in this paper. Crush-syndrome warning is medically critical: many survivors die after extrication when proper IV-fluid pre-release was not given."
+}

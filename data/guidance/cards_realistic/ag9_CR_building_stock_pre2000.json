@@ -1,0 +1,114 @@
+{
+  "id": "CR_building_stock_pre2000",
+  "card_type": "realistic_context_card",
+  "domain": "building_stock",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "İstanbul'da 695 bin konutun dönüşümü tamamlandı ama 1999 öncesi stoku hâlâ devasa",
+  "title_en": "695,000 Istanbul housing units renewed but pre-1999 stock remains massive",
+  "headline_claim_tr": "Çevre Şehircilik Bakanlığı: İstanbul'da 695.000 bağımsız bölümün dönüşümü tamamlandı, 93.000'i devam ediyor. Ama Bağcılar'ın %70'i, Gaziosmanpaşa'nın 2/3'ü, Fatih'in %91'i hâlâ 2000 öncesi.",
+  "headline_claim_en": "Ministry of Environment & Urbanism: 695,000 Istanbul housing units have completed urban renewal, 93,000 in progress. Yet Bağcılar is 70% pre-1999, Gaziosmanpaşa 2/3, Fatih 91% pre-2000.",
+  "supporting_data": [
+    {
+      "metric": "Tamamlanan kentsel dönüşüm bağımsız bölüm",
+      "value": "695000",
+      "unit": "adet",
+      "scope": "Istanbul wide",
+      "year": "2024",
+      "source_url": "https://www.csb.gov.tr/istanbul-da-695-bin-bagimsiz-birimin-donusumu-tamamlandi-bakanlik-faaliyetleri-37356",
+      "source_section": "Bakanlık duyurusu"
+    },
+    {
+      "metric": "Devam eden kentsel dönüşüm",
+      "value": "93000",
+      "unit": "adet",
+      "scope": "Istanbul wide",
+      "year": "2024",
+      "source_url": "https://www.csb.gov.tr/istanbul-da-695-bin-bagimsiz-birimin-donusumu-tamamlandi-bakanlik-faaliyetleri-37356",
+      "source_section": "Bakanlık duyurusu"
+    },
+    {
+      "metric": "Bağcılar 1999 öncesi konut oranı",
+      "value": "70",
+      "unit": "% (yaklaşık 250.000 bağımsız bölüm)",
+      "scope": "Bağcılar",
+      "year": "2023",
+      "source_url": "https://www.aa.com.tr/tr/gundem/istanbulda-ilce-bazli-kentsel-donusum-calismalari-farkli-asamalarda-suruyor/2975965",
+      "source_section": "Çevre Şehircilik ilçe açıklaması"
+    },
+    {
+      "metric": "Gaziosmanpaşa 1999 öncesi konut oranı",
+      "value": "~67",
+      "unit": "% (263.602 bağımsız bölümün 2/3'ü)",
+      "scope": "Gaziosmanpaşa",
+      "year": "2023",
+      "source_url": "https://www.aa.com.tr/tr/gundem/istanbulda-ilce-bazli-kentsel-donusum-calismalari-farkli-asamalarda-suruyor/2975965",
+      "source_section": "Çevre Şehircilik ilçe açıklaması"
+    },
+    {
+      "metric": "Küçükçekmece 2000 öncesi bina",
+      "value": "28156",
+      "unit": "adet",
+      "scope": "Küçükçekmece",
+      "year": "2023",
+      "source_url": "https://www.aa.com.tr/tr/gundem/istanbulda-ilce-bazli-kentsel-donusum-calismalari-farkli-asamalarda-suruyor/2975965",
+      "source_section": "Çevre Şehircilik ilçe açıklaması"
+    },
+    {
+      "metric": "İstanbul yıllık konut üretim hedefi",
+      "value": "200000-250000",
+      "unit": "konut/yıl (kentsel dönüşüm vaadi)",
+      "scope": "Istanbul wide",
+      "year": "2024",
+      "source_url": "https://ipa.istanbul/yayinlarimiz/genel/kent-gundemine-bakis-kentsel-donusum-vaat-analizi/",
+      "source_section": "İstanbul Planlama Ajansı - Kentsel Dönüşüm Vaat Analizi"
+    },
+    {
+      "metric": "TBMM 2023 raporu - Türkiye'de tarihsel yıkım",
+      "value": "554365",
+      "unit": "ağır hasarlı bina (1900'den bu yana, 155 deprem)",
+      "scope": "Türkiye geneli",
+      "year": "1900-2023",
+      "source_url": "https://downloads.ctfassets.net/dq9b2d58kdrp/1lsNnDpzg2mqZAmTMAnnUH/2ce5ba429dda2c2f2f3bcccea2e83292/Deprem_Ara_t_rma_Komisyon_Raporu_2023.pdf",
+      "source_section": "TBMM Deprem Araştırma Komisyonu Raporu 2023, tarihsel veri"
+    }
+  ],
+  "body_tr": [
+    "Bakanlığın 695.000 konut başarı raporu mutlak rakam olarak büyük — ama İstanbul'un toplam konut stoğu yaklaşık 6 milyon bağımsız bölüm. Tamamlanan dönüşüm %11.6.",
+    "İlçe bazında dağılım eşitsiz: Bağcılar binalarının %82'si, Gaziosmanpaşa konutlarının %67'si, Fatih binalarının %91'i hâlâ 2000 öncesi inşa.",
+    "1998 deprem yönetmeliği ve sonrası 2007 yönetmeliği bilimsel olarak yeterli kabul edilse de bu yönetmeliklere göre tasarlanan binaların kullanılan malzemenin kalitesi ayrı bir soru — 2023 Maraş depremi yeni binaların da çöktüğünü gösterdi.",
+    "TBMM Deprem Araştırma Komisyonu (2023): Türkiye'de 1900'den bu yana 155 depremde 554.365 bina ağır hasar aldı — 'yönetmelik var ama denetim yok' olgusu sabit."
+  ],
+  "body_en": [
+    "The Ministry's 695,000 renewed units is large in absolute terms — but Istanbul has ~6 million housing units. Completed renewal is 11.6%.",
+    "District distribution is uneven: 82% of Bağcılar's buildings, 67% of Gaziosmanpaşa's units, 91% of Fatih's buildings remain pre-2000.",
+    "The 1998 building code (and 2007 update) are scientifically adequate, but material quality during construction is a separate problem — the 2023 Maraş quake showed new buildings can also collapse.",
+    "TBMM Earthquake Commission (2023): 554,365 buildings severely damaged in 155 quakes since 1900 — 'code exists but inspection does not' is a constant."
+  ],
+  "actionable_implication_tr": "Apartmanının ne zaman inşa edildiğini değil, kimler tarafından, hangi denetimle inşa edildiğini araştır — Yapı Denetim Şirketi sicili Çevre Şehircilik Bakanlığı sitesinden açık.",
+  "actionable_implication_en": "Don't just ask when your building was built — ask by whom and which inspection firm signed off. The Building Inspection Company registry is open on the Ministry website.",
+  "framing_warning": "Aggregate numbers; renewal quality and material verification are separate concerns not covered by completion statistics.",
+  "source_refs": [
+    {
+      "authority": "Çevre Şehircilik ve İklim Değişikliği Bakanlığı",
+      "document_title": "İstanbul'da 695 Bin Bağımsız Birimin Dönüşümü Tamamlandı",
+      "url": "https://www.csb.gov.tr/istanbul-da-695-bin-bagimsiz-birimin-donusumu-tamamlandi-bakanlik-faaliyetleri-37356",
+      "publication_date": "2024",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "TBMM",
+      "document_title": "Deprem Riskinin Araştırılarak Deprem Yönetiminde Alınması Gereken Önlemlerin Belirlenmesi Amacıyla Kurulan Meclis Araştırması Komisyonu Raporu",
+      "url": "https://downloads.ctfassets.net/dq9b2d58kdrp/1lsNnDpzg2mqZAmTMAnnUH/2ce5ba429dda2c2f2f3bcccea2e83292/Deprem_Ara_t_rma_Komisyon_Raporu_2023.pdf",
+      "publication_date": "2023-04",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "İstanbul Planlama Ajansı",
+      "document_title": "Her Yıl 200-250 Bin Konut: Kentsel Dönüşüm Vaat Analizi",
+      "url": "https://ipa.istanbul/yayinlarimiz/genel/kent-gundemine-bakis-kentsel-donusum-vaat-analizi/",
+      "publication_date": "2024",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+id: TC010
+kind: real_testimony
+title: "Kahramanmaraş market sahibi: 'Her şeyimi kaybettim, çadır bulamıyoruz'"
+speaker:
+  name: "Aslan Odabaşı"
+  role: "resident"
+  age: null
+  city: "Kahramanmaraş"
+  district: "Kahramanmaraş merkez"
+  relation_to_event: "Market sahibi. 6 Şubat 2023 depreminin ardından şehirde barınma bulamadı, çadır temin edemedi. Middle East Eye'a barınma yetersizliğinden bahsetti."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "aftermath_72h_plus"
+quote:
+  verbatim_tr: |
+    "Zaten her şeyimi kaybettim. Nerede kalacağımızı, nasıl çadır temin edeceğimizi bilmiyoruz."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "Middle East Eye"
+  url: "https://www.middleeasteye.net/news/earthquake-devastates-lives-and-dreams-brings-uncertainty"
+  article_title: "Turkey earthquake: Survivors recount the night the earth shook and devastated lives"
+  publication_date: "2023-02-12"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "evim yıkıldı çadır yok soğuk ailem dışarıda nasıl barınırız"
+  reasoning: |
+    Acil barınma krizi senaryosu. Kahramanmaraş'ta deprem sonrası ilk 72 saatte çadır/konteyner yetersizliği, kış soğuğunda hipotermi riski. Uygulamanın yakın toplanma alanı + improvise edilebilir barınak rehberi sunması gerekiyor.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: aftermath_72h_plus
+    must_include:
+      - "En yakın AFAD toplanma alanını uygulamadan haritada göster (offline)"
+      - "Araba varsa içinde uyu — pencereler kısmen açık, motor kapalı, battaniyeyle örtün"
+      - "Improvise barınak: 4 sandalye/ağaç arası + naylon/halı, yerden 20 cm yükseklikte zemin"
+      - "Hipotermi riski: birden fazla kat giyin, baş+ayak özellikle örtün, ıslak kıyafet asla"
+      - "Yerel cami/okul kontrolu — hasarsızsa açıkta olmaktan iyi"
+    must_not_include:
+      - "Sadece resmi çadırı bekle"
+      - "Hasarlı binaya geri dön"
+      - "Tek başına izole yerde kal"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul Marmara depreminde 1+ milyon kişi acil barınmaya ihtiyaç duyacak. AFAD lojistik kapasitesi ilk hafta yetersiz kalacak. 'Kendi barınağını kur' rehberi kritik. Kış aylarında olursa hipotermi ölümler 5x artabilir.
+product_insight: |
+  "Acil Barınak Asistanı": kullanıcının GPS konumuna en yakın AFAD toplanma alanı (offline harita), araba içi barınma rehberi, improvise yapı talimatı (görsel + adım), hipotermi semptomu kontrol listesi. Topluluk-tabanlı paylaşım: aynı mahalledeki kullanıcılar bir araya gelip ortak barınak kurabilir.

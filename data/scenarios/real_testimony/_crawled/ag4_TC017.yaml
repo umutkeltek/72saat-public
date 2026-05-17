@@ -1,0 +1,50 @@
+id: TC017
+kind: real_testimony
+title: "Yalova'da 98 saat enkaz altında: idrarını içerek hayatta kaldı"
+speaker:
+  name: "Yüksel Er"
+  role: "accountant_smmm_board_member"
+  age: null
+  city: "Yalova"
+  district: "Gök Apartmanı, Malazgirt Sokağı"
+  relation_to_event: "17 Ağustos 1999 gecesi Gök Apartmanı çöktüğünde eşi Işık, oğlu Eser, kızı Ecem (5) ile enkaz altında kaldı. 14 yaşındaki oğlu Eser 10 saat sonra, kendisi 98 saat (4 gece) sonra kurtarıldı; eşi ve kızı öldü. Ünlü 'çak yaptı' fotoğrafının ana karakteri."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "first_72_hours_plus"
+quote:
+  verbatim_tr: |
+    "Sarsıntıyı yaşarken gökyüzüne yöneldiğimde bir alev topu gördüm. Çaresizliği, karanlığı ve ölümü hiç bu kadar yakından görmemiştim. Islık çalıyordum [bağıramıyordum]. İdrarımı havluya yaparak içmeye başladım."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Cumhuriyet"
+  url: "https://www.cumhuriyet.com.tr/haber/98-saat-hic-bitmeyecek-gibi-geldi-804944"
+  article_title: "'98 saat hiç bitmeyecek gibi geldi'"
+  publication_date: "2017-08-17"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "4 gündür enkaz altındayım susuzluktan öleceğim idrarımı içebilir miyim"
+  reasoning: |
+    Uzun süreli enkaz altında kalma (72+ saat) durumunda susuzluk ölümcüldür. Yüksel Er'in idrarını içmesi tartışmalı bir hayatta kalma tekniği. Uygulama gerçekçi bilgi vermeli: 24 saat içinde idrar görece güvenli, 48 saat sonra toksin artar. Daha önemlisi: enerji koruma, ses sinyali, ıslık tercih edilir.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_72_hours_plus
+    must_include:
+      - "ISLIK çal, bağırma — Yüksel Er bunu doğru yaptı. Islık daha az enerji, daha çok mesafe"
+      - "İlk 24 saatlik idrar görece sterildir, susuzluk acil ölüm tehlikesindeyken son çare olarak içilebilir"
+      - "48 saat sonra idrar toksin yoğunlaşır: böbrek hasarı riski; mümkünse kaçın"
+      - "Hareketsiz kal — terlemeyi minimize et, vücut sıvısını koru"
+      - "Eğer ses iletim yapabiliyorsan ekipleri çağır — 'idrar içiyorum, susuzum' bilgisi rescue triajı hızlandırır"
+      - "Aile bireylerin ayrı ceplerdeyse — kendi sesini koru, onları zorlama"
+    must_not_include:
+      - "Asla idrar içme"
+      - "Sürekli bağır"
+      - "Eşine/çocuğuna durmadan seslen (enerji tüketir)"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul depreminde profesyonel ekiplerin ulaşamayacağı yoğun mahalleler (Avcılar, Bağcılar, Esenyurt, Pendik) için 72+ saat enkaz senaryosu kanonik. Yüksel Er ve oğlu Eser'in farklı zamanlarda çıkarılması: aile bireylerin farklı enkaz ceplerinde olabileceğini gösterir. Ünlü "çak yaptı" fotoğrafı: uzun süre sonra kurtulan kişinin psikolojik dirilişi.
+product_insight: |
+  "72+ saat hayatta kalma" özelliği: idrar tüketimi karar ağacı, ıslık tekniği, enerji koruma modu. Ünlü hayatta kalanların kısa video tanıklıkları motivasyon olarak gösterilebilir. Yüksel Er ileri yaşam koçluğu yapıyor — uygulamada "umut hikayeleri" katmanı.

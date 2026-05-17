@@ -1,0 +1,37 @@
+{
+  "id": "CR_response_personnel_ratio_istanbul",
+  "card_type": "realistic_context_card",
+  "domain": "response_ratio",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "İlk 72 Saatte Komşunuz Ekipten Daha Hızlı",
+  "title_en": "In the First 72 Hours, Your Neighbor Is Faster Than the Team",
+  "headline_claim_tr": "İBB İtfaiyesi 2023 sonunda 4.642 personele sahip — 16 milyon kişilik şehir için ~1 itfaiye personeli/3.500 kişi oranı; eş zamanlı binlerce çağrıda profesyonel yardımın gelmesi saatleri bulabilir.",
+  "headline_claim_en": "Istanbul Fire Department has 4,642 personnel as of end-2023 — ~1 firefighter per 3,500 residents; in a simultaneous mass-call scenario, professional rescue may take hours to reach you.",
+  "supporting_data": [
+    {"label_tr": "İBB İtfaiye personeli (2023 sonu)", "label_en": "Istanbul Fire Dept personnel (end-2023)", "value": "4,642", "unit": "kişi"},
+    {"label_tr": "İtfaiye araç sayısı (2023 sonu)", "label_en": "Fire Department vehicles (end-2023)", "value": "925", "unit": "araç (71 ambulans dahil)"},
+    {"label_tr": "İtfaiye istasyon sayısı (2023 sonu)", "label_en": "Fire stations (end-2023)", "value": "129", "unit": "(99 profesyonel + 30 gönüllü)"},
+    {"label_tr": "İstanbul nüfusu", "label_en": "Istanbul population", "value": "15,655,924", "unit": "(2023, TÜİK)"},
+    {"label_tr": "Personel/nüfus oranı", "label_en": "Personnel/population ratio", "value": "≈1:3,372", "unit": "kişi/itfaiyeci"},
+    {"label_tr": "UMKE Türkiye geneli personeli (2023)", "label_en": "UMKE national personnel (2023)", "value": "14,000+", "unit": "(81 il'e yayılmış)"}
+  ],
+  "body_tr": [
+    "İBB İtfaiye Daire Başkanlığı 2023 istatistiklerine göre, 2023 sonu itibarıyla 4.642 personel, 925 araç, 129 istasyon (99 profesyonel + 30 gönüllü) ile hizmet veriyor.",
+    "UMKE (Ulusal Medikal Kurtarma Ekibi) tüm Türkiye'de 14.000+ personele sahip; İstanbul'a tahsis edilen kısmı şehrin küçük bir parçasıdır ve 30 bölgesel koordinatörlüğe dağılmıştır.",
+    "İBB senaryosunda 200.000 binanın ağır hasar görmesi/yıkılması beklenir. Eş zamanlı binlerce enkaz çağrısında ilk müdahale neredeyse her zaman komşulardan, hayatta kalan komşulardan gelir — 1999 İzmit ve 2023 Kahramanmaraş tecrübeleri bunu defalarca gösterdi."
+  ],
+  "body_en": [
+    "Per the Istanbul Fire Department's 2023 statistics report, as of end-2023 the department has 4,642 personnel, 925 vehicles, and 129 stations (99 professional + 30 volunteer).",
+    "UMKE (National Medical Rescue Team) has 14,000+ personnel nationally; Istanbul's allocation is a small share distributed across 30 regional coordinations.",
+    "The İBB scenario projects ~200,000 buildings severely damaged/collapsed. In a simultaneous mass-rubble scenario, first response almost always comes from neighbors — verified by 1999 İzmit and 2023 Kahramanmaraş experiences."
+  ],
+  "actionable_implication_tr": "Mahalle Afet Gönüllüleri (MAG), AKUT, Kızılay'da temel kurtarma eğitimi alın. İlk 72 saatte sizi ve komşularınızı sizinki gibi eğitimli komşular kurtaracak.",
+  "actionable_implication_en": "Get basic rescue training via Mahalle Afet Gönüllüleri (MAG), AKUT, or Kızılay. In the first 72 hours, your trained neighbors will be the ones who rescue you.",
+  "framing_warning": "Bu sayılar İtfaiye yetersizliğini değil, eş zamanlı kitlesel afetin matematik gerçekliğini gösterir. Hiçbir şehir tek seferde 200.000 enkazı kaldırabilecek personele sahip değildir.",
+  "source_refs": [
+    {"name_tr": "İBB İtfaiye Daire Başkanlığı İstatistikler 2023", "url": "https://itfaiye.ibb.gov.tr/img/_163023622024_.pdf", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "UMKE — National Medical Rescue Team (Wikipedia/Resmi)", "url": "https://en.wikipedia.org/wiki/National_Medical_Rescue_Team_(UMKE)", "year": 2024, "confidence": "MED"},
+    {"name_tr": "AFAD genel yapı", "url": "https://en.wikipedia.org/wiki/Disaster_and_Emergency_Management_Presidency", "year": 2024, "confidence": "MED"}
+  ]
+}

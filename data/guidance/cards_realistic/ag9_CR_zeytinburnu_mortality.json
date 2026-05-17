@@ -1,0 +1,109 @@
+{
+  "id": "CR_zeytinburnu_mortality",
+  "card_type": "realistic_context_card",
+  "domain": "district_risk",
+  "phase": "prepare",
+  "scope": "district:Zeytinburnu",
+  "title_tr": "Zeytinburnu: %78 bina 2000 öncesi, 668 ölü tahmin",
+  "title_en": "Zeytinburnu: 78% buildings pre-2000, 668 deaths projected",
+  "headline_claim_tr": "Zeytinburnu'nun 16.000 binasının %78'i 2000 yılı öncesinde inşa edildi; Mw 7.5 senaryosu 668 can kaybı ve 1.535 onarılamayan bina öngörüyor.",
+  "headline_claim_en": "78% of Zeytinburnu's 16,000 buildings were built before 2000; the Mw 7.5 scenario projects 668 deaths and 1,535 buildings beyond repair.",
+  "supporting_data": [
+    {
+      "metric": "Tahmini can kaybı (gece)",
+      "value": "668",
+      "unit": "kişi",
+      "scope": "Zeytinburnu",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-zeytinburnu-666ad70384c4c.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Ağır yaralı",
+      "value": "374",
+      "unit": "kişi",
+      "scope": "Zeytinburnu",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-zeytinburnu-666ad70384c4c.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Çok ağır + ağır hasarlı bina",
+      "value": "1535",
+      "unit": "adet (510 + 1.025)",
+      "scope": "Zeytinburnu",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-zeytinburnu-666ad70384c4c.pdf",
+      "source_section": "Tablo 5-1 TOPLAM"
+    },
+    {
+      "metric": "1980 öncesi bina",
+      "value": "3303",
+      "unit": "adet (%21)",
+      "scope": "Zeytinburnu",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-zeytinburnu-666ad70384c4c.pdf",
+      "source_section": "Şekil 3-2"
+    },
+    {
+      "metric": "1980-2000 arası bina",
+      "value": "10103",
+      "unit": "adet (%63)",
+      "scope": "Zeytinburnu",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-zeytinburnu-666ad70384c4c.pdf",
+      "source_section": "Şekil 3-2"
+    },
+    {
+      "metric": "Toplam bina",
+      "value": "16000",
+      "unit": "adet",
+      "scope": "Zeytinburnu",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-zeytinburnu-666ad70384c4c.pdf",
+      "source_section": "Bölüm 6"
+    },
+    {
+      "metric": "İlçe nüfusu",
+      "value": "293574",
+      "unit": "kişi",
+      "scope": "Zeytinburnu",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-zeytinburnu-666ad70384c4c.pdf",
+      "source_section": "Bölüm 3.3"
+    },
+    {
+      "metric": "Geçici barınma ihtiyacı",
+      "value": "31030",
+      "unit": "kişi",
+      "scope": "Zeytinburnu",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-zeytinburnu-666ad70384c4c.pdf",
+      "source_section": "Tablo 5-4 TOPLAM"
+    }
+  ],
+  "body_tr": [
+    "Zeytinburnu bina stoku %84 oranında 2000 öncesi: 3.303 bina 1980 öncesi (%21) + 10.103 bina 1980-2000 (%63). Marmara sahili boyunca yumuşak zemin üstünde.",
+    "Senaryo: 1.535 bina onarılamayacak şekilde yıkılır — bu, toplam yapı stoğunun %9.6'sı. Sümer-Telsiz-Veliefendi hattı en yoğun yıkılım koridoru.",
+    "İlçenin tarihi-yoğun dokusu (Surdışı Tarihi Yarımada sınır komşusu) tahliye yollarını dar bırakıyor — itfaiye ve ambulans çıkış zorluğu beklenir.",
+    "Aile başına ortalama 4 kişi varsayımıyla 31.030 barınma ihtiyacı yaklaşık 7.700 hane demek — kayıt dışı işçi ve göçmen popülasyon dahildir."
+  ],
+  "body_en": [
+    "84% of Zeytinburnu's stock is pre-2000: 3,303 built before 1980 (21%) + 10,103 built 1980-2000 (63%). Located on soft soil along the Marmara coast.",
+    "Scenario: 1,535 buildings beyond repair — 9.6% of total stock. The Sümer-Telsiz-Veliefendi axis is the densest collapse corridor.",
+    "The district's dense historical fabric (next to the walled Historic Peninsula) leaves narrow evacuation routes — expect fire/ambulance access difficulties.",
+    "31,030 displaced is ~7,700 households at 4 people per family — includes informal workers and migrant populations."
+  ],
+  "actionable_implication_tr": "Sümer, Telsiz, Veliefendi mahallelerinde tahliye yolun olmayabilir; binadan çıkarsan direkt sahil-yolu istikametine git, ara sokaklara dalma.",
+  "actionable_implication_en": "In Sümer/Telsiz/Veliefendi expect blocked evacuation routes; once out of the building, head straight for the coastal road — do not detour through side streets.",
+  "framing_warning": "Mw 7.5 median; coastal alluvium may exceed scenario ground motion as observed in 1999.",
+  "source_refs": [
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "İstanbul İli Zeytinburnu İlçesi Olası Deprem Kayıp Tahminleri Kitapçığı",
+      "url": "https://depremzemin.ibb.istanbul/uploads/prefix-zeytinburnu-666ad70384c4c.pdf",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

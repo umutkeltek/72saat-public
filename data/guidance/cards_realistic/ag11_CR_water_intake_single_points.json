@@ -1,0 +1,37 @@
+{
+  "id": "CR_water_intake_single_points",
+  "card_type": "realistic_context_card",
+  "domain": "water_grid",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "İstanbul Suyu: %97 Yüzey Suyu, 10 Arıtma Tesisi — Hepsi Düşük Rakım Alüvyonda",
+  "title_en": "Istanbul's Water: 97% Surface Water, 10 Treatment Plants — All on Low-Elevation Alluvium",
+  "headline_claim_tr": "İstanbul içme suyunun %97'si yüzey sularından gelir; 10 büyük arıtma tesisi düşük rakım alüvyon zeminde bulunur — yani su altyapısı, en yüksek deprem riskli zeminlerde konuşlanmış durumda.",
+  "headline_claim_en": "97% of Istanbul's drinking water comes from surface reservoirs; 10 major treatment plants sit on low-elevation alluvial soils — meaning water infrastructure is built on the highest-quake-risk ground.",
+  "supporting_data": [
+    {"label_tr": "Yüzey suyu payı", "label_en": "Surface water share", "value": "97", "unit": "%"},
+    {"label_tr": "Toplam arıtma tesisi sayısı", "label_en": "Total treatment plants", "value": "10", "unit": "tesis"},
+    {"label_tr": "Avrupa yakası ana kaynak", "label_en": "European-side main source", "value": "Terkos + Alibeyköy", "unit": "sistem"},
+    {"label_tr": "Anadolu yakası ana kaynak", "label_en": "Asian-side main source", "value": "Ömerli + Darlık", "unit": "sistem"},
+    {"label_tr": "Ömerli barajı pay", "label_en": "Ömerli dam share", "value": "27", "unit": "% (toplam rezerv)"},
+    {"label_tr": "Yıllık toplam kapasite", "label_en": "Annual total capacity", "value": "≈1,170", "unit": "milyon m³"}
+  ],
+  "body_tr": [
+    "Wikipedia 'Water supply and sanitation in Istanbul' makalesine göre İstanbul içme suyunun %97'si yüzey sularından gelir; iki ana sistem ayrı çalışır — Avrupa yakası Terkos-Alibeyköy, Anadolu yakası Ömerli-Darlık.",
+    "ResearchGate'te yayımlanan akademik tabloya göre İstanbul'da 10 büyük arıtma tesisi var ve hepsi düşük rakım alüvyon zeminde konuşlanmış; bu, kritik tesisleri 'yüksek deprem riski' sınıfına sokuyor.",
+    "Ömerli barajı tek başına şehir rezervlerinin %27'sini tutar — tek bir ana hattın hasar görmesi Anadolu yakasının büyük bölümünü kuru bırakabilir. İSKİ kamuya açık olarak yedek-hat ve mobil arıtma kapasitesini yayımlamıyor."
+  ],
+  "body_en": [
+    "Per Wikipedia 'Water supply and sanitation in Istanbul', 97% of city drinking water is surface water; two systems run separately — Terkos-Alibeyköy on the European side, Ömerli-Darlık on the Asian side.",
+    "An academic table on ResearchGate lists 10 major treatment plants in Istanbul, all located in low-elevation alluvial zones — placing critical facilities in the highest-quake-risk class.",
+    "The Ömerli reservoir alone holds 27% of city reserves — a single main-line failure could leave most of the Asian side dry. İSKİ does not publicly publish redundancy or mobile treatment capacity."
+  ],
+  "actionable_implication_tr": "Hane başına en az 4 litre/kişi/gün × 3 gün = kişi başına 12 litre kapasiteli içme suyu stoklayın (4 kişilik ev için 48 litre). İSKİ depodan su gelmesi günler sürebilir.",
+  "actionable_implication_en": "Stock at least 4 L/person/day × 3 days = 12 L per person of drinking water (48 L for a 4-person home). İSKİ tanker/restoration may take days.",
+  "framing_warning": "Yüzey suyu bağımlılığı kaynak deposunda kalmanız için değil; haneye stok yapmanız gerekçesidir.",
+  "source_refs": [
+    {"name_tr": "Wikipedia — Water supply and sanitation in Istanbul", "url": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Istanbul", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "İSKİ resmi sitesi", "url": "https://www.iski.istanbul/", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "ResearchGate — List of Water Treatment Plants in Istanbul (akademik figür)", "url": "https://www.researchgate.net/figure/List-of-Water-Treatment-Plants-in-Istanbul_tbl1_323784212", "year": 2018, "confidence": "MED"}
+  ]
+}

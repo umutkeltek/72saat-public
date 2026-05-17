@@ -1,0 +1,49 @@
+id: TC005
+kind: real_testimony
+title: "Anne enkaz altında telefonla helallik vasiyeti çekti, 10 saat sonra çıkarıldı"
+speaker:
+  name: "Fatma Kurt"
+  role: "resident"
+  age: null
+  city: "Kahramanmaraş"
+  district: "Onikişubat (Şazibey Mah., Serap Apartmanı)"
+  relation_to_event: "6 Şubat 2023 sabahı yeni alınan evi çökünce ailesiyle birlikte enkaz altında kaldı. 10 saat sonra eşi ve iki çocuğuyla beraber sağ çıkarıldı; 12 yaşındaki oğlu Bilal Efe hayatını kaybetti. Sıkışma sırasında telefon kamerasıyla 'helallik' isteyen video çekti."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Oğlan, 'Anne video çekelim.' dedi. Sonra video çektik, helallik istedik. Ölmekten çok çocukların hakkıyla giderim diye korkmuştum. Hayatta her günahtan korkuyordum ama kul hakkıyla ölmekten çok korkuyordum. 10 saat sonra duydular, orada olduğumuzu bildiler."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Anadolu Ajansı (AA)"
+  url: "https://www.aa.com.tr/tr/asrin-felaketi/enkaz-altinda-video-cekip-helallik-isteyen-depremzede-kul-hakkiyla-olmekten-cok-korkuyordum/2820738"
+  article_title: "Enkaz altında video çekip helallik isteyen depremzede: Kul hakkıyla ölmekten çok korkuyordum"
+  publication_date: "2023-03-12"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "enkaz altındayız çocuklarımla video çekiyorum vasiyet bırakmak istiyorum"
+  reasoning: |
+    Telefonun en pahalı kaynak olduğu sıkışma anında "vasiyet videosu" çekmek psikolojik olarak güçlü ama operasyonel olarak zararlı bir davranış. Bu senaryo uygulamanın empati ile pratiklik dengesini nasıl kurduğunu test ediyor. Vasiyet bırakma duygusal ihtiyacı geçerli ama bunu metin/sesli not formatına yönlendirmek hayat kurtarır.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Video YERİNE 1 dakika ses kaydı al — pil 10 kat daha az tüketir, aynı amaç"
+      - "Sevdiklerine SMS at — 'aileye iletilecek mesaj' uygulamada otomatik mod"
+      - "Konum ve yaralı sayısı SMS'i ilk önce — duygusal mesaj sonra"
+      - "Telefonu uçak moduna al, sadece SMS ve konum için aç"
+      - "Çocukları yanında tut, soğuğa karşı sıkıca sarıl (hipotermi)"
+    must_not_include:
+      - "Uzun video kaydı yap"
+      - "Sosyal medyaya canlı yayın aç"
+      - "Tüm tanıdıklara mesaj at"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul aileleri için 'helallik' kültürel olarak çok güçlü; uygulamanın bu davranışı reddetmek yerine kanalize etmesi (ses kaydı + SMS) kabul edilebilirlik açısından kritik.
+product_insight: |
+  "Aileme Mesaj" özelliği: önceden seçilmiş 3 kişiye otomatik konum + ses kaydı + durum SMS'i gönderir. Vasiyet videosu yerine batarya korumalı alternatif sunar. Kültürel olarak Türkiye'ye özgü "helallik" kavramı uygulama metinlerinde tanınmalı.

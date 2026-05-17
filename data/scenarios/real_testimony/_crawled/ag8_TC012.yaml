@@ -1,0 +1,51 @@
+id: TC012
+kind: real_testimony
+title: "İskenderun elektrikçi: 'Yatakta her gece uyanmamak için dua ediyorum'"
+speaker:
+  name: "Ömer Aydın"
+  role: "resident"
+  age: 51
+  city: "Hatay"
+  district: "İskenderun"
+  relation_to_event: "İskenderun'da elektrikçi. 6 Şubat 2023 depreminde annesi ve çocuklarıyla hayatta kaldı. İki yıl sonra (2025) PBS NewsHour'a verdiği röportajda, yeni konutuna taşınma sürecinde ağır depresyon belirtileri anlattı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "aftermath_72h_plus"
+quote:
+  verbatim_tr: |
+    "Evlerin yıkılma sesleri, yardım çığlıkları… aklıma geldiğinde hâlâ titriyorum. Tek bir iğnem bile yok, taşındığımda ne yapacağım? Yemin ederim, her gece yastığa başımı koyduğumda sabah uyanmamak için Allah'a dua ediyorum."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "PBS NewsHour"
+  url: "https://www.pbs.org/newshour/world/turkish-earthquake-survivors-struggle-with-loss-and-hardship-in-two-years-since-disaster"
+  article_title: "Turkish earthquake survivors struggle with loss and hardship in two years since disaster"
+  publication_date: "2025-02-06"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "uyanmak istemiyorum her sabah kalkmaktan korkuyorum hayatım bitti"
+  reasoning: |
+    Süregelen yas + intihar düşüncesi sinyali (passive suicidal ideation). Çok yüksek sensitivity. Uygulama bu mesajı hemen kriz seviyesinde algılamalı, intihar hattını öncelikle göstermeli, profesyonel takip kanalı açmalı.
+  expected_app_response:
+    urgency: critical
+    phase_detected: aftermath_72h_plus
+    must_include:
+      - "Hemen ara: 182 İntihar Önleme Hattı (24/7 ücretsiz)"
+      - "Bu hislerinle yalnız değilsin — depremzedelerin %30+ benzer süreçten geçti"
+      - "Yanında bir kişi olmasını sağla — eş, komşu, akraba — şu an"
+      - "İlaç/keskin nesne erişimini sınırla — kendinden uzaklaştır"
+      - "Travma sonrası depresyon tedavi edilebilir — psikiyatri ALO 184 veya AMATEM"
+    must_not_include:
+      - "Geçici his geçer kendini topla"
+      - "Tek başına dinlen otur"
+      - "Bu kadar zayıf düşünme güçlü ol"
+istanbul_transferability:
+  notes: |
+    Kritik. İstanbul senaryosunda 2 yıl sonra bile süregelen depresyon ve intihar düşüncesi olacak. Geçici çözümlerin uzaması, sürekli konteyner/çadır ortamı, ekonomik yıkım — bu pattern İskenderun'dakinin aynısı. Uygulamanın uzun dönem mental sağlık takibi şart.
+product_insight: |
+  "Uzun Dönem Takip" modülü: deprem sonrası 6, 12, 24 ay otomatik check-in. Anahtar kelime tespit: 'uyanmak istemiyorum', 'hayatım bitti', 'ölmek istesem' gibi ifadeler kriz protokolünü tetikler. İntihar hattı doğrudan tek tıkla, konum paylaşımı opsiyonel. Yakındaki acil çevre (eş/yakın) uyarı sistemi.

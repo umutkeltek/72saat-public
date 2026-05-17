@@ -1,0 +1,89 @@
+{
+  "id": "CR_bridge_evacuation",
+  "card_type": "realistic_context_card",
+  "domain": "evacuation_capacity",
+  "phase": "first_24_hours",
+  "scope": "istanbul_wide",
+  "title_tr": "3 Boğaz köprüsü günde 500 bin araç taşır — senaryoda en az 1'i kapanır",
+  "title_en": "3 Bosphorus bridges carry ~500K vehicles daily — at least 1 closes in the scenario",
+  "headline_claim_tr": "15 Temmuz Şehitler 200.000 araç/gün, FSM 150.000 araç/gün, Yavuz Sultan Selim 4-şerit. Deprem sonrası inceleme için en az 24 saat kapanır — Asya/Avrupa arası geçiş tıkanır.",
+  "headline_claim_en": "15 Temmuz Şehitler 200,000/day, FSM 150,000/day, Yavuz Sultan Selim 4-lane. Bridges close ≥24h for inspection post-quake — Asia/Europe crossing chokes.",
+  "supporting_data": [
+    {
+      "metric": "15 Temmuz Şehitler Köprüsü günlük geçiş",
+      "value": "200000",
+      "unit": "araç/gün",
+      "scope": "Istanbul Bosphorus",
+      "year": "2023",
+      "source_url": "https://www.aa.com.tr/tr/gundem/gunluk-200-bin-aracin-gectigi-bogazin-incisi-49-yasinda/2724714",
+      "source_section": "Anadolu Ajansı, köprü yıllık raporu"
+    },
+    {
+      "metric": "Fatih Sultan Mehmet Köprüsü günlük geçiş",
+      "value": "150000",
+      "unit": "araç/gün",
+      "scope": "Istanbul Bosphorus",
+      "year": "2024",
+      "source_url": "https://en.wikipedia.org/wiki/Fatih_Sultan_Mehmet_Bridge",
+      "source_section": "FSM Bridge daily traffic figures"
+    },
+    {
+      "metric": "Yavuz Sultan Selim Köprüsü uzunluk + şerit",
+      "value": "2164 m, 4 şerit + raylı",
+      "unit": "m / lane",
+      "scope": "Istanbul Bosphorus",
+      "year": "2016",
+      "source_url": "https://en.wikipedia.org/wiki/Yavuz_Sultan_Selim_Bridge",
+      "source_section": "Wikipedia bridge specs"
+    },
+    {
+      "metric": "Avrasya Tüneli günlük kapasite",
+      "value": "100000",
+      "unit": "araç/gün",
+      "scope": "Istanbul Bosphorus",
+      "year": "2024",
+      "source_url": "https://yapimerkezi.com.tr/Projeler/Baslica-Projeler/Avrasya-Tuneli",
+      "source_section": "Yapı Merkezi proje sayfası"
+    },
+    {
+      "metric": "Avrasya Tüneli deprem dayanım hedefi",
+      "value": "500-2500",
+      "unit": "yıllık dönüş periyodu",
+      "scope": "Istanbul",
+      "year": "2016",
+      "source_url": "https://www.sensoengineering.com/project/seismic-monitoring-of-undersea-tunnel/",
+      "source_section": "Senso Engineering proje raporu"
+    }
+  ],
+  "body_tr": [
+    "Boğaz'da günde ~500.000 araç geçer. Tüm köprüler ve tüneller deprem sonrası mühendislik denetimi için 24-72 saat trafiğe kapanır — bu standart prosedür.",
+    "Avrasya Tüneli 500 yıllık dönüş periyoduna göre tasarlandı (Mw ~7.0 düzeyi). 2.500 yıllık periyot için sadece servis dışı kalmaması değil 'güvenli' kalması hedeflendi — ama bu inceleme süresini ortadan kaldırmaz.",
+    "Marmaray + metro hatları da inceleme nedeniyle kapanır. Vapur seferleri, deniz koşulları izin verirse, ilk 12-24 saatte tek alternatif olur.",
+    "Şehirler arası ulaşım: TEM ve E-5 batı doğrultularında 30-50 km yol kapanması olasıdır. Karayolları Genel Müdürlüğü kontrolünde yeniden açılır."
+  ],
+  "body_en": [
+    "About 500,000 vehicles cross the Bosphorus daily. All bridges and tunnels close for 24-72 hours post-quake for engineering inspection — standard procedure.",
+    "Eurasia Tunnel is designed for 500-year return-period earthquake (~Mw 7.0 level). For 2,500-year periods it should remain 'safe' but not necessarily in service.",
+    "Marmaray + metro lines also close for inspection. Ferries (if sea conditions permit) become the only Asia-Europe crossing for the first 12-24 hours.",
+    "Intercity routes: 30-50 km of TEM and E-5 westbound may close. Reopening is under KGM (Highways Directorate)."
+  ],
+  "actionable_implication_tr": "Asya'daysan ve ailen Avrupa'daysa (veya tersi), ilk 48 saat buluşamayabilirsin — bu senaryoyu önceden konuşun, herkesin nerede olacağını belirleyin.",
+  "actionable_implication_en": "If you're on the Asian side and your family on the European (or vice versa), you may not be able to meet for the first 48 hours — agree where each will go in advance.",
+  "framing_warning": "Bridge closures are operational policy, not engineering predictions; the policy itself causes the choke point.",
+  "source_refs": [
+    {
+      "authority": "Anadolu Ajansı / Ulaştırma Bakanlığı",
+      "document_title": "15 Temmuz Şehitler Köprüsü günlük araç verisi",
+      "url": "https://www.aa.com.tr/tr/gundem/gunluk-200-bin-aracin-gectigi-bogazin-incisi-49-yasinda/2724714",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "Yapı Merkezi / Avrasya Tüneli",
+      "document_title": "Avrasya Tüneli Teknik Spesifikasyonları",
+      "url": "https://yapimerkezi.com.tr/Projeler/Baslica-Projeler/Avrasya-Tuneli",
+      "publication_date": "2016",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "district": "Bahçelievler",
+  "coastal": false,
+  "source_versions": [
+    "ibb_district_booklets_2019",
+    "ibb_social_vulnerability_2020",
+    "ibb_rubble_management_plan_2024",
+    "ibb_tsunami_research_2020",
+    "afad_action_guidance"
+  ],
+  "scope": "district_average_not_building_specific",
+  "physical_damage_band": "high",
+  "infra_disruption_band": "medium",
+  "road_closure_band": "high",
+  "shelter_pressure_band": "high",
+  "social_vulnerability_band": "medium",
+  "tsunami_exposure_band": "none",
+  "lifeline_focus": [
+    "gas",
+    "water"
+  ],
+  "uncertainty_notes": [
+    "Physical-disruption archetype per line 201; social vulnerability band medium by default (not top-tier)."
+  ],
+  "status": "seeded",
+  "provenance": [
+    {
+      "claim": "Debris / road-closure archetype call-out in Enkaz Yönetim Planı",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-enkaz-yonetim-plani-rapor-666ad9a07d134.pdf",
+      "section": "Debris concentration and road-closure archetypes",
+      "page": 34,
+      "line_range": [
+        200,
+        201
+      ],
+      "language": "tr"
+    },
+    {
+      "claim": "District scenario loss bands derived from İBB district booklet archetypes",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari",
+      "section": "İlçe Kitapçıkları index",
+      "line_range": [
+        200,
+        201
+      ],
+      "language": "tr"
+    }
+  ],
+  "notes": []
+}

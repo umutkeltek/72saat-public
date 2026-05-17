@@ -1,0 +1,49 @@
+id: T017
+kind: real_testimony
+title: "Health officer observes a father kissing his child's body through a body bag"
+speaker:
+  name: "Muhammet Fatih Sarı"
+  role: "Sağlık memuru (health officer)"
+  age: null
+  city: "Şanlıurfa (deployed to affected zone)"
+  district: null
+  relation_to_event: "Deployed as first responder; observed scene of paternal grief"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake response"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Ceset torbasının fermuarını açıp çocuğunu seviyordu. Böyle bir görüntü bizi bayağı etkiledi.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Yeni Urfa Gazetesi"
+  url: "https://www.yeniurfagazetesi.com/infinite-haber-devam-64809-haberi"
+  article_title: "112 ve UMKE gönüllüleri deprem bölgesinde hafızalarına kazınan anları anlattı"
+  publication_date: "2024-02-06"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "(not applicable)"
+  reasoning: |
+    Included for corpus completeness — documents the toll on responders.
+    This is not an app-input scenario. It reminds us that the coordinator-
+    side user (a responder who joins mid-event) also needs support; our
+    coordinator module only supports the triage-organizer role, not the
+    psychological reality of the work.
+  expected_app_response: null
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    Universal. Responder trauma is the same regardless of city.
+product_insight: |
+  The Coordinator module currently treats the coordinator as a logistics
+  role. Real coordinators absorb trauma during triage. Add an end-of-shift
+  card for coordinators with (a) Turkish psychosocial resource links
+  (AFAD psikososyal destek hattı, MEB öğretmen destek, Kızılay), (b) a
+  handoff-to-next-coordinator workflow so one person is not overloaded.

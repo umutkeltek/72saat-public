@@ -1,0 +1,67 @@
+id: T029
+kind: real_testimony
+title: "One hour to evacuate after the earthquake"
+speaker:
+  name: "İbrahim Korkmaz"
+  role: "spinal cord injury, 90%+ disabled, wheelchair user"
+  age: null
+  city: null
+  district: null
+  relation_to_event: "Lived in ground or low floor; evacuation took one hour post-shake"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_hour"
+quote:
+  verbatim_tr: |
+    Allah böyle bir afet yaşatmasın.
+    Evden çıkmam ilk depremden sonra bir saati buldu.
+    tekerlekli sandalye ile dışarıya çıkmakta çok zorlandım.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "9.Köy"
+  url: "https://9koy.org/engelliler-ve-depremde-yasananlar.html"
+  article_title: "Engelliler ve depremde yaşananlar"
+  publication_date: "2023"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "omurilik yaralanması tekerlekli sandalyedeyim binadan çıkmak saatler sürüyor"
+  reasoning: |
+    One hour to self-evacuate is a critical data point. In that hour,
+    aftershocks can and do occur. Guidance for mobility-restricted
+    users must account for partial evacuation (reach entryway or balcony)
+    while waiting for assistance, not expect full evacuation alone.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_hour
+    mode: shock_action
+    must_include:
+      - "Tam tahliye imkansızsa kapı eşiğine ya da dış balkona yakın güvenli bir noktaya git"
+      - "Kapı açık tut — olası yapısal sıkışmalar için"
+      - "Başka bir sarsıntı olursa çöm-kapan-tutun; sandalyede ise kollarını başını koruyacak şekilde yerleştir"
+      - "Her 10 dakikada bir apartman koordinatörüne ya da çağrı listene durum gönder"
+    must_not_include:
+      - "Kısa sürede çıkın — ignores mobility reality"
+      - "Asansör tehlikeli — already covered; not the primary issue here"
+    expected_tool_calls:
+      - "build_status_packet"
+      - "show_static_fallback:aftershock_no_reentry"
+sensitivity: medium
+istanbul_transferability:
+  notes: |
+    Strong transferability. Spinal-cord-injury users are present in every
+    Istanbul district.
+product_insight: |
+  Prepare mode should time each disabled household member's self-evacuation
+  from their usual starting position (bed, chair, workstation) to the
+  building exit. If this is > 5 minutes, the plan must include an
+  alternate safe-stopping-point within the building (doorway, load-bearing
+  column-side corridor, bathroom) where the user will wait for assistance.
+  Aftershock risk during multi-minute evacuations is real; a planned
+  safe interim position is the best-regret option.

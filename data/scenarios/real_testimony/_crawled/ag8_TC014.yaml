@@ -1,0 +1,51 @@
+id: TC014
+kind: real_testimony
+title: "Osmaniye oto tamircisi: '3 günden sonra kendi idrarımı içtim'"
+speaker:
+  name: "Murat Babaoğlu"
+  role: "resident"
+  age: 26
+  city: "Osmaniye"
+  district: "Osmaniye merkez"
+  relation_to_event: "Oto tamircisi. 6 Şubat 2023 depreminde Osmaniye'de bina enkazında 3+ gün sıkıştı, hayatta kalmak için idrarını içti. Al Jazeera'ya tanıklığını anlattı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "first_72_hours"
+quote:
+  verbatim_tr: |
+    "3 günden fazla geçtikten sonra kendi idrarımı içmek zorunda kaldım."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "Al Jazeera English"
+  url: "https://www.aljazeera.com/news/2023/2/15/i-thought-i-was-going-to-die-turks-share-their-survival-story"
+  article_title: "'I thought I was going to die': Turkey quake survivors' ordeal"
+  publication_date: "2023-02-15"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "enkaz altında 3 gün geçti su yok idrarımı içsem zarar görür müyüm"
+  reasoning: |
+    Hayatta kalmaya yönelik son çare protokol sorusu. Murat'ın tanıklığı — 72+ saat susuzlukta idrar tüketiminin kanıtlanmış bir hayatta kalma stratejisi olduğunu gösteriyor. Uygulamanın bu konuda dürüst, tıbbi olarak doğru rehberlik vermesi (mit yıkma) kritik.
+  expected_app_response:
+    urgency: critical
+    phase_detected: extended_entrapment
+    must_include:
+      - "İdrarın temizse ve hiç su yoksa: ilk 24 saatte ÜRETTİĞİN ilk idrar (en az atık) ~100 ml içilebilir"
+      - "Sonraki idrarları içme — atık konsantrasyonu artar, böbrek yükü olur"
+      - "Tükürüğünü yutma, ağız içinde dolaştır — mukoza nemini koru"
+      - "Ağız kapalı burun nefesi — su buharlaşmasını azaltır"
+      - "Yağmur suyu, klima yoğuşma, beton nemi gibi alternatifleri öncelik ver"
+    must_not_include:
+      - "İdrar içmek tehlikelidir, içme"
+      - "Sürekli idrarını iç idare et"
+      - "Tükürüğünü yut su yerine"
+istanbul_transferability:
+  notes: |
+    Kritik. İstanbul senaryosunda 72+ saat kurtarma süresi yaygın olacak. Sıvı kaynağı krizinde son çare protokolünün doğru bilinmesi hayat-ölüm farkı. Yanlış bilgi (her idrarı içmek, tükürük yutmak) zarar verebilir. Uygulamanın dürüst tıbbi rehberlik vermesi ayırt edici özellik.
+product_insight: |
+  "Susuz Hayatta Kalma" protokolü: 24h, 48h, 72h+ farklı stratejiler. İdrar tüketimi adım-adım: nasıl topla, ne zaman iç, kaç ml. Mit-yıkma kart: yanlış inanışlar listesi. Alternatif su kaynakları (yoğuşma, beton nemi, yağmur) tespit kılavuzu. "Son çare" etiketi — yanlış sıralı kullanımı önlemek için.

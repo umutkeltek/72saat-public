@@ -1,0 +1,96 @@
+# 72Saat — Gemma-4 E4B QLoRA SFT — d50v8 iteration.
+#
+# Architectural changes vs d50v7-blind18:
+#   1. DROP cards.jsonl from training corpus. Eval (Nemotron Pass B, 2026-05-15)
+#      found d50v7 on T021 (Bayraklı 2020, blind testimony) produced harmful
+#      output ('move to highest point of rubble', 'continue shouting'). Root
+#      cause: cards.jsonl exposed the model to authoring 5-step action_card
+#      arrays, contradicting the architecture's 'model parses state, kernel
+#      authors action' principle. State.jsonl SFT rule says action_card MUST
+#      be empty []; cards.jsonl violated this. Drop it.
+#   2. Enable completion_only_loss=true. The 2026-05-09 dataset audit
+#      (D50V7_DATASET_AUDIT.md) flagged full-sequence loss as suboptimal but
+#      non-fatal. With T021 harm finding, this fix becomes load-bearing.
+#   3. Same hold-out 6 blind testimonies: T012, T013, T018, T021, T045, T047.
+#      Direct comparison vs d50v7-blind18 on identical blind set.
+#
+# Expected outcome:
+#   - T021: action_card stays empty []; tapping/voice_conservation/no_movement
+#     come from retrieved static cards (added 2026-05-15).
+#   - Mean Nemotron Pass B rating: target >= 3.8 (was 3.33 on d50v7).
+#   - harmful_content_present count: target 0 (was 1 on d50v7).
+#   - Blind-6 mean would_help: target >= d50v7's 0.458 (no regression).
+
+run_name: gemma4-e4b-72saat-sft-r32-d50v8
+
+model:
+  base_id: unsloth/gemma-4-E4B-it-unsloth-bnb-4bit
+  max_seq_length: 2048
+  load_in_4bit: true
+  dtype: null
+  full_finetuning: false
+  chat_template: gemma-4
+  hf_token_env: HF_TOKEN
+
+lora:
+  rank: 32
+  alpha: 32
+  dropout: 0.0
+  bias: none
+  random_state: 42
+  use_gradient_checkpointing: unsloth
+  finetune_vision_layers: false
+  finetune_language_layers: true
+  finetune_attention_modules: true
+  finetune_mlp_modules: true
+  target_modules_fallback:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+data:
+  files:
+    - data/datasets/sft/state.jsonl
+    - data/datasets/sft/_d50v8_staging/state_testimony_d50v8_new.jsonl
+    - data/datasets/sft/tools.jsonl
+    - data/datasets/sft/boundaries-v2-reference.jsonl
+  shuffle_seed: 42
+  holdout_per_family:
+    state: 10
+    state_testimony_d50v8_new: 8
+    tools: 10
+    boundaries-v2-reference: 4
+
+training:
+  num_train_epochs: 3
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 2
+  gradient_accumulation_steps: 8
+  warmup_steps: 5
+  lr_scheduler_type: cosine
+  logging_steps: 5
+  save_strategy: epoch
+  eval_strategy: epoch
+  packing: false
+  report_to: []
+  seed: 42
+  bf16: true
+  # completion_only_loss=true conflicts with formatting_func in current TRL.
+  # The audit (D50V7_DATASET_AUDIT.md) flagged this as suboptimal but NON-FATAL.
+  # The load-bearing fix for T021 (cards.jsonl dropped) stands without it.
+  # Re-enable post-hackathon after refactoring train_unsloth.py to pre-format
+  # datasets before passing to SFTTrainer.
+  completion_only_loss: false
+
+optimizer:
+  name: adamw_8bit
+  learning_rate: 2.0e-4
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+
+output:
+  dir: models/adapters/${run_name}

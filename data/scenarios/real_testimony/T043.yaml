@@ -1,0 +1,53 @@
+id: T043
+kind: real_testimony
+title: "Second mother of missing children — suspects abduction network"
+speaker:
+  name: "Kadriye Üzen"
+  role: "mother"
+  age: null
+  city: "Gölcük"
+  district: null
+  relation_to_event: "Lost daughter Edanur (3) and niece/daughter Nurcan Şahin (17) in the quake; believes the children were taken rather than dying"
+event:
+  date: "1999-08-17"
+  name: "17 August 1999 Marmara earthquake"
+  phase: "sustained"
+quote:
+  verbatim_tr: |
+    Mafyanın elinde olduklarını düşünüyorum.
+    Kızımı kaçırdılar.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "HaberTürk"
+  url: "https://www.haberturk.com/yasam/haber/165874-depremin-kayipcocuklari"
+  article_title: "Depremin kayıp çocukları"
+  publication_date: "2009+"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "(sustained testimony; legal claim separate from product scope)"
+  reasoning: |
+    Üzen's belief about abduction is documented as her view; the legal
+    facts are separate. Included because post-disaster unaccompanied
+    children are a documented vulnerability, and the product's
+    identification-protection role has real protective value.
+  expected_app_response: null
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    Unaccompanied children post-disaster are vulnerable in any affected
+    city. The preventive/identifying role of the product matters
+    regardless of whether the suspicion of specific abduction is true.
+product_insight: |
+  Reinforces T041 and T042. Beyond identification: Prepare mode should
+  include a "family-member consent card" that can travel with each
+  child (small paper card in school bag + digital copy in household
+  packet). It establishes: "if found unaccompanied, contact [family
+  member] at [phone + address]; do NOT release to anyone without this
+  card's code." This pattern reduces informal placement risk during
+  chaotic aftermath.

@@ -1,0 +1,47 @@
+{
+  "id": "aftershock_no_reentry",
+  "title": {
+    "tr": "Artçılar sürerken binaya girme",
+    "en": "No re-entry while aftershocks continue"
+  },
+  "language": "tr",
+  "phase": "aftershock_update",
+  "applicable_modes": ["aftershock_update"],
+  "steps": {
+    "tr": [
+      "Hasarlı görünen veya çatlak gördüğün binaya girme, eşya almak için dönme.",
+      "Her artçıda aynı korunma adımlarını tekrar uygula (çök-kapan-tutun).",
+      "Toplanma alanı veya açık alanda kal; ışıklı ve bilgili konuma geç.",
+      "Eski gözlemleri güncelle: yeni çatlak, su, gaz, koku var mı kontrol et.",
+      "İçeri girilmesi şart olan durumu aileyle konuş, resmi kaynağı bekle."
+    ],
+    "en": [
+      "Do not enter a building that looks damaged or cracked, not even for belongings.",
+      "For every aftershock, repeat Drop-Cover-Hold protection steps.",
+      "Stay in an assembly area or open space; move to a lit, informed location.",
+      "Update earlier observations: check for new cracks, water, gas, or smells.",
+      "Discuss any must-enter situation as a family; wait for an official signal."
+    ]
+  },
+  "warnings": {
+    "tr": ["Artçı dizileri günlerce sürebilir; tek bir sarsıntıdan sonra içeri girmeyi denemeyin."],
+    "en": ["Aftershock sequences can last for days; do not try to re-enter after a single shake."]
+  },
+  "source_refs": [
+    {
+      "claim": "AFAD no-entry-to-damaged-buildings rule during aftershocks",
+      "source_url": "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz",
+      "section": "Deprem Anında Neler Yapmalısınız?, items 17-18",
+      "language": "tr"
+    },
+    {
+      "claim": "Observed aftershock density from 23 April 2025 Marmara event",
+      "source_url": "https://deprem.afad.gov.tr/assets/pdf/marmara-denizi-depremi.pdf",
+      "section": "Ön Değerlendirme Raporu pp.2-3",
+      "page": 2,
+      "language": "tr"
+    }
+  ],
+  "fallback_eligible": true,
+  "review_status": "draft"
+}

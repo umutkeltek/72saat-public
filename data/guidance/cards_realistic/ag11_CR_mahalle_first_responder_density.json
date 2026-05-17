@@ -1,0 +1,37 @@
+{
+  "id": "CR_mahalle_first_responder_density",
+  "card_type": "realistic_context_card",
+  "domain": "response_ratio",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "Mahalle Afet Gönüllüsü: 16 Milyon Kişiye Yaklaşık 2.000 Eğitimli Komşu",
+  "title_en": "Neighborhood Disaster Volunteers: ~2,000 Trained Neighbors for 16 Million",
+  "headline_claim_tr": "MAG (Mahalle Afet Gönüllüleri) İstanbul'da kabaca 2.000 eğitimli kişiye sahip — 16 milyon nüfusta her 8.000 kişiye yaklaşık 1 mahalle düzeyinde eğitimli sivil; AKUT ve Kızılay rakamları dahil bile ilk müdahale ağı çok seyrek.",
+  "headline_claim_en": "MAG (Neighborhood Disaster Volunteers) has roughly 2,000 trained members in Istanbul — ~1 trained civilian per 8,000 residents; including AKUT and Kızılay, the first-response volunteer net remains very sparse.",
+  "supporting_data": [
+    {"label_tr": "İstanbul MAG eğitimli sayısı", "label_en": "Istanbul MAG trained members", "value": "≈2,000", "unit": "kişi (yaklaşık)"},
+    {"label_tr": "MAG eğitim kurumu (Beylikdüzü)", "label_en": "MAG training center (Beylikdüzü)", "value": "2013-2014", "unit": "kuruluş yılı"},
+    {"label_tr": "MAG kuruluşu", "label_en": "MAG founded", "value": "1999 sonrası", "unit": "İstanbul Üniversitesi öncülüğünde"},
+    {"label_tr": "İBB AKOM afet gönüllü programı", "label_en": "İBB AKOM disaster volunteer program", "value": "Aktif", "unit": "(akom.ibb.istanbul/afet-gonulluleri)"},
+    {"label_tr": "İstanbul nüfusu", "label_en": "Istanbul population", "value": "15,655,924", "unit": "kişi"},
+    {"label_tr": "Eğitimli komşu oranı", "label_en": "Trained-neighbor ratio (rough)", "value": "≈1:7,800", "unit": "kişi"}
+  ],
+  "body_tr": [
+    "Adalı Dergisi (Mart 2023, sayı 213) ve Eksisozluk verilerine göre İstanbul'da yaklaşık 2.000 eğitimli Mahalle Afet Gönüllüsü (MAG) faaliyette; 2013-2014'te Beylikdüzü Afet Eğitim Merkezi MAG akademisi olarak kuruldu.",
+    "İBB AKOM ayrıca kendi 'Afet Gönüllüleri' programıyla eğitim sunuyor — başvuru ve kayıt akom.ibb.istanbul üzerinden açık. AKUT ve Kızılay'ın da sivil eğitim programları var; ancak hepsi birlikte 16 milyona oranla çok küçük bir ağ.",
+    "1999 İzmit depremi sonrası deneyimi: ilk 72 saatte enkazdan canlı kurtarmaların ezici çoğunluğu profesyonel ekiplerden değil, hayatta kalan komşulardan geldi. Yani 'mahallenizin gönüllüsü' olmak istatistiksel değil pratik bir tercih."
+  ],
+  "body_en": [
+    "Per Adalı Dergisi (March 2023, issue 213) and Eksisozluk, Istanbul has roughly 2,000 trained Neighborhood Disaster Volunteers (MAG); the Beylikdüzü Disaster Education Center was established 2013-2014 as a MAG academy.",
+    "İBB AKOM also runs its own 'Disaster Volunteers' program — apply at akom.ibb.istanbul. AKUT and Kızılay run civilian programs too, but combined the network remains very small relative to 16 million.",
+    "Lesson from 1999 İzmit: the overwhelming majority of live-rescue extractions in the first 72 hours came from surviving neighbors, not professional teams. So 'becoming your neighborhood's volunteer' isn't a statistical choice — it's a practical one."
+  ],
+  "actionable_implication_tr": "akom.ibb.istanbul üzerinden Afet Gönüllüsü kaydı yapın veya en yakın MAG/AKUT/Kızılay eğitimine başvurun. Eğer 1 hafta sonu vermezseniz, sizi enkazdan çıkaracak kişiyi yetiştirememiş olursunuz.",
+  "actionable_implication_en": "Register as a disaster volunteer at akom.ibb.istanbul or apply to the nearest MAG/AKUT/Kızılay training. If you can't give a weekend, you haven't trained the person who will dig you out.",
+  "framing_warning": "2.000 sayısı kötümserlik değil; eğitim arzının yetersizliğini gösterir. Bu boşluk, 'beni profesyoneller alır' beklentisinden 'ben de bir cankurtaranım' eylemine geçirmek için bir çağrıdır.",
+  "source_refs": [
+    {"name_tr": "Adalı Dergisi — Mahalle Afet Gönüllülüğü: Türkiye'de ve Adalar'da", "url": "https://adalidergisi.com/tum-sayilar/2023/mart-sayi-213/mahalle-afet-gonullulugu-turkiyede-ve-adalarda/", "year": 2023, "confidence": "MED"},
+    {"name_tr": "İBB AKOM — Afet Gönüllüleri", "url": "https://akom.ibb.istanbul/afet-gonulluleri/", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "Mahalle Afet Gönüllüleri (MAG-AME)", "url": "https://magame.org.tr/", "year": 2024, "confidence": "MED"}
+  ]
+}

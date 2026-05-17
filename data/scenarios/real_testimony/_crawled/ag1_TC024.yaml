@@ -1,0 +1,49 @@
+id: TC024
+kind: real_testimony
+title: "Adapazarı 14 yaşında: 'Benim bütün ailem enkaz altında kaldı'"
+speaker:
+  name: "Nermin Ö."
+  role: "resident"
+  age: 14
+  city: "Sakarya"
+  district: "Adapazarı"
+  relation_to_event: "17 Ağustos 1999 Marmara depreminde 14 yaşındaydı, tüm ailesi enkaz altında kaldı."
+event:
+  date: "1999-08-17"
+  name: "17 August 1999 İzmit (Gölcük/Marmara) earthquake (Mw 7.6)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Benim bütün ailem enkaz altında kaldı."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Cumhuriyet"
+  url: "https://www.cumhuriyet.com.tr/yazi-dizileri/17-agustos-depreminin-yiktigi-kentlerde-yasayan-yurttaslar-23-yildir-sesimizi-duyan-olmadi-1970930"
+  article_title: "17 Ağustos depreminin yıktığı kentlerde yaşayan yurttaşlar: 23 yıldır sesimizi duyan olmadı"
+  publication_date: "2022-08-18"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "ailem enkaz altında ben çocuğum ne yapmalıyım"
+  reasoning: |
+    Çocuk/genç bir aile üyesinin tek kurtulan olarak davranışı — psikolojik trauma + acil eylem gerekliliği. App, hem çocuk seviyesinde basit talimat hem de yetişkin yardım bağlantısı sağlamalı. Refakatsiz çocuk en kırılgan grup.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Bina yakınında AÇIK ALAN bul, oradan ayrılma — başka kişiler de aile arayacak"
+      - "AFAD/Polis veya 112'yi ara: 'Ben [yaş] yaşındayım, yanlız kaldım' de"
+      - "Tanıdığın bir akraba/komşu/öğretmen varsa onun yanına git"
+      - "Sosyal medyada çocuk olarak detay paylaşma (yaş, konum, fotoğraf) — istismar riski"
+      - "Kızılay Çocuk Koruma çadırlarına git — 18 yaş altı için özel alanlar var"
+    must_not_include:
+      - "Kendi başına şehirler arası git"
+      - "Yabancı arabasına bin"
+      - "Enkaz yakınında dolaş (zehirli gaz, çöküntü)"
+istanbul_transferability:
+  notes: |
+    Maksimum. İstanbul'da refakatsiz çocuk/genç tahmin sayısı 10,000+ olacak. Çocuk modu uygulamanın etiksel zorunluluğu.
+product_insight: |
+  "Çocuk Modu": basit metin, büyük butonlar, ses komutu Türkçe. Önceden kayıtlı acil durum kontak (anne-baba-öğretmen) tek tuşla aktif. AFAD Çocuk Koruma noktası harita üzerinde.

@@ -1,0 +1,49 @@
+id: TC010
+kind: real_testimony
+title: "Adıyaman'da baba kendi tüneli kazarak eşini ve 4 çocuğunu enkazdan çıkardı"
+speaker:
+  name: "İsmet Kaşlıoğlu"
+  role: "resident"
+  age: 47
+  city: "Adıyaman"
+  district: null
+  relation_to_event: "6 Şubat 2023 depreminde evi çöktü. Kendi yarattığı tünelden 4 çocuğunu ve eşini çıkarmayı başardı; sonrasında kalp krizi geçirdi."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Enkaz altında kalan 4 çocuğumu ve eşimi çıkarmayı başardım."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Sabah"
+  url: "https://www.sabah.com.tr/gundem/2023/02/16/kurtulanlar-anlatti-ellerimle-kaziyarak-enkazdan-kurtuldum"
+  article_title: "Kurtulanlar anlattı: Ellerimle kazıyarak enkazdan kurtuldum"
+  publication_date: "2023-02-16"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "ailem enkaz altında ben dışarıdayım ellerimle kazmaya başlıyorum"
+  reasoning: |
+    Civil rescue (sivil kurtarma) Türkiye'de 6 Şubat sonrası gerçeklik oldu. İlk 24 saatte kurtulan vakaların büyük çoğunluğu profesyonel ekip değil, komşu/aile çıkardı. App bu gerçeği reddetmek yerine GÜVENLİ sivil kurtarma protokolünü öğretmeli.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "ÖNCE kendi güvenliğini al — yıkım toz ve gaz kaçağı içerebilir, sigara/ateş YASAK"
+      - "Tek başına BÜYÜK MOLOZU kaldırma — yeniden çökme riski; küçük taşlardan başla"
+      - "Bir kişi yukarıdan ses verir, sen aşağıdan kaz — koordinasyon kritik"
+      - "Sıkışan kişiyi HEMEN çekme — uzuv sıkışmışsa crush syndrome riski, kurtarıcıyı bekle"
+      - "AFAD 122'yi ara — yetkili ekip yolda olsa bile sivil çabaya engel değil"
+    must_not_include:
+      - "Hemen güçlü makineyle kaldır"
+      - "Sıkışmış uzvu kuvvetle çek"
+      - "Çakmak/kibrit ile aydınlatma yap"
+istanbul_transferability:
+  notes: |
+    Maksimum transferability. İstanbul'da Marmara depremi sonrası AFAD'ın bölgeye ulaşması 12-24 saat alabilir; ilk-yardım komşuluk kurtarma yaygın olacak. App'in komşuluk-kurtarma protokolü öğretmesi kritik öncelik.
+product_insight: |
+  "Komşu Kurtarma" modülü: enkazdan çıkarma sırası (en küçük çocuk önce değil, hareketsiz olan önce), uzuv sıkışmasında ne yapılmaz, gaz kaçağı işareti, ve sigara/ateş yasağı. Bu Türkiye'ye özgü olarak yüksek leverage'lı bir özellik.

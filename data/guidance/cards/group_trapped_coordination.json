@@ -1,0 +1,62 @@
+{
+  "id": "group_trapped_coordination",
+  "title": {
+    "tr": "Birden fazla kişi enkaz altında — koordineli sinyal",
+    "en": "Multiple people trapped — coordinated signaling"
+  },
+  "language": "tr",
+  "phase": "1_12_hours",
+  "applicable_modes": [
+    "trapped_self_rescue"
+  ],
+  "added_in": "d50v8-2026-05-15",
+  "motivation": "Gizem İleri / Rıza Bey Apt 2020: trapped survivors in the same building could hear each other through columns but rescuers struggled to localize voice. Coordinated tapping is more locatable than individual shouting.",
+  "steps": {
+    "tr": [
+      "Yakındaki başka mahsur kişi varsa, alçak sesle bir koordinasyon zamanı belirleyin: her 15 dakikada bir, aynı anda.",
+      "Hep birlikte, sert yüzeye 3 kısa darbe vurun; sonra 10 saniye susun, tekrarlayın. Tek kaynak yerine ortak ritim kurtarıcılar için izlenebilir.",
+      "Vurma için elinizdeki en sert nesneyi kullanın: anahtar, kemer tokası, yüzük; metal boru veya beton sütun en iyi iletici yüzeyi.",
+      "Aranızda yaralı varsa, onun adına vuruşu siz yapın. Yaralı kişi sessizce solunumunu sürdürsün.",
+      "Konuşmayı sadece kısa cümlelerle, aralıklı yapın. Sürekli bağırma hem dehidrasyonu hem de bilinç kaybını hızlandırır."
+    ],
+    "en": [
+      "If another trapped person is nearby, agree on a coordination time at a low voice: every 15 minutes, simultaneously.",
+      "Together, strike a hard surface with 3 short taps; then 10 seconds of silence, repeat. A shared rhythm is more locatable than scattered sources.",
+      "Use the hardest object within reach: keys, belt buckle, ring; a metal pipe or concrete column is the best transmitting surface.",
+      "If someone among you is injured, do the tapping on their behalf. The injured person should keep their breathing quiet and steady.",
+      "Keep talking short and intermittent. Continuous shouting accelerates dehydration and consciousness loss."
+    ]
+  },
+  "warnings": {
+    "tr": [
+      "Birbirinize ulaşmak için enkaz parçalarını hareket ettirmeyin; yük taşıyan parçalar kayabilir.",
+      "Hep birlikte yüksek sesle bağırmayın; ortak nefes kaybı tüm grubun bilinç kaybını eşzamanlı hızlandırır."
+    ],
+    "en": [
+      "Do not move debris pieces to reach each other; load-bearing fragments can slip.",
+      "Do not shout together loudly; coordinated breath loss accelerates the entire group's loss of consciousness simultaneously."
+    ]
+  },
+  "source_refs": [
+    {
+      "claim": "Tap-based signaling is more locatable than voice in collapsed structures; coordinated intervals improve rescuer triangulation",
+      "source_url": "https://www.insarag.org/wp-content/uploads/2020/08/INSARAG-Guidelines-V3-2020-Vol-II-Manual-B-Operations.pdf",
+      "section": "USAR Field Operations — Communication with Trapped Victims",
+      "language": "en"
+    },
+    {
+      "claim": "Voice conservation under entrapment reduces dehydration and preserves cognitive function",
+      "source_url": "https://www.ifrc.org/our-work/disasters-climate-and-crises/what-disaster/earthquakes",
+      "section": "After an earthquake — Trapped",
+      "language": "en"
+    },
+    {
+      "claim": "Real-world case: Gizem İleri / Rıza Bey Apartment, İzmir Bayraklı 2020 — survivors trapped in same building coordinated via column-conducted sound for 9 hours",
+      "source_url": "https://www.yenisafak.com/gundem/riza-bey-apartmaninda-enkaz-altinda-gecen-9-saatini-anlatti-3573381",
+      "section": "Survivor testimony",
+      "language": "tr"
+    }
+  ],
+  "fallback_eligible": true,
+  "review_status": "shipped"
+}

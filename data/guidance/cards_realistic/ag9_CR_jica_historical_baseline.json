@@ -1,0 +1,89 @@
+{
+  "id": "CR_jica_historical_baseline",
+  "card_type": "realistic_context_card",
+  "domain": "mortality_projection",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "JICA 2002: en kötü senaryoda 87.000 ölüm — bilim 20 yıl önceden bunu uyardı",
+  "title_en": "JICA 2002: worst-case 87,000 deaths — scientists warned this 20 years ago",
+  "headline_claim_tr": "Japon JICA ekibinin 2002'de yaptığı çalışma: Marmara depremi en kötü senaryoda 87.000 ölüm, 135.000 yaralı, 350.000 ağır hasarlı bina öngördü. Aradan 22 yıl geçti, stoğun büyük bölümü hâlâ aynı.",
+  "headline_claim_en": "The Japanese JICA team's 2002 study projected up to 87,000 deaths, 135,000 injured, 350,000 severely damaged buildings in the worst-case Marmara scenario. 22 years later, most of that stock is still standing.",
+  "supporting_data": [
+    {
+      "metric": "JICA en kötü senaryo ölüm tahmini",
+      "value": "87000",
+      "unit": "kişi",
+      "scope": "Istanbul wide",
+      "year": "2002",
+      "source_url": "https://openjicareport.jica.go.jp/pdf/11707858_01.pdf",
+      "source_section": "JICA-İBB ortak çalışması, en kötü senaryo Model C"
+    },
+    {
+      "metric": "JICA en kötü senaryo yaralı tahmini",
+      "value": "135000",
+      "unit": "kişi",
+      "scope": "Istanbul wide",
+      "year": "2002",
+      "source_url": "https://openjicareport.jica.go.jp/pdf/11707858_01.pdf",
+      "source_section": "JICA-İBB çalışma, Model C"
+    },
+    {
+      "metric": "JICA ağır hasarlı bina tahmini",
+      "value": "350000",
+      "unit": "kamu+özel bina",
+      "scope": "Istanbul wide",
+      "year": "2002",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-sismik-mikro-bolgeleme-dahil-afet-onlemeazaltma-temel-plani-calismasi-jica-2002",
+      "source_section": "JICA-IMM 2002 sonuç özeti"
+    },
+    {
+      "metric": "Deterministik M7.4 olasılıksal sayım iki katı",
+      "value": "71322",
+      "unit": "can kaybı",
+      "scope": "Istanbul wide",
+      "year": "2002",
+      "source_url": "https://www.academia.edu/22174843/Loss_estimation_in_Istanbul_based_on_deterministic_earthquake_scenarios_of_the_Marmara_Sea_region_Turkey_",
+      "source_section": "Erdik et al. deterministic loss estimation"
+    },
+    {
+      "metric": "30 yıllık deprem olasılığı (JICA)",
+      "value": "62 ± 12",
+      "unit": "%",
+      "scope": "Istanbul Marmara fault",
+      "year": "2002",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-sismik-mikro-bolgeleme-dahil-afet-onlemeazaltma-temel-plani-calismasi-jica-2002",
+      "source_section": "JICA tehlike analizi"
+    }
+  ],
+  "body_tr": [
+    "JICA 2002 raporu en kötü senaryoda 87.000 ölüm öngördü. İBB 2020 (Mw 7.5 medyan) 14.150. Fark JICA'nın 'maksimum' kullanması, İBB'nin medyanı tercih etmesidir.",
+    "Asıl önemli rakam: 30 yıl içinde Marmara depremi olasılığı %62 ± 12. 2002'den 2026'ya 24 yıl geçti — olasılık matematiksel olarak arttı.",
+    "350.000 bina ağır hasar (JICA). 2020'de İBB güncellemesi bunu 48.000 yıkık + 146.000 orta hasar = 194.000'e düşürdü. İyileşme var ama hâlâ devasa.",
+    "1999 İzmit depremi Marmara fayının doğu kısmını kırdı; batı kısmı (İstanbul'a en yakın segment) hâlâ stres altında. KOERI gözlemleri bu segmenti 'gerilim biriktiren' olarak tanımlıyor."
+  ],
+  "body_en": [
+    "The JICA 2002 report projected up to 87,000 deaths in worst case. The IBB 2020 (Mw 7.5 median) projects 14,150. The difference is JICA used 'maximum' while IBB uses median.",
+    "The crucial number: 30-year probability of a Marmara earthquake is 62% ± 12%. From 2002 to 2026 24 years have passed — the probability has only grown.",
+    "JICA: 350,000 buildings severely damaged. The 2020 IBB update revised this down to 48,000 collapsed + 146,000 moderate = ~194,000. Improvement exists, but the number is still massive.",
+    "The 1999 İzmit earthquake ruptured the eastern Marmara segment; the western segment (closest to Istanbul) remains stressed. KOERI describes it as 'strain-accumulating.'"
+  ],
+  "actionable_implication_tr": "Eğer 'İstanbul depremi hep söyleniyor da olmuyor' diye düşünüyorsan: olasılık zamana karşı azalmaz, artar. 30 yılda %62 demek, her geçen yıl bekleme süren kısalır demektir.",
+  "actionable_implication_en": "If you think 'they keep saying Istanbul quake but it never comes' — probability does NOT decrease with time, it increases. 62% over 30 years means your remaining waiting time shrinks each year.",
+  "framing_warning": "JICA worst-case used different vulnerability assumptions; IBB 2020 uses updated ELER methodology — the numbers are not directly comparable but both are official.",
+  "source_refs": [
+    {
+      "authority": "JICA / İBB",
+      "document_title": "İstanbul İli Sismik Mikro-Bölgeleme Dahil Afet Önleme/Azaltma Temel Planı (JICA-IMM 2002)",
+      "url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-sismik-mikro-bolgeleme-dahil-afet-onlemeazaltma-temel-plani-calismasi-jica-2002",
+      "publication_date": "2002",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "Erdik et al. (Boğaziçi/KOERI)",
+      "document_title": "Loss estimation in Istanbul based on deterministic earthquake scenarios of the Marmara Sea region",
+      "url": "https://www.academia.edu/22174843/Loss_estimation_in_Istanbul_based_on_deterministic_earthquake_scenarios_of_the_Marmara_Sea_region_Turkey_",
+      "publication_date": "2003",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

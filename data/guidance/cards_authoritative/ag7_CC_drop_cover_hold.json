@@ -1,0 +1,48 @@
+{
+  "id": "CC_drop_cover_hold",
+  "card_type": "static_safety_card",
+  "domain": "during_shaking",
+  "phase": "first_10_minutes",
+  "title_tr": "Sarsıntı sırasında: Yere Eğil, Korunak Altına Gir, Tutun",
+  "title_en": "During Shaking: Drop, Cover, and Hold On",
+  "steps_tr": [
+    "Diz çök. Başını ve boynunu kollarınla kapat; yüzünü koru. Sarsıntı bitene kadar bu pozisyonda kal veya bu pozisyonda hareket et. KOŞMA.",
+    "Sağlam bir masanın altına gir, bir elinle masanın bacağını tut, diğer elinle gözlerini koru.",
+    "Yatakta isen orada kal ve yastıkla başını koru.",
+    "Bir koltuğun yanındaysan yanına alçal ve minderle başını ve boynunu koru.",
+    "Tekerlekli sandalyedeysen tekerleklerini kilitle. Aşağı inemezsen yerinde sabitlen, başını kollarınla koru.",
+    "Sarsıntı durana ve dışarı çıkmanın güvenli olduğundan emin olana kadar içeride kal. Asansör kullanma — hiçbir koşulda.",
+    "Adobe (kerpiç) ev, ağır çatılı zemin katındaysan ve açık alana hızlı ulaşabilirsen sarsıntı başlar başlamaz dışarı çık — bina ve düşen tehlikelerden uzak dur. (Bu, içeride kalma kuralının istisnasıdır.)",
+    "Dışarıdaysan açık alana git: bina, ağaç, sokak lambası, elektrik hattı, üst geçit ve gaz hatlarından uzak. Yere eğil, sarsıntı durana kadar bekle."
+  ],
+  "steps_en": [
+    "Drop down on your knees. Cover your head and neck, and protect your face. Hold on to or move in this position, until the shaking stops. Do not attempt to run.",
+    "Drop, cover and hold on. This is shorthand for several positions to take during an earthquake. These positions protect you from the worst and most-common injuries, by protecting your head, neck and throat.",
+    "If you are near a sturdy table, get under it. Hold on to the table leg with one hand and protect your eyes with the other hand.",
+    "If you are in bed, stay there and protect your head with a pillow.",
+    "If you are near a sofa, get down next to it and use a cushion to protect your head and neck.",
+    "If you are in a wheelchair, lock it. If you cannot get down low, brace yourself and protect your head with your arms.",
+    "Stay indoors until the shaking stops and you are sure it is safe to exit. Do not use elevators under any circumstances.",
+    "If you are indoors, on the ground floor of a house with a heavy roof, and if you can get outside to a clear space, then exit quickly and carefully as soon as you feel the shaking. Drop, cover and hold on, away from the building and any overhead hazards. Note: This is the only exception to the rule to stay indoors until the shaking has stopped, as lightweight roofs pose little danger.",
+    "If you are outside, find a clear spot away from overhead hazards such as buildings, trees, streetlights, power lines, overpasses, underpasses or above ground gas lines. Drop to the ground and stay there until the shaking stops."
+  ],
+  "source": {
+    "authority": "IFRC",
+    "document_title": "Public awareness and public education for disaster risk reduction: Action-oriented key messages for households and schools (2nd edition), Earthquakes chapter",
+    "url": "https://www.ifrc.org/sites/default/files/PAPE-2.0-English.pdf",
+    "publication_date": "2018-05-19",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Earthquakes → 'If you are indoors, drop to your knees...'; 'If you are on the ground floor of an adobe house with a heavy roof, exit quickly'; 'If you are outdoors...'"
+  },
+  "applies_when": [
+    "Active earthquake shaking is starting or in progress",
+    "Person is indoors in a multi-storey or reinforced building",
+    "Person is outdoors",
+    "Person is in a wheelchair or in bed"
+  ],
+  "do_not_use_when": [
+    "Single-storey heavy-roofed adobe building on ground floor AND clear escape to open space exists — exit instead (the documented exception)",
+    "Standing in a doorway is NOT recommended (older advice that is now superseded — DCH protects head/neck/throat better)"
+  ],
+  "evidence_note": "IFRC + Save the Children consensus international guidance, verbatim. DCH ('Drop, Cover, Hold On') is the global standard endorsed by IFRC, USGS, FEMA, the American Red Cross, Earthquake Country Alliance, and the Great ShakeOut. The Turkish version often confuses 'üçgen yaşam alanı' (triangle of life) myth; IFRC explicitly states: 'Do not be misled by misinformation, myths or rumours. Base safety information on the available scientific evidence... Many popular anecdotes are not supported by scientific data.'"
+}

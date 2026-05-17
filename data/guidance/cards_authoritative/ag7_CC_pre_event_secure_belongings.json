@@ -1,0 +1,50 @@
+{
+  "id": "CC_pre_event_secure_belongings",
+  "card_type": "static_safety_card",
+  "domain": "household_readiness",
+  "phase": "before",
+  "title_tr": "Eşyaları sabitle: mobilya devrilmesini ve düşen nesneleri önle",
+  "title_en": "Secure Your Belongings: Prevent Furniture Tipping and Falling Objects",
+  "steps_tr": [
+    "Depremde düşebilecek, kırılabilecek, kayabilecek veya çarpışabilecek büyük nesneleri ve mobilyayı sabitle; bunlar ezilme veya delici yaralanmalara neden olabilir.",
+    "Tercihler: yer değiştirme, kaldırma veya yeniden takma; ya da çapalama, sabitleme veya emniyete alma.",
+    "Kitaplıkları, vitrinleri ve diğer uzun ve ağır mobilyaları duvara sabitle. Çıkış yollarını kapatabilecekleri yerlerden uzağa konumlandır. İnsanlar uyurken üzerlerine düşebilecek herhangi bir şeyi sabitle.",
+    "Su ısıtıcılarını, gaz tüplerini, dış yakıt depolarını ve diğer gaz ve elektrikli cihazları sabitle.",
+    "Dolap ve çekmecelere mandal tak.",
+    "Resim, ayna gibi ağır eşyaları çıkış kapılarından, yataklardan, koltuklardan veya insanların uyuduğu ya da oturduğu yerlerden uzağa as.",
+    "Bilgisayar ve televizyonları çapala.",
+    "Yangın söndürücülerini sabitle.",
+    "Yatağı pencereden uzaklaştır.",
+    "İçinde bulunduğun binadaki ve binanın çevresindeki düşebilecek, kayabilecek veya çarpışabilecek nesneleri belirle. Bunları taşı veya en iyi sabitleme yollarını bul. Düşüp çıkışları kapatabilecek nesneleri taşı veya sabitle."
+  ],
+  "steps_en": [
+    "Secure large objects and furniture that could fall, break, slide or collide during an earthquake and cause crushing or piercing injuries.",
+    "Your choices are to relocate, remove or refit, or to anchor, fasten, or secure. For example:",
+    "Fasten bookcases, display cabinets and other tall and heavy furniture to the wall. Position them away from anywhere where they can block exit pathways. Secure anything that can fall on people while they are sleeping.",
+    "Secure water heaters, gas cylinders, outside fuel tanks and other gas and electrical appliances.",
+    "Install latches on cabinets and drawers.",
+    "Hang heavy items, such as pictures and mirrors, away from exit doors, beds, couches or anywhere that people sleep or sit.",
+    "Anchor computers and televisions.",
+    "Secure fire extinguishers.",
+    "Move beds away from windows.",
+    "Identify items within the building and around the perimeter that could fall, slide or collide during an earthquake. Move or find the best ways to secure these. Move or secure objects that may fall and block exits."
+  ],
+  "source": {
+    "authority": "IFRC",
+    "document_title": "Public awareness and public education for disaster risk reduction: Action-oriented key messages for households and schools (2nd edition), Earthquakes chapter — Mitigate risks: physical or environmental",
+    "url": "https://www.ifrc.org/sites/default/files/PAPE-2.0-English.pdf",
+    "publication_date": "2018-05-19",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Earthquakes → Mitigate risks → 'Secure your belongings'; Assess and plan → 'Identify items that may cause death or injury'"
+  },
+  "applies_when": [
+    "Household preparedness phase",
+    "Moving into new residence",
+    "Annual household safety review"
+  ],
+  "do_not_use_when": [
+    "Disaster is in progress",
+    "Renter restricted from drilling into walls (use no-drill alternatives: museum putty, removable mounts)"
+  ],
+  "evidence_note": "IFRC verbatim. Furniture/object falls are one of the top causes of injury in non-collapse earthquake scenarios; the 1994 Northridge earthquake injury data showed >55% of non-structural injuries came from unsecured contents. Particularly relevant in Turkish apartments where heavy gardırop (wardrobes) and televizyon stands are commonly tall and unsecured."
+}

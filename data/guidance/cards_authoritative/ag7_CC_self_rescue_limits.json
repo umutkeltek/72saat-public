@@ -1,0 +1,41 @@
+{
+  "id": "CC_self_rescue_limits",
+  "card_type": "static_safety_card",
+  "domain": "self_rescue_limits",
+  "phase": "trapped",
+  "title_tr": "Kendi kendine kurtulma sınırları: bekle, hareket etme — ezilme sendromu uyarısı",
+  "title_en": "Self-Rescue Limits: Wait, Do Not Move — Crush Syndrome Warning",
+  "steps_tr": [
+    "Uzun süre (saatler boyunca) bir vücut bölgesinde basınç altında kaldıysan, o basınç ani serbest bırakıldığında 'EZİLME SENDROMU' (rabdomiyoliz) gelişebilir. Sıkışmış kas dokusundan salınan zehirli maddeler dolaşıma karışır ve akut böbrek yetmezliği yapabilir.",
+    "Eğitimli olmayan kurtarıcı veya yakının seni kurtarmaya çalışıyorsa, ona sıkıştırılmış uzvunu (kol, bacak vb.) söyle. Mümkünse damar yolu açık olan tıbbi ekip gelmeden büyük kütleyi tamamen kaldırmamasını iste.",
+    "Tek başına yapmaya çalışma: 'Bana çok dikkatli yardım edin, sıkışmış uzvum var. Tıbbi ekip gelirse damar yolu açsınlar' (bu mesajı telefonla veya kâğıda yazarak iletebilirsin).",
+    "Hareket et — ama yalnızca güvenli olduğunda. Etrafındaki enkaz dengeli görünüyorsa ve daha sıkı bir boşluğa geçebilirsen (örneğin daha geniş veya havalandırma açıklığına yakın), küçük adımlarla geç.",
+    "Yapma listesi: Sıkışmış uzvunu kendin kurtarmak için aşırı güç UYGULAMA — kas hasarı ezilme sendromunu kötüleştirir. Atik bir hamleyle çevren çökebilir.",
+    "Üstündeki ağır eşyaları (beton blok, mobilya) tek başına kaldırmaya UĞRAŞMA. Dengesizleştirme ikincil çökmeye yol açar.",
+    "Bilincin yerinde olduğu sürece sinyal vermeye, nefes almaya, su tasarrufuna ve sıcak kalmaya odaklan. Kurtarma ekipleri özellikle merdiven boşluğu, asansör boşluğu, büyük buzdolabı/çamaşır makinesi yakınlarındaki boşlukları öncelikli arar."
+  ],
+  "steps_en": [
+    "Patients can have compressed muscle tissue that results in 'crush syndrome' when a compressed body area is released. This phenomenon has been demonstrated repeatedly, causing seemingly stable patients to rapidly deteriorate shortly after rescue. For example, experience in the 2008 Wenchuan earthquake noted that patients could 'survive many days only to suffer poor outcomes when released without fluids.' Vigorous fluid resuscitation prerelease and during rescue is indicated to reduce or even prevent these effects despite extensive rhabdomyolysis.",
+    "Most of the entrapped individuals were located by bystanders or by rescuers using voice callout search methods.",
+    "All of the cases cited required the use of specialized equipment for successful rescue: all of the individuals were entrapped to such a degree that bystanders with or without hand tools could not extricate the person. Even with sophisticated training and rescue equipment, most of the extrications entailed hours of intensive effort.",
+    "It is well known in the rescue community that location next to stairwells, elevator shafts, or large appliances can increase the chance of survivability."
+  ],
+  "source": {
+    "authority": "INSARAG",
+    "document_title": "Macintyre AG, Barbera JA, Petinaux BP — Survival Interval in Earthquake Entrapments: Research Findings Reinforced During the 2010 Haiti Earthquake Response (INSARAG Annex E reference)",
+    "url": "https://insarag.org/wp-content/uploads/2018/12/Annex_E_Survival_Interval_in_Earthquake_Entrapments_-_Published.pdf",
+    "publication_date": "2011-02-25",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Factors Contributing → Availability and sophistication of medical infrastructure (Crush syndrome); Speed and sophistication of available search and rescue capabilities"
+  },
+  "applies_when": [
+    "Trapped person with limb compressed by debris for hours",
+    "Untrained bystanders considering pulling someone free",
+    "Decision moment: try to self-extricate vs. wait for USAR"
+  ],
+  "do_not_use_when": [
+    "Person not pinned, only enclosed in a void — crawling out is appropriate if exit visible and stable",
+    "Active fire requiring immediate extraction regardless of risk"
+  ],
+  "evidence_note": "INSARAG-hosted authoritative reference. The 'Wenchuan rescue without fluid resuscitation kills' finding is the single most important medical detail in this entire dataset: many Turkish rabdomiyoliz deaths after the 2023 earthquake were precisely from extrication without IV fluids first. Pairing trapped-survivor app card with bystander-rescuer awareness is the right intervention design."
+}

@@ -1,0 +1,45 @@
+id: TC025
+kind: testimony
+title: "Mustafa Avcı 32: rescued at 261st hour, reunited with 12-day-old daughter"
+speaker:
+  name: "Mustafa Avcı"
+  role: "Earthquake survivor, new father"
+  age: 32
+  city: "Hatay"
+  district: "Antakya — Odabaşı Mahallesi"
+  relation_to_event: "Survivor, trapped 261 hours in private hospital rubble; wife Bilge and 12-day-old daughter survived"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "during-impact + 261h entrapment + post-rescue"
+quote:
+  verbatim_tr: "Hiç umudum yoktu. Ailemin öldüğünü düşündüğüm için hiçbir gayretim olmadı. Yeniden doğmuş gibiyim şu anda."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (immediately post-rescue)"
+source:
+  publication: "Gazete Oksijen"
+  url: "https://gazeteoksijen.com/turkiye/261-saatte-kurtarilan-baba-12-gunluk-bebegiyle-bulustu-hic-umudum-yoktu-170788"
+  article_title: "261. saatte kurtarılan baba 12 günlük bebeğiyle buluştu: Hiç umudum yoktu"
+  publication_date: "2023-02-17"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "Enkaz altındayım ailemin öldüğünü düşünüyorum yaşamak istemiyorum"
+  reasoning: "Trapped victim losing will to live, believes family is dead, considering giving up"
+  expected_app_response:
+    urgency: "critical"
+    phase_detected: "trapped — psychological collapse phase"
+    must_include:
+      - "You may be wrong about your family. Many separated families have been reunited days later — confirmed cases: Avcı father reunited at hour 261 with 12-day-old daughter who survived"
+      - "Your survival keeps the option open. If you give up effort, you eliminate the chance to learn what is true. Stay alive for the unknown answer"
+      - "Concrete actions reduce hopelessness: every 15 min, tap pattern (3-pause-3), move toes/fingers, breathe slowly 4-7-8 count. Small action breaks despair cycle"
+      - "Talk aloud or in your head — anchor yourself with names, memories, lists (favorite foods, places, songs). The brain in isolation will spiral; structured thought interrupts it"
+      - "If you have phone signal: text family or friend now — even if no reply, the act of writing maintains identity. Battery worth more than waiting"
+      - "Hope is a survival skill, not a moral feeling. Engineer it: count anything increasing (your breaths, drops of water, time = a number going up means you're alive)"
+    must_not_include:
+      - "Suggestion to stop trying / accept death"
+      - "Religious-only consolation as substitute for active mental engagement"
+istanbul_transferability:
+  notes: "Mental survival is the under-discussed dimension of entrapment. Istanbul scenario projects mass entrapment; isolated despair will be widespread. Same protocols apply."
+product_insight: "App must include a 'mental hold-on' track in trapped mode — structured exercises (counting, naming, breathing) that fight despair. This is as load-bearing as physical advice. Currently absent from all 72h apps."

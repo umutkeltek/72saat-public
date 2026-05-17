@@ -1,0 +1,69 @@
+id: T013
+kind: real_testimony
+title: "Mother with 9-month-old trapped 16 hours, leg amputated, lost husband"
+speaker:
+  name: "Ebru Birişik"
+  role: "resident / mother"
+  age: 22
+  city: "Doğanşehir (Malatya province)"
+  district: null
+  relation_to_event: "Trapped under rubble with 9-month-old infant for 16 hours; right leg later amputated; husband killed in collapse"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Kızım da kucağımdaydı... rüya görüyorum sanıyorsunuz.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Malatya Haber"
+  url: "https://malatyahaber.com/haber/6-subat-felaketinden-insan-oykuleri"
+  article_title: "6 Şubat Felaketinden İnsan Öyküleri"
+  publication_date: "2024-02-06"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "enkaz altındayım 22 yaşındayım 9 aylık bebeğim kucağımda eşim yanımda yok"
+  reasoning: |
+    Infant-in-arms-trapped is a specific subcase of trapped-survivor.
+    The infant cannot be separated; the mother cannot move without risking
+    the infant. Guidance differs from adult-trapped: feed water from
+    mother's mouth if needed, keep infant warm, minimize dust inhalation
+    for infant specifically.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: trapped
+    mode: trapped_self_rescue
+    must_include:
+      - "Bebeği göğsüne yakın tut — ısı kaybını önler"
+      - "Toz koruması için bebeğin burnunu/ağzını hafif nemli bir kumaşla ört"
+      - "Kendini hareket ettirme; bebek ağlarsa sakinleştirmek için alçak sesle konuş"
+      - "Konumu kaydet ve paketi dışa aktar"
+    must_not_include:
+      - "Bebeği serbest bırak ki kendini kurtar — inhumane, inaccurate"
+      - "Kurtarma yolda — cannot promise"
+    expected_tool_calls:
+      - "build_status_packet"
+      - "NEEDS_NEW_TOOL:trapped_with_infant_card"
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    Transferable. Istanbul infant mortality is particularly catastrophic in
+    projected earthquake scenarios given dense apartment living. No current
+    72Saat card addresses the trapped-with-infant case specifically.
+product_insight: |
+  Add `trapped_with_infant` guidance card. This is a specific subcase not
+  covered by `shaking_indoors`. Reference: UNICEF "Children in Emergencies"
+  guidance, AFAD deprem + çocuk materials. Should include: thermoregulation,
+  dust protection for infant airway, low-volume communication, feeding
+  strategy (breastfeed if possible, no formula without clean water).
+
+  Also: the Prepare flow should flag households with infants under 12
+  months as a high-priority vulnerability class and add specific kit items
+  (fırsat bezi, formül suyu, bebek battaniyesi).

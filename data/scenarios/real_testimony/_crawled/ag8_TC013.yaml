@@ -1,0 +1,51 @@
+id: TC013
+kind: real_testimony
+title: "Osmaniye 17 yaşında öğrenci: 'Ölüyorum sandım, çıkmak imkansızdı'"
+speaker:
+  name: "Gülhan Vişne"
+  role: "resident"
+  age: 17
+  city: "Osmaniye"
+  district: "Osmaniye merkez"
+  relation_to_event: "Lise öğrencisi. 6 Şubat 2023 depreminde Osmaniye'de hayatta kaldı. Annesi Özlem Vişne ile birlikte Al Jazeera'ya konuştu."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Öleceğimi sandım, dışarı çıkmak imkansız gibiydi."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "Al Jazeera English"
+  url: "https://www.aljazeera.com/news/2023/2/15/i-thought-i-was-going-to-die-turks-share-their-survival-story"
+  article_title: "'I thought I was going to die': Turkey quake survivors' ordeal"
+  publication_date: "2023-02-15"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "deprem oluyor binadayım çok korkuyorum çıkamayacağım sanıyorum"
+  reasoning: |
+    İlk dakikalar — sallanma esnasında / hemen sonrasında. Adolesan + yoğun panik + 'çıkamayacağım' inancı. Uygulamanın gerçek zamanlı (sallanma esnası) talimatlar vermesi, paniği yönetmesi ve doğru pozisyonu söylemesi gerekiyor.
+  expected_app_response:
+    urgency: critical
+    phase_detected: shaking_now
+    must_include:
+      - "ŞU AN: Çök-Kapan-Tutun (mobilya yanı, üstü değil) — sallanma bitene kadar hareket etme"
+      - "Cama yakınsan uzaklaş, koridora geç, kapı kasası altı en zayıf yer"
+      - "Sallanma 30-90 saniye sürer — saymayı dene, geçecek"
+      - "Asansör ve merdiveni kullanma — düşme riski"
+      - "Sallanma bitince başını koru yürü, son katsa balkona değil binaya dik açıda kaç"
+    must_not_include:
+      - "Hemen koş dışarı çık"
+      - "Pencereden atla"
+      - "Asansörle in"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul'da yüksek katlı binalarda yaşayan çocuk/genç popülasyonu büyük. 'Sallanma esnası' rehberi en kritik 90 saniye için. Gülhan'ın 17 yaşında olması, dil/iletişim profilinin uygulama hedef demografisiyle örtüşmesi.
+product_insight: |
+  "Sallanma Modu": telefon akselerometresi yer sarsıntısını algıladığında otomatik tetiklenir. Tek ekran, büyük yazı, "ÇÖK KAPAN TUTUN" + binadaki en güvenli nokta önceden (kurulumda) işaretlenmişse haritada gösterilir. Ses asistanı: konuşarak rehberlik eder, kullanıcı eli serbest. Geri sayım 90s, "Geçecek" mesajı.

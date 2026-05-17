@@ -1,0 +1,28 @@
+id: TC052
+kind: real_testimony
+title: "Suriyeli depremzede Omar Hassoun: 'Yağmacı sanılarak dövüldüm'"
+speaker:
+  name: Omar Hassoun
+  role: refugee
+  age: null
+  city: Hatay
+  district: Meydan Mahallesi
+  relation_to_event: >-
+    Omar Hassoun was a resident of Hatay's Meydan Mahallesi who was trapped
+    in the earthquake with his family; he attempted to rescue his two sons
+    trapped under rubble and was mistakenly attacked as a looter.
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş Mw7.7/7.6 earthquakes"
+  phase: first_24_hours
+quote:
+  verbatim_tr: |-
+    "Biz Suriye'den sadece üzerimizdeki kıyafetlerle kaçtık. Kaçış ne demek,
+    bir yerde tutunmaya çalışmak ne demek ve sıfırdan başlamak ne demek
+    çok iyi biliyoruz... Allah razı olsun! Sadece bunu diyebilirim.
+    Buradaki insanlar açısından zaten mevcut olan zorluklara bir de
+    deprem eklendi."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: Pers

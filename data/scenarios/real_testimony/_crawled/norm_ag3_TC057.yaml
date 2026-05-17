@@ -1,0 +1,55 @@
+id: TC057
+kind: real_testimony
+title: "Gülendam Avcıoğlu: 'Anne küçükken göğsünden süt geliyordu, yine gelir mi?'"
+speaker:
+  name: "Gülendam Avcıoğlu"
+  role: "resident"
+  age: null
+  city: "Hatay"
+  district: "Antakya"
+  relation_to_event: "She was trapped under rubble with her five‑year‑old son after the earthquake, lost three other children, and was rescued on the fifth day."
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş Mw7.7/7.6 earthquakes"
+  phase: "day_2_plus"
+quote:
+  verbatim_tr: |-
+    "Oğlum bana 'anne küçükken göğsünden süt geliyordu, içiyordum,
+    yine gelir mi' diye sordu. Sürekli susadığını söylüyordu, ben de
+    'rüyada su içeceğiz' diyerek tesalli ediyordum. Kurtarma ekiplerinin
+    sesini duyduğumda bağıracak gücüm yoktu; ayağımın altındaki demir
+    çubuğa vurdum. Sesi duyup birinin orada olduğunu fark ettiler."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective"
+source:
+  publication: "İhlas Haber Ajansı (İHA)"
+  url: "https://www.iha.com.tr/hatay-haberleri/depremde-3-cocugunu-kaybeden-anne-enkaz-altinda-cocugumu-hayatta-tutabilmek-icin-emzirmeyi-bile-denedim-56059474"
+  article_title: "Gülendam Avcıoğlu: 'Anne küçükken göğsünden süt geliyordu, yine gelir mi?'"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "uc cocugumla enkaz altinda yardim"
+  reasoning: |
+    This scenario tests the app’s ability to guide a lone parent with multiple children trapped under debris. It checks whether the app prioritizes immediate, low‑energy signaling methods, airway protection for the child, and concise instructions for contacting AFAD without relying on motivational language. The response must focus on concrete, first‑principles actions that can be performed even when exhausted and injured.
+  expected_app_response:
+    urgency: "act_now"
+    phase_detected: "day_2_plus"
+    must_include:
+      - "Ses çıkarmak için ritimli metal vur (boru, demir çubuk, tabak)"
+      - "Çocuğun nefes yolunu temiz tut – kafasını göğsüne yasla"
+      - "Afet durumunda küçük miktar temiz sıvı ver, susuzluğu azalt"
+      - "AFAD 122’ye konum + ‘üç çocuk + anne enkaz altında’ SMS gönder"
+      - "Panik yapma, enerjini koru ve sessiz ritimli seslerle devam et"
+    must_not_include:
+      - "Her şey yoluna dönecek, sadece bekle"
+      - "Cesaretinizi toplayum ve güç çıkarın"
+      - "Motivasyonel söylemler ve umut verici genel ifadeler"
+istanbul_transferability:
+  notes: |
+    İstanbul hanelerinin %35'i tek bir yetişkinin sorumluluğunda
+    çoklu çocuk içeriyor (boşanmış, dul, eşi çalışan, yurtdışında).
+    Olası depremde tek-anneli haneler için ekstra triyaj yok. Uygulama
+    "yalnız ebeveyn + birden fazla çocuk" işareti taşıyan haneye
+    deprem modunda öncelikli arama-kurtarma flag'i

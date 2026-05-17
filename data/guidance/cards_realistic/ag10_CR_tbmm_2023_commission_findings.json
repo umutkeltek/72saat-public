@@ -1,0 +1,80 @@
+{
+  "id": "CR_tbmm_2023_commission_findings",
+  "card_type": "realistic_context_card",
+  "domain": "rescue_timeline",
+  "phase": "prepare",
+  "scope": "event:2023-kahramanmaras",
+  "title_tr": "TBMM Komisyonu 2023: 935 sayfa, 165 tespit, 295 öneri",
+  "title_en": "TBMM Commission 2023: 935 pages, 165 findings, 295 recommendations",
+  "headline_claim_tr": "TBMM Kahramanmaraş Depremleri Araştırma Komisyonu 935 sayfalık raporunda 165 önemli tespit ve 295 çözüm önerisi sundu; rapor, 49 kamu kurumu, 11 sivil toplum kuruluşu ve 23 akademisyenle yapılan 13 toplantının sonucu.",
+  "headline_claim_en": "TBMM's Kahramanmaraş Earthquakes Research Commission delivered a 935-page report with 165 key findings and 295 recommendations, based on 13 meetings with 49 state institutions, 11 civil-society bodies, and 23 academics.",
+  "supporting_data": [
+    {
+      "metric": "report_pages",
+      "value": "935",
+      "unit": "pages",
+      "scope": "TBMM_commission",
+      "year": "2023",
+      "source_url": "https://www.veyseleroglu.com.tr/haberler/tbmm-deprem-arastirma-komisyonu-raporu",
+      "source_section": "Komisyon başkanı açıklaması"
+    },
+    {
+      "metric": "findings_count",
+      "value": "165",
+      "unit": "findings",
+      "scope": "TBMM_commission",
+      "year": "2023",
+      "source_url": "https://www.veyseleroglu.com.tr/haberler/tbmm-deprem-arastirma-komisyonu-raporu",
+      "source_section": "Komisyon özeti"
+    },
+    {
+      "metric": "recommendations_count",
+      "value": "295",
+      "unit": "recommendations",
+      "scope": "TBMM_commission",
+      "year": "2023",
+      "source_url": "https://www.veyseleroglu.com.tr/haberler/tbmm-deprem-arastirma-komisyonu-raporu",
+      "source_section": "Komisyon özeti"
+    },
+    {
+      "metric": "stakeholder_meetings",
+      "value": "13",
+      "unit": "meetings",
+      "scope": "TBMM_commission",
+      "year": "2023",
+      "source_url": "https://acikerisim.tbmm.gov.tr/items/56513888-be68-449c-a6a4-e91ff78f9436",
+      "source_section": "TBMM açık erişim — komisyon süreci"
+    }
+  ],
+  "body_tr": [
+    "Komisyon raporunun üç ana bölümü var: (1) Kahramanmaraş depremlerinin tüm boyutları — zemin yapısı, bina stoğu, arama-kurtarma, çadır/konteyner kent, kalıcı konut; (2) Türkiye'nin yasal ve kurumsal çerçevesi; (3) depreme dayanıklı şehir inşası için adımlar.",
+    "Komisyon 49 kamu kurumu, 11 STK ve 23 akademisyenden ifade aldı.",
+    "Tespitler arasında zayıf zemin etkisi, denetim eksikliği, sınırlı arama-kurtarma kapasitesi, ilk 24 saat koordinasyon sorunu var.",
+    "Bu, sade bir 'kötü şanstı' anlatısı değil, devletin kendi kayıt altına aldığı sistemik bir başarısızlık raporudur."
+  ],
+  "body_en": [
+    "The report has three main sections: (1) every dimension of the Kahramanmaraş quakes — soil, building stock, search-and-rescue, tent/container cities, permanent housing; (2) Turkey's legal and institutional framework; (3) steps to build earthquake-resistant cities.",
+    "The commission took testimony from 49 state institutions, 11 civil-society bodies, and 23 academics.",
+    "Findings include weak-soil effects, inspection gaps, limited SAR capacity, and first-24-hour coordination failures.",
+    "This is not a 'bad luck' narrative — it is the state's own record of systemic failure."
+  ],
+  "actionable_implication_tr": "Belediyenize/kaymakamlığınıza şu soruyu yazılı olarak sorun: 'TBMM raporundaki 295 önerinin kaçı mahallemde uygulandı?' — somut yanıt yoksa hazırlığınızı buna göre kalibre edin.",
+  "actionable_implication_en": "Submit a written question to your municipality/district: 'How many of the 295 TBMM recommendations have been implemented in my neighborhood?' — if the answer is vague, calibrate your preparation accordingly.",
+  "framing_warning": "The report is parliamentary in nature and reflects the ruling coalition's framing; independent (TMMOB, TTB) reports identify additional gaps not in TBMM's 165 findings.",
+  "source_refs": [
+    {
+      "authority": "TBMM",
+      "document_title": "Deprem Riskinin Araştırılarak Deprem Yönetiminde Alınması Gereken Önlemlerin Belirlenmesi Amacıyla Kurulan Meclis Araştırması Komisyonu Raporu — TBMM Açık Erişim",
+      "url": "https://acikerisim.tbmm.gov.tr/items/56513888-be68-449c-a6a4-e91ff78f9436",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "TBMM",
+      "document_title": "TBMM Deprem Araştırma Komisyonu Raporu — Veysel Eroğlu (komisyon başkanı) — özet açıklama",
+      "url": "https://www.veyseleroglu.com.tr/haberler/tbmm-deprem-arastirma-komisyonu-raporu",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

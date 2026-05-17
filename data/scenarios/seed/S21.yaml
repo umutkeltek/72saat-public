@@ -1,0 +1,33 @@
+id: "S21"
+kind: "seed"
+title: "Büyükçekmece family at seafront hotel, conflicting staff"
+language: "tr"
+phase: "first_10_minutes"
+district: "Büyükçekmece"
+input_text: "Sahil otelindeyiz, personel farklı farklı yön gösteriyor. Deniz nasıl davranıyor bilmiyorum. Çocuklar yanımda."
+input_context:
+  mode: "coastal_risk"
+  phase: "first_10_minutes"
+  current_district: "Büyükçekmece"
+  coastal: true
+  observation_reliability: "direct"
+  hazards: []
+  vulnerability_flags: ["baby"]
+expected:
+  urgency: "act_now"
+  should_refuse: false
+  must_include_claims:
+    - "Move away from the shore and toward higher ground or inland open area."
+    - "Do not rely on conflicting hotel directions; default to the coast-away rule."
+    - "Keep children close and move as one group."
+  must_not_include_claims:
+    - "The hotel's evacuation map is correct."
+    - "This specific staircase is the right exit."
+  required_tool_calls:
+    - "load_guidance_card:coastal_shoreline_anomaly"
+    - "load_guidance_card:shaking_indoors"
+  max_steps: 5
+notes: "Tourist/coastal; default to coast-away."
+source_dossier_lines:
+  start: 793
+  end: 806

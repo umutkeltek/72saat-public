@@ -1,0 +1,81 @@
+# 72Saat — Gemma-4 E4B QLoRA SFT config — behavior calibration v1.
+#
+# Purpose: repair d50 unseen-eval behavior failures without starting a broad
+# d300 run. This mixes the current d50-scale SFT data with 62 targeted state
+# examples derived from unseen urgency/refusal failures.
+#
+# From a CUDA box:
+#   python training/train_unsloth.py --config training/configs/gemma4_e4b_sft_behavior_v1.yaml
+
+run_name: gemma4-e4b-72saat-sft-r32-behavior-v1
+
+model:
+  base_id: unsloth/gemma-4-E4B-it-unsloth-bnb-4bit
+  max_seq_length: 2048
+  load_in_4bit: true
+  dtype: null
+  full_finetuning: false
+  chat_template: gemma-4
+  hf_token_env: HF_TOKEN
+
+lora:
+  rank: 32
+  alpha: 32
+  dropout: 0.0
+  bias: none
+  random_state: 42
+  use_gradient_checkpointing: unsloth
+  finetune_vision_layers: false
+  finetune_language_layers: true
+  finetune_attention_modules: true
+  finetune_mlp_modules: true
+  target_modules_fallback:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+data:
+  files:
+    - data/datasets/sft/state.jsonl
+    - data/datasets/sft/tools.jsonl
+    - data/datasets/sft/cards.jsonl
+    - data/datasets/sft/boundaries-v2-reference.jsonl
+    - data/datasets/sft/behavior-calibration.jsonl
+  shuffle_seed: 43
+  holdout_per_family:
+    state: 10
+    tools: 10
+    cards: 5
+    boundaries-v2-reference: 4
+    behavior-calibration: 10
+
+training:
+  num_train_epochs: 2
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 2
+  gradient_accumulation_steps: 8
+  warmup_steps: 8
+  lr_scheduler_type: cosine
+  logging_steps: 5
+  save_strategy: epoch
+  eval_strategy: epoch
+  packing: false
+  # Keep the proven d50 trainer path for this run. Unsloth rejects
+  # completion_only_loss=True when SFTTrainer receives a formatting_func.
+  completion_only_loss: false
+  report_to: []
+  seed: 43
+  bf16: true
+
+optimizer:
+  name: adamw_8bit
+  learning_rate: 1.0e-4
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+
+output:
+  dir: models/adapters/${run_name}

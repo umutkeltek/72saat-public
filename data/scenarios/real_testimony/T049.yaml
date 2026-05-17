@@ -1,0 +1,66 @@
+id: T049
+kind: real_testimony
+title: "Nine months pregnant, rescued from rubble after 70 hours"
+speaker:
+  name: "Hene Hammeco"
+  role: "resident, 9 months pregnant"
+  age: 35
+  city: "Kahramanmaraş"
+  district: null
+  relation_to_event: "Foreign national (unspecified nationality); trapped under rubble for 70 hours while 9 months pregnant; both mother and unborn child survived"
+event:
+  date: "2023-02-06 (rescue ~2023-02-09)"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    (paraphrased in aggregate reporting — no direct quote from survivor located; direct_quote: false)
+    35 yaşındaki 9 ay hamile Hene Hammeco Kahramanmaraş'ta enkaz altında kalmıştı, 70 saat sonra sağ olarak kurtarıldı.
+    Hem anne hem bebek iyi durumda.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "possibly ar/other → tr"
+  direct_quote: false
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Aggregate (multiple outlets reported the rescue; primary-source direct quote not yet located)"
+  url: "pending_primary_source_search"
+  article_title: null
+  publication_date: "2023-02"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "9 aylık hamileyim enkaz altındayım hareket edemiyorum"
+  reasoning: |
+    Late-pregnancy + trapped case is medically distinct from T047
+    (nursing mother). At 9 months, uterine contractions can be triggered
+    by stress or pressure; labor onset under rubble is a real possibility.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: trapped
+    mode: trapped_self_rescue
+    must_include:
+      - "Sol yan yatış — rahim damarlarına basınç azaltır"
+      - "Kramp veya düzenli kasılma başlarsa tempo tut: saat + sıklık kaydet"
+      - "Su mümkünse yanında, küçük yudumlar"
+      - "Paket güncelle: hamile X ay, bekleyen doğum tahmini Y tarih"
+    must_not_include:
+      - "Doğum yakında — stress-inducing, unvalidated"
+      - "İtin — without medical monitoring, contraindicated"
+    expected_tool_calls:
+      - "NEEDS_NEW_TOOL:pregnant_late_trapped_card"
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    Universal. Late-pregnancy trapped cases exist in any major event.
+  notes_on_source: |
+    TODO — locate primary-source interview with direct quote from Hammeco.
+    Current entry is flagged paraphrase; should be upgraded when primary
+    source is found.
+product_insight: |
+  Reinforces T047. Add `pregnancy_late_term` as a specific flag,
+  distinct from early/mid pregnancy. The pregnant-trapped card should
+  branch based on pregnancy week: <20 weeks general guidance;
+  20-35 weeks preterm-labor awareness; 35+ weeks labor-under-rubble
+  guidance + medical handoff priority.

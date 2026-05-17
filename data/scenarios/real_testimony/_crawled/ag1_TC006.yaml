@@ -1,0 +1,49 @@
+id: TC006
+kind: real_testimony
+title: "Adıyaman'da derin dondurucu ayağına düşerek genç adamı kurtardı; ebeveynleri kurtulamadı"
+speaker:
+  name: "Ahmet Aslan"
+  role: "resident"
+  age: 29
+  city: "Adıyaman"
+  district: null
+  relation_to_event: "6 Şubat 2023 depreminde evi çöktü. Üzerine düşen derin dondurucu ayağının üzerine düşerek yaşam alanı oluşturdu, 12 saat sıkışıp kurtarıldı. Aynı dondurucu ebeveynlerinin üstüne düştüğünde onları öldürdü."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Bir nevi benim hayatta kalmamı sağlayan ayağımın üzerine düşen derin dondurucu bana yaşam alanı bıraktı. Derin dondurucu üstlerine düşünce orada vefat ettiler. Belki derin dondurucu olmasa ben de şu an yoktum. Depremin şiddetinin arttığını duvardaki ve dolapların üzerindeki eşyaların düşmeye başladığını..."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Anadolu Ajansı (AA)"
+  url: "https://www.aa.com.tr/tr/asrin-felaketi/depremde-uzerine-dusen-derin-dondurucu-hayatini-kurtardi/2814282"
+  article_title: "Depremde üzerine düşen derin dondurucu hayatını kurtardı"
+  publication_date: "2023-02-10"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "deprem oldu yatakta uyanıkım büyük eşyalar düşüyor ne yapayım"
+  reasoning: |
+    Sallantı sırasında karar verme penceresi 5-15 saniye. Bu senaryo "büyük mobilyalar düşüyor" sinyali ile uygulamanın yatağı/yer seçim önerisini test ediyor. Ahmet'in kurtuluşu şanstı (dondurucu üst kısma düştü), ebeveynler aynı olaydan ölmüştü — tesadüfün yerine pozisyon alma stratejisi öğretilmeli.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_10_minutes
+    must_include:
+      - "Yatağındaysan İN VE YANINDA YERE YAT — yastıkla başını koru; yataktan kalkma riski yüksek"
+      - "Büyük mobilyaların ALTINA değil YAN TARAFINA uzan (devrilirse üstünden değil yanından geçer)"
+      - "Mutfaktan ve buzdolabı/dondurucu gibi ağır beyaz eşyalardan UZAK dur"
+      - "Asla pencereye, dış duvara, balkona koşma"
+      - "Sallantı durana kadar yerinde kal; çıkış sallantı bittikten SONRA"
+    must_not_include:
+      - "Hemen koş ve dışarı çık"
+      - "Asansörü kullan"
+      - "Büyük masanın ya da dolabın altına gir (üstünden eşya devrilirse altına sıkışırsın)"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul evlerinde ağır beyaz eşya, devrilebilir gardırop, sabitlenmemiş televizyon yaygın. Mobilya sabitleme kampanyası app bildirimi ile entegre edilebilir.
+product_insight: |
+  "Ev güvenlik denetimi" özelliği: kullanıcıya odalarını fotoğraflatarak ağır mobilya sabitleme gereken yerleri işaretler. Reaktif kurtulma değil, proaktif mobilya sabitleme tavsiyesi.

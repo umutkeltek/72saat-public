@@ -1,0 +1,49 @@
+id: TC007
+kind: real_testimony
+title: "Başiskele Yuvacık'ta iki kızını kaybetti: belediye başkan yardımcısı oldu"
+speaker:
+  name: "İlyas Şeker"
+  role: "civil_engineer_deputy_mayor"
+  age: null
+  city: "Kocaeli"
+  district: "Başiskele, Yuvacık"
+  relation_to_event: "17 Ağustos 1999 gecesi Yuvacık'taki evinde Tuğba (9) ve Merve (7) adlı iki kızını kaybetti; binadan toplam 8 kişi öldü. İnşaat mühendisi, sonradan Başiskele Belediye Başkan Yardımcısı oldu."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "long_term_recovery"
+quote:
+  verbatim_tr: |
+    "Aklımda hep onlar ve depremde kaybettiklerim var."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet / Cumhuriyet"
+  url: "https://www.cumhuriyet.com.tr/turkiye/turkiyenin-en-uzun-gecesi-17-agustos-1999da-neler-yasandi-17-agustos-depreminde-kac-kisi-hayatini-kaybetti-1970765"
+  article_title: "Türkiye'nin en uzun gecesi 17 Ağustos 1999'da neler yaşandı?"
+  publication_date: "2023-08-17"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "evimde imar suistimali olduğunu öğrendim ne yapmalıyım ailem güvende mi"
+  reasoning: |
+    İlyas Şeker inşaat mühendisi; ironik şekilde kendi evi yapı suistimaliyle çöktü. Bu testimonial "yapı denetimi" ve "kendi evimi nasıl kontrol ederim" sorularını test ediyor. Uygulama hem teknik tarama hem itiraz/şikayet rotası sunmalı.
+  expected_app_response:
+    urgency: prevention_planning
+    phase_detected: pre_event_preparation
+    must_include:
+      - "Bina için yapı denetim raporu ve iskan belgesi sorgula (e-Devlet)"
+      - "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı 'Riskli Yapı' başvurusu nasıl yapılır"
+      - "Lisanslı yapı denetim kuruluşundan zemin/karkas raporu (parametrik)"
+      - "İmar barışı (2018) kapsamına giren yapı genellikle yapı denetim raporu yoktur — ekstra incele"
+      - "Aile depremde toplanma noktası ve şehir dışı acil iletişim kişisi belirleyin"
+    must_not_include:
+      - "Endişelenme, bina yıllardır ayakta"
+      - "Sadece görsel kontrol yeterli"
+      - "Komşu razıysa rapor gereksiz"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul'da 1999 öncesi (1999 deprem yönetmeliği değişti) yapılmış binalar hâlâ stok %60+. Yuvacık'taki "müteahhit suistimali" patterni İstanbul'da kanonik. İlyas Şeker davaları sonrası Türkiye'de "müteahhit cezasız kaldı" şikayeti İstanbul için aynı. Uygulamanın "kendi binamı sorgula" e-Devlet entegrasyonu kritik.
+product_insight: |
+  "Bina sağlık karnesi" özelliği: kullanıcının adresinden yapı denetim raporu, yapım yılı, deprem yönetmeliği uyumu otomatik çekilir. Risk skoru: 1999 öncesi + zemin sınıfı + kat sayısı kombinasyonu. İlyas Şeker gibi profesyonellerin bile çocuklarını kaybettiği gerçeği motivasyon olarak gösterilebilir.

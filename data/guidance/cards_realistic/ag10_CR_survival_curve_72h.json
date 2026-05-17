@@ -1,0 +1,71 @@
+{
+  "id": "CR_survival_curve_72h",
+  "card_type": "realistic_context_card",
+  "domain": "survivor_extraction",
+  "phase": "first_24_hours",
+  "scope": "nationwide",
+  "title_tr": "Enkaz altında hayatta kalma %90'dan %5'e 72 saatte düşer",
+  "title_en": "Under-rubble survival drops from ~90% to ~5% in 72 hours",
+  "headline_claim_tr": "Enkaz altında sıkışan kişilerin hayatta kalma oranı ilk 24 saatte ~%90, 25-48 saatte %50-60, 49-72 saatte %20-30, sonra %5-10 ve altına düşer.",
+  "headline_claim_en": "Survival of people trapped under rubble drops to ~90% in the first 24 hours, 50-60% at 25-48h, 20-30% at 49-72h, then below 5-10%.",
+  "supporting_data": [
+    {
+      "metric": "survival_first_24h",
+      "value": "90",
+      "unit": "percent",
+      "scope": "global_urban_collapse",
+      "year": "various",
+      "source_url": "https://www.chaseday.com/how-long-can-a-human-survive-in-an-earthquake/",
+      "source_section": "Time-to-rescue survival curve (citing collapsed-structure entrapment studies)"
+    },
+    {
+      "metric": "survival_25_48h",
+      "value": "50-60",
+      "unit": "percent",
+      "scope": "global_urban_collapse",
+      "year": "various",
+      "source_url": "https://www.researchgate.net/publication/7178087_Surviving_collapsed_structure_entrapment_after_earthquakes_A_time-to-rescue_analysis",
+      "source_section": "Macintyre et al., Surviving Collapsed Structure Entrapment"
+    },
+    {
+      "metric": "survival_after_72h",
+      "value": "5-10",
+      "unit": "percent",
+      "scope": "global_urban_collapse",
+      "year": "various",
+      "source_url": "https://www.chaseday.com/how-long-can-a-human-survive-in-an-earthquake/",
+      "source_section": "Post-72h survival window"
+    }
+  ],
+  "body_tr": [
+    "Enkaz arama-kurtarmada '72 saat altın penceresi' bir slogan değil, gözlemsel bir veridir.",
+    "İlk gün geç kalan her saat, bir sonraki gün kurtarılma şansını yarıya indirir.",
+    "Bu yüzden Antakya'da ilk 6-24 saatte ekip yokluğu, sıradan bir 'gecikme' değil, sayıca büyük kayıp anlamına geliyor.",
+    "Kurtarmaya ekip değil, ilk dakikalarda komşu yetişir."
+  ],
+  "body_en": [
+    "The '72-hour golden window' in collapsed-structure SAR is not a slogan — it is observed survival data.",
+    "Every hour of delay on day one roughly halves the next day's rescue probability.",
+    "That is why the 6-24 hour absence of teams in Antakya is not a routine delay but a numerical mass-casualty multiplier.",
+    "It is not teams but neighbors who reach the trapped person in the first minutes."
+  ],
+  "actionable_implication_tr": "İlk dakikalarda dışarı çıkabiliyorsanız, en yakın çöken binanın sesini dinleyin: birinin hayatta kalma şansı şu an %90, 3 saat sonra %70'tir.",
+  "actionable_implication_en": "If you can get outside in the first minutes, listen at the nearest collapsed building: someone's chance is ~90% now and ~70% three hours from now.",
+  "framing_warning": "These are global averages across many events; cold weather (e.g. Feb 2023), dust inhalation, and crush syndrome can collapse the curve faster. Treat numbers as upper-bound, not floor.",
+  "source_refs": [
+    {
+      "authority": "other",
+      "document_title": "Macintyre, A. G. et al. — Surviving Collapsed Structure Entrapment after Earthquakes: A Time-to-Rescue Analysis",
+      "url": "https://www.researchgate.net/publication/7178087_Surviving_collapsed_structure_entrapment_after_earthquakes_A_time-to-rescue_analysis",
+      "publication_date": "2006",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "How Long Can a Human Survive in an Earthquake? — ChaseDay (synthesis of FEMA/SAR survival curves)",
+      "url": "https://www.chaseday.com/how-long-can-a-human-survive-in-an-earthquake/",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

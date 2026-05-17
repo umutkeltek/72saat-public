@@ -1,0 +1,56 @@
+id: TC006
+kind: real_testimony
+title: "Buse Hasyılmaz trapped 9.5 hours, rescued after live call with minister"
+speaker:
+  name: "Buse Hasyılmaz"
+  role: "resident"
+  age: 22
+  city: "İzmir"
+  district: "Bayraklı"
+  relation_to_event: "She was trapped under debris for 9.5 hours during the İzmir earthquake, maintained contact via phone, and expressed concern for her mother upon rescue."
+event:
+  date: "2020-10-30"
+  name: "2020 İzmir earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Köpekleri salın, ben de kedi sesi çıkartayım, beni bulurlar.
+  direct_quote: true
+  realtime_vs_retrospective: realtime
+source:
+  publication: "Anadolu Agency"
+  url: "https://www.aa.com.tr/tr/turkiye/enkaz-altinda-kalan-buse-9-5-saat-sonra-kurtarildi/2025568"
+  article_title: "Enkaz altındaki Buse 9,5 saat sonra kurtarıldı"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "kedi sesi çıkartırım beni bulurlar"
+  reasoning: |
+    This scenario tests the app's ability to recognize humor as a coping mechanism under stress, the importance of maintaining live communication with trapped individuals, and the need for rapid location sharing via mobile signals. It also highlights the value of encouraging users to keep phones charged and carry power banks during disasters.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Acil ekipler konumunuza yöneliyor"
+      - "Lütfen konumunuzu paylaşın ve sessiz kalın"
+      - "Afet durumunda solunum tekniklerini uygulayın"
+      - "Power bankınızı kontrol edin, telefonunuzu şarj tutun"
+      - "Yardım equipesi ile iletişim kurmaya çalışın"
+    must_not_include:
+      - "Her şey yolunda olacak"
+      - "Sadece bekleyin, yardım gelecek"
+      - "Kendinizi kontrol edin, panik yapmayın"
+istanbul_transferability:
+  notes: |
+    Buse's case demonstrates several Istanbul-critical patterns: (1) phone signals DO sometimes work
+    through debris (TT/Turkcell base stations sometimes survive). Istanbul residents should keep phones
+    charged + carry power banks. (2) Live call with government minister became national catharsis — a
+    sociological precedent for Istanbul: a major collapse will produce live communication with trapped
+    people on national TV. Authorities need protocol for these calls (don't overpromise, maintain calm).
+    (3) The "kedi sesi" joke is iconic — humor under stress correlates with survival. Istanbul training
+    can incorporate humor/composure modeling. (4) Heavy mid-rise on Bayraklı sahil = direct analog to
+    Bakırköy coastal stock and Bahçelievler.
+product_insight: |
+  This testimony reveals the need for a feature that detects live communication from trapped individuals, encourages humor-based coping detection, and reminds users to keep phones charged with power banks.

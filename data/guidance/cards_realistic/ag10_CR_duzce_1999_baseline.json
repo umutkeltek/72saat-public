@@ -1,0 +1,89 @@
+{
+  "id": "CR_duzce_1999_baseline",
+  "card_type": "realistic_context_card",
+  "domain": "mortality_breakdown",
+  "phase": "prepare",
+  "scope": "event:1999-duzce",
+  "title_tr": "Düzce 1999: M7.2, 845 ölü, 12.939 yıkık/ağır hasarlı ev — Gölcük'ten 87 gün sonra",
+  "title_en": "Düzce 1999: M7.2, 845 dead, 12,939 destroyed/severely damaged homes — 87 days after Gölcük",
+  "headline_claim_tr": "12 Kasım 1999 Düzce depremi (M7.2), 17 Ağustos Gölcük depreminden sadece 87 gün sonra patladı: 845 ölü, 4.948 yaralı, 12.939 yıkık ya da ağır hasarlı konut, 2.450 iş yeri.",
+  "headline_claim_en": "The 12 November 1999 Düzce quake (M7.2) struck just 87 days after the Gölcük quake: 845 dead, 4,948 injured, 12,939 destroyed/severely damaged homes, 2,450 businesses lost.",
+  "supporting_data": [
+    {
+      "metric": "deaths",
+      "value": "845",
+      "unit": "people",
+      "scope": "Duzce_total",
+      "year": "1999",
+      "source_url": "https://www.duzce.gov.tr/12-kasim-duzce-depremi",
+      "source_section": "Düzce Valiliği — resmi bilanço"
+    },
+    {
+      "metric": "injuries",
+      "value": "4948",
+      "unit": "people",
+      "scope": "Duzce_total",
+      "year": "1999",
+      "source_url": "https://www.duzce.gov.tr/12-kasim-duzce-depremi",
+      "source_section": "Başbakanlık Kriz Yönetim Merkezi açıklaması"
+    },
+    {
+      "metric": "homes_destroyed_or_severe",
+      "value": "12939",
+      "unit": "homes",
+      "scope": "Duzce_total",
+      "year": "1999",
+      "source_url": "https://www.duzce.gov.tr/12-kasim-duzce-depremi",
+      "source_section": "Yıkık + ağır hasar konut"
+    },
+    {
+      "metric": "businesses_destroyed",
+      "value": "2450",
+      "unit": "businesses",
+      "scope": "Duzce_total",
+      "year": "1999",
+      "source_url": "https://www.duzce.gov.tr/12-kasim-duzce-depremi",
+      "source_section": "İş yeri hasarı"
+    },
+    {
+      "metric": "days_after_golcuk",
+      "value": "87",
+      "unit": "days",
+      "scope": "doublet_sequence",
+      "year": "1999",
+      "source_url": "https://en.wikipedia.org/wiki/1999_D%C3%BCzce_earthquake",
+      "source_section": "Tectonic context"
+    }
+  ],
+  "body_tr": [
+    "Düzce'nin önemi sayılarda değil, zamanlamadadır: Gölcük'ten 87 gün sonra aynı fay sisteminin doğu parçası kırıldı.",
+    "845 ölünün önemli bir kısmı, 17 Ağustos'ta zaten 'hafif hasarlı' raporu almış binalarda yaşıyordu.",
+    "Düzce depremi, 'hafif hasarlı' damgası taşıyan binaların ölüm tuzağı olabileceğini gösterdi.",
+    "Bu nedenle 'hafif hasarlı' raporu olan binadan 1-3 ay boyunca çıkmak, 'biraz çatlak var' olarak okunmamalıdır."
+  ],
+  "body_en": [
+    "Düzce's significance is not the absolute numbers but the timing: 87 days after Gölcük, the eastern segment of the same fault system ruptured.",
+    "A large share of the 845 deaths occurred in buildings that had been tagged 'lightly damaged' after the 17 August quake.",
+    "Düzce showed that 'lightly damaged' is not a safe label — those buildings can become death traps.",
+    "So leaving a 'lightly damaged' building for 1-3 months after a major quake is not 'a bit of a crack' — it is mandatory."
+  ],
+  "actionable_implication_tr": "Ana sarsıntıdan sonra binanız 'hafif hasarlı' bile çıksa, 90 gün boyunca dışarıda (akraba, kira, çadır) kalmayı planlayın — Düzce verisi bu pencerede ikinci büyük sarsıntı olabileceğini gösterir.",
+  "actionable_implication_en": "Even if your building is tagged 'lightly damaged' after a major quake, plan to stay outside it for 90 days (relatives, rental, tent) — Düzce data shows a second large shock is possible inside that window.",
+  "framing_warning": "The '87 days' is a single historic data point, not a recurrence pattern; the lesson is duration of caution, not a deterministic interval.",
+  "source_refs": [
+    {
+      "authority": "other",
+      "document_title": "T.C. Düzce Valiliği — 12 Kasım Düzce Depremi (resmi bilanço)",
+      "url": "https://www.duzce.gov.tr/12-kasim-duzce-depremi",
+      "publication_date": "1999",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "1999 Düzce earthquake — Wikipedia (USGS/KOERI sourced)",
+      "url": "https://en.wikipedia.org/wiki/1999_D%C3%BCzce_earthquake",
+      "publication_date": "1999-11-12",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "CC_group_coord_vacate_rubble_meb",
+  "card_type": "static_safety_card",
+  "domain": "group_coord",
+  "phase": "first_hour",
+  "title_tr": "Enkaz alanını ekiplere bırakın — üzerinde yürümeyin",
+  "title_en": "Vacate the rubble for rescue teams — do not walk on it",
+  "steps_tr": [
+    "Ekipler geldiği zaman yardım hizmetlerinin etkin yürütülebilmesi için görevlileri gereksiz yere meşgul etmeyin ve arama kurtarma çalışmalarının yapıldığı enkaz alanlarını boşaltın.",
+    "Beton yığınının altında bir insan olduğunu düşünün. Üstünde bilinçsizce dolaşan bir insan yüzünden beton hareket ederse altındaki insan hayatını kaybedebilir veya sakat kalabilir.",
+    "Enkaz altında kalan afetzedenin sesinin duyulup kurtarılabilmesi için enkaz bölgesinin görevlilere terk edilmesi gerekir.",
+    "Afet ve acil durumlarda trafiği meşgul etmeyin.",
+    "Söylentilere kulak vermeyin, doğru bilgiyi yetkililerden alın."
+  ],
+  "steps_en": [
+    "When rescue teams arrive, do not distract personnel unnecessarily and clear the rubble areas where search and rescue is in progress so that aid services can run effectively.",
+    "Assume there is a person under that concrete heap. If a concrete block moves because someone walks on it carelessly, the person trapped underneath can die or be permanently injured.",
+    "For a trapped survivor's voice to be heard and rescued, the rubble area must be vacated and left to the rescue personnel.",
+    "During disasters and emergencies, do not block traffic.",
+    "Do not listen to rumours; get correct information from the authorities."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Afetler ve Afetlerden Korunma Bilinci Eğitici Eğitimi El Kitabı 2019 (MEB / AFAD ortak yayını)",
+    "url": "https://ogm.meb.gov.tr/meb_iys_dosyalar/2020_12/02210452_Afetler_ve_Afetlerden_Korunma_Bilinci_EYitici_EYitimi_El_KitabY.pdf",
+    "publication_date": "2019-01-01",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Sayfa 13 — Güvenli davranış şekilleri"
+  },
+  "applies_when": [
+    "bystander arrives at a rubble area after collapse",
+    "search and rescue teams are working or expected",
+    "multiple people trapped — silence needed for acoustic detection"
+  ],
+  "do_not_use_when": [
+    "no SAR present, no equipment, and a survivor's voice is audible right at the surface — light extrication may be appropriate by trained civilians only"
+  ],
+  "evidence_note": "Verbatim from the 2019 MEB/AFAD joint trainer-of-trainers handbook on disaster awareness. The protocol is explicit: walking on rubble destabilises voids and kills trapped survivors. SAR teams need acoustic silence to locate buried voices/taps."
+}

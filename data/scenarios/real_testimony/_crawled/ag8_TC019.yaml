@@ -1,0 +1,51 @@
+id: TC019
+kind: real_testimony
+title: "Adıyaman denizci: 'Bu deprem yüzünden ailemden 10 kişi kaybettik'"
+speaker:
+  name: "Burak (anonim)"
+  role: "resident"
+  age: null
+  city: "Adıyaman"
+  district: "Adıyaman merkez"
+  relation_to_event: "Denizci. 6 Şubat 2023 depreminde ailesinden 10 kişi öldü, dahil annesinin kızkardeşi ve onun erkek kardeşinin ailesi. Aile için yeni ev kiralayacak parayı kazanmak için denize geri dönmeyi planlıyor. İsmi gizli (Concern USA röportajı)."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "aftermath_72h_plus"
+quote:
+  verbatim_tr: |
+    "Bu deprem yüzünden ailemden 10 kişi kaybettik — annemin kız kardeşi ve onun erkek kardeşinin ailesi dahil. Yeni bir ev kiralamamız için yeterli para kazanmak için denize geri döneceğim ve çalışacağım."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "Concern Worldwide US"
+  url: "https://concernusa.org/news/the-harrowing-stories-of-turkeys-earthquake-survivors/"
+  article_title: "The Harrowing Stories of Turkey's Earthquake Survivors"
+  publication_date: "2023-02-13"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "evimi kaybettim ailem perişan iş bulup geri dönmeliyim ne yapayım"
+  reasoning: |
+    Erkek baş + maddi sorumluluk + çoklu aile kaybı + işe dönüş baskısı. Burak'ın profili — yas zamanı verilmeden iş hayatına dönme zorlaması yaygın bir kalıp. Uygulamanın "yas hakkı + maddi destek bilgisi" dengesini sunması gerek.
+  expected_app_response:
+    urgency: prepare
+    phase_detected: aftermath_72h_plus
+    must_include:
+      - "Yas için en az 2 hafta zaman tanı — çabuk işe dönüş ileride çöküşe sebep olur"
+      - "Devlet destekleri: e-Devlet 'Afet İşsizlik Ödeneği', SYDV 'Acil Sosyal Yardım', AFAD konut destek"
+      - "İş yerine deprem nedeniyle 90 gün izin yasal hak (4857/25-III) — işverene bildir"
+      - "Aile büyüklerin yas sürecinde destek için: 182 + ALO 183"
+      - "İletişim koparma — uzaktayken günlük 1 telefon aile bağını korur"
+    must_not_include:
+      - "Hemen çalış para kazan unutursun"
+      - "Devlet desteği yok güvenme"
+      - "Aileni geride bırak iş bul"
+istanbul_transferability:
+  notes: |
+    Yüksek. İstanbul'da büyük deprem sonrası aile geçindirme baskısı + iş yerinin de yıkılmış olması ciddi bir çelişki yaratacak. Devlet destekleri kayıt sistemleri çökmüş olabilir. Uygulamanın e-Devlet + AFAD + SYDV başvuru rehberi sunması kritik.
+product_insight: |
+  "Maddi Destek Asistanı": kullanıcının durumu (ev yıkık, iş kayıp, aile kayıp) girilince ona uygun resmi destekler listelenir, başvuru linkleri/formları offline tutulur. Yasal hak kartları (afet izni, kira yardımı, vergi muafiyeti) öncelikli görünür. İş güvenli dönüş takvimi: travma uzmanı önerisi + maddi durum dengelemesi.

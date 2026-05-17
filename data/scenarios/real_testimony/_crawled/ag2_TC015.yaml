@@ -1,0 +1,45 @@
+id: TC015
+kind: testimony
+title: "Cevriye Döşyılmaz: woke under rubble, navy sky, snow on face, Ebrar Sitesi"
+speaker:
+  name: "Cevriye Döşyılmaz"
+  role: "Earthquake survivor"
+  age: null
+  city: "Kahramanmaraş"
+  district: "Ebrar Sitesi"
+  relation_to_event: "Survivor — trapped under rubble"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "immediately post-impact / under rubble"
+quote:
+  verbatim_tr: "Gözümü açtığımda gökyüzünü gördüm. Lacivertti, yüzüme kar yağıyordu. İlk defa polis memuru geldi ve 'Teyze ben bir şey yapamam üzerinde kolon var' dedi."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (3 years, at memorial)"
+source:
+  publication: "Serbestiyet"
+  url: "https://serbestiyet.com/haberler/6-subat-depremlerinin-ucuncu-yil-donumu-sabaha-karsi-sessiz-ve-huzunlu-anmalar-231182/"
+  article_title: "6 Şubat depremlerinin üçüncü yıl dönümü: Sabaha karşı sessiz ve hüzünlü anmalar"
+  publication_date: "2026-02-06"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "Enkazda yatıyorum üstümde kolon var ekipler ne yapacak"
+  reasoning: "Trapped survivor with column/beam on body, partially exposed, awaiting heavy-lifting rescue"
+  expected_app_response:
+    urgency: "critical"
+    phase_detected: "trapped — heavy-element compression"
+    must_include:
+      - "If a column or beam is on you, do NOT let anyone lift it without coordinated technical rescue — sudden release causes Crush Syndrome (potassium surge → cardiac arrest within minutes)"
+      - "Ask responders specifically for USAR ekibi with hydraulic spreader and IV access — single-team firefighters lack this equipment"
+      - "If you have IV-line access before extraction: insist responders start saline drip BEFORE lifting; this prevents post-release renal failure"
+      - "Keep the compressed limb cold (snow, cold pack, water bottle) — slows muscle breakdown until rescue"
+      - "Stay still and quiet; movement under compression releases more toxins. Conserve body heat with blanket on exposed parts; hypothermia accelerates death"
+      - "If sky is visible: use bright cloth/anything as marker so K9/drone teams locate you faster"
+    must_not_include:
+      - "Encouragement to push or wriggle out"
+      - "Advice that any rescuer should attempt single-person column removal"
+istanbul_transferability:
+  notes: "Crush syndrome is the #2 killer after pulmonary trauma in earthquake casualties. Istanbul ER/USAR capacity will be overwhelmed; pre-event tagging of column-trapped victims matters."
+product_insight: "App must include 'column/beam on me' decision branch — different from 'pinned by debris.' Should auto-flag this to dispatch as 'crush syndrome risk, USAR needed.'"

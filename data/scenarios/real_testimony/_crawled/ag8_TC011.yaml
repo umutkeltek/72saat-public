@@ -1,0 +1,51 @@
+id: TC011
+kind: real_testimony
+title: "80 yaşında Rustem: 'Hayatımı kaybettim, kim bakacak bana?'"
+speaker:
+  name: "Rustem Kutlu"
+  role: "resident"
+  age: 80
+  city: "Kahramanmaraş"
+  district: "Kahramanmaraş merkez"
+  relation_to_event: "80 yaşındaki yaşlı, 6 Şubat 2023 depreminde evini ve yakınlarını kaybetti, bakım/destek bulamadı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "aftermath_72h_plus"
+quote:
+  verbatim_tr: |
+    "Hayatımı kaybettim. Şimdi bana kim bakacak?"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "Middle East Eye"
+  url: "https://www.middleeasteye.net/news/earthquake-devastates-lives-and-dreams-brings-uncertainty"
+  article_title: "Turkey earthquake: Survivors recount the night the earth shook and devastated lives"
+  publication_date: "2023-02-12"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "yaşlıyım yalnızım ailem öldü ilaçlarım bitti ne yapacağım"
+  reasoning: |
+    Yaşlı + izole + ilaç krizi + yas kombinasyonu. Çok yüksek vulnerability profili. Uygulamanın özellikle 65+ kullanıcılar için basitleştirilmiş arayüz + yakın destek ağı oluşturması gerekiyor. Kronik ilaç yönetimi (hipertansiyon, diyabet) deprem sonrası ölüm nedeni #2.
+  expected_app_response:
+    urgency: critical
+    phase_detected: aftermath_72h_plus
+    must_include:
+      - "AFAD 122 yaşlı destek hattı — telefon edemiyorsan SMS at, ücretsiz"
+      - "İlaç krizi için en yakın AFAD sağlık çadırı/eczane harita üzerinde"
+      - "Yalnız kalma — komşundan/herhangi yetişkinden yanına gelmesini iste"
+      - "Yedek ilaç listesi (reçete fotoğrafı varsa) sağlık personeline göster"
+      - "Aile/yakın yoksa Kızılay yaşlı bakım kayıt: 168"
+    must_not_include:
+      - "Tek başına ilaç değiştir"
+      - "Bekle ailen seni bulur"
+      - "Hastaneye git tıkalı yolda"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul'da 65+ yaş 2 milyondan fazla, çoğu yalnız yaşıyor. Kronik hastalık yönetimi, ilaç tedariki, mobilite kısıtlılığı — özel rehberlik gereken bir profil. Asansörsüz binalarda tahliye, refakatçi bulma, hastane-eczane ulaşımı kritik.
+product_insight: |
+  "Yaşlı Modu": kullanıcı 65+ ise (veya bakım vereni tarafından kayıt edildiyse), arayüz büyütülmüş, sesli rehberlik, ilaç listesi entegrasyonu, otomatik acil kişi bildirimi. "Yakın Gönüllü Eşleştirme": çevredeki genç kullanıcı yaşlıyı ziyaret edip ihtiyaçlarını rapor edebilir. Reçete fotoğrafı önceden yüklenebilir, deprem sonrası eczane personeli okuyabilir.

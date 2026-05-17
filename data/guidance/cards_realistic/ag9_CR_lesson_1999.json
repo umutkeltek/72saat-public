@@ -1,0 +1,105 @@
+{
+  "id": "CR_lesson_1999",
+  "card_type": "realistic_context_card",
+  "domain": "mortality_projection",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "1999 Kocaeli: 17.480 ölü, 285.211 ağır hasarlı bina — Marmara fayının doğu yarısı",
+  "title_en": "1999 Kocaeli: 17,480 dead, 285,211 severely damaged buildings — eastern half of Marmara fault",
+  "headline_claim_tr": "17 Ağustos 1999 Kocaeli depremi (Mw 7.4) Marmara fayının DOĞU yarısını kırdı; 17.480 ölü, 285.211 ağır hasarlı bina yarattı. Batı yarısı (İstanbul'a yakın) hâlâ stres altında.",
+  "headline_claim_en": "The 17 August 1999 Kocaeli earthquake (Mw 7.4) ruptured the EASTERN half of the Marmara fault; killed 17,480 and severely damaged 285,211 buildings. The western half (close to Istanbul) remains stressed.",
+  "supporting_data": [
+    {
+      "metric": "1999 Kocaeli resmi can kaybı",
+      "value": "17480",
+      "unit": "kişi (resmi)",
+      "scope": "Marmara doğu, 7 il",
+      "year": "1999-08-17",
+      "source_url": "https://en.wikipedia.org/wiki/1999_%C4%B0zmit_earthquake",
+      "source_section": "Wikipedia, AFAD/Boğaziçi rakamları"
+    },
+    {
+      "metric": "1999 ağır hasarlı bina",
+      "value": "285211",
+      "unit": "konut + işyeri",
+      "scope": "Marmara doğu",
+      "year": "1999",
+      "source_url": "https://en.wikipedia.org/wiki/1999_%C4%B0zmit_earthquake",
+      "source_section": "AFAD raporları"
+    },
+    {
+      "metric": "1999 Avcılar - epicenter mesafesi",
+      "value": "~90",
+      "unit": "km",
+      "scope": "Avcılar",
+      "year": "1999",
+      "source_url": "https://www.researchgate.net/publication/240777041_Site_Effects_in_Avcilar_West_of_Istanbul_Turkey_from_Strong_and_Weak-Motion_Data",
+      "source_section": "USGS-KOERI ölçüm"
+    },
+    {
+      "metric": "1900-2023 Türkiye'de toplam ağır hasarlı bina",
+      "value": "554365",
+      "unit": "bina (155 deprem)",
+      "scope": "Türkiye",
+      "year": "1900-2023",
+      "source_url": "https://downloads.ctfassets.net/dq9b2d58kdrp/1lsNnDpzg2mqZAmTMAnnUH/2ce5ba429dda2c2f2f3bcccea2e83292/Deprem_Ara_t_rma_Komisyon_Raporu_2023.pdf",
+      "source_section": "TBMM Deprem Araştırma Komisyonu Raporu 2023"
+    },
+    {
+      "metric": "1900-2023 Türkiye'de toplam ölüm",
+      "value": "92463",
+      "unit": "kişi",
+      "scope": "Türkiye",
+      "year": "1900-2023",
+      "source_url": "https://downloads.ctfassets.net/dq9b2d58kdrp/1lsNnDpzg2mqZAmTMAnnUH/2ce5ba429dda2c2f2f3bcccea2e83292/Deprem_Ara_t_rma_Komisyon_Raporu_2023.pdf",
+      "source_section": "TBMM Komisyon Raporu 2023"
+    },
+    {
+      "metric": "2023 Şubat Maraş çift depremi can kaybı",
+      "value": ">53000",
+      "unit": "kişi",
+      "scope": "11 il, Türkiye",
+      "year": "2023-02-06",
+      "source_url": "https://www.preventionweb.net/news/april-2025-magnitude-62-earthquake-near-istanbul-highlights-strengths-and-weaknesses-seismic",
+      "source_section": "PreventionWeb / AFAD"
+    }
+  ],
+  "body_tr": [
+    "1999 İzmit depremi Türkiye'nin modern deprem öncelik tanımına başladığı andı. Avcılar 90 km uzakta olmasına rağmen yıkıldı — zemin amplifikasyonu.",
+    "Marmara fayı 'gerilim biriktirme' davranışı gösterir: doğu yarısı 1999'da kırıldı, batı yarısı (İstanbul'a 20-30 km) hâlâ kırılmadı. Stres orada birikiyor.",
+    "TBMM Komisyon raporu (2023): Türkiye 1900'den bu yana 92.463 deprem ölüsü kaybetti. 2023 Maraş depremi sonrası 1900 öncesi yapılmış, yeni inşa edilmiş ya da imar affı almış binaların hepsi yıkıldı — yönetmelik tek başına yeterli değil, denetim eksikti.",
+    "İstanbul senaryosu (14.150 ölü, 48.000 yıkık bina) Maraş'tan küçüktür — ama yoğun nüfus + alt yapı yetersizliği nedeniyle 72 saatlik kaos çok daha büyük olur."
+  ],
+  "body_en": [
+    "1999 İzmit was the moment Turkey began modern earthquake-priority planning. Avcılar collapsed despite being 90 km away — soil amplification.",
+    "The Marmara fault accumulates strain: the eastern half ruptured in 1999, the western half (20-30 km from Istanbul) has not. Stress is accumulating there.",
+    "TBMM Commission (2023): Turkey has lost 92,463 to earthquakes since 1900. After the 2023 Maraş quake, pre-1900 buildings, newly built, AND zoning-amnesty buildings all collapsed — code alone isn't enough, inspection was the missing piece.",
+    "Istanbul scenario (14,150 dead, 48,000 buildings) is smaller than Maraş — but dense population + weak infrastructure make the 72-hour chaos far larger."
+  ],
+  "actionable_implication_tr": "1999 sonrası 'yapı denetim şirketi' sistemi geldi. Binan 2001-2007 arası inşa edildiyse hangi yapı denetim şirketinin denetlediğini öğren — sicili e-Devlet'te açık.",
+  "actionable_implication_en": "After 1999, building inspection companies were introduced. If your building was built 2001-2007, find out which inspection firm signed off — the registry is public on e-Devlet.",
+  "framing_warning": "Historical data is observed; future projections involve uncertainty. The fault stress argument is geological, not statistical.",
+  "source_refs": [
+    {
+      "authority": "AFAD / Boğaziçi KOERI / Wikipedia",
+      "document_title": "1999 İzmit earthquake summary",
+      "url": "https://en.wikipedia.org/wiki/1999_%C4%B0zmit_earthquake",
+      "publication_date": "1999",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "TBMM",
+      "document_title": "Deprem Araştırma Komisyonu Raporu 2023",
+      "url": "https://downloads.ctfassets.net/dq9b2d58kdrp/1lsNnDpzg2mqZAmTMAnnUH/2ce5ba429dda2c2f2f3bcccea2e83292/Deprem_Ara_t_rma_Komisyon_Raporu_2023.pdf",
+      "publication_date": "2023-04",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "PreventionWeb / UNDRR / AFAD",
+      "document_title": "April 2025 magnitude 6.2 earthquake near Istanbul highlights strengths and weaknesses",
+      "url": "https://www.preventionweb.net/news/april-2025-magnitude-62-earthquake-near-istanbul-highlights-strengths-and-weaknesses-seismic",
+      "publication_date": "2025",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

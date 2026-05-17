@@ -1,0 +1,49 @@
+id: TC015
+kind: real_testimony
+title: "Kahramanmaraş'ta Ensar 17 yaşında enkazdan çıkarken kurtarıcının sesini hiç unutmadı"
+speaker:
+  name: "Ensar Taşhan"
+  role: "resident"
+  age: 17
+  city: "Kahramanmaraş"
+  district: "Dulkadiroğlu (Yenişehir Mah.)"
+  relation_to_event: "6 Şubat 2023 depreminde anne, baba ve oğul aynı binanın enkazında kaldı, Kızılay ekipleri kurtardı. 3. yıl dönümünde kurtarıcılarıyla buluştu."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "İlk çıktığımda Ömer ağabeyin sesini duymuştum... Ömer ağabeyin sesi, sürekli kulağımda yankılandı ve çok mutlu olmuştum."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Anadolu Ajansı (AA)"
+  url: "https://www.aa.com.tr/tr/6-subat-depremlerinin-ucuncu-yili/-depremzede-ensar-tashan-ve-ailesi-kendilerini-hayata-baglayan-kizilay-ekibiyle-bulustu/3821074"
+  article_title: "Depremzede Ensar Taşhan ve ailesi, kendilerini hayata bağlayan Kızılay ekibiyle buluştu"
+  publication_date: "2026-02-05"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "kurtarıcının sesini duyuyorum nasıl cevap vereyim panik yapmamalı mıyım"
+  reasoning: |
+    Kurtarıcı sesi duyulduğunda kurtarıcı protokolü kritik. Ensar'ın deneyimi: kurtarıcı sesi PSİKOLOJİK ankor oluyor. Bu duyguyu protokole çevirmek: ses duyduğunda ne yapılır (pozisyon koru, talimat dinle, cevap ver).
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Kurtarıcı sesi duyulduğunda: 'Buradayım, [yaşın], [sayı] kişiyiz' deyip sessiz kal — onun talimatını dinle"
+      - "Pozisyonunu değiştirme — kurtarıcılar molozu nereden açacaklarını planlıyor"
+      - "Toz inhalasyonuna karşı bir bezle yüzünü kapat, ama nefes alabildiğinden emin ol"
+      - "Hareket etmeyi gerektiren durum varsa önce kurtarıcıya sor (sıkışmış uzuv kontrolü)"
+      - "Diğer sıkışmış kişileri kurtarıcıya bildir — sayı, konum, yaşam belirtisi"
+    must_not_include:
+      - "Heyecanla pozisyon değiştir, çıkmaya çalış"
+      - "Sürekli bağırarak konuş"
+      - "Diğer sıkışmış kişiler hakkında bilgi vermeyi unut"
+istanbul_transferability:
+  notes: |
+    Maksimum. İstanbul'da AFAD/Kızılay/UMKE/itfaiye sahaya hızlı ulaşacak ama tahliye haftalarca sürebilir. Kurtarıcıyla iletişim protokolü her İstanbullu için hayati öğreti.
+product_insight: |
+  "Kurtarıcı Geldi" tek-tuş aktivasyonu: uygulamanın simple status raporu (yaşam sinyali, kaç kişi, hangi yaralı), kurtarıcıya QR/Bluetooth ile iletilebilir. Voice komut Türkçe destek.

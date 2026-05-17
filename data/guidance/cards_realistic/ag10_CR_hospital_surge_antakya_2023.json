@@ -1,0 +1,96 @@
+{
+  "id": "CR_hospital_surge_antakya_2023",
+  "card_type": "realistic_context_card",
+  "domain": "medical_surge",
+  "phase": "first_24_hours",
+  "scope": "district:Antakya",
+  "title_tr": "Antakya 2023: Hastane yatak kapasitesi yarıya düştü, yaralılar başka illere sevk edildi",
+  "title_en": "Antakya 2023: Hospital bed capacity halved, casualties evacuated to other provinces",
+  "headline_claim_tr": "6 Şubat 2023 sonrasında Hatay'da hastanelerin önemli bir kısmı hasar gördü; ana binaların acil servisi 30 yataklı genel servise dönüştürüldü, yaralılar başka illere transfer edilmek zorunda kaldı. TTB raporlarına göre hastane yatak kapasitesi deprem-öncesinin yarısına indi.",
+  "headline_claim_en": "After 6 February 2023, a major share of Hatay's hospitals was damaged; main-building emergency departments were converted into 30-bed general wards and casualties had to be evacuated to other provinces. Per TTB reports, total bed capacity dropped to about half the pre-quake level.",
+  "supporting_data": [
+    {
+      "metric": "field_hospitals_set_up",
+      "value": "77",
+      "unit": "field_hospitals",
+      "scope": "10_provinces",
+      "year": "2023",
+      "source_url": "https://www.yenisafak.com/sahra-hastanesi-nedir-deprem-bolgesinde-sahra-hastaneleri-nerelerde-kac-adet-kuruldu-h-4505994",
+      "source_section": "Bakanlık açıklaması"
+    },
+    {
+      "metric": "kocaeli_field_hospital_patients_served",
+      "value": "12500",
+      "unit": "patients",
+      "scope": "Hatay_Kocaeli_field_hospital",
+      "year": "2023",
+      "source_url": "https://www.aa.com.tr/tr/asrin-felaketi/hatayda-kurulan-kocaeli-hastanesi-12-bin-500-afetzedenin-yarasini-sardi/2860130",
+      "source_section": "AA — operational summary"
+    },
+    {
+      "metric": "antakya_container_hospital_beds",
+      "value": "54",
+      "unit": "beds",
+      "scope": "Antakya_container_hospital",
+      "year": "2023",
+      "source_url": "https://www.gebzeyenigun.com/antakya-da-sahra-hastanesi-kuruluyor/61054/",
+      "source_section": "Konteyner hastane kurulum"
+    },
+    {
+      "metric": "bed_capacity_drop",
+      "value": "~50",
+      "unit": "percent",
+      "scope": "Hatay_overall",
+      "year": "2023",
+      "source_url": "https://www.ttb.org.tr/userfiles/files/1ayraporu.pdf",
+      "source_section": "TTB 1. Ay Raporu — hastane kapasite"
+    },
+    {
+      "metric": "healthcare_worker_deaths",
+      "value": "448",
+      "unit": "people",
+      "scope": "Turkey_total",
+      "year": "2023",
+      "source_url": "https://www.ttb.org.tr/haber_goster.php?Guid=00c350f4-e4bc-11ef-bf7d-d35b4c6b34c4",
+      "source_section": "TTB-SES 2. Yıl Raporu Yönetici Özeti"
+    }
+  ],
+  "body_tr": [
+    "Antakya'da deprem hastane binalarına da vurdu; ana yapıların acil servisleri yatak kapasitesi 30'a indirilmiş ortak servislere dönüştü.",
+    "10 ilde toplam 77 sahra hastanesi kuruldu; Hatay'daki Kocaeli sahra hastanesi tek başına 12.500 hastaya hizmet verdi.",
+    "Buna rağmen TTB 1. ay raporu hastane yatak kapasitesinin depremin yarısına düştüğünü, yoğun bakım hastalarının 1-2 gün acil serviste beklediğini kayıt altına aldı.",
+    "Hatay'da sağlık personeli de büyük kayıp verdi: ülke çapında 448 sağlık çalışanı (101'i hekim) hayatını kaybetti."
+  ],
+  "body_en": [
+    "In Antakya the quake also struck hospitals; main-building emergency departments were converted into 30-bed shared wards.",
+    "Across 10 provinces, 77 field hospitals were set up; the Kocaeli field hospital in Hatay alone served 12,500 patients.",
+    "Even so, the TTB's 1-month report records hospital bed capacity dropping to roughly half of pre-quake, with ICU patients waiting 1-2 days in emergency departments.",
+    "Health workers themselves took heavy losses in Hatay: nationally, 448 healthcare workers (101 physicians) died."
+  ],
+  "actionable_implication_tr": "Aileniz için 'normalde X hastanesine gideriz' planını silin; ilk yardım çantanızı 7 gün boyunca hastane olmadan idare edecek şekilde derinleştirin (yara temizliği, sıkıştırıcı bandaj, ATB kremi, kişisel ilaçların 30 günlük yedeği).",
+  "actionable_implication_en": "Delete the 'we normally go to hospital X' plan; deepen your first-aid kit to cover 7 days without hospital access (wound cleaning, compression bandages, antibiotic ointment, 30-day reserve of personal medications).",
+  "framing_warning": "Pre-quake bed counts for Hatay are not uniformly published per facility; '~50% drop' is the TTB summary, not a precise audit. Treat as direction not micro-decimal.",
+  "source_refs": [
+    {
+      "authority": "TTB",
+      "document_title": "6 Şubat 2023 Kahramanmaraş ve 20 Şubat 2023 Hatay Depremleri 1. Ay Raporu — Türk Tabipleri Birliği",
+      "url": "https://www.ttb.org.tr/userfiles/files/1ayraporu.pdf",
+      "publication_date": "2023-03",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "TTB",
+      "document_title": "TTB-SES Şubat 2023 Depremleri 2. Yıl Raporu Yönetici Özeti",
+      "url": "https://www.ttb.org.tr/haber_goster.php?Guid=00c350f4-e4bc-11ef-bf7d-d35b4c6b34c4",
+      "publication_date": "2025-02",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "Hatay'da kurulan Kocaeli Hastanesi 12 bin 500 afetzedenin yarasını sardı — Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/asrin-felaketi/hatayda-kurulan-kocaeli-hastanesi-12-bin-500-afetzedenin-yarasini-sardi/2860130",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

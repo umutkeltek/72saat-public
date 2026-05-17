@@ -1,0 +1,49 @@
+id: TC025
+kind: real_testimony
+title: "Adapazarı'da Duygu 18 yaşında: 'Hayatımız depremden önce ve sonra olarak ikiye bölündü'"
+speaker:
+  name: "Duygu Yirikoğlu"
+  role: "resident"
+  age: 18
+  city: "Sakarya"
+  district: "Adapazarı"
+  relation_to_event: "17 Ağustos 1999 Marmara depreminde 18 yaşındaydı; Adapazarı'da yaşadı, 23 yıl sonra hayatının ikiye bölündüğünü anlattı."
+event:
+  date: "1999-08-17"
+  name: "17 August 1999 İzmit (Gölcük/Marmara) earthquake (Mw 7.6)"
+  phase: "day_2_plus"
+quote:
+  verbatim_tr: |
+    "Hayatımız depremden önce ve sonra olarak ikiye bölündü."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Cumhuriyet"
+  url: "https://www.cumhuriyet.com.tr/yazi-dizileri/17-agustos-depreminin-yiktigi-kentlerde-yasayan-yurttaslar-23-yildir-sesimizi-duyan-olmadi-1970930"
+  article_title: "17 Ağustos depreminin yıktığı kentlerde yaşayan yurttaşlar: 23 yıldır sesimizi duyan olmadı"
+  publication_date: "2022-08-18"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "deprem oldu hayatım bitti her şey değişti uyku tutmuyor"
+  reasoning: |
+    Akut deprem sonrası uzun vadeli yaşam değişikliği başlangıç anı — ilk haftalar travmatik adapte gerekiyor. App, krizden uzun dönem kazanıma götüren çerçeve sağlayabilmeli (uyku rutini, beslenme, sosyal destek).
+  expected_app_response:
+    urgency: monitor
+    phase_detected: day_2_plus
+    must_include:
+      - "İlk 7 gün: uyku yetersizliği normal — gündüz 20 dakika ara/uyu, uzun şekerleme yok"
+      - "Su + protein öncelik — açlık değil kaygı ile yemek hissi olabilir"
+      - "1-2 güvenilir kişi seç, onlarla günlük sesli iletişim kur"
+      - "Sosyal medya tüketimini kısıtla — afet görüntüleri travmayı yeniden tetikler"
+      - "Bir hafta sonra hâlâ uyku yok / yemek yok / panik atak varsa ALO 182 Psikolojik Destek"
+    must_not_include:
+      - "İhtiyaçlarını bastır, devam et"
+      - "Şokunu paylaşma, kendi kendine atlat"
+      - "Uyumak için alkol al"
+istanbul_transferability:
+  notes: |
+    Maksimum. İstanbul'da Marmara depremi sonrası 8+ milyon kişide akut stres reaksiyonu öngörülüyor. Uzun dönem psikososyal destek kritik.
+product_insight: |
+  "İyileşme Yolu": deprem sonrası ilk 30 gün için günlük protokol (uyku, su, sosyal kontak, ekran kullanımı). Haftalık check-in soruları, ALO 182'ye eşik aşıldığında otomatik bağlantı.

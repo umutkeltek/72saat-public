@@ -1,0 +1,44 @@
+id: TC012
+kind: testimony
+title: "Nesrin Burç Deli: women's cooperative rebuilding Defne after the quake"
+speaker:
+  name: "Nesrin Burç Deli"
+  role: "Defne Women's Cooperative member"
+  age: null
+  city: "Hatay"
+  district: "Defne"
+  relation_to_event: "Survivor and community rebuilder"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "post-impact (3-year retrospective)"
+quote:
+  verbatim_tr: "Güçlü olmak bir tercih değildi, hayatta kalmanın tek yoluydu. Bize sık sık 'umudunuzu nasıl korudunuz' diye soruyorlar. Ama umutsuz kalmaya zamanımız olmadı ki. Sadece bina yapmakla hayat kurulmuyor. Görünmemek insanı çok kırıyor. Ürettiğiniz görülmüyor, emeğiniz görülmüyor."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (3 years)"
+source:
+  publication: "bianet"
+  url: "https://bianet.org/haber/devlet-yoktu-depremin-yiktigi-hayatlari-kadinlar-sirtladi-316389"
+  article_title: "Devlet yoktu, depremin yıktığı hayatları kadınlar sırtladı"
+  publication_date: "2026-02-06"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "Depremden sonra mahallemde dayanışma örgütlemek istiyorum nasıl başlarım"
+  reasoning: "Survivor moving from individual coping to collective recovery"
+  expected_app_response:
+    urgency: "low"
+    phase_detected: "recovery (weeks-months post-event)"
+    must_include:
+      - "Start with a single concrete task others can join: hot food for one street, a children's play hour, debris-area cleanup. Concrete > general 'help'"
+      - "Register as a women's/neighborhood kooperatif via Esnaf ve Sanatkârlar Odası — kooperatif status unlocks municipal contracts and KOSGEB credit"
+      - "Document everything from day 1 with photos and a log — funders and press will need it; verbal accounts get questioned later"
+      - "Coordinate with existing local mukhtar before any state body — mukhtars route resources faster than ministries in disaster zones"
+      - "Schedule one rest day per week for the organizers — burnout collapses initiatives within 6 months; you cannot pour from an empty cup"
+    must_not_include:
+      - "Suggestion to wait for state coordination"
+      - "Advice to make the initiative dependent on a single charismatic leader"
+istanbul_transferability:
+  notes: "Istanbul has stronger pre-existing civil-society networks (kent dayanışma, mahalle meclisleri) than Hatay had. Cooperative model is directly portable; legal framework is national."
+product_insight: "App needs a 'community organizer' track activated days 7+, distinct from individual survival. Should map nearest active kooperatif/dernek and surface concrete first-task templates."

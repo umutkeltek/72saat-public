@@ -1,0 +1,49 @@
+id: TC014
+kind: real_testimony
+title: "Çınarcık'ta tsunami korkusu: sahile koştular"
+speaker:
+  name: "Aysel Çiçek"
+  role: "resident"
+  age: 19
+  city: "Yalova"
+  district: "Çınarcık (sahil)"
+  relation_to_event: "17 Ağustos 1999 gecesi 19 yaşındayken Çınarcık'taydı; tsunami korkusuyla sahile koştular; uzun süre psikolojik etki yaşadı."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "first_minutes"
+quote:
+  verbatim_tr: |
+    "Bu psikolojiyi kimse bilmediği için yalnızlaşıyorsunuz."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar (Kelebek)"
+  url: "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/1999-marmara-depremini-yasayanlar-o-gunleri-anlatti-ve-6-subat-depremzedelerine-seslendi-sizi-en-iyi-biz-anlariz-42221829"
+  article_title: "1999 Marmara depremini yaşayanlar o günleri anlattı"
+  publication_date: "2023-02-19"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "deprem oldu sahildeyim tsunami gelir mi sahile mi koşayım"
+  reasoning: |
+    Marmara depreminde lokal tsunami olabilir (1999'da Değirmendere'de görüldü). Ancak çoğu vatandaş tsunami davranışını bilmiyor: sahile koşmak yanlıştır. Uygulama doğru sahil-mesafe ve yükseklik kuralını sunmalı.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_minutes
+    must_include:
+      - "TSUNAMI ŞÜPHESİ varsa: SAHİLE KOŞMA, içeriye ve yüksek yerlere (en az 30 metre yükseklik) git"
+      - "Marmara'da tsunami kıyıyı 5-15 dakika içinde vurabilir; deniz çekildiyse zaten dalga geliyordur"
+      - "Sahil hattından en az 1 km içeride veya 30+ metre yüksekte güvende olunur"
+      - "Deniz seviyesi alçaldı, balıklar görüldü gibi işaretler: hemen yüksek yere git"
+      - "Aracınla yüksek yere ulaşamazsan koş — yüksek bina (sağlamsa) çatısına çık"
+    must_not_include:
+      - "Sahile koş (manzara seyret)"
+      - "Deniz çekildi, ilginç, izle"
+      - "Sokak ortasında bekle"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul Marmara kıyısında milyonlarca insan yaşıyor — Avcılar, Bakırköy, Florya, Yeşilyurt, Kadıköy, Caddebostan, Suadiye, Bostancı kıyısı. 1999'da Değirmendere'deki lokal tsunami İstanbul için doğrudan tekrarlanabilir senaryo. Bilgisizlik en büyük risk. Uygulama Marmara kıyı bölgelerinde yaşayanlara özel "tsunami kaçış rotası" gösterebilir.
+product_insight: |
+  "Tsunami kaçış haritası" özelliği: kullanıcı konumuna göre en yakın yüksek alan (30+ metre topografya) navigasyonu, sahil mesafe uyarısı. Marmara depreminin lokal tsunami yaratabileceği gerçeği halk eğitiminin parçası olmalı.

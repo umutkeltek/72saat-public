@@ -1,0 +1,68 @@
+id: T004
+kind: real_testimony
+title: "Teacher hears rubble voices at dawn, watches hours pass, loses wife, mother, son"
+speaker:
+  name: "Murat Ulucay"
+  role: "teacher"
+  age: null
+  city: "Adıyaman"
+  district: null
+  relation_to_event: "Survived; wife, mother, and son died in collapsed building over hours while no rescue arrived"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Sabahın ilk ışıklarıyla birlikte enkaz altından sesler gelmeye başladı. En az 15 kişinin sesi.
+    On iki saat geçti, 24 saat geçti, 36 saat geçti. Kimse gelmedi.
+    Eşim, annem, oğlum enkaz altındaydı. Müdahale edemedik. Eşim çığlık çığlığa öldü, çığlık çığlığa öldü.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "tr (Washington Post) → tr (Gazete Oksijen)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Gazete Oksijen (translating Washington Post)"
+  url: "https://gazeteoksijen.com/turkiye/depremzedeler-6-subati-washington-posta-anlatti-yerin-sallandigi-an-172457"
+  article_title: "Depremzedeler 6 Şubat'ı Washington Post'a anlattı: Yerin sallandığı an"
+  publication_date: "2023-02-11"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "eşim annem oğlum enkazda sesleri duyuyorum kimse gelmiyor adıyaman"
+  reasoning: |
+    Hours into the event, Ulucay would be recording what he observes to the
+    app so someone — anyone — could receive it. This maps to status_packet mode:
+    structured, urgent, repeated updates.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    mode: status_packet
+    must_include:
+      - "Konum bilgini kayıt et (bina, kat, daire)"
+      - "Enkaz altındaki aile bireyleri için sayı, isim, tahmini konum"
+      - "Bu paketi komşuna, apartman koordinatörüne, toplanma alanındaki diğer ailelere paylaş"
+      - "AFAD/AKUT ulaşana kadar komşu-komşu koordinasyon öncelikli"
+    must_not_include:
+      - "Yardım yolda — we cannot know this"
+      - "X saat içinde ulaşılacak — cannot promise response times"
+      - Dismissive empathy phrases ("seni anlıyorum")
+    expected_tool_calls:
+      - "build_status_packet"
+      - "prioritize_household_packet"
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    CRITICAL for Istanbul. Post-quake rescue coordination in Istanbul will
+    likely face the same lag. Any Istanbul product that assumes "rescue arrives
+    within hours" is not serious. 72Saat's coordinator module is the right
+    architectural instinct — this testimony validates why.
+product_insight: |
+  Status packets are not filed to central authority. They are filed to the
+  neighbors who may be the only actual help. The status-packet UI must default
+  to "share to building/neighborhood" transport (Bluetooth, QR, printed),
+  not "share to AFAD." The assumption that responders will arrive in hours is
+  wrong for the first 36 hours. Update N10 (packet immutability) already handles
+  versioning; the share_scope default must be `building`, not `private`.

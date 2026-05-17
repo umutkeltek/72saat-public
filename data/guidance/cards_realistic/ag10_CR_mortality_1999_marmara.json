@@ -1,0 +1,105 @@
+{
+  "id": "CR_mortality_1999_marmara",
+  "card_type": "realistic_context_card",
+  "domain": "mortality_breakdown",
+  "phase": "prepare",
+  "scope": "event:1999-marmara",
+  "title_tr": "1999 Marmara: 17.480-18.373 ölü, 285.000 ev hasar gördü",
+  "title_en": "1999 Marmara: 17,480-18,373 dead, ~285,000 homes damaged",
+  "headline_claim_tr": "17 Ağustos 1999 Gölcük depreminde resmi sayım 17.480 ölü, 23.781 yaralı; TBMM 2010 raporunda 18.373; ~285.000 ev hasar gördü, ~35.000 konut yıkıldı veya ağır hasarlı çıktı.",
+  "headline_claim_en": "17 August 1999 Gölcük quake: official toll 17,480 dead and 23,781 injured (TBMM 2010 commission later revised to 18,373); ~285,000 homes damaged, ~35,000 destroyed or severely damaged.",
+  "supporting_data": [
+    {
+      "metric": "deaths_official_initial",
+      "value": "17480",
+      "unit": "people",
+      "scope": "Turkey_total",
+      "year": "1999",
+      "source_url": "https://tr.wikipedia.org/wiki/1999_G%C3%B6lc%C3%BCk_depremi",
+      "source_section": "Resmi can kaybı"
+    },
+    {
+      "metric": "deaths_tbmm_2010_revision",
+      "value": "18373",
+      "unit": "people",
+      "scope": "Turkey_total",
+      "year": "1999",
+      "source_url": "https://tr.wikipedia.org/wiki/1999_G%C3%B6lc%C3%BCk_depremi",
+      "source_section": "2010 TBMM Meclis Araştırma Raporu güncellemesi"
+    },
+    {
+      "metric": "injuries",
+      "value": "23781",
+      "unit": "people",
+      "scope": "Turkey_total",
+      "year": "1999",
+      "source_url": "https://tr.wikipedia.org/wiki/1999_G%C3%B6lc%C3%BCk_depremi",
+      "source_section": "Yaralı"
+    },
+    {
+      "metric": "homes_damaged",
+      "value": "285211",
+      "unit": "homes",
+      "scope": "Turkey_total",
+      "year": "1999",
+      "source_url": "https://www.sayistay.gov.tr/reports/download/m5pokdvgDW-bayindirlik-ve-iskan-bakanliginin-marmara-ve-duzce-depremleri-sonrasi-faaliyetle",
+      "source_section": "Bayındırlık ve İskan Bakanlığı Marmara ve Düzce Depremleri Faaliyetler Raporu"
+    },
+    {
+      "metric": "homes_destroyed_or_severe",
+      "value": "35180",
+      "unit": "homes",
+      "scope": "Turkey_total",
+      "year": "1999",
+      "source_url": "https://www.sayistay.gov.tr/reports/download/m5pokdvgDW-bayindirlik-ve-iskan-bakanliginin-marmara-ve-duzce-depremleri-sonrasi-faaliyetle",
+      "source_section": "Yıkık + ağır hasar konut sayısı"
+    },
+    {
+      "metric": "people_affected",
+      "value": "16000000",
+      "unit": "people",
+      "scope": "Marmara_region",
+      "year": "1999",
+      "source_url": "https://tr.wikipedia.org/wiki/1999_G%C3%B6lc%C3%BCk_depremi",
+      "source_section": "Etkilenen nüfus"
+    }
+  ],
+  "body_tr": [
+    "1999 Gölcük depremi 45 saniye sürdü; ölü sayısı resmi olarak 17.480 verildi, 2010 TBMM Komisyonu 18.373'e güncelledi.",
+    "Asıl yıkım büyük: 285.000 konut hasar gördü, bunların 35.000'i tamamen yıkıldı veya yaşanmaz oldu.",
+    "Etki bölgesinde ~16 milyon insan (1999 İstanbul nüfusunun yarısı kadar) etkilendi.",
+    "Bu, 'İstanbul'un yanı başında' olan en yeni veri — ve Marmara'nın yeniden boşalttığı stres hâlâ taşıyıcı plakanın altında."
+  ],
+  "body_en": [
+    "The 1999 Gölcük quake lasted 45 seconds; the death toll was officially 17,480, later revised by the TBMM 2010 commission to 18,373.",
+    "The real destruction is in housing: 285,000 homes damaged, with 35,000 destroyed or rendered uninhabitable.",
+    "The impact zone affected ~16 million people (roughly half of 1999 İstanbul's population).",
+    "This is the most recent 'right next to Istanbul' data — and the stress the Marmara fault released has been re-accumulating."
+  ],
+  "actionable_implication_tr": "1999 İstanbul'a 90 km uzaklıkta bu kadar zarar verdi; aynı fay 'İstanbul senaryosu'nda merkeze çok daha yakın olacak. Şimdi tahliye rotanızı, buluşma noktanızı ve yedek su deponuzu kurun.",
+  "actionable_implication_en": "In 1999 this damage hit ~90 km from Istanbul; in the 'Istanbul scenario' the same fault will rupture much closer. Set up your evacuation route, meeting point, and reserve water now.",
+  "framing_warning": "1999 toll figures were undercounted in real time; informal estimates run to 40,000+. Use this card to anchor on order-of-magnitude, not exact precision.",
+  "source_refs": [
+    {
+      "authority": "TBMM",
+      "document_title": "TBMM Meclis Araştırma Komisyonu Raporu (2010) — 1999 Marmara depremi can kaybı güncellemesi",
+      "url": "https://acikerisim.tbmm.gov.tr/items/56513888-be68-449c-a6a4-e91ff78f9436",
+      "publication_date": "2010",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "Sayıştay — Bayındırlık ve İskan Bakanlığı'nın Marmara ve Düzce Depremleri Sonrası Faaliyetleri Raporu",
+      "url": "https://www.sayistay.gov.tr/reports/download/m5pokdvgDW-bayindirlik-ve-iskan-bakanliginin-marmara-ve-duzce-depremleri-sonrasi-faaliyetle",
+      "publication_date": "2002",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "1999 Gölcük depremi — Türkçe Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/1999_G%C3%B6lc%C3%BCk_depremi",
+      "publication_date": "1999",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

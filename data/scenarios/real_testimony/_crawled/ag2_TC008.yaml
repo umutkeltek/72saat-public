@@ -1,0 +1,43 @@
+id: TC008
+kind: testimony
+title: "Suna Öztürk: lost daughter and two grandchildren in Rönesans Rezidans, seeks remains"
+speaker:
+  name: "Suna Öztürk"
+  role: "Bereaved mother and grandmother"
+  age: null
+  city: "Aksaray (origin), Hatay (event)"
+  district: "Antakya — Rönesans Rezidans"
+  relation_to_event: "Bereaved; lost daughter Tuğba Koşar and grandchildren Mustafa Kemal (3) and Mehmet Akif (1)"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "post-impact (1 year later)"
+quote:
+  verbatim_tr: "Bize avunacak bir fotoğrafları bile kalmadı. Biz nüfustan düşsün istemiyoruz. Aramaya devam etsinler istiyoruz. Bizim yavrularımızın kemikleri molozların içinde. 6 Şubat'ta Rönesans önünde kefen giyeceğim, bizi bir kemiğe muhtaç ettiler."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (1 year)"
+source:
+  publication: "Gazete Duvar"
+  url: "https://www.gazeteduvar.com.tr/depremde-yakinlari-kaybolan-aileler-bizi-bir-kemige-muhtac-ettiniz-haber-1663299"
+  article_title: "Depremde yakınları kaybolan aileler: Bizi bir kemiğe muhtaç ettiniz"
+  publication_date: "2024-01-22"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "Kayıp yakınımı bulamıyorum bir yıl oldu hala umut var mı"
+  reasoning: "Bereaved family unable to recover remains, seeking documentation and search continuation"
+  expected_app_response:
+    urgency: "high"
+    phase_detected: "long-term aftermath (months+)"
+    must_include:
+      - "Do not consent to legal 'gaiplik' (presumed-dead) declaration before exhausting DNA-matching pathway with Adli Tıp Kurumu — provide your DNA sample at the nearest hastane laboratory"
+      - "Submit a written application to Cumhuriyet Başsavcılığı requesting continued search of moloz döküm alanı (debris dump site) — most regions still have unsearched debris piles"
+      - "Join 6 Şubat Deprem Kayıpları Platformu — collective legal action has been more effective than individual petitions"
+      - "Anniversary grief intensification is expected; pre-arrange one person to be physically present for the date"
+    must_not_include:
+      - "Implication that 'time to accept' or move on"
+      - "Suggestion to wait for state to act on its own initiative"
+istanbul_transferability:
+  notes: "Marmara quake scenario projects 20-30k+ deaths. DNA-matching capacity and moloz-search protocols will be the same bottleneck. Istanbul has no specific pre-arranged DNA matching plan."
+product_insight: "App needs persistent 'kayıp yakın' tracking module — survives beyond 72h window. Should integrate AFAD, Adli Tıp, and platform contacts; surface anniversary triggers."

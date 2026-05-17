@@ -1,0 +1,45 @@
+{
+  "id": "CC_first_aid_choking_afad",
+  "card_type": "static_safety_card",
+  "domain": "first_aid",
+  "phase": "first_hour",
+  "title_tr": "Tam tıkanma (boğulma) — Heimlich manevrası",
+  "title_en": "Complete airway obstruction (choking) — Heimlich manoeuvre",
+  "steps_tr": [
+    "Hasta ayakta ya da oturur pozisyonda olabilir. Öncelikle bilinci kontrol edin.",
+    "Sırtına, iki kürek kemiği arasına 5 - 7 kez vurun.",
+    "Cismin çıkıp çıkmadığını ağız içinden kontrol edin.",
+    "Çıkmadıysa hastayı arkadan sarılarak gövdesini kavrayın.",
+    "Bir el yumruk yapılarak, başparmak çıkıntısı midenin üst kısmına, göğüs kemiği altına gelecek şekilde konur.",
+    "Diğer el ile yumruk yapılan el kavranır. Kuvvetle arkaya ve yukarı doğru bastırılır.",
+    "Bu hareket, yabancı cisim çıkıncaya kadar 5 - 7 kez tekrarlanır."
+  ],
+  "steps_en": [
+    "The patient may be standing or seated. First check consciousness.",
+    "Strike the back between the shoulder blades 5 to 7 times.",
+    "Check inside the mouth to see if the object has come out.",
+    "If not, wrap your arms around the patient from behind and grasp the torso.",
+    "Make a fist with one hand; place the thumb side just above the navel and below the breastbone.",
+    "Grasp that fist with the other hand. Press forcefully inward and upward.",
+    "Repeat this 5 to 7 times until the foreign object comes out."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Afetler ve Afetlerden Korunma Bilinci Eğitici Eğitimi El Kitabı 2019 (MEB / AFAD ortak yayını) — Tam Tıkanmada İlk Yardım",
+    "url": "https://ogm.meb.gov.tr/meb_iys_dosyalar/2020_12/02210452_Afetler_ve_Afetlerden_Korunma_Bilinci_EYitici_EYitimi_El_KitabY.pdf",
+    "publication_date": "2019-01-01",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Sayfa 41-42 — Tam Tıkanmada İlk Yardım"
+  },
+  "applies_when": [
+    "patient cannot speak, cough, or breathe",
+    "patient grasps throat",
+    "no medical professional present"
+  ],
+  "do_not_use_when": [
+    "patient still has effective cough — encourage coughing instead",
+    "infant under 1 year — different protocol (chest thrusts) applies",
+    "obviously pregnant or very obese patient — chest thrusts instead of abdominal"
+  ],
+  "evidence_note": "Verbatim from MEB/AFAD 2019 trainer handbook. The 5–7 back-blow / 5–7 abdominal-thrust sequence matches the Turkish Sağlık Bakanlığı-approved curriculum used by Kızılay first-aid training centres."
+}

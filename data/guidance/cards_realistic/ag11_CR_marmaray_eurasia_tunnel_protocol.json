@@ -1,0 +1,38 @@
+{
+  "id": "CR_marmaray_eurasia_tunnel_protocol",
+  "card_type": "realistic_context_card",
+  "domain": "evacuation_capacity",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "Marmaray + Avrasya Tüneli: Sismik Tetikleme = Otomatik Trafik Kesimi",
+  "title_en": "Marmaray + Eurasia Tunnel: Seismic Trigger = Automatic Traffic Halt",
+  "headline_claim_tr": "Marmaray Mw 7.5'a, Avrasya Tüneli Mw 7.25'a göre tasarlandı; her ikisi de sarsıntı anında otomatik alarm verir ve operasyonel kontrol tamamlanana kadar kapalı kalır — saniyeler değil saatler.",
+  "headline_claim_en": "Marmaray was designed for Mw 7.5, Eurasia Tunnel for Mw 7.25; both auto-trigger alarms during shaking and stay closed until full operational check — hours, not seconds.",
+  "supporting_data": [
+    {"label_tr": "Marmaray DBE", "label_en": "Marmaray design basis quake", "value": "Mw 7.5", "unit": "Marmara"},
+    {"label_tr": "Avrasya Tüneli servis depremi", "label_en": "Eurasia service quake", "value": "Mw 7.25", "unit": "500-yıl dönüş periyodu"},
+    {"label_tr": "Avrasya Tüneli güvenlik depremi", "label_en": "Eurasia safety quake", "value": "Mw 7.25", "unit": "2500-yıl dönüş periyodu"},
+    {"label_tr": "Marmaray sismik birleşim ±", "label_en": "Marmaray seismic joints ±", "value": "50 mm shear / 75 mm extension", "unit": "yer değişimi"},
+    {"label_tr": "Marmaray alarm seviyeleri", "label_en": "Marmaray alarm levels", "value": "3 (sarı/turuncu/kırmızı)", "unit": "24/7 izleme"},
+    {"label_tr": "Marmaray günlük yolcu (2024)", "label_en": "Marmaray daily passengers (2024)", "value": "≈660,000", "unit": "kişi/gün (resmi)"}
+  ],
+  "body_tr": [
+    "Wikipedia ve Anadolu Ajansı'nın yayımladığı tasarım belgelerine göre Marmaray boğaz altı tüneli Mw 7.5 hedef tasarım depremi (DBE) ile, Avrasya Tüneli Mw 7.25 olarak inşa edildi; her ikisi de özel sismik birleşim noktaları içerir.",
+    "Marmaray sürekli izlenir: sarı/turuncu/kırmızı 3 seviyeli alarm sistemi 7/24 çalışır. Tetiklenince trenler durur, sistem güvenlik kontrolünden geçene kadar yolcu taşımaya geri dönmez.",
+    "Pratik sonuç: depremin 'hemen sonrası' anlamında Marmaray ve Avrasya Tüneli kullanılamaz. Boğaz geçişini gerektiren plan, kaçınılması gereken plandır."
+  ],
+  "body_en": [
+    "Per Wikipedia and Anadolu Agency, Marmaray's undersea tube was designed for Mw 7.5 DBE; Eurasia Tunnel was designed for Mw 7.25 service and safety quakes — both have purpose-built seismic joints.",
+    "Marmaray runs continuous 3-tier alarms (yellow/orange/red) 24/7. When triggered, trains stop and the system stays out of passenger service until safety inspection clears it.",
+    "Practical consequence: in the immediate aftermath of a quake, Marmaray and Eurasia Tunnel cannot be used. Any plan that requires a Bosphorus crossing is a plan to avoid."
+  ],
+  "actionable_implication_tr": "Aile buluşma planınızı 'Avrupa yakası kalan kalır, Anadolu yakası kalan kalır' ilkesiyle ikiye bölün. İki ayrı buluşma noktası belirleyin.",
+  "actionable_implication_en": "Split your family reunification plan into 'European side stays, Asian side stays' and pick two separate rendezvous points.",
+  "framing_warning": "Bu, tüneller yıkılacak demek değildir; tasarımları sağlamdır. Söylediği şey: protokol gereği yolcu trafiğine kapalı kalacak.",
+  "source_refs": [
+    {"name_tr": "Wikipedia — Marmaray", "url": "https://en.wikipedia.org/wiki/Marmaray", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "Wikipedia — Eurasia Tunnel", "url": "https://en.wikipedia.org/wiki/Eurasia_Tunnel", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "Anadolu Ajansı — Marmaray ve Avrasya Tüneli en büyük depreme göre", "url": "https://www.aa.com.tr/tr/gundem/marmaray-ve-avrasya-tunelinde-tedbirler-olasi-en-buyuk-depreme-gore-alindi/3549847", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "İBB UYM — Effects of Eurasia Tunnel & Additional Lanes (PDF)", "url": "https://uym.ibb.gov.tr/Documents/file/pdf/EffectsOfEurasiaTunnel%26AdditionalLanes.pdf", "year": 2018, "confidence": "MED"}
+  ]
+}

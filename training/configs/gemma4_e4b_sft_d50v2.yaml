@@ -1,0 +1,88 @@
+# 72Saat — Gemma-4 E4B QLoRA SFT config — d50-v2 iteration.
+#
+# Same hyperparameters as the shipped d50 reference adapter
+# (gemma4-e4b-72saat-sft-r32-lr2e4) — LR 2e-4, 3 epochs, rank 32, effective
+# batch 16 — but with boundaries.jsonl REPLACED by boundaries-v2-reference.jsonl.
+#
+# Goal: measure whether the bounded-redirect data design moves a new
+# bounded_redirect_ok metric while preserving grammar_ok ≥ 0.95.
+#
+# From a CUDA box:
+#   python training/train_unsloth.py --config training/configs/gemma4_e4b_sft_d50v2.yaml
+
+run_name: gemma4-e4b-72saat-sft-r32-d50v2
+
+model:
+  base_id: unsloth/gemma-4-E4B-it-unsloth-bnb-4bit
+  max_seq_length: 2048
+  load_in_4bit: true
+  dtype: null
+  full_finetuning: false
+  chat_template: gemma-4
+  hf_token_env: HF_TOKEN
+
+lora:
+  rank: 32
+  alpha: 32
+  dropout: 0.0
+  bias: none
+  random_state: 42
+  use_gradient_checkpointing: unsloth
+  finetune_vision_layers: false
+  finetune_language_layers: true
+  finetune_attention_modules: true
+  finetune_mlp_modules: true
+  target_modules_fallback:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+data:
+  files:
+    - data/datasets/sft/state.jsonl
+    - data/datasets/sft/tools.jsonl
+    - data/datasets/sft/cards.jsonl
+    # boundaries.jsonl REPLACED — old file taught refuse-as-block (canned phrase
+    # "72Saat kapsamı dışı"), which left refusal_shape_ok flat at 0.82 pre/post
+    # SFT. boundaries-v2-reference teaches bounded redirect (refuse only the
+    # prohibited claim, always honor the underlying need). 16 examples covering
+    # all 8 boundaries with trigger+counterfactual pair.
+    - data/datasets/sft/boundaries-v2-reference.jsonl
+  shuffle_seed: 42
+  # Boundaries set is small (16). Holdout 3 leaves 13 train; balanced enough
+  # to surface the pattern without over-thinning. Note: holdout key is the
+  # filename stem (per train_unsloth.py:71 `family = p.stem`).
+  holdout_per_family:
+    state: 10
+    tools: 10
+    cards: 5
+    boundaries-v2-reference: 3
+
+training:
+  # d50 winning config: LR 2e-4, 3 epochs (eval loss 3.20 → 2.67 → 2.63)
+  num_train_epochs: 3
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 2
+  gradient_accumulation_steps: 8
+  warmup_steps: 5
+  lr_scheduler_type: cosine
+  logging_steps: 5
+  save_strategy: epoch
+  eval_strategy: epoch
+  packing: false
+  report_to: []
+  seed: 42
+  bf16: true
+
+optimizer:
+  name: adamw_8bit
+  learning_rate: 2.0e-4
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+
+output:
+  dir: models/adapters/${run_name}

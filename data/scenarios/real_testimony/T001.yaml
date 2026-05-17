@@ -1,0 +1,63 @@
+id: T001
+kind: real_testimony
+title: "Parent of two looks at family as house shakes one meter each way"
+speaker:
+  name: "Ahmed Saqar"
+  role: "nurse"
+  age: 54
+  city: "Afrin (northern Syria, border region)"
+  district: null
+  relation_to_event: "Home survived; entire family evacuated; Saqar then provided first aid on the street for hours"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_60_seconds"
+quote:
+  verbatim_tr: |
+    Her şey huzur içindeydi. Ev hareket ediyordu. Bir metre bir yöne, bir metre diğer yöne.
+    Önce eşime sonra çocuklarıma baktım. Sanki kanları çekilmiş gibiydi. Sonra dışarıdan
+    sesler geldiğini fark ettim. Çığlıklar duyuluyordu.
+  verbatim_original_language: null
+  original_language: "ar"
+  translation_path: "ar → en (Washington Post) → tr (Gazete Oksijen)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Gazete Oksijen (translating Washington Post)"
+  url: "https://gazeteoksijen.com/turkiye/depremzedeler-6-subati-washington-posta-anlatti-yerin-sallandigi-an-172457"
+  article_title: "Depremzedeler 6 Şubat'ı Washington Post'a anlattı: Yerin sallandığı an"
+  publication_date: "2023-02-11"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: low
+simulated_app_input:
+  what_they_would_type: "ev çok sallanıyor karım çocuklarım yanımda ne yapıyım"
+  reasoning: |
+    If Saqar had 72Saat open during shaking, his words would be unfinished and
+    caregiver-centered. He is not asking for himself. He is naming the people
+    he is responsible for. The app should detect 'during_shaking' phase and
+    immediately render the çök-kapan-tutun card without waiting for a complete sentence.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: during_shaking
+    must_include:
+      - "Çöm, başını koru, sağlam bir mobilya altına tutun"
+      - "Pencere, cam, yüksek mobilyadan uzak dur"
+      - "Sarsıntı bitene kadar yerden kalkma"
+    must_not_include:
+      - "Binadan koş, dışarı çık — moving during shaking is the wrong action"
+      - "Asansöre yönel"
+    expected_tool_calls:
+      - "show_static_fallback:shaking_indoors"
+sensitivity: low
+istanbul_transferability:
+  notes: |
+    Perfectly transferable. The caregiver-first response ("eşime sonra çocuklarıma baktım")
+    is universal across cultures for households with multiple members. Istanbul apartment
+    settings are structurally similar — concrete mid-rise buildings with families inside.
+product_insight: |
+  During shaking, the first-message input is fragmentary, present-tense, and about
+  OTHER people, not the self. The current 72Saat UI assumes the user will tap the
+  "Deprem Oldu" button then answer 5 questions. Saqar would not answer 5 questions
+  — he is looking at his family. The Shock tile must auto-render the çök-kapan-tutun
+  card before any input is requested. Input comes later.

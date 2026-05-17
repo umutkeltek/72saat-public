@@ -1,0 +1,45 @@
+id: TC020
+kind: testimony
+title: "Mustafa Aydın: 96-hour rescue, body steamed at 52°C temp differential"
+speaker:
+  name: "Mustafa Aydın"
+  role: "Volunteer rescuer from Istanbul"
+  age: null
+  city: "Hatay"
+  district: "Antakya"
+  relation_to_event: "Civilian volunteer search-and-rescue worker"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "first-week active rescue (days 3-5)"
+quote:
+  verbatim_tr: "Bir enkazdan çıkmıştık sokak sokak geziyorduk. Depremin üçüncü günüydü 90'ıncı saatlerdi. 96 saatin sonunda artık çıkış planı yapmak için mola istedim. Dışarı çıktım titriyordum zaten. Vücudumun ısısı 40-41 dereceydi. Dışarı çıktığımda da -10 dereceydi 52 derecelik ısı farkı vücudumdaki bütün terin buharlaşmasına neden oldu. Antakya haritada yok diyebilirsiniz artık."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (~5 weeks)"
+source:
+  publication: "Gazete Duvar"
+  url: "https://www.gazeteduvar.com.tr/kafasindan-duman-cikan-adam-anlatti-antakya-haritada-yok-diyebilirsiniz-artik-haber-1607606"
+  article_title: "'Kafasından duman çıkan adam' anlattı: Antakya haritada yok diyebilirsiniz artık"
+  publication_date: "2023-03-10"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "Mahalleme deprem yardımına gönüllü gideceğim ne hazırlık yapmalıyım"
+  reasoning: "Civilian volunteer preparing to go to a disaster zone — not yet there"
+  expected_app_response:
+    urgency: "medium"
+    phase_detected: "volunteer preparation (pre-deployment)"
+    must_include:
+      - "Do NOT self-deploy without coordination. Register first with AKUT, AHBAP, AFAD-gönüllü or Kızılay — uncoordinated volunteers cost rescue resources and block roads"
+      - "Pack for self-sufficiency 5-7 days: 4L water/day, energy-dense food, sleeping bag rated to -10°C in winter zones, headlamp, work gloves, N95 mask (concrete dust = silicosis), steel-toe boots, first-aid kit"
+      - "Carry your own toilet system (poop tube + bags) — open defecation is a leading post-disaster outbreak vector and host-zone toilets fail in days"
+      - "Bring cash in small bills; ATMs and card terminals down for weeks in disaster zones"
+      - "Volunteer exhaustion is real (Aydın's 40°C body temp at 96h is rhabdomyolysis territory) — rotate out every 12h max; rest at safe distance, not on rubble pile"
+      - "Take photos for documentation but ask consent before posting; survivor dignity > engagement metrics"
+    must_not_include:
+      - "Encouragement to drive in without contacting any organization"
+      - "Suggestion to do search-rescue without USAR training"
+istanbul_transferability:
+  notes: "Istanbul scenario will draw massive volunteer surge from Anatolia. Self-sufficiency rules apply identically. Need pre-event coordination ID system to vet volunteers."
+product_insight: "App should have a 'volunteer' mode that issues a digital deployment ID linked to a coordinating dernek, packs a checklist auto-tuned to season, and warns when self-care thresholds are hit (hours active, last food, last sleep)."

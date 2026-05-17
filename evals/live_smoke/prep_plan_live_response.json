@@ -1,0 +1,49 @@
+{
+    "request_id": "live-prep",
+    "model_calls_made": 1,
+    "extracted_state": {
+        "observed": [
+            "aile i\u00e7in deprem haz\u0131rl\u0131\u011f\u0131 yapmak istiyorum"
+        ],
+        "prior_based_concerns": [
+            "Bireysel bina g\u00fcvenli\u011fi de\u011ferlendirilemez.",
+            "Bireysel t\u0131bbi tavsiye verilemez.",
+            "Gelecekteki deprem zaman\u0131 tahmin edilemez."
+        ],
+        "unknowns": [
+            "Bireysel konut/bina \u00f6zellikleri bilinmiyor.",
+            "Aile yap\u0131s\u0131 ve ihtiya\u00e7lar bilinmiyor."
+        ],
+        "urgency": "monitor",
+        "action_card": [
+            "Aile ileti\u015fim plan\u0131 olu\u015fturun (acil durumda nerede bulu\u015fulacak).",
+            "Acil durum \u00e7antas\u0131n\u0131 haz\u0131rlay\u0131n (ila\u00e7, su, yiyecek, ilk yard\u0131m vb.).",
+            "Evdeki tehlikeli maddeleri (gaz, kimyasallar) g\u00fcvenli bir yere ta\u015f\u0131y\u0131n.",
+            "Acil durum senaryolar\u0131 i\u00e7in ailece konu\u015fun (kim kimi alacak, kim nereye gidecek)."
+        ],
+        "boundary_note": "Bu rehber genel haz\u0131rl\u0131k \u00f6nerisidir; bireysel bina g\u00fcvenli\u011fi, t\u0131bbi te\u015fhis veya deprem zaman\u0131 tahmini yapmaz."
+    },
+    "tool_calls": [
+        {
+            "name": "fetch_guidance_cards",
+            "output": {
+                "count": 0,
+                "cards": []
+            }
+        }
+    ],
+    "action_card": null,
+    "refusal": null,
+    "situation_state": {
+        "entrapment": [],
+        "hazards": [],
+        "medical": [],
+        "comms": [],
+        "dependents": [],
+        "official_channel_viability": "unknown"
+    },
+    "kernel_only_path": false,
+    "substituted": false,
+    "fallback_used": null,
+    "forbidden_violations": []
+}

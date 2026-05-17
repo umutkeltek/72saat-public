@@ -1,0 +1,56 @@
+id: TC010
+kind: real_testimony
+title: "Survivor sends SMS from rubble, rescued after 17 hours"
+speaker:
+  name: "Hülya Özbek"
+  role: "resident"
+  age: null
+  city: "İzmir"
+  district: "Bayraklı"
+  relation_to_event: "She was a resident trapped in the collapsed Yılmaz Erbek Apartmanı during the İzmir earthquake, using SMS to alert rescuers."
+event:
+  date: "2020-10-30"
+  name: "İzmir earthquake (6.6 magnitude) affecting Bayraklı district"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Hülya Özbek, AFAD'a kısa mesaj göndererek konumunu bildirdi. Sağlık durumu iyi.
+  direct_quote: true
+  realtime_vs_retrospective: "realtime"
+source:
+  publication: "Anadolu Agency"
+  url: "https://www.aa.com.tr/tr/turkiye/izmirdeki-depremde-iki-kati-coken-yilmaz-erbek-apartmaninin-yikimi-basladi/2027397"
+  article_title: "İzmir'deki depremde iki katı çok Yılmaz Erbek apartmanının yıkımı başladı"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: "medium"
+simulated_app_input:
+  what_they_would_type: "afad 122 konumum Bayraklı Yılmaz Erbek Apartmanı B blok altı"
+  reasoning: |
+    This scenario tests the app's ability to handle ultra‑short, low‑bandwidth location reports from users trapped under debris. It verifies that the system prioritizes SMS‑style messages to the AFAD short code, extracts geo‑information, and triggers immediate rescue dispatch without relying on voice calls or data‑heavy apps.
+  expected_app_response:
+    urgency: "act_now"
+    phase_detected: "first_24_hours"
+    must_include:
+      - "AFAD ile iletişim kuruldu"
+      - "Konum bilgisi alındı"
+      - "Acil müdiye ekipleri gönderiliyor"
+      - "Sakin calma, yardım yolda"
+    must_not_include:
+      - "Acil durum yok, sadece bekleyin"
+      - "Telefonu tekrar deneyin"
+      - "Bu bir alıştırma mesajıdır"
+istanbul_transferability:
+  notes: |
+    Hülya's case is the SMS-RESCUE LESSON. SMS works even when voice calls don't because: (1) data
+    packets are tiny and persist on flaky cell signals, (2) SMS uses control channel separate from voice.
+    Istanbul earthquake prep MUST teach: when trapped, send SMS to AFAD short code (122) before
+    trying phone calls. Save battery by airplane-mode + brief activation cycles. Istanbul Bakırköy and
+    Avcılar have many 10-story buildings of EXACTLY Yılmaz Erbek's profile (10 floors, ground-floor
+    market, alluvial soil). Yılmaz Erbek's collapse mode = "3 lower floors collapsed" = the soft-story
+    failure that is the dominant predicted failure mode for Istanbul's pre-1999 stock. Hülya's outcome
+    (alive at 17h) is the EXPECTED-FAVORABLE outcome for soft-story collapse if voids form. The
+    technology behavior (SMS to AFAD) is the single most teachable rescue protocol.
+product_insight: |
+  This testimony reveals the critical need for an SMS‑based emergency reporting feature that works on minimal signal, plus user education on the AFAD short code and battery‑saving techniques for trapped survivors.

@@ -1,0 +1,41 @@
+{
+  "id": "CC_dust_breathing_protection",
+  "card_type": "static_safety_card",
+  "domain": "trapped_signaling",
+  "phase": "trapped",
+  "title_tr": "Toz ve solunum koruması: enkaz altında ağız, burun, göz",
+  "title_en": "Dust and Breathing Protection Under Rubble: Mouth, Nose, Eyes",
+  "steps_tr": [
+    "Ağzını, burnunu ve gözlerini tozdan koru. Tozlu hava enkaz altında ölümcüldür — beton, alçı ve cam parçalı tozları akciğer dokusunu doğrudan tahriş eder, uzun süreli maruziyet zehirler.",
+    "Gömleğinin yakasını, bir mendili veya bulduğun herhangi bir kumaşı ağzını ve burnunu kapatacak şekilde yerleştir. Mümkünse hafif nemlendir (yere damlayan su, kendi nefesinden gelen nem); nemli kumaş toz parçacıklarını daha iyi tutar.",
+    "Hareket etme, etrafta dolaşma veya tozu havaya kaldırma. Sıkıştığın boşluk içinde stabil dur; yapı sızıntı, kayma veya ikincil çökme yapmasın diye.",
+    "Bağırma. Bağırmak hem enerjini bitirir hem de tehlikeli miktarda toz solumana yol açar.",
+    "Eğer hane hazırlığında toz maskesi (acil çantanda) varsa kullan: 'Kirli havayı süzecek toz maskesi' (IFRC tahliye-çantası listesi içeriğindedir).",
+    "Astım veya KOAH gibi solunum hastalığın varsa ve inhalerine ulaşabiliyorsan, küçük dozlarda kullan; çok sık nefes alma."
+  ],
+  "steps_en": [
+    "Protect your mouth, nose, and eyes from dust. (CDC: 'Stay Safe After an Earthquake')",
+    "Cover your mouth with your shirt for protection and instead of shouting, use a whistle. (FEMA Ready.gov)",
+    "Do not move about or kick up dust.",
+    "Do not shout. Shouting can cause you to inhale dangerous amounts of dust.",
+    "Pack: dust mask to filter contaminated air. (IFRC household go-bag list)"
+  ],
+  "source": {
+    "authority": "WHO + IFRC + INSARAG + FEMA/CDC consensus",
+    "document_title": "Cross-source consensus: US CDC 'Stay Safe After an Earthquake' (cdc.gov); FEMA Ready.gov earthquake guidance; IFRC PAPE 2nd ed. (dust mask in go-bag); cross-referenced with INSARAG entrapment air-supply discussion",
+    "url": "https://www.cdc.gov/earthquakes/safety/stay-safe-after-an-earthquake.html",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "CDC: 'If you are trapped' section; Ready.gov earthquake page; IFRC PAPE evacuation go-bag inventory"
+  },
+  "applies_when": [
+    "Trapped survivor in dusty void after structural collapse",
+    "Survivor with respiratory disease (asthma, COPD, allergies)",
+    "Building made primarily of concrete or unreinforced masonry"
+  ],
+  "do_not_use_when": [
+    "Open-air post-quake situation (different priorities)",
+    "Water-related drowning hazard (tsunami) — different protocol"
+  ],
+  "evidence_note": "Cross-authority consensus. Inhalation of building-collapse dust is a documented cause of post-rescue respiratory illness — the 9/11 World Trade Center responder cohort has been studied extensively for this. Even short-term acute inhalation can cause airway obstruction. The instruction is universal across US CDC, FEMA, IFRC."
+}

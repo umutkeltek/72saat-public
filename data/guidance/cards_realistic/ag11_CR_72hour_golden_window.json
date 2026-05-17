@@ -1,0 +1,38 @@
+{
+  "id": "CR_72hour_golden_window",
+  "card_type": "realistic_context_card",
+  "domain": "response_ratio",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "72 Saat: 'Altın Pencere' Sonrası Hayatta Kalma Oranı %5-10",
+  "title_en": "72 Hours: After the 'Golden Window' Survival Drops to 5-10%",
+  "headline_claim_tr": "İlk 72 saat enkaz altındakiler için 'altın pencere'dir; bu süre sonrasında canlı kurtarma oranı %5-10'a düşer ve çoğu profesyonel arama-kurtarma 5-7 gün sonra resmî olarak durdurulur.",
+  "headline_claim_en": "The first 72 hours are the 'golden window' for trapped survivors; after that, live-rescue rates fall to 5-10% and most professional search-and-rescue is officially halted after 5-7 days.",
+  "supporting_data": [
+    {"label_tr": "Altın pencere", "label_en": "Golden window", "value": "72", "unit": "saat"},
+    {"label_tr": "72 saat sonrası hayatta kalma", "label_en": "Post-72h survival rate", "value": "5–10", "unit": "%"},
+    {"label_tr": "Profesyonel arama-kurtarma resmî sonu", "label_en": "Professional SAR official end", "value": "5–7", "unit": "gün"},
+    {"label_tr": "İBB M7.5 senaryosu acil sığınak ihtiyacı", "label_en": "İBB M7.5 scenario shelter need", "value": "≈2,500,000", "unit": "kişi"},
+    {"label_tr": "İBB tahmini gece ölüm (M7.5)", "label_en": "İBB est. nighttime deaths (M7.5)", "value": "≈14,500", "unit": "(IMM 'gece' senaryosu)"},
+    {"label_tr": "Avrupa araştırma tahmini", "label_en": "European research estimate", "value": "30,000–40,000", "unit": "ölüm"}
+  ],
+  "body_tr": [
+    "Disaster Recovery Journal ve ResearchGate'teki sismik acil literatürüne göre, depremde enkaz altındakiler için en yüksek canlı kurtarma oranı ilk 72 saatte gerçekleşir; bu süre sonunda oran %5-10'a düşer.",
+    "İBB'nin kendi senaryosu (M7.5, gece) ≈14.500 ölüm öngörürken Avrupa araştırma grupları 30.000-40.000 ölüm; bazı Türk jeobilimci uzmanlar yüz binlik tahminler veriyor. Asıl kontrol değişkeni 'gece mi gündüz mü' ve yapısal kalitedir.",
+    "Çıkarım: dış yardım gelse bile (UMKE 14.000 personel, IDPRO ekipleri, uluslararası INSARAG) İstanbul'a tam mobilizasyon onlarca saat alır. İlk 72 saatte sizi kurtarabilecek tek kişi mahallenizdeki başka bir insan."
+  ],
+  "body_en": [
+    "Per Disaster Recovery Journal and seismic-emergency literature on ResearchGate, the highest live-rescue rate occurs in the first 72 hours; afterward it falls to 5-10%.",
+    "İBB's own scenario (M7.5, nighttime) estimates ~14,500 deaths; European research groups estimate 30,000-40,000; some Turkish geoscientists project six-figure totals. The real variable is 'night vs day' and structural quality.",
+    "Implication: even if external help arrives (UMKE 14,000 nationwide, IDPRO teams, international INSARAG), full mobilization to Istanbul takes tens of hours. In the first 72 hours, the only person who can rescue you is another person in your neighborhood."
+  ],
+  "actionable_implication_tr": "72 saatlik kit'i 'opsiyonel' olarak görmeyin. Çantanız + ev içi ihtiyaç planı + komşu iletişim listesi olmalı.",
+  "actionable_implication_en": "Treat the 72-hour kit as non-optional. Kit + in-home plan + neighbor contact list, all three.",
+  "framing_warning": "Bu 'kimse gelmez' demek değil; 'gelene kadar dayanmak zorundayız' demektir. Çağrı durumdan kaçmak değil, ona hazırlanmaktır.",
+  "source_refs": [
+    {"name_tr": "Disaster Recovery Journal — Golden Hour in Disaster Response", "url": "https://drj.com/journal_main/the-golden-hour-in-disaster-response/", "year": 2023, "confidence": "HIGH"},
+    {"name_tr": "CNN — A quake of unthinkable proportions is due in Istanbul", "url": "https://www.cnn.com/2023/03/17/middleeast/turkey-earthquake-istanbul-mime-intl/index.html", "year": 2023, "confidence": "HIGH"},
+    {"name_tr": "CBC — Turkey's earthquake is a warning for Istanbul", "url": "https://www.cbc.ca/news/world/turkey-death-toll-building-structures-1.6741119", "year": 2023, "confidence": "HIGH"},
+    {"name_tr": "İBB Olası Deprem Kayıp Tahminleri", "url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari", "year": 2019, "confidence": "HIGH"}
+  ]
+}

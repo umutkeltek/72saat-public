@@ -1,0 +1,105 @@
+{
+  "id": "CR_mortality_2023_official",
+  "card_type": "realistic_context_card",
+  "domain": "mortality_breakdown",
+  "phase": "prepare",
+  "scope": "event:2023-kahramanmaras",
+  "title_tr": "2023 Kahramanmaraş resmi bilanço: 50.783 ölü, 107.204 yaralı, 38.901 bina yıkık",
+  "title_en": "2023 Kahramanmaraş official toll: 50,783 dead, 107,204 injured, 38,901 buildings collapsed",
+  "headline_claim_tr": "İçişleri Bakanlığı'nın 24 Nisan 2023 nihai açıklamasına göre Türkiye'de 50.783 kişi öldü, 107.204 kişi yaralandı; 38.901 bina tamamen yıkıldı.",
+  "headline_claim_en": "Per the Ministry of Interior's 24 April 2023 final statement, 50,783 died and 107,204 were injured in Turkey; 38,901 buildings collapsed outright.",
+  "supporting_data": [
+    {
+      "metric": "deaths_turkey",
+      "value": "50783",
+      "unit": "people",
+      "scope": "Turkey_total",
+      "year": "2023",
+      "source_url": "https://tr.wikipedia.org/wiki/2023_Kahramanmara%C5%9F_depremlerindeki_kay%C4%B1plar",
+      "source_section": "Resmi can kaybı (İçişleri Bakanlığı 24.04.2023)"
+    },
+    {
+      "metric": "injuries_turkey",
+      "value": "107204",
+      "unit": "people",
+      "scope": "Turkey_total",
+      "year": "2023",
+      "source_url": "https://tr.wikipedia.org/wiki/2023_Kahramanmara%C5%9F_depremlerindeki_kay%C4%B1plar",
+      "source_section": "Yaralı sayısı"
+    },
+    {
+      "metric": "buildings_collapsed",
+      "value": "38901",
+      "unit": "buildings",
+      "scope": "Turkey_total",
+      "year": "2023",
+      "source_url": "https://www.sbb.gov.tr/wp-content/uploads/2023/03/2023-Kahramanmaras-ve-Hatay-Depremleri-Raporu.pdf",
+      "source_section": "Strateji ve Bütçe Başkanlığı raporu — yıkılan bina"
+    },
+    {
+      "metric": "buildings_heavy_damage_must_demolish",
+      "value": "384545",
+      "unit": "independent_units",
+      "scope": "Turkey_total",
+      "year": "2023",
+      "source_url": "https://www.sbb.gov.tr/wp-content/uploads/2023/03/2023-Kahramanmaras-ve-Hatay-Depremleri-Raporu.pdf",
+      "source_section": "Acil yıkım / ağır hasarlı bağımsız birim"
+    },
+    {
+      "metric": "deaths_syria",
+      "value": "8476",
+      "unit": "people",
+      "scope": "Syria_total",
+      "year": "2023",
+      "source_url": "https://tr.wikipedia.org/wiki/2023_Kahramanmara%C5%9F_depremleri",
+      "source_section": "Suriye kayıpları"
+    },
+    {
+      "metric": "people_affected",
+      "value": "15730000",
+      "unit": "people",
+      "scope": "11_provinces",
+      "year": "2023",
+      "source_url": "https://earthquake.usgs.gov/storymap/index-turkey2023.html",
+      "source_section": "USGS storymap impact summary"
+    }
+  ],
+  "body_tr": [
+    "50.783 sadece bir sayı değil; depremde tamamen yıkılan 38.901 binadan ve acilen yıkılması gereken 384.545 bağımsız birimden çıkan toplam.",
+    "11 ilde yaklaşık 15,7 milyon kişi etkilendi.",
+    "Komşu ülke Suriye'de 8.476 kişi daha öldü — toplam 62.000+ ölü, bu yüzyılın en ölümcül beş depreminden biri.",
+    "Bu sayı tek başına değil, 'depreme dayanıklı yönetmelik' var olduktan sonra bile yaşandı."
+  ],
+  "body_en": [
+    "50,783 is not a standalone number — it is the toll from 38,901 buildings that fully collapsed and 384,545 independent units that had to be torn down.",
+    "About 15.7 million people across 11 provinces were affected.",
+    "Across the border in Syria a further 8,476 died — total 62,000+, one of the five deadliest quakes of the 21st century.",
+    "This happened despite Turkey already having a seismic building code on paper."
+  ],
+  "actionable_implication_tr": "Binanızı 2018+ yönetmelik kapsamında bağımsız bir inşaat mühendisine kontrol ettirin; 2000 öncesi yapılarda 'yönetmelik var' güvencesi yoktur.",
+  "actionable_implication_en": "Have your building inspected against the 2018 seismic code by an independent civil engineer; pre-2000 buildings cannot lean on 'there is a code'.",
+  "framing_warning": "Independent estimates (e.g. opposition CHP, academic studies) place real deaths above 100,000. 50,783 is the official lower bound, not consensus reality.",
+  "source_refs": [
+    {
+      "authority": "other",
+      "document_title": "2023 Kahramanmaraş depremlerindeki kayıplar — Wikipedia (citing İçişleri Bakanlığı 24.04.2023 açıklaması)",
+      "url": "https://tr.wikipedia.org/wiki/2023_Kahramanmara%C5%9F_depremlerindeki_kay%C4%B1plar",
+      "publication_date": "2023-04-24",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "2023 Kahramanmaraş ve Hatay Depremleri Raporu — T.C. Strateji ve Bütçe Başkanlığı",
+      "url": "https://www.sbb.gov.tr/wp-content/uploads/2023/03/2023-Kahramanmaras-ve-Hatay-Depremleri-Raporu.pdf",
+      "publication_date": "2023-03",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "USGS — The 2023 Kahramanmaras, Turkey Earthquake Sequence (Story Map)",
+      "url": "https://earthquake.usgs.gov/storymap/index-turkey2023.html",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

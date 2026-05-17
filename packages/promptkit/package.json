@@ -1,0 +1,36 @@
+{
+  "name": "@72saat/promptkit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Scenario blueprint engine — curated, seeded combinatorial sampler that emits EvalCase-shaped synthetic scenarios for Phase 2 training data.",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "generate": "tsx src/generate-cli.ts"
+  },
+  "dependencies": {
+    "@72saat/contracts": "workspace:*",
+    "@72saat/domain": "workspace:*",
+    "js-yaml": "^4.1.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.5"
+  }
+}

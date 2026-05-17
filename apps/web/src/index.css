@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    font-family: theme('fontFamily.sans');
+    background-color: theme('colors.ink.DEFAULT');
+    color: #f8fafc;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button,
+  [role='button'] {
+    min-height: theme('minHeight.tap');
+    min-width: theme('minWidth.tap');
+  }
+
+  input,
+  select,
+  textarea {
+    min-height: theme('minHeight.tap');
+  }
+
+  :focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-lg bg-ink-soft shadow-md p-4;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-3 font-semibold
+           bg-white/10 hover:bg-white/20 transition-colors;
+  }
+
+  .btn-primary {
+    @apply bg-brand hover:bg-brand-dark text-white;
+  }
+
+  .btn-ghost {
+    @apply bg-transparent hover:bg-white/10;
+  }
+
+  .pill {
+    @apply inline-flex items-center rounded-full bg-white/10 px-3 py-1 text-sm;
+  }
+
+  .urgency-urgent {
+    @apply bg-urgent text-white;
+  }
+
+  .urgency-act_now {
+    @apply bg-actnow text-white;
+  }
+
+  .urgency-monitor {
+    @apply bg-monitor text-white;
+  }
+}

@@ -1,0 +1,49 @@
+id: T039
+kind: real_testimony
+title: "Police officer in Antakya: 'so we ARE doing something'"
+speaker:
+  name: "Polis Memuru Kemal Çetin"
+  role: "Polis memuru (police officer)"
+  age: null
+  city: "Antakya (Hatay)"
+  district: null
+  relation_to_event: "On-duty during earthquake response; moment of recognition that individual effort matters"
+event:
+  date: "2023-02 (aftermath)"
+  name: "6 February 2023 Kahramanmaraş earthquake — Antakya response"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Demek ki bir şeyler yapıyoruz.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Antakya Gazetesi"
+  url: "https://antakyagazetesi.com/deprem-anilari/"
+  article_title: "DEPREM ANILARI"
+  article_author: "Ulvi Güleç"
+  publication_date: "2023+"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: low
+simulated_app_input:
+  what_they_would_type: "(responder reflection; not app-input)"
+  reasoning: |
+    Included as the human voice from formal responders. Relevant to
+    product design: responders need confirmation that their effort is
+    received, noticed, effective. The Coordinator module should close
+    that feedback loop.
+  expected_app_response: null
+sensitivity: low
+istanbul_transferability:
+  notes: |
+    Universal. Responder morale and feedback loops matter in every event.
+product_insight: |
+  Small UI addition: when a coordinator marks a household as "helped" in
+  the priority queue, trigger a simple acknowledgment chain — the
+  helping party gets a "thank you" confirmation, the household gets a
+  "checked-in" status. These micro-feedback loops sustain people through
+  long responses.

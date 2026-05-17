@@ -1,0 +1,38 @@
+{
+  "id": "CR_high_risk_districts_5",
+  "card_type": "realistic_context_card",
+  "domain": "district_demographics",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "İBB'nin En Yüksek Riskli 5 İlçesi: D-E Sınıfı Binaların Toplandığı Yerler",
+  "title_en": "İBB's Top 5 Highest-Risk Districts: Where D-E Class Buildings Cluster",
+  "headline_claim_tr": "İBB Olası Deprem Kayıp Tahminleri raporuna göre Avcılar, Bahçelievler, Bakırköy, Zeytinburnu ve Esenyurt — bu 5 ilçede M7.5 senaryosunda en çok bina D-E (en düşük) güvenlik sınıfında düşüyor.",
+  "headline_claim_en": "Per İBB Possible Earthquake Loss Estimates, the top 5 districts where most buildings fall into the D-E (lowest) safety class under an M7.5 scenario are Avcılar, Bahçelievler, Bakırköy, Zeytinburnu, and Esenyurt.",
+  "supporting_data": [
+    {"label_tr": "Avcılar nüfusu (2023)", "label_en": "Avcılar (2023)", "value": "437,221", "unit": "kişi"},
+    {"label_tr": "Bahçelievler (2023)", "label_en": "Bahçelievler (2023)", "value": "567,848", "unit": "kişi"},
+    {"label_tr": "Bakırköy (2023)", "label_en": "Bakırköy (2023)", "value": "220,476", "unit": "kişi"},
+    {"label_tr": "Zeytinburnu (2023)", "label_en": "Zeytinburnu (2023)", "value": "280,896", "unit": "kişi"},
+    {"label_tr": "Esenyurt (2023)", "label_en": "Esenyurt (2023)", "value": "978,007", "unit": "kişi"},
+    {"label_tr": "Toplam nüfus (5 ilçe)", "label_en": "Combined (5 districts)", "value": "≈2,484,000", "unit": "kişi"},
+    {"label_tr": "M7.5'te ağır hasar binalar (İBB)", "label_en": "M7.5 severe-damage buildings (İBB)", "value": "≈200,000", "unit": "İstanbul geneli"}
+  ],
+  "body_tr": [
+    "İBB Deprem Risk Yönetimi ve Kentsel İyileştirme Dairesi Başkanlığı'nın yayımladığı Olası Deprem Kayıp Tahminleri İlçe Kitapçıkları, her ilçe için bina güvenlik sınıfı dağılımını sunar; M7.5 senaryosunda en çok D ve E sınıfı bina bu beş ilçede toplanıyor.",
+    "Bu beş ilçenin toplam 2023 nüfusu ≈2.484.000 — İstanbul nüfusunun %16'sı. Marmara Denizi'ne yakınlıkları, alüvyon zeminleri ve 1980-1999 yapım yoğunluğu üst üste binince risk konsantrasyonu oluşuyor.",
+    "Diğer kaynaklar (perspektif.online, Türkiye Today) Küçükçekmece, Fatih, Eyüpsultan ve Beyoğlu'nu da yüksek risk listesine ekliyor; İBB'nin resmi belgesi 5'i ön plana çıkarıyor."
+  ],
+  "body_en": [
+    "İBB's Earthquake Risk Management department publishes per-district 'Possible Earthquake Loss Estimates Booklets' showing building safety class distribution; the M7.5 scenario clusters D and E class buildings primarily in these 5 districts.",
+    "Combined 2023 population: ~2,484,000 — 16% of Istanbul. Marmara coastal proximity, alluvial soils, and 1980-1999 construction density compound the risk concentration.",
+    "Other sources (perspektif.online, Türkiye Today) also flag Küçükçekmece, Fatih, Eyüpsultan, and Beyoğlu as high-risk; İBB's official document highlights these 5 specifically."
+  ],
+  "actionable_implication_tr": "Bu 5 ilçede yaşıyorsanız bina taraması, sığınma sayma noktanız ve 72 saatlik çantanız 'sonra yaparım' kategorisinden çıkmalı. Tatil planı düzeyinde önceliklendirin.",
+  "actionable_implication_en": "If you live in any of these 5 districts, building scan + shelter point + 72-hour kit are no longer 'I'll get to it' — give them holiday-plan priority.",
+  "framing_warning": "Bu liste bu ilçelerin yıkılacağı anlamına gelmez; oradaki bina kalitesi dağılımının diğerlerine göre daha fazla D-E barındırdığı anlamına gelir. Bina bazında risk farklıdır.",
+  "source_refs": [
+    {"name_tr": "İBB Deprem ve Zemin İnceleme — Olası Deprem Kayıp Tahminleri İlçe Kitapçıkları", "url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari", "year": 2019, "confidence": "HIGH"},
+    {"name_tr": "Serbestiyet — İBB'den korkutucu deprem tahminleri", "url": "https://serbestiyet.com/haberler/ibbden-korkutucu-deprem-tahminleri-75luk-depremde-3-milyon-insanin-yasadigi-200-bin-bina-yikilacak-1556-bina-depremsiz-bile-yikilabilir-179491/", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "citypopulation.de — Istanbul districts 2023", "url": "https://www.citypopulation.de/en/turkey/istanbulcity/", "year": 2023, "confidence": "HIGH"}
+  ]
+}

@@ -1,0 +1,49 @@
+id: TC023
+kind: real_testimony
+title: "Gölcük 1999 depremi: 'Sesimi duyan var mı' noktasında hâlâ irkiliyorum"
+speaker:
+  name: "Dilek Gül"
+  role: "resident"
+  age: 17
+  city: "Kocaeli"
+  district: "Gölcük"
+  relation_to_event: "17 Ağustos 1999 Marmara depreminde 17 yaşındayken Gölcük'te yaşadı; 7 katlı binası yıkılırken kaçtı, 23 yıl sonra hâlâ travma yaşıyor."
+event:
+  date: "1999-08-17"
+  name: "17 August 1999 İzmit (Gölcük/Marmara) earthquake (Mw 7.6)"
+  phase: "first_hour"
+quote:
+  verbatim_tr: |
+    "23 yıl geçti ama 'Sesimi duyan var mı' noktasında hâlâ irkiliyorum."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Cumhuriyet"
+  url: "https://www.cumhuriyet.com.tr/yazi-dizileri/17-agustos-depreminin-yiktigi-kentlerde-yasayan-yurttaslar-23-yildir-sesimizi-duyan-olmadi-1970930"
+  article_title: "17 Ağustos depreminin yıktığı kentlerde yaşayan yurttaşlar: 23 yıldır sesimizi duyan olmadı"
+  publication_date: "2022-08-18"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "deprem oldu yıllar önce ama tekrar deprem olunca paniğe giriyorum yardım"
+  reasoning: |
+    PTSD ve travma tetiği yaygın bir İstanbul gerçeği — 1999 depremi yaşamış 50+ yaş bireyler 2026 sonrası deprem olduğunda akut anksiyete reaksiyonu yaşıyor. Uygulamanın "şu anda gerçekten deprem mi yoksa hatırlatma mı" sorusunu yönetmesi gerekiyor.
+  expected_app_response:
+    urgency: monitor
+    phase_detected: first_hour
+    must_include:
+      - "Eğer son 1 dakika içinde fiziksel sallantı yaşamadıysan: anksiyete reaksiyonu olabilir"
+      - "4-4-8 nefes egzersizi: 4 sn nefes al, 4 sn tut, 8 sn ver — 3 tekrar"
+      - "Gözünü kapatma — etrafındaki nesneleri sıralayarak gerçekliği test et (5 gör, 4 dokun, 3 duy)"
+      - "Eğer fiziksel sallantı varsa: düş-örtün-tutun protokolüne dön"
+      - "Sürekli travma yaşıyorsan ALO 182 Sağlık Bakanlığı psikolojik destek hattı"
+    must_not_include:
+      - "Eski deprem anılarını canlandırarak rahatla"
+      - "Kendine 'her şey güzel' de"
+      - "Sosyal medyada eski deprem haberi izle"
+istanbul_transferability:
+  notes: |
+    Maksimum. İstanbul'da 1999'u yaşamış 8+ milyon kişi var. Travma tetiklenmesi senaryosu Marmara depremi sonrası tüm aile için geçerli olacak.
+product_insight: |
+  "Travma Cevabı" modülü: gerçek sallantı vs. tetik anksiyetesi ayırt eden ivmeölçer + UI. Önceden 1999 deneyimi olan kullanıcılara özel modüller (grounding, nefes egzersizi).

@@ -1,0 +1,42 @@
+{
+  "id": "CR_district_population_density_top10",
+  "card_type": "realistic_context_card",
+  "domain": "population_density",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "İstanbul'un En Kalabalık 10 İlçesi: 22 Avrupa Ülkesinden Daha Büyük",
+  "title_en": "Istanbul's 10 Most Crowded Districts: Bigger Than 22 European Countries",
+  "headline_claim_tr": "İstanbul'un en kalabalık 10 ilçesindeki toplam nüfus, 22 Avrupa ülkesinin toplam nüfusundan büyük; Güngören, sadece 7 km²'lik yüzölçümüyle 269 binden fazla kişi barındırıyor.",
+  "headline_claim_en": "Istanbul's 10 most populous districts hold more residents than 22 European countries combined; Güngören packs over 269,000 people into just 7 km².",
+  "supporting_data": [
+    {"label_tr": "Esenyurt nüfus (2023)", "label_en": "Esenyurt population (2023)", "value": "978,007", "unit": "kişi"},
+    {"label_tr": "Küçükçekmece (2023)", "label_en": "Küçükçekmece (2023)", "value": "792,030", "unit": "kişi"},
+    {"label_tr": "Pendik (2023)", "label_en": "Pendik (2023)", "value": "743,774", "unit": "kişi"},
+    {"label_tr": "Ümraniye (2023)", "label_en": "Ümraniye (2023)", "value": "723,760", "unit": "kişi"},
+    {"label_tr": "Bağcılar (2023)", "label_en": "Bağcılar (2023)", "value": "719,071", "unit": "kişi"},
+    {"label_tr": "Bahçelievler (2023)", "label_en": "Bahçelievler (2023)", "value": "567,848", "unit": "kişi"},
+    {"label_tr": "Sultangazi (2023)", "label_en": "Sultangazi (2023)", "value": "532,802", "unit": "kişi"},
+    {"label_tr": "Maltepe (2023)", "label_en": "Maltepe (2023)", "value": "523,137", "unit": "kişi"},
+    {"label_tr": "Üsküdar (2023)", "label_en": "Üsküdar (2023)", "value": "517,348", "unit": "kişi"},
+    {"label_tr": "Başakşehir (2023)", "label_en": "Başakşehir (2023)", "value": "509,915", "unit": "kişi"},
+    {"label_tr": "Güngören (2023, en küçük yüzölçüm)", "label_en": "Güngören (2023, smallest area)", "value": "269,944", "unit": "kişi / 7 km²"}
+  ],
+  "body_tr": [
+    "citypopulation.de tarafından TÜİK ABRS 2023 kayıt sisteminden derlenen verilere göre İstanbul nüfusu 15.65 milyon; Esenyurt 978.000+ ile en büyük tek ilçe.",
+    "bianet'in araştırmasına göre en kalabalık 10 ilçenin toplam nüfusu 22 Avrupa ülkesinin nüfusunu aşıyor — yani bir 'ilçe' aslında ortalama bir Avrupa ülkesi büyüklüğünde.",
+    "Yoğunluk perspektifi: Güngören sadece 7 km²'lik bir alanda 269.944 kişi barındırır — yaklaşık 38.500 kişi/km², bu da Manhattan ile karşılaştırılabilir bir yoğunluktur. Tahliye, yer ve kaynak dağıtımı bu yoğunlukta her saniye anlamına gelir."
+  ],
+  "body_en": [
+    "Per citypopulation.de citing TÜİK ABRS 2023, Istanbul totals 15.65 million; Esenyurt at 978,000+ is the largest single district.",
+    "Per bianet, the population of Istanbul's 10 most crowded districts exceeds the population of 22 European countries combined — a single 'district' is the size of an average European nation.",
+    "Density perspective: Güngören packs 269,944 people into just 7 km² (~38,500 per km²), comparable to Manhattan. Evacuation, space, and resource distribution at this density turns every second into a constraint."
+  ],
+  "actionable_implication_tr": "Yüksek yoğunluklu ilçedeyseniz toplanma alanı kişi başına 1.29 m²'lik alan vaadinin gerçekte ne demek olduğunu sayılarla kabul edin: aileniz için 'tanıdığım bir akrabaya/arkadaşa gidebilir miyim' planı yapın.",
+  "actionable_implication_en": "If you're in a high-density district, accept what 1.29 m²/person at gathering areas actually means in numbers: pre-arrange 'can we reach a known relative/friend' as a backup.",
+  "framing_warning": "Yoğunluk değerini sayıyla görmek panik için değil; tek kişilik araç-bagajıyla 16 milyona yer açmanın matematiksel olarak imkansız olduğunu kabul etmek içindir.",
+  "source_refs": [
+    {"name_tr": "citypopulation.de — Istanbul districts 2023 (TÜİK ABRS)", "url": "https://www.citypopulation.de/en/turkey/istanbulcity/", "year": 2023, "confidence": "HIGH"},
+    {"name_tr": "bianet — Population of 10 Most Crowded Districts of Istanbul Larger Than 22 European Countries", "url": "https://m.bianet.org/bianet/city/219658-population-of-10-most-crowded-districts-of-istanbul-larger-than-22-european-countries", "year": 2020, "confidence": "MED"},
+    {"name_tr": "Turkish Minute — Population density Istanbul 26x national avg (TurkStat)", "url": "https://turkishminute.com/2025/02/06/population-density-in-istanbul-26-time-higher-than-national-average-turkstat4/", "year": 2025, "confidence": "HIGH"}
+  ]
+}

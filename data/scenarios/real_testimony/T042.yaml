@@ -1,0 +1,50 @@
+id: T042
+kind: real_testimony
+title: "Gölcük mother trapped 12 hours still searches for daughter Gözde"
+speaker:
+  name: "Nilgün Karamert"
+  role: "mother"
+  age: null
+  city: "Gölcük"
+  district: null
+  relation_to_event: "Trapped under collapsed home for 12 hours; rescued; has searched for 6-year-old daughter Gözde for decades"
+event:
+  date: "1999-08-17"
+  name: "17 August 1999 Marmara earthquake"
+  phase: "sustained"
+quote:
+  verbatim_tr: |
+    Evladımı sağ bulacağımı hâlâ umut ediyorum.
+    O ölmedi biliyorum. Ben anneyim, benim çocuğum sağ.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "HaberTürk"
+  url: "https://www.haberturk.com/yasam/haber/165874-depremin-kayipcocuklari"
+  article_title: "Depremin kayıp çocukları"
+  publication_date: "2009+"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "(sustained testimony — 20+ year search)"
+  reasoning: |
+    Karamert's testimony is long-tail — the permanent, lifetime impact of
+    disaster-era missing children. Out of product scope but reinforces T041's
+    implementation priority: a robust pre-event identifying-details capture
+    is what keeps a 72-hour disaster from becoming a 20-year tragedy.
+  expected_app_response: null
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    Universal. Missing-persons cases from disasters continue for decades.
+product_insight: |
+  Reinforces T041. If Prepare mode captures a photo, unique identifier,
+  medical mark, dental records reference, family genetic background
+  (for DNA cross-match in worst case), the likelihood of post-event
+  child identification goes from near-zero to actionable. These fields
+  are uncomfortable to ask about — but the alternative (Karamert's 20
+  year search) is far worse. Ask gently, allow skipping, but ask.

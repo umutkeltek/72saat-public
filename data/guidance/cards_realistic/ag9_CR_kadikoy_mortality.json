@@ -1,0 +1,91 @@
+{
+  "id": "CR_kadikoy_mortality",
+  "card_type": "realistic_context_card",
+  "domain": "district_risk",
+  "phase": "prepare",
+  "scope": "district:Kadıköy",
+  "title_tr": "Kadıköy: 482 bin kişi, 190 ölü tahmin — ortalamanın altında ama risk lokal",
+  "title_en": "Kadıköy: 482K residents, 190 deaths projected — below average but risk is local",
+  "headline_claim_tr": "Kadıköy'de 482.713 nüfusa karşı Mw 7.5 senaryosu 190 ölü öngörür — şehir ortalamasının altında. Ama 714 yıkık bina, 592 hastane vakası ve 13.585 evsiz hâlâ büyük rakamlar.",
+  "headline_claim_en": "Kadıköy with 482,713 residents shows 190 deaths in the Mw 7.5 scenario — below city average. Yet 714 collapsed buildings, 592 hospital cases, and 13,585 displaced remain large numbers.",
+  "supporting_data": [
+    {
+      "metric": "Tahmini can kaybı (gece)",
+      "value": "190",
+      "unit": "kişi",
+      "scope": "Kadıköy",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kadikoy-666ad5d8d1e4c.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Hastane gerektiren yaralı",
+      "value": "592",
+      "unit": "kişi",
+      "scope": "Kadıköy",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kadikoy-666ad5d8d1e4c.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Çok ağır + ağır hasarlı bina",
+      "value": "714",
+      "unit": "adet (209 + 505)",
+      "scope": "Kadıköy",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kadikoy-666ad5d8d1e4c.pdf",
+      "source_section": "Tablo 5-1 TOPLAM"
+    },
+    {
+      "metric": "Toplam bina",
+      "value": "25210",
+      "unit": "adet",
+      "scope": "Kadıköy",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kadikoy-666ad5d8d1e4c.pdf",
+      "source_section": "Bölüm 6"
+    },
+    {
+      "metric": "İlçe nüfusu",
+      "value": "482713",
+      "unit": "kişi",
+      "scope": "Kadıköy",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kadikoy-666ad5d8d1e4c.pdf",
+      "source_section": "Bölüm 3.3"
+    },
+    {
+      "metric": "Geçici barınma ihtiyacı",
+      "value": "13585",
+      "unit": "kişi",
+      "scope": "Kadıköy",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kadikoy-666ad5d8d1e4c.pdf",
+      "source_section": "Tablo 5-4 TOPLAM"
+    }
+  ],
+  "body_tr": [
+    "Kadıköy şehir ortalaması altı görünür — ama bu ortalamadır. Fikirtepe, Hasanpaşa, Eğitim, Acıbadem mahalleleri yapısal olarak daha riskli, Bostancı-Suadiye sahil hattı zemin amplifikasyonu altında.",
+    "590 bin nüfuslu Asya yakasının kalbi: 25.210 bina, 714 onarılamayan yapı. Ortalama ölüm/100k = 39, Fatih'in 334'üne kıyasla 8 kat düşük.",
+    "13.585 kişinin barınma ihtiyacı = ilçe parklarının (Fenerbahçe Burnu, Kalamış) kapasitesinin üzerinde. Toplanma noktası ağı planlanmadan kaotik.",
+    "Köprüler ve Marmaray çıkışları kapanırsa Anadolu yakasından Avrupa'ya geçiş günler alır — Kadıköy'den deniz yolu (vapur) iskelelerini değerlendir."
+  ],
+  "body_en": [
+    "Kadıköy looks below the city average — but that is an average. Fikirtepe, Hasanpaşa, Eğitim, Acıbadem are structurally riskier; the Bostancı-Suadiye coast experiences soil amplification.",
+    "Heart of the Asian side at 482k people: 25,210 buildings, 714 beyond repair. Average mortality is 39 per 100,000 vs Fatih's 334 — 8x lower.",
+    "13,585 needing shelter exceeds the capacity of district parks (Fenerbahçe Burnu, Kalamış). Assembly-point network must be planned in advance.",
+    "If bridges and Marmaray exits close, crossing to the European side takes days — evaluate ferry piers from Kadıköy as alternatives."
+  ],
+  "actionable_implication_tr": "Fikirtepe'de yaşıyorsan kentsel dönüşüm sözleşmen elinde mi kontrol et — yıkım onayı verilmiş bir binada beklemek senaryoda ölümle eşittir.",
+  "actionable_implication_en": "If you live in Fikirtepe, verify the status of your urban-renewal contract — waiting in a demolition-approved building equals death in this scenario.",
+  "framing_warning": "Mw 7.5 median; coastal and Fikirtepe-Hasanpaşa neighborhoods deviate upward.",
+  "source_refs": [
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "İstanbul İli Kadıköy İlçesi Olası Deprem Kayıp Tahminleri Kitapçığı",
+      "url": "https://depremzemin.ibb.istanbul/uploads/prefix-kadikoy-666ad5d8d1e4c.pdf",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

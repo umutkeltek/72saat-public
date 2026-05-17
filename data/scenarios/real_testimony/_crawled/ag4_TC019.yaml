@@ -1,0 +1,50 @@
+id: TC019
+kind: real_testimony
+title: "Gölcük itfaiyesinde görevdeyken eşi hamileyken depreme yakalandı"
+speaker:
+  name: "Deniz Çakır"
+  role: "insurance_agent"
+  age: 24
+  city: "Kocaeli"
+  district: "(İzmit Körfezi)"
+  relation_to_event: "17 Ağustos 1999 gecesi hamileydi; bulunduğu bina yıkılmadı ama çevredeki yıkımı gördü; komşularını kaybetti."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "O korku, o yıkılanların görüntüleri, komşularımız gözümüzün önünden gitmiyor."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar (Kelebek)"
+  url: "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/1999-marmara-depremini-yasayanlar-o-gunleri-anlatti-ve-6-subat-depremzedelerine-seslendi-sizi-en-iyi-biz-anlariz-42221829"
+  article_title: "1999 Marmara depremini yaşayanlar o günleri anlattı"
+  publication_date: "2023-02-19"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "hamileyim deprem oldu bebek için ne yapmalıyım"
+  reasoning: |
+    Hamile kadınlar deprem sırasında spesifik risk profili: düşme, plasenta ayrılması, erken doğum, stres hormonları. Uygulama "hamile-spesifik" protokol sunmalı: koruma pozisyonu, hidrasyon, sağlık takibi.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Karnı koru: yan yat, kollarını karnın etrafına çapraz tut. Sırt veya yüzüstü değil"
+      - "Sallantı sırasında düşmemeye dikkat — dengelemek için bir nokta tut"
+      - "Sallantıdan sonra hareket var mı (bebek): 10 dakika boyunca gözle; yoksa acil sağlık ekibi"
+      - "Sancı, kanama, sızıntı: derhal yardım — hamilelik haftana göre erken doğum riski"
+      - "Stres kortizolünü düşür: derin nefes (4-7-8 tekniği), sevdiklerinle bağlantı"
+      - "Çadır kentine yerleşeceksen 'hamile/yenidoğan' bölümü iste — hijyen önemli"
+    must_not_include:
+      - "Bebek için hareket et"
+      - "Yüzüstü yat"
+      - "Endişelenme, bebekler güçlüdür"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul'da yıllık 200 bin doğum: depremzaman binlerce hamile kadın etkilenecek. Hamile spesifik tıbbi destek yetersiz olacak. 1999'da Marmara depreminde "deprem bebekleri" doğdu; bazıları enkaz altında doğdu. Uygulamanın "hamile modu" özel mahalle/hastane bilgileri içermeli.
+product_insight: |
+  "Hamile modu" — gebelik haftası bazlı koruma pozisyonu, hidrasyon, sağlık takibi rehberi. Yakın hastane (kadın doğum hizmeti aktif olan) navigasyonu. Yenidoğan modülü: ilk 6 ay anne sütü, formula stokları, hijyen.

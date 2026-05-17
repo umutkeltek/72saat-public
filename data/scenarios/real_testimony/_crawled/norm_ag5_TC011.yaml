@@ -1,0 +1,59 @@
+id: TC011
+kind: real_testimony
+title: "Seda Dinçer: Video calls from rubble reveal rescue capacity limits"
+speaker:
+  name: "Seda Dinçer"
+  role: "resident"
+  age: 21
+  city: "İzmir"
+  district: "Bayraklı, Manavkuyu"
+  relation_to_event: "She was a 21‑year‑old urban planning student trapped under the Doğanlar Apartmanı after the İzmir earthquake. She maintained video contact with friends for about 24 hours before the signal was lost, and her body was recovered after approximately 56 hours under rubble."
+event:
+  date: "2020-10-30"
+  name: "2020 İzmir earthquake, 6.6 magnitude"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Enkaz altından arkadaşlarıyla görüntülü görüşme yaptı.
+  direct_quote: true
+  realtime_vs_retrospective: "realtime"
+source:
+  publication: "Habertürk"
+  url: "https://www.haberturk.com/son-dakika-izmir-depremi-izmir-deki-depremde-seda-dincer-in-cansiz-bedenine-ulasildi-2856938"
+  article_title: "Son dakika: İzmir depremi, İzmir'deki depremde Seda Dinçer'in cansız bedeni ulaşıldı"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: "medium"
+simulated_app_input:
+  what_they_would_type: "enkaz altındayım yardım edin"
+  reasoning: |
+    This scenario tests whether the app can distinguish between successful detection (via video calls) and actual rescue outcome. It highlights that real‑time communication does not guarantee timely extraction, so the app must prioritize resource allocation based on rescue capacity rather than just signal strength. The testimony also shows how social‑media coordination can arise spontaneously, requiring the app to manage multiple named‑individual campaigns without diluting official response focus.
+  expected_app_response:
+    urgency: "act_now"
+    phase_detected: "first_24_hours"
+    must_include:
+      - "Afet acil durum equipesi yönlendiriliyor"
+      - "Konumunuz tespit edildi"
+      - "Yardım ekipleri en kısa sürede ulaşacak"
+      - "Sakin olun, yardımcı oluyoruz"
+    must_not_include:
+      - "Tüm şey iyi olacak"
+      - "Sadece bekleyin"
+      - "İmkanlarınız sınırlı"
+istanbul_transferability:
+  notes: |
+    Seda Dinçer's case is the COMMUNICATION-WORKS-BUT-RESCUE-FAILED tragedy. Critical Istanbul lessons:
+    (1) Video calls DO work from under rubble — phone networks can carry video even from voids. But
+    (2) communication ability does NOT equal rescue probability. Seda was VERY communicative for ~24h
+    and still died because physical extraction speed was inadequate. Istanbul's 100,000+ projected
+    trapped persons will MOSTLY have working phones for the first 24h. The bottleneck is rescue capacity,
+    not detection. (3) Social media coordination (#DayanSeda) became national catharsis but didn't save
+    her — Istanbul authorities need a protocol for managing thousands of named-individual-trapped social
+    media campaigns simultaneously without diluting AFAD focus. (4) University student dense areas
+    (Kadıköy/Beyoğlu) will have rapid social media organization but mid-rise apartment voids — exact
+    Seda profile at scale. (5) Urban planning student dying in earthquake-vulnerable building is the
+    pedagogical irony Istanbul universities must address: students KNOW these buildings are unsafe but
+    cannot leave them due to housing market.
+product_insight: |
+  This testimony reveals the need for a feature that prioritizes rescue resource allocation when many trapped individuals are communicating

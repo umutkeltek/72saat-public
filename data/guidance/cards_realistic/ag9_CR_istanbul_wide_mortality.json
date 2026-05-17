@@ -1,0 +1,98 @@
+{
+  "id": "CR_istanbul_wide_mortality",
+  "card_type": "realistic_context_card",
+  "domain": "mortality_projection",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "Olası Marmara depreminde İstanbul'un can kaybı tahmini",
+  "title_en": "Projected Istanbul deaths in Marmara scenario earthquake",
+  "headline_claim_tr": "İBB ve Kandilli'nin Mw 7.5 senaryosu: gece olursa İstanbul'da yaklaşık 14.150 kişi ölür, gündüz olursa 12.400. Senin ilçen bu toplamın belirli bir yüzdesini taşır.",
+  "headline_claim_en": "IBB and Kandilli Mw 7.5 scenario: ~14,150 deaths if at night, ~12,400 if at day in Istanbul. Your district carries a specific share of this total.",
+  "supporting_data": [
+    {
+      "metric": "Tahmini gece can kaybı (Mw 7.5)",
+      "value": "14150",
+      "unit": "kişi",
+      "scope": "Istanbul wide",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-olasi-deprem-kayip-tahminlerinin-guncellenmesi-projesi",
+      "source_section": "İstanbul İli Olası Deprem Kayıp Tahminleri Güncelleme Projesi 2019, senaryo özeti"
+    },
+    {
+      "metric": "Tahmini gündüz can kaybı (Mw 7.5)",
+      "value": "12400",
+      "unit": "kişi",
+      "scope": "Istanbul wide",
+      "year": "2019-2020",
+      "source_url": "https://www.cumhuriyet.com.tr/turkiye/istanbul-icin-korkutan-senaryo-75-buyuklugunde-bir-depremde-1913087",
+      "source_section": "Senaryo özet medyan değerleri"
+    },
+    {
+      "metric": "Çok ağır hasarlı bina",
+      "value": "13495",
+      "unit": "adet",
+      "scope": "Istanbul wide",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-olasi-deprem-kayip-tahminlerinin-guncellenmesi-projesi",
+      "source_section": "Bina hasar tahminleri"
+    },
+    {
+      "metric": "Ağır hasarlı bina",
+      "value": "34345",
+      "unit": "adet",
+      "scope": "Istanbul wide",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-olasi-deprem-kayip-tahminlerinin-guncellenmesi-projesi",
+      "source_section": "Bina hasar tahminleri"
+    },
+    {
+      "metric": "Orta hasarlı bina",
+      "value": "146552",
+      "unit": "adet",
+      "scope": "Istanbul wide",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-olasi-deprem-kayip-tahminlerinin-guncellenmesi-projesi",
+      "source_section": "Bina hasar tahminleri"
+    },
+    {
+      "metric": "Tahmini toplam mali kayıp",
+      "value": "120000000000",
+      "unit": "TL (2019)",
+      "scope": "Istanbul wide",
+      "year": "2019",
+      "source_url": "https://www.cumhuriyet.com.tr/turkiye/istanbul-icin-korkutan-senaryo-75-buyuklugunde-bir-depremde-1913087",
+      "source_section": "Yapısal + yapısal olmayan hasar toplamı"
+    }
+  ],
+  "body_tr": [
+    "Bu rakam tahmin değil — Boğaziçi Üniversitesi Kandilli Rasathanesi ile İBB DEZİM'in HAZUS-MH MR4 metoduyla, gerçek bina envanteri + zemin verisi üzerinde çalıştığı senaryo sonucudur.",
+    "Yaklaşık 48.000 bina onarılamayacak boyutta hasar alır (yıkık + çok ağır + ağır). Orta hasarlı 146.552 bina için onarım kararı aylar alır.",
+    "Mali kayıp 120 milyar TL (2019 değeri) — bu rakam içerisinde insan hayatı, sağlık sistemi yükü, ekonomik kesinti yok. Sadece tuğla ve beton.",
+    "Bu sayı şehir genelinin medyanıdır. Gerçek dağılım dengesizdir: Bazı ilçelerde can kaybı oranı şehir ortalamasının on katıdır."
+  ],
+  "body_en": [
+    "This is not speculation — it is the output of Boğaziçi University Kandilli Observatory and IBB DEZİM running HAZUS-MH MR4 methodology on actual building inventory + soil data.",
+    "About 48,000 buildings will be damaged beyond repair (very heavy + heavy). The 146,552 moderately damaged buildings will sit in limbo for months.",
+    "The 120 billion TL (2019) economic loss does not include lives, healthcare burden, or business interruption. It is just bricks and concrete.",
+    "This is the city-wide median. The real distribution is uneven: some districts carry mortality rates 10x the city average."
+  ],
+  "actionable_implication_tr": "Şehir geneli değil — kendi ilçenin sayılarını şu an oku, çünkü ortalamalar seni yanıltır.",
+  "actionable_implication_en": "Read your district's specific numbers right now — citywide averages will mislead you about your actual exposure.",
+  "framing_warning": "Numbers from official Mw 7.5 deterministic scenario; uncertainty bands are wide. Median estimates shown.",
+  "source_refs": [
+    {
+      "authority": "İBB",
+      "document_title": "İstanbul İli Olası Deprem Kayıp Tahminlerinin Güncellenmesi Projesi (2019)",
+      "url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-olasi-deprem-kayip-tahminlerinin-guncellenmesi-projesi",
+      "publication_date": "2020",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "KOERI",
+      "document_title": "Boğaziçi Üniversitesi Kandilli Rasathanesi Deprem Mühendisliği ABD - ELER tabanlı senaryo analizi",
+      "url": "http://www.koeri.boun.edu.tr/depremmuh/Projeler-Bilgi/IBB-IDMP-ENG.pdf",
+      "publication_date": "2020",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

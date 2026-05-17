@@ -1,0 +1,87 @@
+{
+  "id": "CR_rescue_timeline_hatay_2023",
+  "card_type": "realistic_context_card",
+  "domain": "rescue_timeline",
+  "phase": "first_24_hours",
+  "scope": "district:Antakya",
+  "title_tr": "Antakya 2023: İlk ambulans yaklaşık 6. saatte geldi",
+  "title_en": "Antakya 2023: First ambulance arrived around hour 6",
+  "headline_claim_tr": "6 Şubat 2023'te Antakya'ya organize kurtarma ekipleri ve ilk ambulanslar saatler sonra ulaşabildi; bölge sakinleri ilk 24 saatte büyük ölçüde yalnızdı.",
+  "headline_claim_en": "On 6 February 2023, organized rescue teams and the first ambulances took hours to reach Antakya; residents were largely on their own for the first 24 hours.",
+  "supporting_data": [
+    {
+      "metric": "earthquake_local_time",
+      "value": "04:17",
+      "unit": "local_time",
+      "scope": "epicenter_Pazarcik",
+      "year": "2023",
+      "source_url": "https://www.usgs.gov/news/featured-story/m78-and-m75-kahramanmaras-earthquake-sequence-near-nurdagi-turkey-turkiye",
+      "source_section": "Event timing"
+    },
+    {
+      "metric": "first_ambulance_delay_antakya",
+      "value": "~6",
+      "unit": "hours_after_quake",
+      "scope": "district:Antakya",
+      "year": "2023",
+      "source_url": "https://turkishminute.com/2023/02/07/turkish-govt-under-fire-failure-conduct-efficient-rescue-efforts-after-powerful-quakes/",
+      "source_section": "On-the-ground reporting / MP Ahmet Şık testimony"
+    },
+    {
+      "metric": "hatay_airport_runway_status",
+      "value": "closed",
+      "unit": "binary",
+      "scope": "Hatay_Airport",
+      "year": "2023",
+      "source_url": "https://www.diken.com.tr/hatay-havalimani-pisti-ortadan-yarildi/",
+      "source_section": "Pist hasar tespiti"
+    },
+    {
+      "metric": "second_quake_delay",
+      "value": "9",
+      "unit": "hours_after_first",
+      "scope": "M7.5_Elbistan",
+      "year": "2023",
+      "source_url": "https://www.usgs.gov/tools/2023-kahramanmaras-turkey-earthquake-sequence",
+      "source_section": "Sequence summary"
+    }
+  ],
+  "body_tr": [
+    "İlk deprem 04:17'de oldu; Hatay Havalimanı pisti çatladı, ana yollar kapandı, ulaşım fiilen koptu.",
+    "Antakya merkezindeki tanıklara göre ilk ambulans seslerinin duyulması ~6 saat sürdü; AFAD/UMKE ekiplerinin yoğunlaşması 24-48 saati buldu.",
+    "9. saatte M7.5 ikinci sarsıntı, ilk gelen az sayıdaki ekibi de kesintiye uğrattı.",
+    "Sonuç: ilk 24 saatte hayatta kalan sıkışmış kişilerin büyük çoğunluğu, profesyonel ekip değil, ayakta kalan komşulara bağımlıydı."
+  ],
+  "body_en": [
+    "The first quake hit at 04:17; Hatay Airport's runway cracked, main roads closed, transport effectively severed.",
+    "Per on-the-ground witnesses in central Antakya, the first ambulance sirens were heard ~6 hours later; AFAD/UMKE team density only reached meaningful levels 24-48 hours in.",
+    "At hour 9 the M7.5 second quake disrupted even the few teams that had arrived.",
+    "Net result: most trapped survivors in the first 24 hours depended on still-standing neighbors, not professionals."
+  ],
+  "actionable_implication_tr": "İstanbul senaryonuzu '24 saat dış yardım yok' varsayımıyla planlayın: bir aile için 72 saatlik su + ısınma + ilk yardım + ışık seti yastığınızın yanında olsun.",
+  "actionable_implication_en": "Plan your Istanbul scenario assuming 'no outside help for 24 hours': keep 72 hours of water + warmth + first aid + light next to your bed.",
+  "framing_warning": "Antakya delay was driven by simultaneous airport closure, road damage, and a second mainshock 9 hours later. Istanbul's specific failure mode will differ; treat 'no help in first 24h' as the baseline, not an upper bound.",
+  "source_refs": [
+    {
+      "authority": "other",
+      "document_title": "Turkish gov't under fire over failure to conduct efficient rescue efforts after powerful quakes — Turkish Minute (citing MP Ahmet Şık on-ground report from Antakya)",
+      "url": "https://turkishminute.com/2023/02/07/turkish-govt-under-fire-failure-conduct-efficient-rescue-efforts-after-powerful-quakes/",
+      "publication_date": "2023-02-07",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "Hatay havalimanı pisti ortadan yarıldı — Diken",
+      "url": "https://www.diken.com.tr/hatay-havalimani-pisti-ortadan-yarildi/",
+      "publication_date": "2023-02-06",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "M7.8 and M7.5 Kahramanmaraş Earthquake Sequence near Nurdağı — U.S. Geological Survey",
+      "url": "https://www.usgs.gov/news/featured-story/m78-and-m75-kahramanmaras-earthquake-sequence-near-nurdagi-turkey-turkiye",
+      "publication_date": "2023-02-06",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

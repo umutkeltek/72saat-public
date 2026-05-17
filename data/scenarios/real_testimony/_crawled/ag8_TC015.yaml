@@ -1,0 +1,51 @@
+id: TC015
+kind: real_testimony
+title: "Antakya 81 yaşında Hacer: 'Kimse gelmeyince çocuklarımı düşündüm'"
+speaker:
+  name: "Hacer Güven"
+  role: "resident"
+  age: 81
+  city: "Hatay"
+  district: "Antakya"
+  relation_to_event: "81 yaşında. 6 Şubat 2023 depreminde Antakya'da hayatta kaldı, kurtarılması geç oldu. Sonradan torunuyla İstanbul'a yerleşti. Al Jazeera'ya tanıklık verdi."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "first_72_hours"
+quote:
+  verbatim_tr: |
+    "Kimsenin benim için gelmediğini gördüğümde, çocuklarımı ve torunlarımı düşündüm, başlarına bir şey gelmiş olmasından korktum. Burada torunlarım ve torunlarımın çocuklarıyla olmaktan mutluyum."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "Al Jazeera English"
+  url: "https://www.aljazeera.com/features/2023/3/10/in-istanbul-earthquake-survivors-rebuild-shattered-lives"
+  article_title: "In Istanbul, earthquake survivors rebuild shattered lives"
+  publication_date: "2023-03-10"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "yaşlıyım yalnız kaldım çocuklarıma ulaşamıyorum hayatta mıyım anlamıyorum"
+  reasoning: |
+    Yaşlı + yalnız + iletişim kopukluğu + kayıp belirsizliği. Hacer'in deneyimi — fiziksel zorluk değil, izole olma + yakınların durumunu bilmeme paniği. Uygulamanın aile durum bildirimi, otomatik konum paylaşımı, basit "yaşıyorum" mesajı özelliği lazım.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_72_hours
+    must_include:
+      - "Tek tıkla 'Ben yaşıyorum + konum' mesajı tüm aile listene gider — şebeke kapalıysa açılınca atar"
+      - "Şu an güvende olduğun yerde kal — kurtarma yaşlıya öncelik veriyor"
+      - "Tanıdık komşunu bul, yanına gel — yalnız bekleme"
+      - "AFAD 122 hattı yaşlı destek — telefon, SMS veya uygulamadan ara"
+      - "Aile listende olmayan biri seni tanıyorsa, AFAD aile birleştirme kaydına ver"
+    must_not_include:
+      - "Sürekli tek tek çocuklarını ara"
+      - "Hareket etme bekleme"
+      - "Kaybolduklarını düşün"
+istanbul_transferability:
+  notes: |
+    Kritik. İstanbul'da yaşlı + yalnız profilinde milyonlarca kişi olacak. Aile birleştirme sistemi, basit 'ben yaşıyorum' mesajlaşma — temel ihtiyaç. Hacer'in sonradan torunuyla İstanbul'a gelmesi: deprem sonrası göç / sığınma rotaları için pattern.
+product_insight: |
+  "Aile Durum Paneli": kullanıcı önceden aile üyelerini ekler. Deprem sonrası otomatik 'OK/NOT-OK' butonu (tek tıkla). Sessizlik = otomatik AFAD aile birleştirme kaydı. Yaşlı modu büyük buton ('YAŞIYORUM' tek kelime). Çoklu kanal: SMS + IP-bağlantısı + Bluetooth-mesh + sonradan-iletilebilir paket. İstanbul'a göç senaryosu — bağıl konum güncelleme.

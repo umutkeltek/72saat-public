@@ -1,0 +1,89 @@
+{
+  "id": "CR_water_grid_failure",
+  "card_type": "realistic_context_card",
+  "domain": "water_grid",
+  "phase": "first_24_hours",
+  "scope": "istanbul_wide",
+  "title_tr": "İstanbul suyu Trakya'dan tek ana hatlarla geliyor — yumuşak zeminde kırılır",
+  "title_en": "Istanbul's water comes from Thrace on single trunk mains — they break on soft soil",
+  "headline_claim_tr": "İSKİ ana suyu Terkos, Sazlıdere, Büyükçekmece kaynaklarından tek ana hatlarla gelir; bu hatlar Avcılar-Küçükçekmece-Beylikdüzü alüvyonundan geçer — senaryoda yüzlerce kırılma noktası ve günlerce susuzluk.",
+  "headline_claim_en": "ISKI's main water arrives via single trunk mains from Terkos, Sazlıdere, Büyükçekmece — these cross the Avcılar-Küçükçekmece-Beylikdüzü alluvium — scenario projects hundreds of break points and days-long outage.",
+  "supporting_data": [
+    {
+      "metric": "İstanbul su kaynak göllerinden ana hat geçişi",
+      "value": "Terkos, Sazlıdere, Büyükçekmece, Ömerli, Darlık",
+      "unit": "5 ana kaynak",
+      "scope": "Istanbul wide",
+      "year": "2024",
+      "source_url": "https://data.ibb.gov.tr/en/organization/i-s-k-i",
+      "source_section": "İSKİ Açık Veri portalı"
+    },
+    {
+      "metric": "İçme suyu boru hattı kırılma örneği (Fatih)",
+      "value": "18",
+      "unit": "nokta",
+      "scope": "Fatih",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Bölüm 5.2"
+    },
+    {
+      "metric": "Atık su kırılma örneği (Fatih)",
+      "value": "43",
+      "unit": "nokta",
+      "scope": "Fatih",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Bölüm 5.2"
+    },
+    {
+      "metric": "Kanal İstanbul güzergahı zemin sınıfı",
+      "value": "16.2 km zayıf alüvyon + likefaksiyon riski",
+      "unit": "geçiş tipi",
+      "scope": "Istanbul batı",
+      "year": "2024",
+      "source_url": "https://en.wikipedia.org/wiki/Istanbul_Canal",
+      "source_section": "Istanbul Canal route description"
+    },
+    {
+      "metric": "Beklenen su kesintisi süresi (uzman tahmini)",
+      "value": "3-30",
+      "unit": "gün (semte göre)",
+      "scope": "Istanbul wide",
+      "year": "2024",
+      "source_url": "https://www.kmo.org.tr/uploads/portal/resimler/ekler/19c226637cfb740_ek.pdf",
+      "source_section": "Kimya Mühendisleri Odası - Beklenen İstanbul Depremi Sonrasında Acil Su Temini"
+    }
+  ],
+  "body_tr": [
+    "İstanbul'un suyu Trakya kaynaklarından (Terkos, Sazlıdere, Büyükçekmece) ana hatlarla iletilir. Bu ana hatların büyük çoğunluğu Avcılar-Küçükçekmece-Beylikdüzü yumuşak zemininden geçer.",
+    "Senaryoda Fatih tek başına 18 içme suyu + 43 atık su kırılma noktası alır. Bu, kentsel sıvanmış borularda 'kırılma' anlamına gelir — onarım 1 noktada 6-12 saat sürer, paralel ekipler için kaynak yok.",
+    "Sonuç: deprem sonrası Marmaray-batı koridorundaki tüm semtler (Avcılar, Küçükçekmece, Bakırköy, Zeytinburnu) günler ila haftalarca susuz kalır.",
+    "Yedek su deposu = hayatta kalma. Kişi başı günde 3 litre içme suyu + 2 litre temizlik suyu, ailenin günlük 20+ litre ihtiyacı için 60+ litre stok gerekir."
+  ],
+  "body_en": [
+    "Istanbul's water comes from Thracian sources (Terkos, Sazlıdere, Büyükçekmece) via trunk mains. Most of these cross the Avcılar-Küçükçekmece-Beylikdüzü soft soil.",
+    "Scenario: Fatih alone gets 18 drinking-water + 43 sewage break points. 'Break point' means repair takes 6-12 hours per point, with insufficient parallel crews.",
+    "Conclusion: post-quake, the entire Marmaray western corridor (Avcılar, Küçükçekmece, Bakırköy, Zeytinburnu) goes without water for days to weeks.",
+    "Stored water = survival. 3 L drinking + 2 L hygiene per person per day; a family of 4 needs 60+ L stockpiled."
+  ],
+  "actionable_implication_tr": "5L bidonlarda en az 60 litre su (4 kişilik aile için 3 gün) sürekli rotasyon halinde bulundur. 6 ayda bir tazele — TSE'li bidon kullan, plastik kokuyu önler.",
+  "actionable_implication_en": "Keep at least 60 L stored in 5L containers (3 days for 4 people) rotating; refresh every 6 months. Use TSE-certified containers — they prevent plastic taste.",
+  "framing_warning": "Pipeline break counts are scenario projections; actual outage durations depend on ISKI repair-crew availability, which is a separate constraint.",
+  "source_refs": [
+    {
+      "authority": "İSKİ / İBB",
+      "document_title": "İSKİ Organizasyon ve Veri Setleri",
+      "url": "https://data.ibb.gov.tr/en/organization/i-s-k-i",
+      "publication_date": "2024",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "Kimya Mühendisleri Odası (TMMOB)",
+      "document_title": "Beklenen İstanbul Depremi Sonrasında Acil Su Temini",
+      "url": "https://www.kmo.org.tr/uploads/portal/resimler/ekler/19c226637cfb740_ek.pdf",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

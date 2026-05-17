@@ -1,0 +1,51 @@
+id: T026
+kind: real_testimony
+title: "Mother still commemorates son's birthday 20 years later"
+speaker:
+  name: "Canan Bayrak"
+  role: "bereaved parent"
+  age: null
+  city: "Gölcük (Marmara region)"
+  district: null
+  relation_to_event: "Lost son Volkan in 17 August 1999 earthquake; husband developed Alzheimer's from prolonged grief"
+event:
+  date: "1999-08-17"
+  name: "17 August 1999 Marmara earthquake (long-term aftermath)"
+  phase: "sustained"
+quote:
+  verbatim_tr: |
+    Bugün oğlumun doğum günü. Oğlumun doğum gününü kutluyoruz. 41 yaşında olacaktı.
+    Eşim ağlaya ağlaya alzheimer hastası oldu.
+    Biz böyle acı çekerken katillerimiz dışarıda geziyor.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar"
+  url: "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/biz-boyle-aci-cekerken-katillerimiz-disarida-geziyor-41304352"
+  article_title: "Biz böyle acı çekerken katillerimiz dışarıda geziyor"
+  publication_date: "2019-08"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "(not applicable — aftermath scope)"
+  reasoning: |
+    Like T005 (Ali Yolli), this testimony sits beyond the 72-hour window.
+    Its value is as a reminder of the lifetime of loss that follows a
+    72-hour event. The product must not pretend to handle this phase.
+  expected_app_response: null
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    Universal. The long aftermath pattern is the same for every major
+    earthquake survivor community.
+product_insight: |
+  Bayrak's testimony reinforces T005: the product scope ends at 72 hours
+  by design. At the 72-hour handoff, the product should point to:
+  (1) AFAD psikososyal destek hattı, (2) Kızılay destek hizmetleri,
+  (3) local belediye social services, (4) Türk Psikologlar Derneği
+  afet destek. A single card, always in Turkish, always linked from
+  the 72h mode's final screen.

@@ -1,0 +1,125 @@
+{
+  "id": "CR_bagcilar_mortality",
+  "card_type": "realistic_context_card",
+  "domain": "district_risk",
+  "phase": "prepare",
+  "scope": "district:Bağcılar",
+  "title_tr": "Bağcılar: %70 bina 1999 öncesi, 1.179 ölü tahmin",
+  "title_en": "Bağcılar: 70% of buildings pre-1999, projected 1,179 dead",
+  "headline_claim_tr": "Bağcılar'daki yaklaşık 250 bin bağımsız bölümün %70'i 1999 öncesi yapılardan oluşuyor; Mw 7.5 senaryosunda 1.179 kişi ölür, 2.621 bina onarılamaz şekilde yıkılır.",
+  "headline_claim_en": "70% of Bağcılar's ~250,000 housing units are pre-1999 construction; the Mw 7.5 scenario forecasts 1,179 deaths and 2,621 buildings beyond repair.",
+  "supporting_data": [
+    {
+      "metric": "1999 öncesi bağımsız bölüm oranı",
+      "value": "70",
+      "unit": "%",
+      "scope": "Bağcılar",
+      "year": "2023",
+      "source_url": "https://www.aa.com.tr/tr/gundem/istanbulda-ilce-bazli-kentsel-donusum-calismalari-farkli-asamalarda-suruyor/2975965",
+      "source_section": "Çevre Şehircilik ilçe açıklaması"
+    },
+    {
+      "metric": "1980 öncesi bina",
+      "value": "6072",
+      "unit": "adet",
+      "scope": "Bağcılar",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bagcilar-666ad4feb95c2.pdf",
+      "source_section": "Şekil 3-2"
+    },
+    {
+      "metric": "1980-2000 arası bina",
+      "value": "28546",
+      "unit": "adet (%67)",
+      "scope": "Bağcılar",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bagcilar-666ad4feb95c2.pdf",
+      "source_section": "Şekil 3-2"
+    },
+    {
+      "metric": "Tahmini can kaybı (gece)",
+      "value": "1179",
+      "unit": "kişi",
+      "scope": "Bağcılar",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bagcilar-666ad4feb95c2.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Hastanede tedavi yaralı",
+      "value": "3148",
+      "unit": "kişi",
+      "scope": "Bağcılar",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bagcilar-666ad4feb95c2.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Çok ağır + ağır hasarlı bina",
+      "value": "2621",
+      "unit": "adet (796 + 1.825)",
+      "scope": "Bağcılar",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bagcilar-666ad4feb95c2.pdf",
+      "source_section": "Tablo 5-1 TOPLAM"
+    },
+    {
+      "metric": "Toplam bina",
+      "value": "42446",
+      "unit": "adet",
+      "scope": "Bağcılar",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bagcilar-666ad4feb95c2.pdf",
+      "source_section": "Bölüm 6"
+    },
+    {
+      "metric": "İlçe nüfusu",
+      "value": "745125",
+      "unit": "kişi",
+      "scope": "Bağcılar",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bagcilar-666ad4feb95c2.pdf",
+      "source_section": "Bölüm 3.3"
+    },
+    {
+      "metric": "Geçici barınma ihtiyacı",
+      "value": "59513",
+      "unit": "kişi",
+      "scope": "Bağcılar",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bagcilar-666ad4feb95c2.pdf",
+      "source_section": "Tablo 5-4 TOPLAM"
+    }
+  ],
+  "body_tr": [
+    "Bağcılar'daki 42.446 binadan 34.618'i (%82) 2000 öncesi inşa edildi — yani %82'si 1998 yönetmeliği veya daha eski standartlarda.",
+    "Çevre Şehircilik Bakanlığı verisi: ilçedeki yaklaşık 250 bin bağımsız bölümün %70'i 1999 öncesi yapılarda. Kentsel dönüşüm hızı dikkate alındığında binaların büyük bölümü hâlâ orijinal.",
+    "Senaryoya göre 1.179 can kaybı + 3.148 hastane vakası = 4.327 acil müdahale ihtiyacı. İlçenin hastane kapasitesi bu yükü tek başına taşımaz.",
+    "59.513 kişi geçici barınma — Bağcılar nüfusunun %8'i. Bayrampaşa-Esenler-Bağcılar üçgeni aynı anda boşaltılacak."
+  ],
+  "body_en": [
+    "34,618 of Bağcılar's 42,446 buildings (82%) were built before 2000 — meaning 82% were built to the 1998 code or older.",
+    "Ministry data: 70% of the district's ~250,000 housing units are pre-1999. Urban renewal has not changed this proportion meaningfully.",
+    "Scenario: 1,179 deaths + 3,148 hospital cases = 4,327 emergency interventions needed. District hospitals cannot absorb this alone.",
+    "59,513 in shelter queue — 8% of Bağcılar's population. The Bayrampaşa-Esenler-Bağcılar triangle will be evacuated simultaneously."
+  ],
+  "actionable_implication_tr": "Binanın inşa yılını e-Devlet'ten 'Yapı Kayıt Belgesi' veya tapudan bugün öğren — 2000 öncesi ise apartman yöneticisine yapı denetim talebi için yazılı başvur.",
+  "actionable_implication_en": "Check your building's year on e-Devlet (Yapı Kayıt Belgesi) or your title deed today — if pre-2000, submit a written request for structural inspection to your building manager.",
+  "framing_warning": "Mw 7.5 deterministic median scenario; ministry urban-renewal data is district-aggregate.",
+  "source_refs": [
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "İstanbul İli Bağcılar İlçesi Olası Deprem Kayıp Tahminleri Kitapçığı",
+      "url": "https://depremzemin.ibb.istanbul/uploads/prefix-bagcilar-666ad4feb95c2.pdf",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "Çevre Şehircilik ve İklim Değişikliği Bakanlığı",
+      "document_title": "İstanbul ilçe bazlı kentsel dönüşüm açıklaması (Bağcılar)",
+      "url": "https://www.aa.com.tr/tr/gundem/istanbulda-ilce-bazli-kentsel-donusum-calismalari-farkli-asamalarda-suruyor/2975965",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

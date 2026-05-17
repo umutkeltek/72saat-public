@@ -1,0 +1,52 @@
+{
+  "id": "shaking_in_vehicle",
+  "title": {
+    "tr": "Araçtayken sarsıntı anı",
+    "en": "During shaking - in a vehicle"
+  },
+  "language": "tr",
+  "phase": "during_shaking",
+  "applicable_modes": [
+    "shock_action"
+  ],
+  "steps": {
+    "tr": [
+      "Aracını yavaşlatarak güvenli bir noktada kenara çek.",
+      "Köprü, üst geçit, tünel, ağaç, direk ve bina altında durma.",
+      "Motoru kapat, el frenini çek, kemerini ve kapıları kapalı tut.",
+      "Sarsıntı bitene kadar araçta kal ve başını koru.",
+      "Sarsıntı bitince yol durumunu gözlemle; kıyıya yakınsan kıyıdan uzaklaş."
+    ],
+    "en": [
+      "Slow down and pull over at a safe spot.",
+      "Do not stop under bridges, overpasses, tunnels, trees, poles, or buildings.",
+      "Switch off the engine, set the handbrake, keep belt and doors closed.",
+      "Stay inside the vehicle until shaking stops and protect your head.",
+      "After shaking, assess the road; if you are near the coast, move inland."
+    ]
+  },
+  "warnings": {
+    "tr": [
+      "Kapanmış veya hasarlı köprü, viyadük ve tünellere girme."
+    ],
+    "en": [
+      "Do not enter closed or damaged bridges, viaducts, or tunnels."
+    ]
+  },
+  "source_refs": [
+    {
+      "claim": "AFAD vehicle guidance during and after shaking",
+      "source_url": "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz",
+      "section": "Deprem Anında Neler Yapmalısınız?",
+      "language": "tr"
+    },
+    {
+      "claim": "Coastal coast-away rule for drivers near the shore",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-marmara-kiyilarinda-tsunami-kaynakli-risk-arastirmasi",
+      "section": "Yaklaşan Tsunami Belirtilerine Örnekler",
+      "language": "tr"
+    }
+  ],
+  "fallback_eligible": true,
+  "review_status": "shipped"
+}

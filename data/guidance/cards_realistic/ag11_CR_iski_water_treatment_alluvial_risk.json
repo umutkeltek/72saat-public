@@ -1,0 +1,38 @@
+{
+  "id": "CR_iski_water_treatment_alluvial_risk",
+  "card_type": "realistic_context_card",
+  "domain": "water_grid",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "İSKİ Arıtma Tesisleri: 10 Tesis, Hepsi Düşük Rakım Alüvyonda",
+  "title_en": "İSKİ Treatment Plants: 10 Sites, All on Low-Elevation Alluvium",
+  "headline_claim_tr": "İstanbul'da 10 büyük su arıtma tesisi var ve hepsi alüvyon zeminli düşük rakım alanlarda — yani 1999 Avcılar'ın 6-7x büyüttüğü aynı zemin türüne yerleşik. Bu, kritik tesisler için yüksek deprem riski sınıfı demek.",
+  "headline_claim_en": "Istanbul has 10 major water treatment plants — all on low-elevation alluvial soils. This is the same soil type that amplified 6-7× at Avcılar in 1999, placing critical facilities in the high-quake-risk class.",
+  "supporting_data": [
+    {"label_tr": "Arıtma tesisi sayısı", "label_en": "Treatment plant count", "value": "10", "unit": "tesis"},
+    {"label_tr": "Zemin türü", "label_en": "Soil type", "value": "Alüvyon", "unit": "(düşük rakım)"},
+    {"label_tr": "Yüzey suyu bağımlılığı", "label_en": "Surface water dependency", "value": "97", "unit": "% şehir suyu"},
+    {"label_tr": "Avrupa yakası ana arıtma", "label_en": "European-side main treatment", "value": "Kağıthane, Cebeci, Büyükçekmece", "unit": "(ana 3)"},
+    {"label_tr": "Anadolu yakası ana arıtma", "label_en": "Asian-side main treatment", "value": "Ömerli, Elmalı", "unit": "(ana noktalar)"},
+    {"label_tr": "İSKİ resmi sayfa", "label_en": "İSKİ official page", "value": "iski.istanbul", "unit": "(yedeklik bilgisi yok)"}
+  ],
+  "body_tr": [
+    "Wikipedia ve ResearchGate'te yayımlanan akademik tablolara göre İstanbul'da 10 büyük arıtma tesisi var; hepsi düşük rakım alüvyon zeminde — yani Avcılar/Küçükçekmece ile aynı sismik büyütme sınıfında bulunuyor.",
+    "Avrupa yakasında Kağıthane, Cebeci, Büyükçekmece; Anadolu yakasında Ömerli ve Elmalı ana arıtma noktaları. Şehir suyunun %97'si yüzey suyundan geldiği için bir veya iki tesis hizmet dışı kaldığında geniş alan etkilenebilir.",
+    "İSKİ kamuoyuyla yedek-hat kapasitesini, mobil arıtma kapasitesini, veya 'tek nokta arızası' analizini paylaşmıyor. İSKİ 2016 Yıllık Raporu altyapı yatırımlarını listeler ama sismik dayanıklılık dökümü vermez."
+  ],
+  "body_en": [
+    "Per Wikipedia and academic tables on ResearchGate, Istanbul operates 10 major water treatment plants — all on low-elevation alluvial soils, the same seismic-amplification class as Avcılar/Küçükçekmece.",
+    "On the European side: Kağıthane, Cebeci, Büyükçekmece; on the Asian side: Ömerli and Elmalı are main treatment nodes. Because 97% of city water is surface water, taking one or two plants offline can leave wide areas dry.",
+    "İSKİ does not publicly publish redundancy capacity, mobile-treatment capacity, or single-point-of-failure analysis. The 2016 İSKİ Annual Report lists infrastructure investments but no seismic-resilience breakdown."
+  ],
+  "actionable_implication_tr": "Hane başına minimum 4 litre/kişi/gün × 3 gün stoklayın. Acil kullanımda yedek su olarak banyo küvetini doldurma + 5 litrelik bidon stratejisi pratik bir seçenektir.",
+  "actionable_implication_en": "Stock minimum 4 L/person/day × 3 days per household. For backup, fill the bathtub + keep 5-L canisters — a practical strategy.",
+  "framing_warning": "Bu uyarı İSKİ'nin başarısız olacağı varsayımı değil; kritik tesislerin neye karşı korunduğu kamuoyu denetiminden geçmediği için bireysel stok yapma gerekçesidir.",
+  "source_refs": [
+    {"name_tr": "Wikipedia — Water supply and sanitation in Istanbul", "url": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Istanbul", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "İSKİ 2016 Annual Report (English)", "url": "https://www.iski.gov.tr/web/assets/SayfalarDocs/Annual%20Report/2016%20-%20%C4%B0SK%C4%B0%20ANNUAL%20REPORT.pdf", "year": 2017, "confidence": "HIGH"},
+    {"name_tr": "İSKİ resmi sitesi", "url": "https://www.iski.istanbul/", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "ResearchGate — List of Water Treatment Plants in Istanbul (academic table)", "url": "https://www.researchgate.net/figure/List-of-Water-Treatment-Plants-in-Istanbul_tbl1_323784212", "year": 2018, "confidence": "MED"}
+  ]
+}

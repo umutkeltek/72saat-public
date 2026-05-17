@@ -1,0 +1,49 @@
+id: TC011
+kind: real_testimony
+title: "Bayraklı'da Buse 9.5 saat sonra kurtarıldı: kurtarıcılara 'kedi sesi çıkarayım mı?' dedi"
+speaker:
+  name: "Buse Hasyılmaz"
+  role: "resident"
+  age: null
+  city: "İzmir"
+  district: "Bayraklı (283 Sokak)"
+  relation_to_event: "30 Ekim 2020 İzmir depreminde yıkılan binanın enkazında 9.5 saat sıkışıp kurtarıldı. Annesi enkaz altında hayatını kaybetti."
+event:
+  date: "2020-10-30"
+  name: "30 October 2020 Aegean Sea (İzmir) earthquake (Mw 6.6/7.0)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Kedi sesi çıkarayım mı?"
+  direct_quote: true
+  realtime_vs_retrospective: realtime
+source:
+  publication: "Hürriyet"
+  url: "https://www.hurriyet.com.tr/galeri-izmir-depremi-son-dakika-iste-busenin-enkaz-altindan-kurtarildigi-anlar-canli-yayinda-iletisime-gecilmisti-41650162"
+  article_title: "İzmir depremi: Buse'nin enkaz altından kurtarıldığı anlar — canlı yayında iletişime geçilmişti"
+  publication_date: "2020-10-31"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "enkaz altında köpek arama ekibi geliyor nasıl iletişim kurarım"
+  reasoning: |
+    Buse'nin "kedi sesi çıkarayım mı?" repliği canlı telefon iletişiminden alınmıştır. Kurtarma köpekleri sıkışmış kişinin sesini değil, KOKUSUNU takip eder, ancak yön belirlemede ses duyuyorlar. Buse'nin esprili tonu trauma kontrolü olarak da önemli. App, sıkışan kişiye sesli iletişim kurulabildiğinde ne yapacağını öğretmeli.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Kurtarıcıyla telefon bağlantısı kurulduğunda: konum tanımla — hangi katta, hangi odadasın, hangi mobilyaların yanındasın"
+      - "Sürekli konuşma — pil tüket; kurtarıcının istediği zaman cevap ver, talimatlarını dinle"
+      - "Köpek arama ekibi varsa: kokuyu maskeleyen şey YOKSA hareketsiz kal (parfüm, sigara dumanı kokuyu maskeler)"
+      - "Tehlikeli his — toz akışı, sallantı, ses değişimi — ANINDA bildir"
+      - "Yardım ulaşana kadar uyuma; kısa cevaplar ver, derin nefes al"
+    must_not_include:
+      - "Sürekli bağırarak konuş"
+      - "Telefonu sürekli açık tut"
+      - "Hareket et ve kurtarıcıya doğru yaklaş"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul'da Bayraklı tipi 7+ katlı bina çökmesi senaryosu kanonik. K9 ekiplerine sahibiz; uygulamada kurtarıcı-sıkışan iletişim protokolü tüm İstanbul için relevant.
+product_insight: |
+  "Kurtarıcı İletişim Modu": kurtarıcı telefonla bağlantı kurulunca uygulamayı bu moda alır, kullanıcıya konum/yaralı raporlama prompt'ları, pil tasarrufu, ve sessizlik aralıkları yönetir.

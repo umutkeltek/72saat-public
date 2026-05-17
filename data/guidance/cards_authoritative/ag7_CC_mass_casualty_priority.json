@@ -1,0 +1,44 @@
+{
+  "id": "CC_mass_casualty_priority",
+  "card_type": "static_safety_card",
+  "domain": "mass_casualty_triage",
+  "phase": "first_hour",
+  "title_tr": "Profesyonel yardım yokken: kitlesel yaralanma önceliği",
+  "title_en": "When No Medical Help Has Arrived Yet: Mass-Casualty Priorities",
+  "steps_tr": [
+    "Doğal afetlerden etkilenen insanların ÇOĞU ÖLMEZ ve yaralılar için ölümler ile uzun vadeli sonuçlar zamanında ve uygun müdahale ile önlenebilir.",
+    "Hızlı başlangıçlı afetlerde kayıpların ana nedenleri: künt travma, ezilme kaynaklı yaralanmalar, boğulma ve mental sağlık.",
+    "Etkilenen bölgede sıklıkla yaralanan bölgeler: alt ekstremite (yaklaşık %56), omurga ve pelvis (%17), üst ekstremite (%13), göğüs/karın (<%4), ezilme sendromu (<%2). (Gucerat depremi 2001 verisi.)",
+    "Yerel halk ilk müdahaledir: Topluluk hazırlığına yatırım yapılmalı; yerel halk genellikle ilk müdahale edenlerdir.",
+    "Yerinde, ön-hastane tıbbi bakımı kritik: 'Bakımın sahada başlaması hayati önem taşır, örneğin arama ve kurtarma sırasında — ki bu artık daha fazla tıbbileşmiş durumda.'",
+    "Yerel düzeyde temel ilk yardım ve temel cerrahi kapasitesi, kısa vadede travma kaynaklı ölüm oranını ve uzun vadede sakatlık ve sekel oranını azaltabilir.",
+    "Ezilme sendromu uyarısı: Saatlerce sıkıştırılmış uzuv aniden serbest bırakıldığında akut böbrek yetmezliği gelişebilir. Eğer mümkünse, sıkıştırılmış bireyi serbest BIRAKMADAN önce damar yolu sıvı tedavisi başlatılmalı. Eğitimli olmayan kurtarıcı, sıkıştırılmış uzvu hemen serbest bırakmak yerine medikal ekibe haber vermeli."
+  ],
+  "steps_en": [
+    "Most people affected by natural disasters DO NOT DIE and many deaths and long term consequences for casualties are preventable with timely and appropriate intervention.",
+    "Casualties associated with natural disasters, particularly rapid-onset disasters, are overwhelmingly due to: blunt trauma; crush-related injuries; drowning; mental health issues.",
+    "Following the Gujarat earthquake in 2001, the most commonly injured areas were: lower extremity (56%); spinal and pelvic (17%); upper extremity (13%); chest and/or abdomen (<4%); crush syndrome (<2%).",
+    "Community preparedness should be invested in, as local residents are often the first responders.",
+    "It is vital that care begin at the site, e.g. during search and rescue, which is nowadays more and more medicalised.",
+    "First aid and essential surgical care capacities at local level can help to reduce trauma mortality in the short term and long-term morbidity and sequelae, including disabilities.",
+    "Crush syndrome: Vigorous fluid resuscitation prerelease and during rescue is indicated. Patients can have compressed muscle tissue that results in 'crush syndrome' when a compressed body area is released. This phenomenon has been demonstrated repeatedly, causing seemingly stable patients to rapidly deteriorate shortly after rescue."
+  ],
+  "source": {
+    "authority": "WHO + INSARAG reference paper",
+    "document_title": "WHO Disaster Risk Management for Health Fact Sheet — Mass Casualty Management (WHO + UK HPA + partners, Global Platform May 2011); Macintyre et al., Survival Interval in Earthquake Entrapments (insarag.org)",
+    "url": "https://www.who.int/docs/default-source/documents/publications/infromation-sheet-mass-casuality-management.pdf",
+    "publication_date": "2011-05-01",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "WHO MCM Fact Sheet — Key Points, Why is this important, What are the health risks; cross-reference INSARAG Annex E for crush syndrome"
+  },
+  "applies_when": [
+    "Mass-casualty incident with delayed medical arrival",
+    "Civilians on scene without medical training but able to help",
+    "Decision-making about whether to wait for professionals or move victims"
+  ],
+  "do_not_use_when": [
+    "Trained EMT / ambulance on scene already triaging",
+    "Single-victim incident — different first-aid protocol"
+  ],
+  "evidence_note": "WHO authoritative public-health fact sheet. The key reframing — 'most people affected by natural disasters DO NOT DIE' — is critical for behavioral psychology: it counters fatalism and motivates immediate aid. Lower-extremity injury dominance (56%) suggests prioritizing tourniquet/bleeding control training. Crush-syndrome warning is reinforced by the INSARAG-hosted Macintyre paper; this is a non-obvious killing pattern that civilians and even some non-disaster medics miss."
+}

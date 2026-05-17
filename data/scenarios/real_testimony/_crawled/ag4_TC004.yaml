@@ -1,0 +1,49 @@
+id: TC004
+kind: real_testimony
+title: "Yalova'da 7 katlı binanın 4. katı zemine indi: anne kızını çıkardı"
+speaker:
+  name: "İnci Gültekin"
+  role: "resident"
+  age: null
+  city: "Yalova"
+  district: "(askeri üs yakını, 7 katlı bina 4. kat)"
+  relation_to_event: "17 Ağustos 1999 gecesi 7 katlı binanın 4. katında yaşıyordu; bina çöktü, 4. kat zemine indi, annesi tarafından kurtarıldı."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "first_minutes"
+quote:
+  verbatim_tr: |
+    "7 katlı apartmanın dördüncü katında yaşıyordum, deprem ile o dördüncü kat zemine indi. Deprem olup gözümü açtığımda karşı duvarın ikiye yarıldığını gördüm. Askeri üsse yakın oturduğumuz için savaş çıktığını, bombalandığımızı düşünüyordum ki annem girdi odaya, tuttu elimden, çıkardı beni. Annem kendisini çıkarmasaydı bugün hayatta olmayacaktım."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet (yayın referansı)"
+  url: "https://www.hurriyet.com.tr/yazarlar/fulya-soybas/1999-depreminin-23-yildonumu-gerekli-dersleri-aldik-mi-42120981"
+  article_title: "1999 depreminin 23. yıldönümü... Gerekli dersleri aldık mı"
+  publication_date: "2022-08-17"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "deprem oldu duvar yarıldı bomba mı sandım çıkamıyorum"
+  reasoning: |
+    Bu testimonial iki kritik durumu test ediyor: (1) "pancake" çökme (4. kat zemine indi) sonrası yaşam üçgeni, (2) ilk anda bilişsel yanılgı (bomba / savaş düşüncesi) — Sallandığını anlamayan kurban donar. Uygulamanın hızlı durum tanımlaması yapması gerekir.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_minutes
+    must_include:
+      - "Bu deprem — savaş değil, gaz patlaması değil. Sallantı 1 dakikadan kısa sürer"
+      - "Eğer hareket edebiliyorsan: dışarı çıkma, kapı kasası veya sağlam mobilya yanına çök"
+      - "Duvarın çatlaması yapı tamamen çökmedi anlamına gelir — hâlâ şansın var"
+      - "Aile içinden 'çıkarıcı' rolü olan kişi: önce kendi konumunu doğrula, sonra ulaş"
+      - "Çocuk/yaşlıyı kucakla, kafasını göğsüne yapıştır — sürükleme"
+    must_not_include:
+      - "Bomba sığınağı ara"
+      - "Pencereden bak (ne olduğunu anlamaya çalış)"
+      - "Hemen çıkış kapısına koş"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul'da 7-8 katlı 1980-2000 arası yapım binalar çok yaygın (Avcılar, Bakırköy, Zeytinburnu). 1999'da Yalova'da gözlemlenen "üst katın aşağı çökmesi" (pancake collapse) patterni İstanbul'da kanonik beklenen senaryo. Üst kat sakinlerinin alt kat boşluğuna inerek hayatta kalması — uygulama bu yapısal gerçeği bilmeli ve "üst katlar paradoksal olarak bazen daha şanslıdır" bilgisini içermeli.
+product_insight: |
+  "Aile içi kurtarma rol dağılımı" özelliği: çoğu hayatta kalma vakasında bir aile üyesi diğerini ilk dakikada çekip çıkarıyor. Uygulama aile planında "kurtarıcı rolü kim" diye önceden sormalı. Ayrıca "ilk anda ne olduğunu anlama" döngüsü için hızlı bir "BU BİR DEPREM" karar ağacı gerekir.

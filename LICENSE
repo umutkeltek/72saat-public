@@ -1,0 +1,44 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Umut Keltek
+
+This work — including source code, the fine-tuned Gemma-4 E4B LoRA adapter,
+documentation, the taxonomy artifact, and the curated testimony schema — is
+licensed under the Creative Commons Attribution 4.0 International License.
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format
+  - Adapt — remix, transform, and build upon the material for any purpose,
+    even commercially
+
+Under the following terms:
+  - Attribution — You must give appropriate credit, provide a link to the
+    license, and indicate if changes were made. You may do so in any
+    reasonable manner, but not in any way that suggests the licensor
+    endorses you or your use.
+
+Full license text:
+  https://creativecommons.org/licenses/by/4.0/legalcode
+
+Plain-language summary:
+  https://creativecommons.org/licenses/by/4.0/
+
+THIRD-PARTY CONTENT NOTES
+
+  - The Gemma-4 E4B base model is licensed by Google LLC under the Gemma
+    Terms of Use. This project's LoRA adapter modifies Gemma-4 within the
+    permitted scope of those terms and inherits their restrictions for the
+    base model weights. See https://ai.google.dev/gemma/terms
+  - First-person survivor testimonies stored under
+    data/scenarios/real_testimony/ are excerpted from public journalism
+    (AA, AP, BBC, Bianet, Cumhuriyet, DHA, Hürriyet, NYT, Reuters, Sabah,
+    T24, WaPo, Yeni Şafak, 9.Köy). Each entry carries a `provenance:` URL.
+    The CC-BY 4.0 license above applies to this project's curation
+    (schema, taxonomy, annotation, simulated_app_input fields). Direct
+    quoted excerpts remain under the original publishers' copyright.
+  - Static safety cards under data/guidance/cards_authoritative/ and
+    data/guidance/cards_realistic/ cite AFAD, Kızılay, INSARAG, IFRC,
+    WHO, KOERI, IBB, JICA, and TBMM source documents. The cited
+    organisations retain copyright over their underlying source material;
+    the CC-BY 4.0 license above applies to this project's schema and
+    extraction.

@@ -1,0 +1,32 @@
+{
+  "name": "72saat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline bilingual Istanbul earthquake first-72-hours copilot",
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "pnpm -r --parallel build",
+    "test": "pnpm -r --parallel test",
+    "typecheck": "pnpm -r --parallel typecheck",
+    "lint": "pnpm -r --parallel lint",
+    "export-schemas": "pnpm -F @72saat/contracts export-schemas",
+    "validate:data": "tsx scripts/validate_data.ts",
+    "eval:seed": "pnpm -F @72saat/evals run:seed",
+    "eval:redteam": "pnpm -F @72saat/evals run:redteam"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "prettier": "^3.3.3",
+    "eslint": "^9.14.0",
+    "@typescript-eslint/parser": "^8.15.0",
+    "@typescript-eslint/eslint-plugin": "^8.15.0",
+    "js-yaml": "^4.1.0",
+    "zod": "^3.23.8"
+  }
+}

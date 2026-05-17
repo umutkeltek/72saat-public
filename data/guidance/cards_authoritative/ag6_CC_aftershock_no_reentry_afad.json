@@ -1,0 +1,37 @@
+{
+  "id": "CC_aftershock_no_reentry_afad",
+  "card_type": "static_safety_card",
+  "domain": "aftershock",
+  "phase": "first_24_hours",
+  "title_tr": "Artçı depremler ve hasarlı binalar",
+  "title_en": "Aftershocks and damaged buildings",
+  "steps_tr": [
+    "Her büyük depremden sonra mutlaka artçı depremler olur.",
+    "Artçı depremler zaman içerisinde seyrekleşir ve büyüklükleri azalır.",
+    "Artçı depremler hasarlı binalarda zarara yol açabilir. Bu nedenle sarsıntılar tamamen bitene kadar hasarlı binalara girilmemelidir.",
+    "Artçı depremler sırasında da ana depremde yapılması gerekenler yapılmalıdır."
+  ],
+  "steps_en": [
+    "Aftershocks always follow a major earthquake.",
+    "Aftershocks become less frequent and smaller over time.",
+    "Aftershocks can cause damage in already-damaged buildings. For this reason, do not enter damaged buildings until shaking has completely ended.",
+    "During aftershocks, apply the same protective actions as for the main earthquake."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Deprem Öncesi, Anı ve Sonrası Alabileceğiniz Önlemleri Biliyor Musunuz?",
+    "url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Deprem Sonrasında Yapılması Gerekenler"
+  },
+  "applies_when": [
+    "main shock has stopped",
+    "user is outside or considering re-entry",
+    "building visibly damaged or in damage-suspect zone"
+  ],
+  "do_not_use_when": [
+    "building is verified intact by official damage assessment (hasar tespiti)"
+  ],
+  "evidence_note": "Verbatim from AFAD. The no-reentry rule is universal: 'sarsıntılar tamamen bitene kadar hasarlı binalara girilmemelidir.' Cross-referenced on the AFAD 'Deprem Anında Neler Yapmalısınız' page."
+}

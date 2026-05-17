@@ -1,0 +1,40 @@
+{
+  "id": "CC_comm_short_calls_meb",
+  "card_type": "static_safety_card",
+  "domain": "comm_relay",
+  "phase": "first_hour",
+  "title_tr": "Afet sonrası iletişim: kısa aramalar, şehir dışı irtibat kişisi",
+  "title_en": "Post-disaster communication: short calls, out-of-region contact",
+  "steps_tr": [
+    "Afet durumlarında baz istasyonlarında frekans sayısı düştüğü için cep telefonu acil durumlar dışında kullanılmamalıdır.",
+    "Acil durum telefon numaraları herkes tarafından bilinmelidir. Aramalar kısa ve öz olarak gerçekleştirilmelidir.",
+    "Deprem sonrasında sizinle ilgili bilgi alınabilmesi için şehir dışından bir tanıdığınız irtibat kişisi olarak belirlenmeli, o kişinin telefon numarası yakınlarla paylaşılmalıdır.",
+    "Önemli evraklarınızın, adreslerin ve telefon numaralarının bir kopyası bölge dışı bağlantı kişisinde bulunmalıdır.",
+    "Mümkünse sesli arama yerine kısa mesaj (SMS) gönderin."
+  ],
+  "steps_en": [
+    "During disasters, base station frequencies are saturated, so mobile phones should not be used except for emergencies.",
+    "Emergency phone numbers must be known by everyone. Calls should be short and to the point.",
+    "After the earthquake, designate someone outside the city as your contact person so others can get information about you; share that person's number with relatives.",
+    "Keep copies of important documents, addresses and phone numbers with the out-of-region contact.",
+    "If possible, send an SMS instead of placing a voice call."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Afetler ve Afetlerden Korunma Bilinci Eğitici Eğitimi El Kitabı 2019 (MEB / AFAD ortak yayını) + Kızılay Afet Yönetimi",
+    "url": "https://ogm.meb.gov.tr/meb_iys_dosyalar/2020_12/02210452_Afetler_ve_Afetlerden_Korunma_Bilinci_EYitici_EYitimi_El_KitabY.pdf",
+    "publication_date": "2019-01-01",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Sayfa 14 — Haberleşme"
+  },
+  "applies_when": [
+    "local cellular network is congested",
+    "user needs to relay status to dispersed family",
+    "voice 112 unreachable but SMS/data may pass"
+  ],
+  "do_not_use_when": [
+    "user has working voice line to 112 and an active life-threatening emergency",
+    "no out-of-region contact pre-designated — set one immediately for next event"
+  ],
+  "evidence_note": "Verbatim from MEB/AFAD 2019 handbook + Kızılay First-72-Hours Family Plan. The out-of-region contact pattern works because long-distance lines often remain open even when the impact zone's cell towers are saturated. SMS uses lower bandwidth than voice and queues."
+}

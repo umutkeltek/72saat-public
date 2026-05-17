@@ -1,0 +1,100 @@
+{
+  "id": "CR_beyoglu_mortality",
+  "card_type": "realistic_context_card",
+  "domain": "district_risk",
+  "phase": "prepare",
+  "scope": "district:Beyoğlu",
+  "title_tr": "Beyoğlu: 217 ölü, 1.251 yıkık bina — tarihi dokuda eski stok",
+  "title_en": "Beyoğlu: 217 deaths, 1,251 collapsed buildings — old stock in historic fabric",
+  "headline_claim_tr": "Beyoğlu'nda Mw 7.5 senaryosu 217 can kaybı ve 1.251 onarılamaz bina öngörür. Tarihi semt dokusu dar sokakları nedeniyle arama-kurtarma kritik geç kalır.",
+  "headline_claim_en": "Beyoğlu projects 217 deaths and 1,251 collapsed buildings in the Mw 7.5 scenario. The historic neighborhood fabric makes search-and-rescue critically slow.",
+  "supporting_data": [
+    {
+      "metric": "Tahmini can kaybı (gece)",
+      "value": "217",
+      "unit": "kişi",
+      "scope": "Beyoğlu",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-beyoglu-666ad557b74d0.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Hastane gerektiren yaralı",
+      "value": "609",
+      "unit": "kişi",
+      "scope": "Beyoğlu",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-beyoglu-666ad557b74d0.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Çok ağır + ağır hasarlı bina",
+      "value": "1251",
+      "unit": "adet (410 + 841)",
+      "scope": "Beyoğlu",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-beyoglu-666ad557b74d0.pdf",
+      "source_section": "Tablo 5-1 TOPLAM"
+    },
+    {
+      "metric": "Toplam bina",
+      "value": "27335",
+      "unit": "adet",
+      "scope": "Beyoğlu",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-beyoglu-666ad557b74d0.pdf",
+      "source_section": "Bölüm 6"
+    },
+    {
+      "metric": "1980 öncesi bina",
+      "value": "17052",
+      "unit": "adet",
+      "scope": "Beyoğlu",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-beyoglu-666ad557b74d0.pdf",
+      "source_section": "Şekil 3-2"
+    },
+    {
+      "metric": "İlçe nüfusu",
+      "value": "233323",
+      "unit": "kişi",
+      "scope": "Beyoğlu",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-beyoglu-666ad557b74d0.pdf",
+      "source_section": "Bölüm 3.3"
+    },
+    {
+      "metric": "Geçici barınma ihtiyacı",
+      "value": "10295",
+      "unit": "kişi",
+      "scope": "Beyoğlu",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-beyoglu-666ad557b74d0.pdf",
+      "source_section": "Tablo 5-4 TOPLAM"
+    }
+  ],
+  "body_tr": [
+    "Beyoğlu yıkım yoğunluğu (1.251 / 27.335 = %4.6) Bağcılar ve Esenyurt'tan yüksek. Sebep: Tarlabaşı, Kasımpaşa, Hacıahmet gibi 19. yy ahşap+yığma stoku.",
+    "İstiklal Caddesi'nde gündüz nüfusu 1 milyona yaklaşır — gündüz senaryosunda hastane ihtiyacı projeksiyondaki 609'un çok üstünde olur.",
+    "Tarihi dar sokaklar (Galata, Beyoğlu yokuşları) ambulans ve itfaiye geçişine kapanır — enkaz altında kalanlara 24-72 saatte ulaşım belirsiz.",
+    "10.295 kişi geçici barınma. Taksim Meydanı + Maçka Parkı + Cihangir Parkı kapasitesinde — ama gündüz turist akını nedeniyle paylaşım dinamiği farklıdır."
+  ],
+  "body_en": [
+    "Beyoğlu's destruction rate (1,251 / 27,335 = 4.6%) is higher than Bağcılar and Esenyurt. Reason: 19th-century timber+masonry stock in Tarlabaşı, Kasımpaşa, Hacıahmet.",
+    "Istiklal Avenue's daytime population approaches 1 million — a daytime quake pushes hospital demand far above the 609 night projection.",
+    "Historic narrow streets (Galata, Beyoğlu slopes) close to ambulances and fire trucks — reaching trapped victims within 24-72 hours is uncertain.",
+    "10,295 in shelter queue. Within Taksim Square + Maçka Park + Cihangir Park capacity — but daytime tourist influx changes sharing dynamics."
+  ],
+  "actionable_implication_tr": "Beyoğlu'nda gündüz çalışıyorsan ya da yaşıyorsan toplanma noktanı (Taksim/Maçka) ezbere bil — telefonsuz da gidebilmen gerek, sokaklar tanınmaz olacak.",
+  "actionable_implication_en": "If you live or work in Beyoğlu by day, memorize your assembly point (Taksim/Maçka) — streets will be unrecognizable, you must navigate without a phone.",
+  "framing_warning": "Mw 7.5 night-scenario median; old historic stock means uncertainty is high.",
+  "source_refs": [
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "İstanbul İli Beyoğlu İlçesi Olası Deprem Kayıp Tahminleri Kitapçığı",
+      "url": "https://depremzemin.ibb.istanbul/uploads/prefix-beyoglu-666ad557b74d0.pdf",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

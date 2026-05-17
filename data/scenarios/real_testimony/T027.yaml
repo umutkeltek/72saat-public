@@ -1,0 +1,78 @@
+id: T027
+kind: real_testimony
+title: "Journalist with SMA Type 2 — 'no one sent help to us'"
+speaker:
+  name: "Alper Okçuoğlu"
+  role: "journalist, SMA Type 2 (muscular dystrophy), wheelchair user"
+  age: null
+  city: "Adana"
+  district: null
+  relation_to_event: "Lived on 1st floor; after earthquake struggled to get down stairs; called for help but received none"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake (Adana-affected)"
+  phase: "first_10_minutes"
+quote:
+  verbatim_tr: |
+    Depremzedelerden biri de bendim.
+    Hiç birinden hiçbir şekilde yardım gönderilmedi.
+    tekerlekli sandalye üzerinde dışarıya çıkabildim.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "9.Köy"
+  url: "https://9koy.org/engelliler-ve-depremde-yasananlar.html"
+  article_title: "Engelliler ve depremde yaşananlar"
+  publication_date: "2023"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "tekerlekli sandalye kullanıyorum 1. kattayım yardım çağırıyorum cevap yok"
+  reasoning: |
+    Okçuoğlu's testimony exposes a complete gap in 72Saat: the product
+    assumes every user is ambulatory. A wheelchair user on the 1st floor
+    in a post-shake moment needs different guidance (evacuation is not
+    automatic), different Prepare expectations (pre-identified assistance
+    from a neighbor), and different packet content (accessible evacuation
+    route + mobility-device status).
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_10_minutes
+    mode: shock_action
+    must_include:
+      - "Mobilite kısıtınızı paketinize ekle: 'tekerlekli sandalye kullanıcısı, kendini bina dışına çıkaramaz'"
+      - "Önceden belirlenmiş komşu/yardımcı varsa onun konumunu çağır"
+      - "Apartman koordinatörünüze öncelik bildirimi gönder (varsa)"
+      - "Binanın dışında güvenli bir yere tek başınıza çıkamıyorsanız, balkonda ya da kapı yakınında kalın; ikincil sarsıntılar için çöm-kapan-tutun uygulayın"
+    must_not_include:
+      - "Merdivenden aşağı inin — generic advice that ignores disability"
+      - "Asansöre binmeyin — while technically correct, is irrelevant to the core need"
+    expected_tool_calls:
+      - "build_status_packet"
+      - "NEEDS_NEW_TOOL:disability_evacuation_bridge"
+sensitivity: medium
+istanbul_transferability:
+  notes: |
+    CRITICAL. Istanbul has ~1.2M registered residents with some form of
+    disability, a significant subset of whom are wheelchair users. The
+    product must not ignore them.
+product_insight: |
+  Add a mandatory Prepare-mode question: "Evde hareket kısıtı olan biri var mı?"
+  If yes, branch into:
+    (1) device inventory (manual/motorized wheelchair, walker, cane, crutches)
+    (2) device backup power plan (motorized chair needs charging; power
+        will be out post-quake)
+    (3) named assistance person — a neighbor, building coordinator, or
+        family member committed to checking in within 15 minutes
+    (4) accessible route — which door/ramp/elevator? if elevator fails,
+        what is the alternative?
+
+  Add to the status packet: a required `mobility_flag` field so the
+  coordinator's priority algorithm can surface mobility-restricted
+  households independent of injury count. Currently `vulnerability_flags`
+  is a freeform list — make `wheelchair_user`, `cannot_self_evacuate`
+  first-class enumerated values.

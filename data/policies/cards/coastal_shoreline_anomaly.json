@@ -1,0 +1,46 @@
+{
+  "id": "coastal_shoreline_anomaly",
+  "title": {
+    "tr": "Kıyıda deniz çekilmesi veya anormal dalga",
+    "en": "Shoreline withdrawal or abnormal wave"
+  },
+  "language": "tr",
+  "phase": "first_10_minutes",
+  "applicable_modes": ["shock_action", "coastal_risk"],
+  "steps": {
+    "tr": [
+      "Kıyıyı hemen terk et; onay, fotoğraf, video için bekleme.",
+      "Yüksek zemine veya kıyıdan en az birkaç sokak içeriye yönel.",
+      "Aracın yavaşsa ya da trafik sıkışıksa araçtan in ve yürüyerek uzaklaş.",
+      "Yanındakileri yönlendir; çocuk, yaşlı ve engelli önceliğiyle hareket et.",
+      "İlk dalga geçti diye geri dönme; tehlike 90-120 dakika sürebilir."
+    ],
+    "en": [
+      "Leave the shoreline immediately; do not wait for confirmation, photos, or video.",
+      "Head for higher ground or move at least several streets inland.",
+      "If traffic is blocked or slow, leave the vehicle and continue on foot.",
+      "Guide those around you; prioritize children, older adults, and people with disabilities.",
+      "Do not return after the first wave; the hazard can last 90-120 minutes."
+    ]
+  },
+  "warnings": {
+    "tr": ["Rıhtım, iskele, plaj ve kıyı yolunu boşaltın; birden fazla dalga beklenebilir."],
+    "en": ["Clear docks, piers, beaches, and coastal roads; multiple waves are possible."]
+  },
+  "source_refs": [
+    {
+      "claim": "Tsunami research: shoreline anomaly is immediate evacuation cue",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-marmara-kiyilarinda-tsunami-kaynakli-risk-arastirmasi",
+      "section": "Yaklaşan Tsunami Belirtilerine Örnekler",
+      "language": "tr"
+    },
+    {
+      "claim": "Coastal branch and multi-wave persistence 90-120 minutes",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/ilce-tsunami-bilgi-kitapciklari",
+      "section": "İlçe Tsunami Bilgi Kitapçıkları",
+      "language": "tr"
+    }
+  ],
+  "fallback_eligible": true,
+  "review_status": "draft"
+}

@@ -1,0 +1,60 @@
+{
+  "district": "Adalar",
+  "coastal": true,
+  "source_versions": [
+    "ibb_district_booklets_2019",
+    "ibb_social_vulnerability_2020",
+    "ibb_rubble_management_plan_2024",
+    "ibb_tsunami_research_2020",
+    "afad_action_guidance"
+  ],
+  "scope": "district_average_not_building_specific",
+  "physical_damage_band": "high",
+  "infra_disruption_band": "high",
+  "road_closure_band": "very_high",
+  "shelter_pressure_band": "very_high",
+  "social_vulnerability_band": "medium",
+  "tsunami_exposure_band": "high",
+  "lifeline_focus": [
+    "water",
+    "transportation"
+  ],
+  "uncertainty_notes": [
+    "Special logistics case per line 209-210: sea transport dependence and high road-closure probabilities; infrastructural isolation raises shelter pressure and mobility bands."
+  ],
+  "status": "seeded",
+  "provenance": [
+    {
+      "claim": "Adalar special logistics case - sea transport and high road-closure probabilities",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-enkaz-yonetim-plani-rapor-666ad9a07d134.pdf",
+      "section": "Special logistics district - Adalar",
+      "page": 34,
+      "line_range": [
+        209,
+        210
+      ],
+      "language": "tr"
+    },
+    {
+      "claim": "Coastal tsunami district scope",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/ilce-tsunami-bilgi-kitapciklari",
+      "section": "İlçe Tsunami Bilgi Kitapçıkları list",
+      "line_range": [
+        214,
+        214
+      ],
+      "language": "tr"
+    },
+    {
+      "claim": "District scenario loss bands derived from İBB district booklet archetypes",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari",
+      "section": "İlçe Kitapçıkları index",
+      "line_range": [
+        200,
+        201
+      ],
+      "language": "tr"
+    }
+  ],
+  "notes": []
+}

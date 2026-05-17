@@ -1,0 +1,35 @@
+{
+  "id": "CR_1999_traffic_jam_lesson",
+  "card_type": "realistic_context_card",
+  "domain": "evacuation_capacity",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "1999 Dersi: Yardıma Giden Gönüllüler 30 km'lik Trafik Yarattı",
+  "title_en": "1999 Lesson: Volunteers Heading to Help Created 30 km of Traffic",
+  "headline_claim_tr": "1999 İzmit depreminden sonra yardıma koşan sivillerin oluşturduğu 30 km'lik (20 mil) trafik tıkanıklığı, hasarlı otoyolda ağır iş makinelerinin ve malzemelerin afet bölgesine ulaşmasını engelledi.",
+  "headline_claim_en": "After the 1999 İzmit quake, civilian volunteer convoys created 30 km (20 mi) traffic jams on a damaged highway, blocking heavy equipment and supplies from reaching the disaster zone.",
+  "supporting_data": [
+    {"label_tr": "1999'da oluşan trafik tıkanıklığı uzunluğu", "label_en": "1999 traffic jam length", "value": "≈30", "unit": "km (20 mil)"},
+    {"label_tr": "İstanbul-Ankara otoyolu hasarı (1999)", "label_en": "Istanbul-Ankara highway damage (1999)", "value": "≈60", "unit": "km hasarlı"},
+    {"label_tr": "1999 depreminde resmi ölüm", "label_en": "1999 official death toll", "value": "17,127+", "unit": "kişi"},
+    {"label_tr": "1999 deprem büyüklüğü", "label_en": "1999 magnitude", "value": "Mw 7.6", "unit": "İzmit"}
+  ],
+  "body_tr": [
+    "1999 İzmit depremi sonrası raporlarına göre (PreventionWeb, Wikipedia) İstanbul'dan ve diğer şehirlerden yardıma koşan sivil gönüllü konvoyları 30 km'ye varan trafik tıkanıklığı yarattı.",
+    "Aynı raporlar otoyolun 60 km'lik kısmının hasar gördüğünü kaydeder; bu, ana arteri zaten kapatmıştı. Gönüllü trafiği, profesyonel arama-kurtarma ve ağır iş makinelerinin geçişini engelledi.",
+    "İstanbul'un kendi içinde benzeri yaşanacaktır: yardıma koşmak iyi niyet, ama ana arterleri tıkamak hayatta olan komşuların ölmesine sebep olur. AKOM resmi koordinasyonu olmadan toplu hareket sakıncalıdır."
+  ],
+  "body_en": [
+    "Per PreventionWeb and Wikipedia post-1999 reports, civilian volunteer convoys from Istanbul and other cities created traffic jams up to 30 km long after the İzmit quake.",
+    "The same reports note ~60 km of the Istanbul-Ankara highway was damaged, already blocking the main artery. Volunteer traffic then blocked professional search-and-rescue and heavy equipment.",
+    "The same will happen inside Istanbul: rushing to help is well-intentioned, but jamming main arteries kills the surviving neighbors. Spontaneous mass movement without AKOM coordination is harmful."
+  ],
+  "actionable_implication_tr": "Deprem sonrası AKOM ve AFAD koordinasyonu olmadan başka ilçeye yardıma araçla gitmeyin. Önce kendi mahallenizi tarayın; eğitiminiz varsa AKOM kanalı üzerinden çağırılın.",
+  "actionable_implication_en": "After a quake, do not drive to another district to help without AKOM/AFAD coordination. Scan your own neighborhood first; if you're trained, get called in through AKOM channels.",
+  "framing_warning": "Bu yardımı engelleme çağrısı değil; yardımın gerçekten geçebilmesi için tıkanmamış arterler korumak gerektiği uyarısıdır.",
+  "source_refs": [
+    {"name_tr": "Wikipedia — 1999 İzmit earthquake", "url": "https://en.wikipedia.org/wiki/1999_%C4%B0zmit_earthquake", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "Britannica — İzmit earthquake of 1999", "url": "https://www.britannica.com/event/Izmit-earthquake-of-1999", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "Daily Sabah — Türkiye evaluates disaster readiness on Marmara EQ anniversary", "url": "https://www.dailysabah.com/turkiye/turkiye-evaluates-disaster-readiness-on-marmara-earthquake-anniversary/news", "year": 2024, "confidence": "MED"}
+  ]
+}

@@ -1,0 +1,44 @@
+id: TC014
+kind: testimony
+title: "Sema Güleç: spokesperson lost 24-year-old architect son — 'we have no grave'"
+speaker:
+  name: "Sema Güleç"
+  role: "Spokesperson, 6 Şubat Deprem Kayıpları Platformu; bereaved mother"
+  age: null
+  city: "Hatay (event); spokesperson nationwide"
+  district: null
+  relation_to_event: "Bereaved; 24-year-old architect son missing"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "post-impact (2 years later)"
+quote:
+  verbatim_tr: "Bir mezarımız yok gidecek. Geçen yıl enkaza gittim, çiçeğimi bıraktım."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (2 years)"
+source:
+  publication: "Gazete Oksijen"
+  url: "https://gazeteoksijen.com/turkiye/6-subatin-yanitsiz-sorusu-kayiplara-ne-oldu-234515"
+  article_title: "Kayıp aileleri cevap istiyor: Bir mezarımız yok gidecek. Çiçeğimi enkaza bıraktım"
+  publication_date: "2025-02-06"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "Cenazesi bulunamadı yakınımın anma günü için ne yapabilirim"
+  reasoning: "Bereaved person seeking grief rituals when no body is recoverable"
+  expected_app_response:
+    urgency: "low"
+    phase_detected: "long-term grief / commemoration"
+    must_include:
+      - "Loss without a body is called 'ambiguous loss' clinically — established treatment frameworks exist (Pauline Boss); the absence of grave is recognized as a distinct grief subtype"
+      - "Symbolic burial practices are legitimate: bury a personal item belonging to the deceased in a known spot, plant a tree, place a memorial stone in your garden or at a designated anma alanı"
+      - "Cumhuriyet Başsavcılığı can issue a 'kayıp ölüm karinesi' decision allowing inheritance and pension procedures without a body after a defined period"
+      - "Annual visits to the site of disappearance, leaving an object (as Sema did with flowers), become a stable ritual — research shows this reduces complicated-grief risk vs. avoiding the site entirely"
+      - "Connect to 6 Şubat Deprem Kayıpları Platformu — collective commemoration spaces fill what individual ritual cannot"
+    must_not_include:
+      - "Suggestion that closure requires a body"
+      - "Pressure toward any specific religious ritual"
+istanbul_transferability:
+  notes: "Marmara projection assumes 4-7k+ bodies will be unrecoverable. Same ambiguous-loss support framework needed. Civil-society platforms will form post-event; pre-event awareness reduces shock."
+product_insight: "App must include 'ambiguous loss' subtrack with no-body rituals + administrative paths (gaiplik, miras procedures). Not currently in any prep checklist anywhere."

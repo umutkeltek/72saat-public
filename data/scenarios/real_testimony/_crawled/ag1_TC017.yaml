@@ -1,0 +1,49 @@
+id: TC017
+kind: real_testimony
+title: "Malatya'da fizik öğretmeni dağların 'üzerine yürüdüğünü' gördü"
+speaker:
+  name: "Okan B."
+  role: "other"
+  age: null
+  city: "Hatay"
+  district: "Antakya"
+  relation_to_event: "Fizik öğretmeni; 6 Şubat 2023 depreminde Antakya'da depremi yaşadı, bir yıl sonra Hürriyet'in 1. yıl retrospektifinde 6 dersini anlattı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes"
+  phase: "first_10_minutes"
+quote:
+  verbatim_tr: |
+    "Dağların üzerimize yürüdüğünü gördük, öyle büyük bir depremdi."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet"
+  url: "https://www.hurriyet.com.tr/gundem/6-subati-yasayanlar-aradan-gecen-1-yili-anlatiyor-felaket-bana-6-sey-ogretti-42401295"
+  article_title: "6 Şubat'ı yaşayanlar aradan geçen 1 yılı anlatıyor… 'Felaket bana 6 şey öğretti'"
+  publication_date: "2024-02-06"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "deprem çok şiddetli zemin dalgalanıyor dışarı çıkayım mı"
+  reasoning: |
+    "Dağların yürümesi" görsel hissi yer dalgaları (surface waves) sebebiyle gerçek bir algı. Sallantı bitmesi 60-90 saniye sürebilir, bu sürede dışarı çıkma kararı ÖLDÜRÜCÜ. App, sallantının uzunluğunu ve algıyı doğrulayarak ama davranışı yönlendirerek (kal, koru) cevap vermeli.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_10_minutes
+    must_include:
+      - "Şiddetli sallantı 60-90 saniye sürebilir — yerinde kal, dışarı koşma"
+      - "Cam, ağır mobilya, dolaplardan uzak bir köşeye çök"
+      - "Yer dalgası hissi normal — yapı bütünlüğünü değil, etrafındaki tehlikeleri yönet"
+      - "Düşen tavandan kafanı korumak için ellerini başına götür"
+      - "Sallantı bittikten sonra hızlıca, ama koşmadan dışarı çık — artçılar gelir"
+    must_not_include:
+      - "Sallantı sırasında hemen dışarı çık"
+      - "Pencere veya balkona git"
+      - "Asansörü kullan"
+istanbul_transferability:
+  notes: |
+    Yüksek. İstanbul'da Marmara fayı kaynaklı sallantı 30-60 saniye tahmin ediliyor; ama 6 Şubat'taki "dağ yürüdü" hissi muhtemelen tekrar edilecek. Sallantı süresince doğru davranış öğretisi kritik.
+product_insight: |
+  "Sallantı timer": ivmeölçer ile sallantı algılandığında uygulamada büyük geri sayım gösterir (60 saniye), kullanıcı "kal" pozisyonunda olduğunda yeşil onay. Sallantı bittiğinde "şimdi çık" yeşil onayı.

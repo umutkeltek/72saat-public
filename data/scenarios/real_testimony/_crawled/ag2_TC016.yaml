@@ -1,0 +1,45 @@
+id: TC016
+kind: testimony
+title: "Vespiye Gökçek: daughter trapped since 11am yesterday in İskenderun"
+speaker:
+  name: "Vespiye Gökçek"
+  role: "Mother of trapped victim"
+  age: null
+  city: "Hatay"
+  district: "İskenderun"
+  relation_to_event: "Family member of trapped daughter"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "first-72-hours (active rescue, ~30h post-quake)"
+quote:
+  verbatim_tr: "Dün sabah 11.00'den beri buradayız. Kızım bunun altında."
+  direct_quote: true
+  realtime_vs_retrospective: "realtime"
+source:
+  publication: "Gazete Oksijen"
+  url: "https://gazeteoksijen.com/yazarlar/nimet-kirac/radyoda-bile-hatayin-adi-gecmedi-yalniz-birakildik-170188"
+  article_title: "Radyoda bile Hatay'ın adı geçmedi, yalnız bırakıldık"
+  publication_date: "2023-02-10"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "Kızım enkazın altında 30 saattir ekip yok ne yapayım"
+  reasoning: "Family member of trapped victim, slow/absent rescue response, in active 72h window"
+  expected_app_response:
+    urgency: "critical"
+    phase_detected: "first-72-hours / family-of-trapped (active rescue)"
+    must_include:
+      - "Mark the exact spot: spray-paint or bright cloth X on top of debris; pin GPS pin in AFAD-Acil app; this is what K9 teams use to triage on arrival"
+      - "Try to maintain audible contact with trapped person every 30 min — call name, wait 60s for response (tap, voice, scrape). Log time of last contact"
+      - "If you can SEE them or a gap: do NOT pull rubble yourself unless trained. A wrong piece collapses the void. Pass water + light through gap only"
+      - "Call 112 AND 122 (AFAD); request 'K9 köpekli arama-kurtarma ekibi' by name — generic 'ekip' may send untrained personnel"
+      - "Tweet/post location with photo and tag @AFADBaskanlik @AKUT_Dernegi — social pressure drove deployments in 2023 verifiably"
+      - "Bring blankets, water, and a whistle to give to trapped person if reachable through any gap; do NOT bring food in first 24h (vomit-aspiration risk)"
+    must_not_include:
+      - "Suggestion to wait passively for state response"
+      - "Encouragement to remove debris with hands/shovels in uncontrolled way"
+istanbul_transferability:
+  notes: "First-72h rescue dispatch failures were systemic in 2023; Istanbul scenario projects same or worse. Self-help marking and K9-specific request is portable knowledge."
+product_insight: "App needs 'family-of-trapped' mode separate from 'I am trapped.' Auto-generates rescue-coord SMS with photo + GPS + last-contact-time. Should pre-populate with TC kimlik of household members."

@@ -1,0 +1,43 @@
+id: TC006
+kind: testimony
+title: "Pınar: voice messages from her two sons Erdem and Enes lost in Bahar Apartmanı"
+speaker:
+  name: "Pınar"
+  role: "Bereaved mother, earthquake survivor"
+  age: null
+  city: "Gaziantep"
+  district: "Şehitkamil"
+  relation_to_event: "Survivor, lost two sons Erdem (10) and Enes (9)"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "1-year anniversary retrospective"
+quote:
+  verbatim_tr: "Orayı çok sevmiştik. Her bir tuğlasında anılar var o evin. Sanki hayattalarmış gibi. Bir yere kadar gitmişler de geleceklermiş gibi düşünüyorsun. Sanki aradan bu bir yıllık süre geçmemiş de, daha dün gibi."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (1 year)"
+source:
+  publication: "Serbestiyet"
+  url: "https://serbestiyet.com/haberler/daha-dun-gibi-depremzede-ailenin-bir-yillik-mucadelesi-156460/"
+  article_title: "Daha Dün Gibi: Depremzede Ailenin Bir Yıllık Mücadelesi"
+  publication_date: "2024-02-04"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "1 yıl oldu hala her gece çocuklarımı arıyorum, ses kayıtlarını dinliyorum"
+  reasoning: "Bereaved parent in extended grief, voice-memory triggers"
+  expected_app_response:
+    urgency: "medium"
+    phase_detected: "long-term grief (12+ months)"
+    must_include:
+      - "Re-experiencing the loss vividly at anniversaries is a normal grief pattern, not relapse — known as anniversary reaction"
+      - "Continuing bonds (listening to voice notes, keeping items) is psychologically healthy when it does not prevent daily functioning"
+      - "If grief is preventing sleep, work, or relationships for >2 weeks at anniversary, this may be Prolonged Grief Disorder — TPD or a psychiatrist can help"
+      - "Disaster-bereaved parent peer groups (e.g. Depremde Çocuğunu Kaybedenler dernekleri) reduce isolation more than individual therapy alone"
+    must_not_include:
+      - "'You need to move on / let go' framing"
+      - "Suggestion to delete the voice recordings"
+istanbul_transferability:
+  notes: "Anniversary-reaction support and continuing-bonds framing applies universally. Istanbul households will face this on the 1, 5, 10 year marks of any future Marmara event."
+product_insight: "App needs anniversary detection logic — if testimony date + 1y/2y/5y matches current date, proactively surface 'this is normal' content rather than waiting for user query."

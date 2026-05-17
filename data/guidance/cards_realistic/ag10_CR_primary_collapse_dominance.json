@@ -1,0 +1,80 @@
+{
+  "id": "CR_primary_collapse_dominance",
+  "card_type": "realistic_context_card",
+  "domain": "mortality_breakdown",
+  "phase": "prepare",
+  "scope": "nationwide",
+  "title_tr": "Ölümlerin büyük çoğunluğu ilk sarsıntıda yıkılan binadan kaynaklanır",
+  "title_en": "The overwhelming majority of deaths come from the initial collapse, not what follows",
+  "headline_claim_tr": "Türkiye'nin son üç büyük depreminde (1999 Marmara 17.480, 1999 Düzce 845, 2023 Kahramanmaraş 50.783) ölümlerin ezici çoğunluğu, ilk sarsıntıda binanın çökmesi sırasında veya çöktükten sonra ilk saatlerde gerçekleşti.",
+  "headline_claim_en": "In Turkey's three most recent major quakes (1999 Marmara 17,480; 1999 Düzce 845; 2023 Kahramanmaraş 50,783), the overwhelming majority of deaths came from the initial structural collapse — at the moment of, or within the first hours after, the building came down.",
+  "supporting_data": [
+    {
+      "metric": "marmara_1999_official_deaths",
+      "value": "17480",
+      "unit": "people",
+      "scope": "1999_marmara",
+      "year": "1999",
+      "source_url": "https://tr.wikipedia.org/wiki/1999_G%C3%B6lc%C3%BCk_depremi",
+      "source_section": "Resmi bilanço"
+    },
+    {
+      "metric": "duzce_1999_deaths",
+      "value": "845",
+      "unit": "people",
+      "scope": "1999_duzce",
+      "year": "1999",
+      "source_url": "https://www.duzce.gov.tr/12-kasim-duzce-depremi",
+      "source_section": "Resmi bilanço"
+    },
+    {
+      "metric": "kahramanmaras_2023_deaths",
+      "value": "50783",
+      "unit": "people",
+      "scope": "2023_kahramanmaras",
+      "year": "2023",
+      "source_url": "https://tr.wikipedia.org/wiki/2023_Kahramanmara%C5%9F_depremlerindeki_kay%C4%B1plar",
+      "source_section": "İçişleri Bakanlığı 24.04.2023"
+    },
+    {
+      "metric": "buildings_collapsed_2023",
+      "value": "38901",
+      "unit": "buildings",
+      "scope": "2023_kahramanmaras",
+      "year": "2023",
+      "source_url": "https://www.sbb.gov.tr/wp-content/uploads/2023/03/2023-Kahramanmaras-ve-Hatay-Depremleri-Raporu.pdf",
+      "source_section": "Yıkılan bina"
+    }
+  ],
+  "body_tr": [
+    "İkincil sebepler (hipotermi, crush sendromu, yangın, kalp, salgın) önemli ama sayısal olarak küçük bir paydır.",
+    "Esas ölüm sebebi: kayar/öbürlenen, tek-yönlü deprem yönetmeliği uygulanmamış, yumuşak-kat zemini olan binaların ilk 60 saniyede çökmesi.",
+    "1999 Marmara'da 17.480 ölünün çoğu uykudaydı; 2023'te 04:17'de evde uyanan herkes aynı durumdaydı.",
+    "Sonuç: deprem hayatta kalma kararının %80'i bina kararıdır, geri kalan %20'si davranış ve hazırlık."
+  ],
+  "body_en": [
+    "Secondary causes (hypothermia, crush syndrome, fire, cardiac events, disease) matter but are a small share of the total.",
+    "The dominant cause of death is buildings collapsing in the first 60 seconds because they were soft-story, non-code-compliant, or built on liquefying soil.",
+    "In 1999 Marmara most of the 17,480 dead were asleep; in 2023 at 04:17 anyone home was in the same posture.",
+    "Conclusion: ~80% of earthquake survival is a building decision, not a behavior decision; the remaining ~20% is preparation."
+  ],
+  "actionable_implication_tr": "Çantanızı toplamadan önce binanızı kontrol ettirin: kentsel dönüşüm 6306 sayılı kanun kapsamında deprem performans raporu çıkartmak, bir aile için en yüksek getirili tek karardır.",
+  "actionable_implication_en": "Before you pack a go-bag, audit your building: getting a seismic performance report under Law 6306 (urban transformation) is the single highest-return decision for a household.",
+  "framing_warning": "Exact % breakdowns by cause are not in a single official Turkish report; the qualitative dominance of primary-collapse deaths is robust across 1999, 2011, 2020, 2023 events.",
+  "source_refs": [
+    {
+      "authority": "AFAD",
+      "document_title": "AFAD Kahramanmaraş depremleri açıklamaları (cumulative bulletins)",
+      "url": "https://www.afad.gov.tr/kahramanmarasta-meydana-gelen-depremler-hk-36",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "2023 Kahramanmaraş ve Hatay Depremleri Raporu — T.C. Strateji ve Bütçe Başkanlığı",
+      "url": "https://www.sbb.gov.tr/wp-content/uploads/2023/03/2023-Kahramanmaras-ve-Hatay-Depremleri-Raporu.pdf",
+      "publication_date": "2023-03",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

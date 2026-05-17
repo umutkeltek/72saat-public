@@ -1,0 +1,53 @@
+id: T048
+kind: real_testimony
+title: "Nine-year-old comforts her father: 'I'm with you, don't be afraid'"
+speaker:
+  name: "Unnamed 9-year-old daughter"
+  role: "child survivor"
+  age: 9
+  city: null
+  district: null
+  relation_to_event: "Lost mother in earthquake; rescued with father; comforted him despite her own loss"
+event:
+  date: "2023-02-06+"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Ben yanındayım, korkmana gerek yok.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: realtime
+source:
+  publication: "Anadolu Ajansı (referenced in multiple outlets)"
+  url: "https://www.aa.com.tr/tr/yasam/ailesini-birakip-gittigi-depremin-merkez-ussunde-tanik-oldugu-aci-hatiralari-unutamiyor/3305401"
+  article_title: "Ailesini bırakıp gittiği depremin merkez üssünde tanık olduğu acı hatıraları unutamıyor"
+  publication_date: "2024+"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "(child comforting parent; not app-input)"
+  reasoning: |
+    Children as emotional anchors for parents — a documented pattern.
+    Relevant for Prepare mode: children are participants in the
+    household's resilience, not just subjects to be protected. The
+    product's framing should acknowledge this.
+  expected_app_response: null
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    Universal.
+product_insight: |
+  Prepare mode's "çocuk dostu plan" (from T034) should include age-
+  appropriate agency: children over 7 can have a role in the plan
+  (know the assembly area, carry a whistle, hold a family photo,
+  know one emergency phrase in Turkish AND another language if
+  bilingual household). They're not just cargo to be transported;
+  they're participants.
+
+  The subtle psychological truth: children who feel they have a role
+  tend to cope better. Prepare flow should offer rather than withhold
+  appropriate agency.

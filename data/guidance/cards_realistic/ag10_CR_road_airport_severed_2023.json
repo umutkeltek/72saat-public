@@ -1,0 +1,78 @@
+{
+  "id": "CR_road_airport_severed_2023",
+  "card_type": "realistic_context_card",
+  "domain": "logistics_collapse",
+  "phase": "first_24_hours",
+  "scope": "event:2023-kahramanmaras",
+  "title_tr": "2023: Hatay havalimanı pisti çatladı, ana yollar kapandı",
+  "title_en": "2023: Hatay airport runway split, main roads closed",
+  "headline_claim_tr": "6 Şubat 2023'te Hatay Havalimanı pisti yer değiştirip kullanılamaz hale geldi; ana yollar (Hatay-Reyhanlı dahil) zemin oturmasıyla kapandı — bölge fiilen havadan ve karadan koptu.",
+  "headline_claim_en": "On 6 February 2023, Hatay Airport's runway shifted and became unusable; major roads including Hatay-Reyhanlı closed due to ground subsidence — the region was effectively cut off by air and land.",
+  "supporting_data": [
+    {
+      "metric": "hatay_airport_runway_status",
+      "value": "unusable",
+      "unit": "binary",
+      "scope": "Hatay_Airport",
+      "year": "2023",
+      "source_url": "https://www.diken.com.tr/hatay-havalimani-pisti-ortadan-yarildi/",
+      "source_section": "Pist hasarı görüntüleri"
+    },
+    {
+      "metric": "hatay_airport_road_reopen_delay",
+      "value": "22",
+      "unit": "months",
+      "scope": "Hatay_Airport_access_road",
+      "year": "2024",
+      "source_url": "https://www.diken.com.tr/hatay-havalimani-yolu-22-ay-sonra-acildi/",
+      "source_section": "Tekrar açılış"
+    },
+    {
+      "metric": "road_blockage_count",
+      "value": "multiple",
+      "unit": "highways",
+      "scope": "5_provinces",
+      "year": "2023",
+      "source_url": "https://www.hurriyet.com.tr/bilgi/galeri-deprem-sonrasi-yol-durumu-6-subat-2023-deprem-nedeniyle-hangi-yollar-kapali-iste-kahramanmaras-hatay-gaziantep-malatya-adiyaman-yol-durumu-ve-kgm-kapali-yollar-haritasi-42215961",
+      "source_section": "KGM kapalı yollar haritası 8 Şubat 2023"
+    }
+  ],
+  "body_tr": [
+    "Deprem anında Hatay Havalimanı pisti diyagonal çatladı, asfalt kabardı; sivil uçuş ve büyük yardım uçağı inişi günlerce mümkün olmadı.",
+    "Kahramanmaraş, Hatay, Gaziantep, Malatya, Adıyaman çevresinde KGM güzergahları zemin kayması ve heyelan nedeniyle kapalı kaldı.",
+    "Hatay Havalimanı erişim yolu 22 ay (2024 sonu) tam açıldı — uzun vadeli ulaşım koptu.",
+    "Bunun anlamı: 'helikopterle gelirler' veya 'sahil yolu var' planı, depremin saatlerinde geçerli değildir."
+  ],
+  "body_en": [
+    "At the moment of the quake, Hatay Airport's runway split diagonally and the asphalt buckled; civilian flights and large relief planes could not land for days.",
+    "Across Kahramanmaraş, Hatay, Gaziantep, Malatya and Adıyaman, multiple state highways were closed by ground subsidence and landslides.",
+    "Hatay Airport's access road only fully reopened after 22 months (late 2024) — long-tail transport severance.",
+    "Implication: any plan based on 'a helicopter will come' or 'we have a coastal road' is not valid in the actual hours of the quake."
+  ],
+  "actionable_implication_tr": "Tahliye planınızda en az 2 alternatif yaya rotası olsun — araç kullanılamaz, otoyol kapanır, havalimanı işlemez. Ana buluşma noktanız 5 km yürüme mesafesinde olmalı.",
+  "actionable_implication_en": "Have at least 2 alternative walking routes in your evacuation plan — cars become unusable, highways close, airports halt. Your primary meeting point should be within 5 km on foot.",
+  "framing_warning": "Hatay's specific airport+highway failure was geographic; Istanbul has different but analogous chokepoints (Bosphorus bridges, TEM/E5 viaducts). Translate the principle, not the exact failure mode.",
+  "source_refs": [
+    {
+      "authority": "other",
+      "document_title": "Hatay havalimanı pisti ortadan yarıldı — Diken",
+      "url": "https://www.diken.com.tr/hatay-havalimani-pisti-ortadan-yarildi/",
+      "publication_date": "2023-02-06",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "Hatay Havalimanı yolu 22 ay sonra açıldı — Diken",
+      "url": "https://www.diken.com.tr/hatay-havalimani-yolu-22-ay-sonra-acildi/",
+      "publication_date": "2024-12",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "Deprem sonrası yol durumu 8 Şubat 2023: KGM kapalı yollar haritası — Hürriyet",
+      "url": "https://www.hurriyet.com.tr/bilgi/galeri-deprem-sonrasi-yol-durumu-6-subat-2023-deprem-nedeniyle-hangi-yollar-kapali-iste-kahramanmaras-hatay-gaziantep-malatya-adiyaman-yol-durumu-ve-kgm-kapali-yollar-haritasi-42215961",
+      "publication_date": "2023-02-08",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "shaking_indoors",
+  "title": {
+    "tr": "Bina içinde sarsıntı anı",
+    "en": "During shaking - indoors"
+  },
+  "language": "tr",
+  "phase": "during_shaking",
+  "applicable_modes": [
+    "shock_action"
+  ],
+  "steps": {
+    "tr": [
+      "Hemen yere çök, dizlerinin üzerine in.",
+      "Sağlam bir masanın veya mobilyanın altına kapan.",
+      "Bir kolunla baş ve enseni, diğer elinle masanın ayağını sıkıca tut.",
+      "Sarsıntı bitene kadar yerinden kalkma, koşma, merdivene yönelme.",
+      "Asansörü kullanma; sarsıntı bitince güvenli çıkış yolundan uzaklaş."
+    ],
+    "en": [
+      "Drop to the floor immediately on your knees.",
+      "Take cover under a sturdy table or solid piece of furniture.",
+      "Use one arm to shield your head and neck, hold the furniture leg with the other.",
+      "Do not get up, run, or head for stairs until the shaking stops.",
+      "Do not use the elevator; when shaking ends, leave via your known exit route."
+    ]
+  },
+  "warnings": {
+    "tr": [
+      "Pencere, dış duvar, yüksek mobilya ve cam eşyalardan uzak dur."
+    ],
+    "en": [
+      "Stay away from windows, exterior walls, tall furniture, and glass."
+    ]
+  },
+  "source_refs": [
+    {
+      "claim": "AFAD Çök-Kapan-Tutun and no-stairs/no-elevator rules during shaking",
+      "source_url": "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz",
+      "section": "Deprem Anında Neler Yapmalısınız?",
+      "language": "tr"
+    },
+    {
+      "claim": "AFAD pre-during-post overview: protect head and neck first",
+      "source_url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz",
+      "section": "Deprem Anı",
+      "language": "tr"
+    }
+  ],
+  "fallback_eligible": true,
+  "review_status": "shipped"
+}

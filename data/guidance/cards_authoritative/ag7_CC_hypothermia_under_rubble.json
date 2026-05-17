@@ -1,0 +1,39 @@
+{
+  "id": "CC_hypothermia_under_rubble",
+  "card_type": "static_safety_card",
+  "domain": "hypothermia_exposure",
+  "phase": "trapped",
+  "title_tr": "Enkaz altında soğuk: hafif sıcaklıkta bile hızla hipotermi",
+  "title_en": "Cold Under Rubble: Hypothermia Can Set In Even at Mild Temperatures",
+  "steps_tr": [
+    "Sıcaklık aşırı olmasa bile, beton ile temas halinde ve hareket edemediğin bir konumda hipotermi hızla başlayabilir. Hareketsiz, ıslak ve betona değer halde olmak en yüksek risktir.",
+    "Vücudunla beton arasına bir tampon koy: ulaşabildiğin kumaş, kıyafet, kağıt, halı, plastik — herhangi bir malzeme. Doğrudan beton temasını kes.",
+    "Eğer ıslandıysan (su borusu sızıntısı, yağmur, vücut sıvısı) ve mümkünse, ıslak bezleri sıyır; ıslak kumaş soğukta ısı kaybını kuru kumaşa göre çok hızlandırır.",
+    "Vücudunun çekirdek bölgesini (göğüs, karın) önceliklendir: ellerini koltuk altına al, bacaklarını karnına çek, sıkı top pozisyonu vücut yüzey alanını azaltır.",
+    "Hipotermi belirtileri: kontrolsüz titreme, sersemlik, konuşmada bulanıklık, uyuşma; titreme DURDUĞUNDA durum kötüleşmiştir. Kurtarıcılara titremenin durduğunu bildirebilirsen tıbbi öncelik artar."
+  ],
+  "steps_en": [
+    "Temperature extremes can affect survivability. Cases are documented in which survivors of earthquakes are extricated having hypothermia or hyperthermia. Even mild temperatures can cause rapid onset of hypothermia if people are trapped against concrete with little ability to move around.",
+    "Other meteorological conditions beyond temperature should be considered (e.g., humidity, freezing rain, snow), with their potential to affect both survival and rescue efforts.",
+    "Wear clothing appropriate for cold weather. If you get wet, change into dry clothing as soon as possible. You lose heat faster when you are wet. (IFRC general cold guidance)",
+    "Seek medical help if symptoms of hypothermia or frostbite occur. Avoid overexertion (which can cause cardiac arrest)."
+  ],
+  "source": {
+    "authority": "INSARAG (Annex E reference paper) and IFRC",
+    "document_title": "INSARAG: Macintyre et al., Survival Interval in Earthquake Entrapments (hosted on insarag.org as Annex E). Cold-injury guidance: IFRC 'Public awareness and public education for disaster risk reduction: Key messages' 2nd edition, Cold Wave / Winter Storms chapter.",
+    "url": "https://insarag.org/wp-content/uploads/2018/12/Annex_E_Survival_Interval_in_Earthquake_Entrapments_-_Published.pdf",
+    "publication_date": "2011-02-25",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Factors Contributing To Or Compromising Survival → Ambient meteorological conditions; cross-referenced with IFRC PAPE 2nd ed., Cold-induced sickness section"
+  },
+  "applies_when": [
+    "Trapped survivor in winter, cool night, or rainy weather",
+    "Building has poured-concrete pancake structure (high thermal mass)",
+    "Survivor pinned against floor slab and cannot generate body heat through movement"
+  ],
+  "do_not_use_when": [
+    "Heat is the primary risk (summer urban concrete collapse — different cards apply)",
+    "Active fire nearby — fire/smoke risk takes priority over thermal regulation"
+  ],
+  "evidence_note": "The cold-under-rubble warning is named explicitly in the INSARAG-hosted Macintyre paper: 'Even mild temperatures can cause rapid onset of hypothermia if people are trapped against concrete with little ability to move around.' This is a non-obvious, life-saving fact — many Turkish survivors of the 2023 Kahramanmaraş earthquake reported dying or near-dying from cold rather than injury. The IFRC PAPE cold-wave general principles (wet clothing accelerates heat loss; titre indicates body unable to compensate) apply directly under rubble even though they were written for surface conditions."
+}

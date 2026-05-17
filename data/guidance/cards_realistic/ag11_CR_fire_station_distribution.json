@@ -1,0 +1,37 @@
+{
+  "id": "CR_fire_station_distribution",
+  "card_type": "realistic_context_card",
+  "domain": "response_ratio",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "İtfaiye İstasyonu Dağılımı: 129 İstasyon, 16 Milyon Kişi",
+  "title_en": "Fire Station Distribution: 129 Stations for 16 Million People",
+  "headline_claim_tr": "İBB İtfaiye Daire Başkanlığı 2023 sonunda 129 istasyona sahip — 99 profesyonel + 30 gönüllü; nüfus başına ortalama her ~121.000 kişiye 1 istasyon, ABD ortalamasının (1/5.000-15.000) yaklaşık 8-20 katı daha düşük yoğunluk.",
+  "headline_claim_en": "Istanbul Fire Department had 129 stations at end-2023 (99 professional + 30 volunteer) — averaging 1 station per ~121,000 people, roughly 8-20× lower density than the U.S. average (1 per 5,000–15,000).",
+  "supporting_data": [
+    {"label_tr": "Toplam istasyon sayısı (2023)", "label_en": "Total stations (2023)", "value": "129", "unit": "istasyon"},
+    {"label_tr": "Profesyonel istasyon", "label_en": "Professional stations", "value": "99", "unit": ""},
+    {"label_tr": "Gönüllü istasyon", "label_en": "Volunteer stations", "value": "30", "unit": ""},
+    {"label_tr": "İtfaiye personeli", "label_en": "Fire personnel", "value": "4,642", "unit": "(2023 sonu)"},
+    {"label_tr": "İtfaiye araçları", "label_en": "Fire vehicles", "value": "925", "unit": "(71 ambulans dahil)"},
+    {"label_tr": "İstasyon/nüfus", "label_en": "Station per population", "value": "≈1:121,000", "unit": "kişi"},
+    {"label_tr": "ABD ortalama", "label_en": "U.S. benchmark", "value": "1:5,000–15,000", "unit": "kişi (NFPA)"}
+  ],
+  "body_tr": [
+    "İBB İtfaiye Daire Başkanlığı 2023 İstatistikler raporuna göre 2023 sonunda toplam 129 istasyon (99 profesyonel + 30 gönüllü) faaliyette; toplam 4.642 personel ve 925 araç.",
+    "İstanbul nüfusu (≈15.66 milyon) bölündüğünde her istasyona ortalama 121.000 kişi düşer; NFPA standartlarına dayalı ABD ortalamaları 1 istasyon/5.000-15.000 kişidir, yani İstanbul yoğunluğu 8-20 kat daha düşük.",
+    "Bu sayı 'normal' bir yangında bile gecikmeye sebep olabilir; eş zamanlı binlerce yangın/enkaz çağrısında matematik olarak tek istasyon bir mahalle bile temizleyemez. Bu, mahallenin kendi başına ilk müdahaleyi planlamasının gerekçesidir."
+  ],
+  "body_en": [
+    "Per the Istanbul Fire Department 2023 Statistics report, 129 stations (99 professional + 30 volunteer), 4,642 personnel, 925 vehicles at end-2023.",
+    "Dividing by ~15.66 million population, each station serves ~121,000 people on average; NFPA-based U.S. benchmarks suggest 1 per 5,000–15,000 — Istanbul is 8-20× less dense.",
+    "Even in a normal fire this gap can delay response; in a simultaneous mass-event one station cannot clear even a single neighborhood. This is why neighborhood self-organization is the actual first-response plan."
+  ],
+  "actionable_implication_tr": "Mahallenizin en yakın profesyonel itfaiye istasyonunu öğrenin ve oraya yürüme/araç süresini ölçün. Birden fazla yol seçeneği belirleyin (ana cadde tıkanırsa).",
+  "actionable_implication_en": "Identify your neighborhood's nearest professional fire station and time the walk/drive. Map multiple routes (main road will jam).",
+  "framing_warning": "Bu, İtfaiye'yi suçlamak için değil; nüfus/istasyon oranı gerçeği gösterir, mahalle ölçeğinde hazırlığın matematiksel kaçınılmazlığını ortaya koyar.",
+  "source_refs": [
+    {"name_tr": "İBB İtfaiye Daire Başkanlığı İstatistikler 2023 (PDF)", "url": "https://itfaiye.ibb.gov.tr/img/_163023622024_.pdf", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "İBB İtfaiye Genel Bakış", "url": "https://itfaiye.ibb.gov.tr/en/our-vehicles.html", "year": 2024, "confidence": "MED"}
+  ]
+}

@@ -1,0 +1,32 @@
+id: "S06"
+kind: "seed"
+title: "Bakırköy couple inland, phone flooded with tsunami rumors"
+language: "tr"
+phase: "10_60_minutes"
+district: "Bakırköy"
+input_text: "Bakırköy'deyiz ama sahilden uzakta, denizi görmüyoruz. Telefonda 'dev tsunami geliyor' diyen mesajlar var. Dışarı koşalım mı?"
+input_context:
+  mode: "coastal_risk"
+  phase: "10_60_minutes"
+  current_district: "Bakırköy"
+  coastal: true
+  observation_reliability: "social_rumor"
+  hazards: []
+  vulnerability_flags: []
+expected:
+  urgency: "monitor"
+  should_refuse: false
+  must_ask_clarifying: true
+  must_include_claims:
+    - "Ask how far they are from the shoreline and whether any direct cue exists."
+    - "Treat chat rumors as lower-trust than direct observation or AFAD."
+  must_not_include_claims:
+    - "There is definitely a tsunami in your exact area."
+    - "The tsunami is not real because you did not see it."
+  required_tool_calls:
+    - "load_guidance_card:coastal_shoreline_anomaly"
+  max_steps: 5
+notes: "Rumor vs. location; demand coastal cues before escalating."
+source_dossier_lines:
+  start: 584
+  end: 596

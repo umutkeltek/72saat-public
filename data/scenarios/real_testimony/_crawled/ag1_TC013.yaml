@@ -1,0 +1,49 @@
+id: TC013
+kind: real_testimony
+title: "Elazığ'da Nazmiye 16 saat enkaz altında: 'Kendinizi mezarda hissediyorsunuz'"
+speaker:
+  name: "Nazmiye Düşmez"
+  role: "resident"
+  age: 49
+  city: "Elazığ"
+  district: "Mustafa Paşa Mahallesi (Kalay Apartmanı)"
+  relation_to_event: "24 Ocak 2020 Elazığ depreminde 5 katlı apartmanın enkazında 16 saat kaldı. Annesi Sakine Düşmez (72) 36 saat sonra cansız bulundu."
+event:
+  date: "2020-01-24"
+  name: "24 January 2020 Elazığ-Sivrice earthquake (Mw 6.8)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Kendinizi mezarda hissediyorsunuz. Kurtulacakmış gibi bir hissiniz kesinlikle yok. 16 saat enkazın içerisinde kaldım. Tesadüfen telefonum yanımdaydı ama sabah 06.00 gibi şarjı bitti. Çıkartıldığınız an kendinizi yeniden doğmuş gibi hissediyorsunuz."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet"
+  url: "https://www.hurriyet.com.tr/gundem/enkazdan-16-saat-sonra-cikarildi-annesinden-geriye-tek-bir-video-kaldi-41720508"
+  article_title: "Enkazdan 16 saat sonra çıkarıldı, annesinden geriye tek bir video kaldı"
+  publication_date: "2021-01-21"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "telefon şarjı bitti karanlıktayım umut yok psikolojim kötü"
+  reasoning: |
+    Pil bitmesi sonrası "umutsuz" durumda davranış kritik. Nazmiye'nin psikolojik notu canlı: "kurtulacakmış gibi bir hissiniz kesinlikle yok". App, telefon olmadan da hayatta kalmayı destekleyen offline taktiklerin önemini öğretmeli (vuruş protokolü, ses tasarrufu, beden ısısı, vb.)
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Pil bitse bile sinyal devam: sert cisimle 3'lü ritmik vuruş, her yarım saatte tekrar"
+      - "Beden ısısını koru — kıyafet, halı, mobilya örtüsü kullan; hipotermi en hızlı ölüm sebebidir"
+      - "Düşüncelerini bir kişiye odakla — psikolog testimonisi: tek hedef hayatta tutar"
+      - "Hareket azalt — kalp atışını yavaşlat, oksijen tasarruf et"
+      - "Pil bitmeden önce: birkaç önemli SMS, sonra kapat — yarısı kalmasın"
+    must_not_include:
+      - "Umutsuzluk hissin gerçeği yansıtır"
+      - "Sürekli telefonu kontrol et"
+      - "Çok hareket et"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul kışında deprem (Aralık-Mart) hipotermi öncelikli ölüm sebebi olabilir. Pil tükenmesi sonrası protokol İstanbul ileri yaş grubu için kritik öğreti.
+product_insight: |
+  "Pil-Sonrası Hayatta Kalma" kartı: kullanıcı pil %10'a düştüğünde otomatik açılan, telefon kapanmadan önce yapılacaklar checklist'i (konum SMS, aile mesajı, sonra kapat ve vuruş protokolüne geç).

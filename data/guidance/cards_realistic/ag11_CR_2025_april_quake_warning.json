@@ -1,0 +1,37 @@
+{
+  "id": "CR_2025_april_quake_warning",
+  "card_type": "realistic_context_card",
+  "domain": "evacuation_capacity",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "Nisan 2025 M6.2: İstanbul'un Bir Provası — Zayıflıklar Görüldü",
+  "title_en": "April 2025 M6.2: Istanbul Had a Rehearsal — Weaknesses Showed",
+  "headline_claim_tr": "23 Nisan 2025'te Marmara Denizi'nde meydana gelen M6.2 (Silivri açıkları) deprem ve 266 artçı, İstanbul'un mevcut sistemlerinin güçlü ve zayıf yanlarını ortaya koydu; bu, gelecek için 'prova' niteliğindedir.",
+  "headline_claim_en": "On 23 April 2025, an M6.2 quake off Silivri in the Marmara Sea, followed by 266 aftershocks, exposed both strengths and weaknesses of Istanbul's current systems — a rehearsal for what's ahead.",
+  "supporting_data": [
+    {"label_tr": "Deprem büyüklüğü", "label_en": "Magnitude", "value": "M6.2", "unit": "23 Nisan 2025"},
+    {"label_tr": "Artçı sayısı (kısa süre içinde)", "label_en": "Aftershocks (short window)", "value": "266", "unit": "AFAD kaydı"},
+    {"label_tr": "Konum", "label_en": "Location", "value": "Silivri açıkları, Marmara Denizi", "unit": ""},
+    {"label_tr": "Ana fay", "label_en": "Main fault", "value": "Kuzey Anadolu Fayı (Marmara segmenti)", "unit": ""},
+    {"label_tr": "Tetiklenen sistemler", "label_en": "Systems triggered", "value": "İGDAŞ sismik kapatma, Marmaray alarm", "unit": "Otomatik"}
+  ],
+  "body_tr": [
+    "Daily Sabah ve Temblor.net'in 23 Nisan 2025 raporlarına göre M6.2'lik bu deprem Silivri açıklarında Marmara Denizi'nde meydana geldi; AFAD ilk 24 saatte 266 artçı kaydı yaptı.",
+    "Sistem performansı: İGDAŞ otomatik sismik kapatma devreye girdi; Marmaray alarmı tetiklendi; mevcut otoyol/köprü altyapısı M6.2'de ayakta kaldı. Bu pozitif sinyaldir.",
+    "Aynı zamanda zayıflıklar görüldü: bazı binalarda hasar, telekomünikasyon yoğunluk altında çöktü, panikle araç trafiği oluştu. M7+ senaryosu için bu, 'gerçek prova' demektir."
+  ],
+  "body_en": [
+    "Per Daily Sabah and Temblor.net reports from 23 April 2025, the M6.2 occurred off Silivri in the Marmara Sea; AFAD logged 266 aftershocks within 24 hours.",
+    "System performance: İGDAŞ auto-shutoff activated; Marmaray's alarm triggered; existing highway/bridge infrastructure withstood M6.2. These are positive signals.",
+    "Weaknesses also showed: some buildings damaged, telecoms collapsed under load, panic vehicle-traffic emerged. For an M7+ scenario this was the 'live rehearsal'."
+  ],
+  "actionable_implication_tr": "Nisan 2025 deneyiminiz neyi gösterdiyse o gerçek bilgidir: telekom çöktüyse aile için fiziksel buluşma noktası belirleyin; aracınızla mahallenin dışına çıkmaya çalıştıysanız, M7'de bu plan çalışmaz.",
+  "actionable_implication_en": "Whatever the April 2025 experience showed you is real data: if telecoms collapsed, define a physical family rendezvous point; if you tried to drive out, that plan won't scale to an M7.",
+  "framing_warning": "Bu, 'M6.2 başarıyla geçti' rahatlığı için değil; aynı sistemin M7.5'te 25 katı enerjiyle test edileceği uyarısı içindir.",
+  "source_refs": [
+    {"name_tr": "Temblor — April 2025 M6.2 Istanbul analysis", "url": "https://temblor.net/earthquake-insights/april-2025-magnitude-6-2-earthquake-near-istanbul-highlights-strengths-and-weaknesses-in-seismic-mitigation-16908/", "year": 2025, "confidence": "HIGH"},
+    {"name_tr": "Daily Sabah — AFAD records 266 aftershocks after 6.2 Istanbul quake", "url": "https://www.dailysabah.com/turkiye/istanbul/afad-records-266-aftershocks-after-62-magnitude-istanbul-quake", "year": 2025, "confidence": "HIGH"},
+    {"name_tr": "Wikipedia — 2025 Istanbul earthquake", "url": "https://en.wikipedia.org/wiki/2025_Istanbul_earthquake", "year": 2025, "confidence": "HIGH"},
+    {"name_tr": "Daily Sabah — Officials provide updates on Istanbul's earthquake response", "url": "https://www.dailysabah.com/turkiye/istanbul/officials-provide-updates-on-istanbuls-earthquake-response", "year": 2025, "confidence": "HIGH"}
+  ]
+}

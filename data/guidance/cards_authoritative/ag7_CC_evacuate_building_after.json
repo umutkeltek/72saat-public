@@ -1,0 +1,44 @@
+{
+  "id": "CC_evacuate_building_after",
+  "card_type": "static_safety_card",
+  "domain": "post_shake_evacuation",
+  "phase": "first_hour",
+  "title_tr": "Sarsıntı durduktan sonra binayı tahliye et: koşma, konuşma, itme",
+  "title_en": "After Shaking Stops, Evacuate the Building: Do Not Run, Do Not Talk, Do Not Push",
+  "steps_tr": [
+    "Hareket etmeden önce sağlam ayakkabı giy. Karanlıkta el feneri kullan — kibrit, çakmak veya açık alev YAKMA, gaz birikmiş olabilir.",
+    "Önceden belirlediğiniz buluşma noktasına git: bina içinde veya bina dışında, binadan uzakta.",
+    "Eğer kuvvetli bir sarsıntı hissedersen binayı standart tahliye kurallarına göre boşalt: 'Koşma. Konuşma. İtme. Diğerlerine tahliye etmeleri için yardım et.'",
+    "Tahliye çantanı (acil çanta / go-bag) yanına al.",
+    "Tahliye sonrası hasarlı binalardan ve hasarlı alanlardan uzak dur; içlerine girme.",
+    "Düşmüş elektrik hatlarına bakma ve onlardan kaçın; yerde duran veya sallanan tellere veya bunlara temas eden nesnelere DOKUNMA.",
+    "Asansör kullanma. Merdiven veya dış yangın merdivenlerinin güvenli olduğunu kontrol et."
+  ],
+  "steps_en": [
+    "Put on sturdy shoes before you move around. If it is dark, use a torch or flashlight. Move to your pre-determined meeting place either inside the building or outside, away from buildings. Notice any damage as you exit.",
+    "If you feel strong shaking, exit the building following the standard building evacuation rules: Do not run. Do not talk. Do not push. Assist others to evacuate the building.",
+    "Take your evacuation go-bag with you when you evacuate.",
+    "Stay out of damaged buildings and away from damaged areas. Arrange for temporary shelter rather than staying in damaged buildings.",
+    "Watch out for and avoid fallen power lines or broken gas lines.",
+    "Stay away from downed power lines. Do not touch wires that are lying on the ground or hanging, or any objects touching them.",
+    "Do not use elevators under any circumstances."
+  ],
+  "source": {
+    "authority": "IFRC",
+    "document_title": "Public awareness and public education for disaster risk reduction: Action-oriented key messages for households and schools (2nd edition), Earthquakes chapter",
+    "url": "https://www.ifrc.org/sites/default/files/PAPE-2.0-English.pdf",
+    "publication_date": "2018-05-19",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Earthquakes → 'After the main shaking stops, if you are indoors, move cautiously and evacuate the building'; 'Look for and prevent fire hazards'"
+  },
+  "applies_when": [
+    "Main shaking has stopped",
+    "Building appears intact enough to walk out",
+    "Building is in the dark"
+  ],
+  "do_not_use_when": [
+    "Building is collapsing or pancake-collapsed (different procedure — stay in void, signal)",
+    "Trapped — see CC_tapping_protocol"
+  ],
+  "evidence_note": "IFRC consensus guidance. The 'Do not run. Do not talk. Do not push.' phrasing is striking and culturally translatable; reflects evidence from school evacuation drills where pushing and crowding caused secondary injury. 'Do not light a match' rule is consistent across IFRC, FEMA, CDC — gas accumulation after structural damage is the dominant fire risk."
+}

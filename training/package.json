@@ -1,0 +1,24 @@
+{
+  "name": "@72saat/training",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Synthetic dataset builder + Unsloth training scaffold (Phase 2 builds datasets; Phase 3 adds trainer)",
+  "scripts": {
+    "build-dataset": "tsx src/build_dataset.ts",
+    "build-behavior-calibration": "tsx src/build_behavior_calibration.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@72saat/contracts": "workspace:*",
+    "@72saat/domain": "workspace:*",
+    "yaml": "^2.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.5"
+  }
+}

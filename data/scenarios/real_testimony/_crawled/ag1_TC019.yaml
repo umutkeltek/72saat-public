@@ -1,0 +1,49 @@
+id: TC019
+kind: real_testimony
+title: "Antakya'da Osman ailesini araba dolu yakıt deposuyla taşıdı"
+speaker:
+  name: "Osman Y."
+  role: "resident"
+  age: null
+  city: "Hatay"
+  district: "Antakya"
+  relation_to_event: "6 Şubat 2023 depreminden sonra ailesini taşımak için aracıyla mücadele etti; yakıt eksikliği nedeniyle motoru defalarca kapatmak zorunda kaldı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes"
+  phase: "day_2_plus"
+quote:
+  verbatim_tr: |
+    "Aracın içerisinde yakıt olmadığı için motoru sık sık kapatmak durumunda kaldık."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet"
+  url: "https://www.hurriyet.com.tr/gundem/6-subati-yasayanlar-aradan-gecen-1-yili-anlatiyor-felaket-bana-6-sey-ogretti-42401295"
+  article_title: "6 Şubat'ı yaşayanlar aradan geçen 1 yılı anlatıyor… 'Felaket bana 6 şey öğretti'"
+  publication_date: "2024-02-06"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: low
+simulated_app_input:
+  what_they_would_type: "araba yakıtım yarım ailemi şehirden çıkarmam lazım benzinci yok"
+  reasoning: |
+    Post-disaster fuel scarcity gerçek bir İstanbul senaryosu. Marmara depremi sonrası benzin istasyonları kapanır, yolar tıkalı. Bu senaryo proaktif hazırlık (her zaman 3/4 dolu depo) ve yakıt verimliliği (motor kapama, gereksiz idle) test ediyor.
+  expected_app_response:
+    urgency: urgent
+    phase_detected: day_2_plus
+    must_include:
+      - "Yakıt korumak için: trafik durduğunda motoru kapat, klima yerine pencere"
+      - "En yakın tahliye toplanma alanını seç — uzak şehre değil, yakın güvenli noktaya"
+      - "Yakıt rezervi: önceden 5L jerikan evde tutulmalı (proaktif hazırlık)"
+      - "Aracın bagajında: 9L su, kuru gıda, ilaçlar, battaniye, ilk yardım çantası"
+      - "Yolu önceden planla — alternatif çıkış rotası (deprem hazırlık planı)"
+    must_not_include:
+      - "Klima ile soğutmaya devam et"
+      - "Uzak akrabaya / başka şehre git"
+      - "Yakıt deposunu dolduracak istasyon arayarak yakıt tüket"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul-Anadolu yakası tahliyesi, FSM/Boğaz köprülerinin durumu kritik. Yakıt yönetimi ailelerin "uzaklaşma" stratejisini başarısız kılmasının başlıca sebebi. Bu konuda proaktif hazırlık (her zaman dolu depo, jerikan) hayat kurtarır.
+product_insight: |
+  "Acil Tahliye Çantası" ve "Araç Hazırlık" çek listesi. Uygulama ayda bir hatırlatma: depo doluluk durumu, su rezervi, jerikan tarihi. Önceden seçilmiş aile tahliye toplanma noktası.

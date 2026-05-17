@@ -1,0 +1,80 @@
+{
+  "id": "CR_economic_aftermath",
+  "card_type": "realistic_context_card",
+  "domain": "mortality_projection",
+  "phase": "day_2_plus",
+  "scope": "istanbul_wide",
+  "title_tr": "120 milyar TL ekonomik kayıp — Türkiye GSYH'sinin yaklaşık %3'ü",
+  "title_en": "120 billion TL economic loss — about 3% of Turkey's GDP",
+  "headline_claim_tr": "İBB 2019 senaryosu: Mw 7.5'lik İstanbul depremi 120 milyar TL (2019 değeri) doğrudan ekonomik kayıp yaratır. Türkiye 2019 GSYH'sının ~%3'ü. İş kesintisi, hizmet durması bu rakama dahil değil.",
+  "headline_claim_en": "IBB 2019 scenario: an Mw 7.5 Istanbul quake causes 120 billion TL (2019 value) of direct economic loss — about 3% of Turkey's 2019 GDP. Business interruption and service halts are NOT included.",
+  "supporting_data": [
+    {
+      "metric": "Senaryoda yapısal hasar mali kaybı",
+      "value": "68000000000",
+      "unit": "TL (2019)",
+      "scope": "Istanbul wide",
+      "year": "2019",
+      "source_url": "https://www.cumhuriyet.com.tr/turkiye/istanbul-icin-korkutan-senaryo-75-buyuklugunde-bir-depremde-1913087",
+      "source_section": "İBB senaryo özeti"
+    },
+    {
+      "metric": "Yapısal + yapısal olmayan toplam",
+      "value": "120000000000",
+      "unit": "TL (2019)",
+      "scope": "Istanbul wide",
+      "year": "2019",
+      "source_url": "https://www.cumhuriyet.com.tr/turkiye/istanbul-icin-korkutan-senaryo-75-buyuklugunde-bir-depremde-1913087",
+      "source_section": "İBB senaryo özeti"
+    },
+    {
+      "metric": "Türkiye 2019 GSYH",
+      "value": "4.32 trilyon TL",
+      "unit": "TL",
+      "scope": "Türkiye",
+      "year": "2019",
+      "source_url": "https://data.tuik.gov.tr/Bulten/Index?p=Donemsel-Gayrisafi-Yurt-Ici-Hasila-IV.-Ceyrek:-Ekim---Aralik,-2019-33606",
+      "source_section": "TÜİK Yıllık GSYH"
+    },
+    {
+      "metric": "İstanbul'un Türkiye GSYH'sındaki payı",
+      "value": "~31",
+      "unit": "%",
+      "scope": "Istanbul",
+      "year": "2019",
+      "source_url": "https://data.tuik.gov.tr/",
+      "source_section": "TÜİK İl Bazında GSYH"
+    }
+  ],
+  "body_tr": [
+    "120 milyar TL sadece doğrudan yapısal hasarı içerir — yıkılan veya kullanılamaz binalar. İş kesintisi (Türkiye'nin %31'i İstanbul) ayrı bir maliyettir.",
+    "İstanbul GSYH'nin Türkiye'deki payı %31. 1-3 ay üretim kaybı varsayımıyla iş kesintisinden gelen ek maliyet ~300-500 milyar TL olarak hesaplanır.",
+    "Sigorta: DASK (Doğal Afet Sigortası) zorunlu ama bina başına maksimum tazminat sınırlı (2025'te yaklaşık 1.000.000 TL). Senaryoya göre toplam DASK ödemesi ~50-60 milyar TL — kayıpların yarısından azı.",
+    "Sonuç: deprem sigortası kayıp tazminat farkını kapatmaz. Hane bütçesinde 3-6 aylık gelir karşılığı acil fonun olması, sigortadan daha büyük güvence sunar."
+  ],
+  "body_en": [
+    "120 billion TL covers only direct structural damage — collapsed or unusable buildings. Business interruption (Istanbul is 31% of Turkey's GDP) is separate.",
+    "Istanbul holds 31% of Turkey's GDP. 1-3 months of lost output adds an estimated 300-500 billion TL to the bill.",
+    "Insurance: DASK (mandatory natural disaster) is required but capped per building (~1,000,000 TL in 2025). Total DASK payout per scenario is ~50-60 billion TL — less than half the loss.",
+    "Conclusion: earthquake insurance does NOT fill the gap. An emergency fund equal to 3-6 months of household income is a bigger safety net than insurance."
+  ],
+  "actionable_implication_tr": "DASK poliçen güncel mi kontrol et — değilse e-Devlet'ten 5 dakikada yenile. Ek olarak hane bütçesinde 3 aylık gelir karşılığı acil fon ayır.",
+  "actionable_implication_en": "Verify your DASK policy is current — if not, renew via e-Devlet in 5 minutes. Beyond that, set aside 3 months of household income as an emergency fund.",
+  "framing_warning": "Economic loss estimates use 2019 prices; current value (2026) is materially higher due to inflation.",
+  "source_refs": [
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "İstanbul İli Olası Deprem Kayıp Tahminlerinin Güncellenmesi Projesi (2019)",
+      "url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-olasi-deprem-kayip-tahminlerinin-guncellenmesi-projesi",
+      "publication_date": "2020",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "Cumhuriyet (haber, İBB raporundan)",
+      "document_title": "İstanbul için korkutan senaryo: 7.5 büyüklüğünde bir depremde",
+      "url": "https://www.cumhuriyet.com.tr/turkiye/istanbul-icin-korkutan-senaryo-75-buyuklugunde-bir-depremde-1913087",
+      "publication_date": "2024",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

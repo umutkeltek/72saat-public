@@ -1,0 +1,61 @@
+id: T018
+kind: real_testimony
+title: "Nurse waits 14 hours as if in the rubble with the trapped person"
+speaker:
+  name: "Berna Kılıç Sarı"
+  role: "Hemşire (nurse)"
+  age: null
+  city: "Şanlıurfa (deployed to affected zone)"
+  district: null
+  relation_to_event: "Spent 14 hours at a single rubble site during a slow rescue"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake response"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    14 saat boyunca sanki onunla enkazın altında bekledik.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Yeni Urfa Gazetesi"
+  url: "https://www.yeniurfagazetesi.com/infinite-haber-devam-64809-haberi"
+  article_title: "112 ve UMKE gönüllüleri deprem bölgesinde hafızalarına kazınan anları anlattı"
+  publication_date: "2024-02-06"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "enkaz yanındayız ulaşmaya çalışıyoruz yakın bir kurtarma ekibine ihtiyacım var"
+  reasoning: |
+    Responder-neighbor scenario: a nurse who is locally close to a trapped
+    person waiting for heavy equipment. She can provide comfort and basic
+    medical but cannot extract. Shows the coordinator module needs a
+    "on-scene local responder, awaiting heavy equipment" role distinct
+    from "incoming responder."
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    mode: coordinator_triage
+    must_include:
+      - "Mevcut konumu paketle kaydet — gelen ekip bu paketle doğrudan noktaya gelebilir"
+      - "Kurtarılan kişinin yaralanma durumunu 3-alanda kısaca not et: kan, solunum, bilinç"
+      - "Kendi kendine extraksiyon deneme — çökme riski ikiye katlar"
+    must_not_include:
+      - "Kurtarma yolda — cannot promise"
+    expected_tool_calls:
+      - "build_status_packet"
+      - "prioritize_household_packet"
+sensitivity: medium
+istanbul_transferability:
+  notes: |
+    Transferable. In a major Marmara event, trained medical personnel will
+    be present at many rubble sites, often without heavy equipment.
+product_insight: |
+  Add a "neighbor-responder" role to the Coordinator module. This person
+  is on-scene, trained, providing stabilization, waiting for heavy equipment.
+  Their packet to the coordinator should prioritize "equipment need"
+  (ekskavatör, jeneratör, sedye) over "victim details."

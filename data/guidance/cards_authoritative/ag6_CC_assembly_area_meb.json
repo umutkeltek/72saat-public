@@ -1,0 +1,40 @@
+{
+  "id": "CC_assembly_area_meb",
+  "card_type": "static_safety_card",
+  "domain": "reunification",
+  "phase": "first_hour",
+  "title_tr": "Toplanma alanı — aile fertlerinin afet sonrası buluşma yeri",
+  "title_en": "Designated assembly area — post-disaster family meeting point",
+  "steps_tr": [
+    "Her yerleşim bölgesinde önceden belirlenmiş bir toplanma alanı vardır; mahallenizdeki toplanma alanını öğrenin.",
+    "Mahallemizdeki toplanma alanları hem artçı sarsıntılardan korunmak için hem de acil ihtiyaçların karşılanması için önemlidir.",
+    "Toplanma alanlarının önceden tespiti, aile fertlerinin afetlerden sonra birbirini bulması için gereklidir.",
+    "Toplanma yerlerini geçici barınma alanları ile karıştırmayın. Yetkililer afetten zarar görenleri toplanma alanlarından alarak geçici barınma alanlarına sevk eder.",
+    "Toplanma alanı kullanılabilir durumda değilse, yer değişikliği için yetkililere bilgi verin."
+  ],
+  "steps_en": [
+    "Every residential area has a pre-designated assembly area; find out the one for your neighbourhood.",
+    "Neighbourhood assembly areas matter both for protection against aftershocks and for delivery of urgent supplies.",
+    "Identifying the assembly area in advance is necessary for family members to find each other after a disaster.",
+    "Do not confuse assembly areas with temporary shelter areas. Authorities transport disaster victims from assembly areas to temporary shelters.",
+    "If the assembly area is no longer usable, notify the authorities so a new location can be designated."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Afetler ve Afetlerden Korunma Bilinci Eğitici Eğitimi El Kitabı 2019 (MEB / AFAD ortak yayını)",
+    "url": "https://ogm.meb.gov.tr/meb_iys_dosyalar/2020_12/02210452_Afetler_ve_Afetlerden_Korunma_Bilinci_EYitici_EYitimi_El_KitabY.pdf",
+    "publication_date": "2019-01-01",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Sayfa 12 — Toplanma alanları"
+  },
+  "applies_when": [
+    "after main shaking has stopped",
+    "user has safely exited a building",
+    "family members may be at home, school, or work"
+  ],
+  "do_not_use_when": [
+    "user is trapped — apply signaling/conservation protocol first",
+    "path to assembly area itself is under aftershock-collapse risk"
+  ],
+  "evidence_note": "Verbatim from MEB/AFAD 2019 trainer handbook. Assembly areas (toplanma alanları) are mapped by every belediye and have an official AFAD database; the rule that they double as a family reunification point is doctrine, not an ad-hoc tip."
+}

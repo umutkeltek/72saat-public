@@ -1,0 +1,123 @@
+{
+  "id": "CR_avcilar_soft_soil",
+  "card_type": "realistic_context_card",
+  "domain": "district_risk",
+  "phase": "prepare",
+  "scope": "district:Avcılar",
+  "title_tr": "Avcılar: zemin sallanmayı 6 kat büyütür, fay 90 km uzaktan bile vurur",
+  "title_en": "Avcılar: soil amplifies shaking 6x, fault hits even from 90 km away",
+  "headline_claim_tr": "1999 İzmit'inde Avcılar fay merkezinden 90 km uzaktaydı; alüvyon zemin sallanmayı 6.25 kat büyüttü, 0.04g kaya ivmesi 0.25g'ye çıktı, mahalle yıkıldı. Aynı zemin hâlâ orada.",
+  "headline_claim_en": "In 1999 İzmit, Avcılar was 90 km from the fault; alluvial soil amplified shaking 6.25x, bedrock 0.04g became surface 0.25g, the neighborhood collapsed. That same soil is still there.",
+  "supporting_data": [
+    {
+      "metric": "1999 Ambarlı kayaç PGA",
+      "value": "0.04",
+      "unit": "g",
+      "scope": "Avcılar Ambarlı (kaya)",
+      "year": "1999-08-17",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029602000020",
+      "source_section": "Engineering Structures, 2002 - Seismic amplification at Avcılar"
+    },
+    {
+      "metric": "1999 Avcılar yüzey PGA",
+      "value": "0.25",
+      "unit": "g",
+      "scope": "Avcılar yüzey",
+      "year": "1999-08-17",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029602000020",
+      "source_section": "aynı, Tablo 1"
+    },
+    {
+      "metric": "Zemin büyütme faktörü",
+      "value": "6.25",
+      "unit": "x",
+      "scope": "Avcılar",
+      "year": "1999",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029602000020",
+      "source_section": "Engineering Structures, 2002"
+    },
+    {
+      "metric": "Epicenter uzaklığı (1999)",
+      "value": "~90",
+      "unit": "km",
+      "scope": "Avcılar",
+      "year": "1999",
+      "source_url": "https://www.researchgate.net/publication/240777041_Site_Effects_in_Avcilar_West_of_Istanbul_Turkey_from_Strong_and_Weak-Motion_Data",
+      "source_section": "USGS-KOERI 1999 portable array study"
+    },
+    {
+      "metric": "Tahmini can kaybı (Mw 7.5)",
+      "value": "465",
+      "unit": "kişi",
+      "scope": "Avcılar",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-avcilar-666ad4f31841f.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Çok ağır + ağır hasarlı bina",
+      "value": "1494",
+      "unit": "adet (233 + 1.261)",
+      "scope": "Avcılar",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-avcilar-666ad4f31841f.pdf",
+      "source_section": "Tablo 5-1 TOPLAM"
+    },
+    {
+      "metric": "Toplam bina",
+      "value": "26762",
+      "unit": "adet",
+      "scope": "Avcılar",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-avcilar-666ad4f31841f.pdf",
+      "source_section": "Bölüm 6"
+    },
+    {
+      "metric": "Geçici barınma ihtiyacı",
+      "value": "34941",
+      "unit": "kişi",
+      "scope": "Avcılar",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-avcilar-666ad4f31841f.pdf",
+      "source_section": "Tablo 5-4 TOPLAM"
+    }
+  ],
+  "body_tr": [
+    "1999 İzmit depremi merkezi Avcılar'dan ~90 km uzaktaydı. Buna rağmen ilçede 5-8 katlı binalar yıkıldı çünkü altındaki alüvyon zemin sallanmayı kayaca göre 6.25 kat büyüttü.",
+    "Kayaca düşen 0.04g'lik ivme, Avcılar yüzeyinde 0.25g'ye çıktı (Engineering Structures 2002, KOERI-USGS ölçümleri). Marmara'da olası deprem fay merkezi sahile 20-30 km mesafede olacak.",
+    "Zemin baskın periyotları 1.60s, 1.00s, 0.70s — bu tam olarak 5-8 katlı betonarme binaların rezonans frekansı. Aynı kategori binalar 1999'da seçilerek yıkıldı.",
+    "İBB senaryosu: 465 ölü, 1.494 yıkık bina. Ama bu rakam senaryo kapsamında medyandır; Avcılar'da gerçek dağılım, zemin büyütmesi nedeniyle ortalama üstüdür."
+  ],
+  "body_en": [
+    "The 1999 İzmit epicenter was ~90 km from Avcılar. 5-8 storey buildings still collapsed because the alluvial soil amplified shaking 6.25x compared to bedrock.",
+    "Bedrock PGA of 0.04g became 0.25g at Avcılar surface (Engineering Structures 2002, KOERI-USGS measurements). The expected Marmara fault is only 20-30 km from this coast.",
+    "Soil resonant periods are 1.60s, 1.00s, 0.70s — exactly the natural frequency of 5-8 storey concrete buildings. That building class was selectively destroyed in 1999.",
+    "IBB scenario: 465 deaths, 1,494 collapsed buildings. This is the scenario median; actual Avcılar values may exceed it because of soil amplification."
+  ],
+  "actionable_implication_tr": "Avcılar sahilinde 5-8 katlı binadaysan tahliye rotanı binanın çökme yönüne dik planla — yan-yana yıkım koridorları 1999'da gözlendi, aynı dinamik korunuyor.",
+  "actionable_implication_en": "If you are in a 5-8 storey building on the Avcılar coast, plan evacuation perpendicular to the building's collapse direction — adjacent-building collapse corridors documented in 1999.",
+  "framing_warning": "Soft-soil amplification is a measured 1999 fact, not a projection. The PGA values are observed at recording stations.",
+  "source_refs": [
+    {
+      "authority": "Boğaziçi/Engineering Structures (peer-reviewed)",
+      "document_title": "Seismic amplification at Avcılar, Istanbul",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0141029602000020",
+      "publication_date": "2002",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "İstanbul İli Avcılar İlçesi Olası Deprem Kayıp Tahminleri Kitapçığı",
+      "url": "https://depremzemin.ibb.istanbul/uploads/prefix-avcilar-666ad4f31841f.pdf",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "USGS / KOERI",
+      "document_title": "Site Effects in Avcılar, West of Istanbul, Turkey, from Strong and Weak-Motion Data",
+      "url": "https://www.researchgate.net/publication/240777041_Site_Effects_in_Avcilar_West_of_Istanbul_Turkey_from_Strong_and_Weak-Motion_Data",
+      "publication_date": "2004",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

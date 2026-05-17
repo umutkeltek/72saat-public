@@ -1,0 +1,42 @@
+{
+  "id": "CC_outdoor_vehicle",
+  "card_type": "static_safety_card",
+  "domain": "during_shaking",
+  "phase": "first_10_minutes",
+  "title_tr": "Dışarıda veya araçta deprem: aç alana git, yerde kal",
+  "title_en": "Earthquake Outdoors or in a Vehicle: Find a Clear Spot and Drop",
+  "steps_tr": [
+    "Dışarıdaysan: Bina, ağaç, sokak lambası, elektrik direği, üst geçit, alt geçit veya yer üstü gaz hatları gibi üst tehlikelerden uzak açık bir yer bul. Yere eğil ve sarsıntı durana kadar orada kal. Açık alanda ve tehlikelerden uzakta kal.",
+    "Çok katlı binada hem sarsıntı sırasında hem de sonrasında dikkatli ol. Merdiven veya dış yangın merdivenlerini kullanmadan önce güvenliklerini kontrol et. Asansörleri hiçbir koşulda kullanma.",
+    "Araç içindeysen: Aracı güvenli bir yerde durdur. Sarsıntı bitene kadar araçta kal. Köprüler, ağaçlar, elektrik hatları, direkler, sokak tabelaları, üst geçitler, alt geçitler, tüneller ve diğer üst veya yer seviyesi tehlikelerden kaçın.",
+    "Sarsıntı durduğunda dikkatle devam et. Deprem nedeniyle hasarlı olabilecek köprülerden, yüksek yollardan, rampalardan ve tünellerden kaçın.",
+    "Bir kıyı bölgesinde veya kola yakın yerdesen ve deprem hissedersen: 'Yere eğil, korunak altına gir, tutun.' Sarsıntı durduğunda hızla yüksek yere — sahilden uzaklaş — binalar, köprüler ve düşmüş elektrik hatlarından kaçınarak. Hayvanlarını yanına al. İç kesimlere gidemiyorsan en sağlam binaların üst katlarına çık. Sahile geri dönme — dalgalar saatlerce gelmeye devam edebilir."
+  ],
+  "steps_en": [
+    "If you are outside, find a clear spot away from overhead hazards such as buildings, trees, streetlights, power lines, overpasses, underpasses or above ground gas lines. Drop to the ground and stay there until the shaking stops. Stay outside and remain in open areas away from hazards.",
+    "If you are in a multi-storey building, be careful both during and after the shaking. After the shaking stops, check for the safety of stairs or exterior fire escapes, before using them. Do not use elevators under any circumstances.",
+    "If you are in a vehicle, go to a clear location and pull over. Stop the vehicle in a safe place. Stay in the vehicle until the shaking stops. Avoid bridges, trees, power lines, poles, street signs, overpasses, underpasses, tunnels and other overhead or ground-level hazards.",
+    "Once the shaking has stopped, proceed with caution. Avoid bridges, elevated roadways, ramps and tunnels that might have been damaged by the earthquake.",
+    "If you are in a coastal area and there is an earthquake, drop, cover and hold on. When the shaking stops, move quickly away from the coast or tributaries, to higher ground, avoiding buildings, bridges and downed power lines. Take your animals with you, if you can. If you cannot get inland, go up to higher floors of the strongest buildings available. Do not return to the shore, as waves may continue to arrive for hours.",
+    "If you are near the coast and feel a strong earthquake that lasts 20 seconds or longer, or if you see receding waters at the shoreline, you may only have minutes until a tsunami arrives. Do not wait for an official tsunami warning. Most tsunamis have two or three large waves, and may be tens of minutes apart."
+  ],
+  "source": {
+    "authority": "IFRC",
+    "document_title": "Public awareness and public education for disaster risk reduction: Action-oriented key messages for households and schools (2nd edition), Earthquakes chapter",
+    "url": "https://www.ifrc.org/sites/default/files/PAPE-2.0-English.pdf",
+    "publication_date": "2018-05-19",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Earthquakes → 'If you are outdoors...', 'If you are in a multi-storey building...', 'If you are in a vehicle...', 'If you are in a coastal area...'"
+  },
+  "applies_when": [
+    "Earthquake while walking outside",
+    "Earthquake while driving",
+    "Earthquake in coastal area (tsunami risk)",
+    "Multi-storey building exit after shaking"
+  ],
+  "do_not_use_when": [
+    "Indoors during shaking — see CC_drop_cover_hold",
+    "Already trapped — see CC_tapping_protocol"
+  ],
+  "evidence_note": "IFRC verbatim. The 'do not return to shore for hours; most tsunamis have two or three waves' fact is critical for Turkey's Aegean and Mediterranean coast — the Bodrum/Kos earthquake (2017) generated a small tsunami and the Marmara 1999 generated a localized tsunami. The 20-second-shaking heuristic is a globally validated lay rule."
+}

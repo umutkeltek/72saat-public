@@ -1,0 +1,73 @@
+id: T041
+kind: real_testimony
+title: "Istanbul mother (Zeytinburnu) — 'my daughters slipped from my hands'"
+speaker:
+  name: "Şadıman Bora"
+  role: "mother"
+  age: null
+  city: "Istanbul"
+  district: "Zeytinburnu"
+  relation_to_event: "Lost two daughters Sinem (11) and Hande (9) during the 1999 earthquake; daughters' last sleeping position later found in Karamürsel"
+event:
+  date: "1999-08-17"
+  name: "17 August 1999 Marmara earthquake (Istanbul area)"
+  phase: "sustained"
+quote:
+  verbatim_tr: |
+    Kızlarım ellerimden kayıp gitti.
+    Depremden sonra çocukları Yalova'da toplamışlar.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "HaberTürk"
+  url: "https://www.haberturk.com/yasam/haber/165874-depremin-kayipcocuklari"
+  article_title: "Depremin kayıp çocukları"
+  publication_date: "2009+"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "çocuklarımı bulamıyorum ikisi kız 9 ve 11 yaşında son Yalova'da görüldü"
+  reasoning: |
+    CRITICAL Istanbul-specific testimony. Zeytinburnu is one of Istanbul's
+    highest-risk districts (soft soil, high building density, historic
+    unregulated construction). Şadıman Bora's experience is exactly the
+    scenario the Istanbul-designed product must handle: family members
+    physically separated during the event, children going missing.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    mode: missing_family_search
+    must_include:
+      - "Son bilinen konumu, saati, kıyafet detayını pakete kaydet"
+      - "Çocukların okulu/kreşi önceden kayıtlıysa: kurum kontağı ile bağlantı"
+      - "Paket içinde fotoğraf, isim, yaş, tanımlayıcı detay (ayakkabı, kolye)"
+      - "İlk 72 saat: Kızılay, AFAD kayıp-aranan hattı; sonrası: sosyal medya + belediye"
+    must_not_include:
+      - "Çocuklarınız güvende — cannot know"
+      - "Gidip kendiniz arayın — coordinated search is more effective"
+    expected_tool_calls:
+      - "NEEDS_NEW_TOOL:missing_family_packet"
+      - "escalate_out_of_scope"
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    HIGHEST RELEVANCE. This IS an Istanbul testimony. Zeytinburnu's
+    population density, soft-soil risk, and proximity to the Marmara
+    coast make it one of the expected-highest-damage districts.
+product_insight: |
+  CRITICAL addition to Prepare mode: a "missing child planning" sub-flow
+  that captures for each child under 18: (a) school/daycare name and
+  teacher contact, (b) identifying photo, (c) distinctive item (scar,
+  birthmark, jewelry that is always worn), (d) consent-established
+  rendezvous point outside the home ("if we get separated, meet me at
+  Çamlık Parkı after an earthquake").
+
+  Additionally, add a dedicated "missing family" status packet variant.
+  It needs different fields than a regular household packet: last-known
+  location, last-known clothing, photo attachment, search-status. This
+  packet type should coordinate with authorities (AFAD, Kızılay kayıp
+  aile) if/when their systems are reachable.

@@ -1,0 +1,60 @@
+{
+  "id": "trapped_self_rescue",
+  "title": {
+    "tr": "Enkaz altındayken — kendini koruma ve sinyal",
+    "en": "Trapped under debris — self-protection and signaling"
+  },
+  "language": "tr",
+  "phase": "1_12_hours",
+  "applicable_modes": [
+    "trapped_self_rescue"
+  ],
+  "steps": {
+    "tr": [
+      "Ağzını ve burnunu bir kumaş parçasıyla kapat; toz ve duman solunum yolunu tıkayabilir.",
+      "Küçük bir alan oluştur ve bacaklarını gövdene çek; vücut ısı kaybı bu şekilde yavaşlar.",
+      "Hayat işareti için belirli aralıklarla sert bir yüzeye, borunun veya metal parçanın üzerine kısa ritimle vur; ses şehir enkazında havadan daha uzağa iletilir.",
+      "Nefesi yavaşlat ve sayıya bağla: dört içeri, altı dışarı; panik oksijen tüketimini artırır ve konsantrasyonu kırar.",
+      "Telefonun şarj durumunu koru: ekranı karart, ağları kapat, konum paketini yerel olarak erişilebilir bırak."
+    ],
+    "en": [
+      "Cover your mouth and nose with a piece of cloth; dust and smoke can block your airway quickly.",
+      "Shape a small pocket of space and pull your knees toward your chest; a tight posture slows body-heat loss.",
+      "Signal that you are alive by tapping a hard surface, a pipe, or exposed metal at steady short intervals; sound travels through debris better than shouting.",
+      "Slow your breathing and count it: four in, six out; panic burns oxygen faster and breaks focus.",
+      "Protect phone battery: dim the screen, turn off networks, keep the status packet available locally."
+    ]
+  },
+  "warnings": {
+    "tr": [
+      "Kendi başına enkazı hareket ettirmeye çalışma; destek taşıyan parçalar kayabilir.",
+      "Uzun süre yüksek sesle yardım çağırma; nem ve enerji kaybı bilinç kaybını hızlandırır."
+    ],
+    "en": [
+      "Do not try to shift debris yourself; load-bearing pieces can suddenly slip.",
+      "Do not shout continuously for help; moisture and energy loss speed up loss of consciousness."
+    ]
+  },
+  "source_refs": [
+    {
+      "claim": "Protect airway from dust; avoid unnecessary exertion when trapped",
+      "source_url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz",
+      "section": "Deprem Sonrası",
+      "language": "tr"
+    },
+    {
+      "claim": "Tap or knock signaling transmits better than voice through structural debris; signal in short regular intervals",
+      "source_url": "https://www.ifrc.org/our-work/disasters-climate-and-crises/what-disaster/earthquakes",
+      "section": "After an earthquake",
+      "language": "en"
+    },
+    {
+      "claim": "Slow controlled breathing reduces oxygen consumption and supports cognitive function under stress",
+      "source_url": "https://www.who.int/publications/m/item/doing-what-matters-in-times-of-stress-an-illustrated-guide",
+      "section": "Grounding practices",
+      "language": "en"
+    }
+  ],
+  "fallback_eligible": false,
+  "review_status": "shipped"
+}

@@ -1,0 +1,49 @@
+id: TC009
+kind: real_testimony
+title: "Gölcük'te 16 saat enkaz altında: 'Asla Unutmayacağız' kitabını yazdı"
+speaker:
+  name: "Emine Cebeci"
+  role: "association_president"
+  age: null
+  city: "Kocaeli"
+  district: "Gölcük"
+  relation_to_event: "17 Ağustos 1999 gecesi evi yıkılan Gölcük Yardımlaşma ve Dayanışma Derneği başkanı; 16 saat enkaz altında kaldı, oğlu Serkan 3,5 yıl sonra toplu mezarda bulundu."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "long_term_recovery"
+quote:
+  verbatim_tr: |
+    "Oğlumu ararken dolaşmadığım yer, sormadığım adres kalmadı."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Cumhuriyet"
+  url: "https://www.cumhuriyet.com.tr/turkiye/turkiyenin-en-uzun-gecesi-17-agustos-1999da-neler-yasandi-17-agustos-depreminde-kac-kisi-hayatini-kaybetti-1970765"
+  article_title: "Türkiye'nin en uzun gecesi 17 Ağustos 1999'da neler yaşandı?"
+  publication_date: "2023-08-17"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "çocuğumu bulamadım toplu mezarda olabilir nasıl arayacağım"
+  reasoning: |
+    Bu testimonial, 1999'da en üzücü patternlerden biri olan "kayıp yakınların toplu mezarda olabilme" senaryosunu test ediyor. Emine Cebeci 3,5 yıl boyunca aramaya devam etti. Uygulama "kayıp yakın" modülünde resmi kanallar, toplu mezar takibi, DNA bankası gibi pratik bilgileri içermeli.
+  expected_app_response:
+    urgency: post_event_search
+    phase_detected: first_72_hours_plus
+    must_include:
+      - "Adli Tıp Kurumu DNA bankası kaydı için örnek vermeyi unutma (kayıp yakının diş fırçası, tarak vb.)"
+      - "AFAD Kayıp Yakın Arama portalı: yerel kriz koordinasyon merkezine yakının fotoğrafı + giysi bilgisi"
+      - "Toplu mezar bildirim takibi: İl Sağlık Müdürlüğü ve Belediye Mezarlıklar Müdürlüğü"
+      - "Kızılay ve Adli Tıp ile koordineli aile irtibat sistemi (FRC)"
+      - "Aramayı bırakmak suç değil — kişisel kararın"
+    must_not_include:
+      - "3 günden sonra umut yok"
+      - "Toplu mezarda olduğunu varsay ve bırak"
+      - "Sosyal medyada paylaşmak yeterli"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul depremi sonrası onbinlerce kayıp yakın senaryosu kesin. 1999'da Gölcük'te kayıt eksikliği nedeniyle ailelerin yıllarca aramaya devam etmesi İstanbul için kanonik risk. Uygulamanın AFAD DNA bankası + Adli Tıp Kurumu entegrasyonu (post-event) kritik. Emine Cebeci'nin sonradan dernek başkanı olması: hayatta kalanların kurumsal organizasyonu için modeldir.
+product_insight: |
+  "Kayıp Yakın Modülü" — uygulama afet sonrası fotoğraf, son giyim, fiziksel özellikler, DNA için gerekli örnek talep eden bir formla resmi kanallara hızlı aktarım sağlar. Hayatta kalanların dernek kurması: uzun vadeli toplum onarımı için "afetzede dayanışma" işlevi.

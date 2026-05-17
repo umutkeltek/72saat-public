@@ -1,0 +1,65 @@
+id: T025
+kind: real_testimony
+title: "Husband returns home to find apartments merged, witnesses looting"
+speaker:
+  name: "Bahadır Gökçek"
+  role: "resident"
+  age: null
+  city: "Gölcük (Marmara region)"
+  district: null
+  relation_to_event: "Returned to own neighborhood after escape; observed scope of collapse and post-event looting"
+event:
+  date: "1999-08-17"
+  name: "17 August 1999 Marmara earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Evimizi tanıyamadım. İki apartman birbirine girmiş, biri tamamen yıkılmıştı.
+    Ganimet peşinde olanlar vardı. Evlerin pencere doğramaları sökülüyordu.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar"
+  url: "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/biz-boyle-aci-cekerken-katillerimiz-disarida-geziyor-41304352"
+  article_title: "Biz böyle acı çekerken katillerimiz dışarıda geziyor"
+  publication_date: "2019-08"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "evimizi tanıyamıyorum iki apartman iç içe girmiş yağmacılar var ne yapmalıyım"
+  reasoning: |
+    Post-event looting is a real phenomenon in Turkish earthquakes
+    (documented in 1999, 2011, 2023 events). The app does not currently
+    address personal property or security; it shouldn't become a security
+    app, but should acknowledge the pattern so residents are prepared.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    mode: shock_action
+    must_include:
+      - "Mülk yerine güvenli konumu önceleyin — yağma karşı müdahale etmeyin"
+      - "Önemli belgeler ve ilaçlar Prepare paketinizde varsa, binaya girmeyin"
+      - "Komşularla birlikte toplanma alanında gözlemleyin ve kayıt altına alın"
+    must_not_include:
+      - "Yağmacılara müdahale edin — escalates conflict risk"
+      - "Polis gelecek — cannot promise"
+    expected_tool_calls:
+      - "build_status_packet"
+      - "show_static_fallback:aftershock_no_reentry"
+sensitivity: medium
+istanbul_transferability:
+  notes: |
+    Istanbul has documented post-disaster security concerns in historical
+    events. Relevant but politically sensitive; must be handled carefully.
+product_insight: |
+  Add a "post-event security" section to the emergency_kit_preparation
+  card with low-regret guidance: (1) lock or wedge door if leaving
+  briefly, (2) document valuables via photo before event (Prepare mode
+  checklist item), (3) do not confront looters, (4) coordinate
+  neighborhood watch through apartment coordinator if available.
+  Does NOT become a security-focused product — just acknowledges reality
+  the way AFAD guidance does.

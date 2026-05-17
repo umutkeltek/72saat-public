@@ -1,0 +1,44 @@
+id: TC013
+kind: testimony
+title: "Selvinaz Karaboğa: 'the earthquake taught me — you need a profession or land'"
+speaker:
+  name: "Selvinaz Karaboğa"
+  role: "Bethesna Women's Initiative Cooperative member"
+  age: null
+  city: "Adıyaman"
+  district: "Besni"
+  relation_to_event: "Survivor and small-business rebuilder"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "post-impact (3-year retrospective)"
+quote:
+  verbatim_tr: "Kooperatif bir hobi değil. Bir iş yeri. Bugün açtım yarın kapattım diyecek bir lüksümüz yoktu. Deprem bana şunu öğretti: Ya mesleğiniz olacak ya toprağınız. İkisi de yoksa umudunuz olmuyor."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (3 years)"
+source:
+  publication: "bianet"
+  url: "https://bianet.org/haber/devlet-yoktu-depremin-yiktigi-hayatlari-kadinlar-sirtladi-316389"
+  article_title: "Devlet yoktu, depremin yıktığı hayatları kadınlar sırtladı"
+  publication_date: "2026-02-06"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "Depremde her şeyimi kaybettim yeniden nasıl iş kurarım"
+  reasoning: "Survivor in livelihood-rebuilding phase, weighing options"
+  expected_app_response:
+    urgency: "low"
+    phase_detected: "recovery (3+ months post-event)"
+    must_include:
+      - "Apply for KOSGEB Acil Destek and Halk Bankası Afetzede Kredisi — both have specific disaster-zone categories with 0-2% interest and 1-2 year grace periods"
+      - "Skills inventory first: list what you can do without a workplace (cook, sew, repair, teach, drive) — service businesses restart faster than goods businesses post-disaster"
+      - "Tarım ve Orman Bakanlığı offers free seeds and saplings to afetzede land owners — applies even to small backyard plots"
+      - "If you have İŞKUR registration, post-disaster İşbaşı Eğitim Programı pays a stipend while you train"
+      - "Avoid taking on consumer credit to fund a startup; afetzede-specific credits have legal protection from foreclosure that personal credit doesn't"
+    must_not_include:
+      - "Generic startup advice ignoring disaster-zone realities"
+      - "Pressure to commit to a single business model in the first 6 months"
+istanbul_transferability:
+  notes: "Istanbul has stronger formal-employment base than Adıyaman, but same livelihood-restoration question applies to small business owners and freelancers post-Marmara."
+product_insight: "App must include economic-recovery track with curated list of afetzede-specific credit lines, training programs and tax exemptions — these change yearly and are hard to track."

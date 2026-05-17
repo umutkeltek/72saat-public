@@ -1,0 +1,44 @@
+id: TC019
+kind: testimony
+title: "Seren: 'I don't recognize the streets where I was born and raised'"
+speaker:
+  name: "Seren"
+  role: "Earthquake survivor and volunteer with children"
+  age: null
+  city: "Hatay"
+  district: "Samandağ"
+  relation_to_event: "Survivor, ongoing volunteer in affected community"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "1-year retrospective"
+quote:
+  verbatim_tr: "Upuzun zamandır bu soruyu cevaplayamıyorum. İyiyim ama anlık iyiyim. Doğduğum büyüdüğüm sokakları tanımıyorum. Her şeye çok geç kalındı, sadece enkaz için değil! Çok yavaş ilerliyor her şey. Kurtarılacak canlar vardı, sesi çıktığı kadar enkaz altında bağıra bağıra ölen insanlarımız oldu bizim. Özlem, bu duyguyu çok baskın hissediyorum. Evimde nefes almayı özledim. Belki inanmayacak okuyanlar ama bugün hâlâ enkaz altından ceset çıktığını duyuyoruz."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (1 year)"
+source:
+  publication: "bianet"
+  url: "https://bianet.org/haber/hatayda-depremden-once-depremden-sonra-dogup-buyudugum-yerde-kayboldum-290735"
+  article_title: "Hatay'da depremden önce, depremden sonra: Doğup büyüdüğüm yerde kayboldum"
+  publication_date: "2024-01-18"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "İyi değilim ama iyi diyorum sürekli evimi özlüyorum bir yıl oldu"
+  reasoning: "Survivor masking distress, place-loss/yearning, 1-year mark"
+  expected_app_response:
+    urgency: "medium"
+    phase_detected: "long-term yearning / displacement grief (1y+)"
+    must_include:
+      - "'Solastalgia' — the term for the distress of seeing your home/landscape destroyed while still living on it — is a recognized form of grief, not weakness or homesickness"
+      - "Performative 'I'm fine' is a known trauma protective pattern; if it has lasted 6+ months it may be blocking actual processing — a TPD therapist trained in trauma can help"
+      - "Visit the destroyed area in a planned, witnessed way (with a trusted person, daylight, time-limited 1-2h) — avoidance prolongs grief; controlled re-exposure heals"
+      - "Maintain one routine that connects to pre-quake identity — cooking a regional dish, listening to local music, speaking the local dialect with someone"
+      - "Children watching adults model masking learn to mask too — naming the feeling aloud ('seni evimizi özlüyorum') gives them permission to name theirs"
+    must_not_include:
+      - "Suggestion to 'move on' or 'rebuild yourself'"
+      - "Pressure to relocate permanently away from the destroyed area"
+istanbul_transferability:
+  notes: "Solastalgia and 'I'm fine masking' will be widespread post-Marmara. Particularly applies to long-Istanbulites who watch neighborhoods (Beyoğlu, Kadıköy, Üsküdar) transform via destruction + rebuild."
+product_insight: "App should detect 'iyiyim ama' linguistic pattern as masking indicator and gently surface solastalgia / trauma-processing content. Distinguish masking from genuine recovery."

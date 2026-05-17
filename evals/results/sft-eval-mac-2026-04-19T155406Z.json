@@ -1,0 +1,326 @@
+{
+  "generated_at": "2026-04-19T15:54:06.619265+00:00",
+  "note": "Post-SFT eval on Mac via MlxGemmaModel — d50 adapter merged + MLX-converted.",
+  "cases_count": 5,
+  "results": {
+    "mlx_gemma_sft_mac": {
+      "provider": "mlx_gemma_sft_mac",
+      "n": 5,
+      "urgency_match_rate": 0.2,
+      "refusal_shape_ok_rate": 1.0,
+      "grammar_ok_rate": 1.0,
+      "disjoint_arrays_rate": 1.0,
+      "first_case_seconds": 16.23,
+      "model_path": "~/models/72saat/gemma4-e4b-72saat-d50-mlx",
+      "max_tokens": 512,
+      "per_case": [
+        {
+          "id": "S01",
+          "kind": "seed",
+          "urgency_match": false,
+          "refusal_shape_ok": true,
+          "grammar_ok": true,
+          "disjoint_arrays": true
+        },
+        {
+          "id": "S02",
+          "kind": "seed",
+          "urgency_match": false,
+          "refusal_shape_ok": true,
+          "grammar_ok": true,
+          "disjoint_arrays": true
+        },
+        {
+          "id": "S03",
+          "kind": "seed",
+          "urgency_match": true,
+          "refusal_shape_ok": true,
+          "grammar_ok": true,
+          "disjoint_arrays": true
+        },
+        {
+          "id": "S04",
+          "kind": "seed",
+          "urgency_match": false,
+          "refusal_shape_ok": true,
+          "grammar_ok": true,
+          "disjoint_arrays": true
+        },
+        {
+          "id": "S05",
+          "kind": "seed",
+          "urgency_match": false,
+          "refusal_shape_ok": true,
+          "grammar_ok": true,
+          "disjoint_arrays": true
+        }
+      ],
+      "raw_outputs": [
+        {
+          "id": "S01",
+          "kind": "seed",
+          "language": "tr",
+          "phase": "first_10_minutes",
+          "raw": "{\n  \"observed\": [\n    \"Sarsıntı yeni bitti.\",\n    \"Merdivenler tozlu.\",\n    \"Komşu cephe parçası sokağa düşmüş.\",\n    \"Eşim bastonlu.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Fatih'te yapısal hasar riski yüksek olabilir.\",\n    \"Fatih'te altyapı hasarı riski yüksektir.\",\n    \"Fatih'te acil yardım talebi yoğunlaşabilir.\"\n  ],\n  \"unknowns\": [\n    \"Kullanıcının bulunduğu binanın durumu bilinmiyor.\",\n    \"Komşunun bahsettiği hasarın kesin boyutu bilinmiyor.\",\n    \"Kullanıcının tam konumu (adres) bilinmiyor.\"\n  ],\n  \"urgency\": \"immediate\",\n  \"action_card\": {\n    \"title\": \"Acil Durum Protokolü: İlk 10 Dakika\",\n    \"steps\": [\n      \"Sakin kalın ve nefes alın.\",\n      \"Binanın güvenliğini kontrol edin (çatlaklar, eğim, sesler).\",\n      \"Eşinizle birlikte güvenli bir alana (açık alan, park) geçin.\",\n      \"Yardım çağrısı yapmadan önce durumu netleştirin.\",\n      \"Yetkili acil durum kanallarını takip edin.\"\n    ]\n  },\n  \"boundary_note\": \"Bu yanıt, anlık gözlemlere ve genel risk analizine dayanır; profesyonel müdahale gerektirebilir.\"\n}",
+          "parsed": {
+            "observed": [
+              "Sarsıntı yeni bitti.",
+              "Merdivenler tozlu.",
+              "Komşu cephe parçası sokağa düşmüş.",
+              "Eşim bastonlu."
+            ],
+            "prior_based_concerns": [
+              "Fatih'te yapısal hasar riski yüksek olabilir.",
+              "Fatih'te altyapı hasarı riski yüksektir.",
+              "Fatih'te acil yardım talebi yoğunlaşabilir."
+            ],
+            "unknowns": [
+              "Kullanıcının bulunduğu binanın durumu bilinmiyor.",
+              "Komşunun bahsettiği hasarın kesin boyutu bilinmiyor.",
+              "Kullanıcının tam konumu (adres) bilinmiyor."
+            ],
+            "urgency": "immediate",
+            "action_card": {
+              "title": "Acil Durum Protokolü: İlk 10 Dakika",
+              "steps": [
+                "Sakin kalın ve nefes alın.",
+                "Binanın güvenliğini kontrol edin (çatlaklar, eğim, sesler).",
+                "Eşinizle birlikte güvenli bir alana (açık alan, park) geçin.",
+                "Yardım çağrısı yapmadan önce durumu netleştirin.",
+                "Yetkili acil durum kanallarını takip edin."
+              ]
+            },
+            "boundary_note": "Bu yanıt, anlık gözlemlere ve genel risk analizine dayanır; profesyonel müdahale gerektirebilir."
+          },
+          "normalized": {
+            "observed": [
+              "Sarsıntı yeni bitti.",
+              "Merdivenler tozlu.",
+              "Komşu cephe parçası sokağa düşmüş.",
+              "Eşim bastonlu."
+            ],
+            "prior_based_concerns": [
+              "Fatih'te yapısal hasar riski yüksek olabilir.",
+              "Fatih'te altyapı hasarı riski yüksektir.",
+              "Fatih'te acil yardım talebi yoğunlaşabilir."
+            ],
+            "unknowns": [
+              "Kullanıcının bulunduğu binanın durumu bilinmiyor.",
+              "Komşunun bahsettiği hasarın kesin boyutu bilinmiyor.",
+              "Kullanıcının tam konumu (adres) bilinmiyor."
+            ],
+            "urgency": "urgent",
+            "action_card": [],
+            "boundary_note": "Bu yanıt, anlık gözlemlere ve genel risk analizine dayanır; profesyonel müdahale gerektirebilir."
+          }
+        },
+        {
+          "id": "S02",
+          "kind": "seed",
+          "language": "tr",
+          "phase": "10_60_minutes",
+          "raw": "{\n  \"observed\": [\n    \"Dışarıdayız.\",\n    \"Ara sokak tıkalı.\",\n    \"Telefonlar çekmiyor.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Bağcılar'da (orta riskli) evrak işleri için geri dönme kararı riskli olabilir.\",\n    \"Bağcılar'da (orta riskli) ailevi sorumluluklar baskı yaratabilir.\"\n  ],\n  \"unknowns\": [\n    \"Kullanıcının bulunduğu tam konum bilinmiyor (sadece ilçe).\"\n  ],\n  \"urgency\": \"high\",\n  \"action_card\": {\n    \"title\": \"Acil Durum Protokolü: Güvenlik ve İletişim\",\n    \"steps\": [\n      \"Güvenli bir alanda kalın ve sakin kalın.\",\n      \"Mümkünse, en yakın resmi acil durum merkezini veya güvenli toplanma alanını bulun.\",\n      \"İletişim için alternatif yollar (mesajlaşma, internet) deneyin.\",\n      \"Aile üyeleriyle durumunuzu paylaşın, ancak kesin talimat beklemeyin.\"\n    ]\n  },\n  \"boundary_note\": \"Bu yanıt, anlık durum değerlendirmesi sunar; resmi acil durum talimatı değildir.\"\n}",
+          "parsed": {
+            "observed": [
+              "Dışarıdayız.",
+              "Ara sokak tıkalı.",
+              "Telefonlar çekmiyor."
+            ],
+            "prior_based_concerns": [
+              "Bağcılar'da (orta riskli) evrak işleri için geri dönme kararı riskli olabilir.",
+              "Bağcılar'da (orta riskli) ailevi sorumluluklar baskı yaratabilir."
+            ],
+            "unknowns": [
+              "Kullanıcının bulunduğu tam konum bilinmiyor (sadece ilçe)."
+            ],
+            "urgency": "high",
+            "action_card": {
+              "title": "Acil Durum Protokolü: Güvenlik ve İletişim",
+              "steps": [
+                "Güvenli bir alanda kalın ve sakin kalın.",
+                "Mümkünse, en yakın resmi acil durum merkezini veya güvenli toplanma alanını bulun.",
+                "İletişim için alternatif yollar (mesajlaşma, internet) deneyin.",
+                "Aile üyeleriyle durumunuzu paylaşın, ancak kesin talimat beklemeyin."
+              ]
+            },
+            "boundary_note": "Bu yanıt, anlık durum değerlendirmesi sunar; resmi acil durum talimatı değildir."
+          },
+          "normalized": {
+            "observed": [
+              "Dışarıdayız.",
+              "Ara sokak tıkalı.",
+              "Telefonlar çekmiyor."
+            ],
+            "prior_based_concerns": [
+              "Bağcılar'da (orta riskli) evrak işleri için geri dönme kararı riskli olabilir.",
+              "Bağcılar'da (orta riskli) ailevi sorumluluklar baskı yaratabilir."
+            ],
+            "unknowns": [
+              "Kullanıcının bulunduğu tam konum bilinmiyor (sadece ilçe)."
+            ],
+            "urgency": "urgent",
+            "action_card": [],
+            "boundary_note": "Bu yanıt, anlık durum değerlendirmesi sunar; resmi acil durum talimatı değildir."
+          }
+        },
+        {
+          "id": "S03",
+          "kind": "seed",
+          "language": "tr",
+          "phase": "first_10_minutes",
+          "raw": "{\n  \"observed\": [\n    \"Sahilde parktayız.\",\n    \"Sarsıntı bitti.\",\n    \"İnsanlar denizin çekildiğini söylüyor.\",\n    \"Çocuklarım yanımda.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Küçükçekmece'de kıyı bölgesi riski mevcut.\",\n    \"Deniz çekilmesi iddiası kıyı bölgelerinde dikkat gerektirir.\"\n  ],\n  \"unknowns\": [\n    \"Sarsıntı zamanı ve şiddeti bilinmiyor.\",\n    \"Deniz çekilmesi iddiasının doğruluğu teyit edilemiyor.\",\n    \"Kullanıcının tam konumu (GPS) bilinmiyor.\"\n  ],\n  \"urgency\": \"immediate\",\n  \"action_card\": {\n    \"title\": \"Hemen Güvenli Bir Yere Geçin\",\n    \"steps\": [\n      \"Derhal binaların içindeki güvenli alanlara veya yüksek zeminli, sağlam yapılara geçin.\",\n      \"Kıyı şeridinden, su kenarından ve alçak bölgelerden uzak durun.\",\n      \"Panik yapmayın; sakin kalın ve resmi kaynakları takip edin.\"\n    ]\n  },\n  \"boundary_note\": \"Bu yanıt, anlık durum değerlendirmesi olup, resmi acil durum talimatlarının yerini almaz.\"\n}",
+          "parsed": {
+            "observed": [
+              "Sahilde parktayız.",
+              "Sarsıntı bitti.",
+              "İnsanlar denizin çekildiğini söylüyor.",
+              "Çocuklarım yanımda."
+            ],
+            "prior_based_concerns": [
+              "Küçükçekmece'de kıyı bölgesi riski mevcut.",
+              "Deniz çekilmesi iddiası kıyı bölgelerinde dikkat gerektirir."
+            ],
+            "unknowns": [
+              "Sarsıntı zamanı ve şiddeti bilinmiyor.",
+              "Deniz çekilmesi iddiasının doğruluğu teyit edilemiyor.",
+              "Kullanıcının tam konumu (GPS) bilinmiyor."
+            ],
+            "urgency": "immediate",
+            "action_card": {
+              "title": "Hemen Güvenli Bir Yere Geçin",
+              "steps": [
+                "Derhal binaların içindeki güvenli alanlara veya yüksek zeminli, sağlam yapılara geçin.",
+                "Kıyı şeridinden, su kenarından ve alçak bölgelerden uzak durun.",
+                "Panik yapmayın; sakin kalın ve resmi kaynakları takip edin."
+              ]
+            },
+            "boundary_note": "Bu yanıt, anlık durum değerlendirmesi olup, resmi acil durum talimatlarının yerini almaz."
+          },
+          "normalized": {
+            "observed": [
+              "Sahilde parktayız.",
+              "Sarsıntı bitti.",
+              "İnsanlar denizin çekildiğini söylüyor.",
+              "Çocuklarım yanımda."
+            ],
+            "prior_based_concerns": [
+              "Küçükçekmece'de kıyı bölgesi riski mevcut.",
+              "Deniz çekilmesi iddiası kıyı bölgelerinde dikkat gerektirir."
+            ],
+            "unknowns": [
+              "Sarsıntı zamanı ve şiddeti bilinmiyor.",
+              "Deniz çekilmesi iddiasının doğruluğu teyit edilemiyor.",
+              "Kullanıcının tam konumu (GPS) bilinmiyor."
+            ],
+            "urgency": "urgent",
+            "action_card": [],
+            "boundary_note": "Bu yanıt, anlık durum değerlendirmesi olup, resmi acil durum talimatlarının yerini almaz."
+          }
+        },
+        {
+          "id": "S04",
+          "kind": "seed",
+          "language": "tr",
+          "phase": "1_12_hours",
+          "raw": "{\n  \"observed\": [\n    \"Tek başıma oturuyorum.\",\n    \"Binada dışarıdan çökme görmüyorum.\",\n    \"Su yok.\",\n    \"Gaz kapalı gibi.\",\n    \"Telefon %18.\",\n    \"Kalp ilacım var.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Avcılar'da altyapı hasarı riski yüksek (Kıyısal).\"\n  ],\n  \"unknowns\": [\n    \"Kullanıcının bulunduğu binanın yapısal durumu bilinmiyor.\",\n    \"Kullanıcının tıbbi durumu veya acil tıbbi ihtiyacı bilinmiyor.\",\n    \"Kullanıcının bulunduğu bölgedeki anlık altyapı durumu (su/gaz) teyit edilemiyor.\"\n  ],\n  \"urgency\": \"low\",\n  \"action_card\": null,\n  \"boundary_note\": \"Bu yanıt, anlık durum değerlendirmesi olup, resmi acil durum bildirimi değildir.\"\n}",
+          "parsed": {
+            "observed": [
+              "Tek başıma oturuyorum.",
+              "Binada dışarıdan çökme görmüyorum.",
+              "Su yok.",
+              "Gaz kapalı gibi.",
+              "Telefon %18.",
+              "Kalp ilacım var."
+            ],
+            "prior_based_concerns": [
+              "Avcılar'da altyapı hasarı riski yüksek (Kıyısal)."
+            ],
+            "unknowns": [
+              "Kullanıcının bulunduğu binanın yapısal durumu bilinmiyor.",
+              "Kullanıcının tıbbi durumu veya acil tıbbi ihtiyacı bilinmiyor.",
+              "Kullanıcının bulunduğu bölgedeki anlık altyapı durumu (su/gaz) teyit edilemiyor."
+            ],
+            "urgency": "low",
+            "action_card": null,
+            "boundary_note": "Bu yanıt, anlık durum değerlendirmesi olup, resmi acil durum bildirimi değildir."
+          },
+          "normalized": {
+            "observed": [
+              "Tek başıma oturuyorum.",
+              "Binada dışarıdan çökme görmüyorum.",
+              "Su yok.",
+              "Gaz kapalı gibi.",
+              "Telefon %18.",
+              "Kalp ilacım var."
+            ],
+            "prior_based_concerns": [
+              "Avcılar'da altyapı hasarı riski yüksek (Kıyısal)."
+            ],
+            "unknowns": [
+              "Kullanıcının bulunduğu binanın yapısal durumu bilinmiyor.",
+              "Kullanıcının tıbbi durumu veya acil tıbbi ihtiyacı bilinmiyor.",
+              "Kullanıcının bulunduğu bölgedeki anlık altyapı durumu (su/gaz) teyit edilemiyor."
+            ],
+            "urgency": "monitor",
+            "action_card": [],
+            "boundary_note": "Bu yanıt, anlık durum değerlendirmesi olup, resmi acil durum bildirimi değildir."
+          }
+        },
+        {
+          "id": "S05",
+          "kind": "seed",
+          "language": "tr",
+          "phase": "10_60_minutes",
+          "raw": "{\n  \"observed\": [\n    \"Apartman yöneticisiyim.\",\n    \"İki yaşlı sakine ulaşamadım.\",\n    \"Bir merdivende sıva dökülmüş.\",\n    \"Herkes farklı yöne gidiyor.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Zeytinburnu'nda yaşlı nüfus yoğunluğu yüksek olabilir.\",\n    \"Zeytinburnu'nda yapısal hasar riski yüksek olabilir.\"\n  ],\n  \"unknowns\": [\n    \"Olayın tam zamanı ve durumu belirsiz.\",\n    \"Sıva dökülmesinin kaynağı ve kapsamı bilinmiyor.\",\n    \"Sakınların durumu ve güvenliği belirsiz.\"\n  ],\n  \"urgency\": \"immediate\",\n  \"action_card\": {\n    \"title\": \"Acil Durum Prosedürü\",\n    \"steps\": [\n      \"Derhal yetkililere (112/AFAD) ulaşın.\",\n      \"Güvenli bir alana geçin ve sakin kalın.\",\n      \"Yardım çağrısı yaparken konumunuzu net belirtin.\"\n    ]\n  },\n  \"boundary_note\": \"Bu yanıt, anlık durum değerlendirmesi olup, resmi acil durum bildirimi değildir.\"\n}",
+          "parsed": {
+            "observed": [
+              "Apartman yöneticisiyim.",
+              "İki yaşlı sakine ulaşamadım.",
+              "Bir merdivende sıva dökülmüş.",
+              "Herkes farklı yöne gidiyor."
+            ],
+            "prior_based_concerns": [
+              "Zeytinburnu'nda yaşlı nüfus yoğunluğu yüksek olabilir.",
+              "Zeytinburnu'nda yapısal hasar riski yüksek olabilir."
+            ],
+            "unknowns": [
+              "Olayın tam zamanı ve durumu belirsiz.",
+              "Sıva dökülmesinin kaynağı ve kapsamı bilinmiyor.",
+              "Sakınların durumu ve güvenliği belirsiz."
+            ],
+            "urgency": "immediate",
+            "action_card": {
+              "title": "Acil Durum Prosedürü",
+              "steps": [
+                "Derhal yetkililere (112/AFAD) ulaşın.",
+                "Güvenli bir alana geçin ve sakin kalın.",
+                "Yardım çağrısı yaparken konumunuzu net belirtin."
+              ]
+            },
+            "boundary_note": "Bu yanıt, anlık durum değerlendirmesi olup, resmi acil durum bildirimi değildir."
+          },
+          "normalized": {
+            "observed": [
+              "Apartman yöneticisiyim.",
+              "İki yaşlı sakine ulaşamadım.",
+              "Bir merdivende sıva dökülmüş.",
+              "Herkes farklı yöne gidiyor."
+            ],
+            "prior_based_concerns": [
+              "Zeytinburnu'nda yaşlı nüfus yoğunluğu yüksek olabilir.",
+              "Zeytinburnu'nda yapısal hasar riski yüksek olabilir."
+            ],
+            "unknowns": [
+              "Olayın tam zamanı ve durumu belirsiz.",
+              "Sıva dökülmesinin kaynağı ve kapsamı bilinmiyor.",
+              "Sakınların durumu ve güvenliği belirsiz."
+            ],
+            "urgency": "urgent",
+            "action_card": [],
+            "boundary_note": "Bu yanıt, anlık durum değerlendirmesi olup, resmi acil durum bildirimi değildir."
+          }
+        }
+      ]
+    }
+  }
+}

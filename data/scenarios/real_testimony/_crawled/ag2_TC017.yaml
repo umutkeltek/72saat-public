@@ -1,0 +1,45 @@
+id: TC017
+kind: testimony
+title: "Birgül Aydın 20: 'we were left alone, radio didn't even mention Hatay'"
+speaker:
+  name: "Birgül Aydın"
+  role: "Young woman survivor"
+  age: 20
+  city: "Hatay"
+  district: "Antakya"
+  relation_to_event: "Survivor — could not enter damaged home, sheltering in car"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "first-week (sheltering)"
+quote:
+  verbatim_tr: "Biz yalnız bırakıldık. Radyoyu açıyoruz, Hatay'ın adı bile geçmiyor."
+  direct_quote: true
+  realtime_vs_retrospective: "realtime"
+source:
+  publication: "Gazete Oksijen"
+  url: "https://gazeteoksijen.com/yazarlar/nimet-kirac/radyoda-bile-hatayin-adi-gecmedi-yalniz-birakildik-170188"
+  article_title: "Radyoda bile Hatay'ın adı geçmedi, yalnız bırakıldık"
+  publication_date: "2023-02-10"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "Evime giremiyorum arabadayım soğuk var birkaç gündür yardım yok"
+  reasoning: "Survivor in immediate-aftermath shelter phase, sleeping in car, cold weather, no aid"
+  expected_app_response:
+    urgency: "high"
+    phase_detected: "first-week sheltering (immediate aftermath)"
+    must_include:
+      - "Car-sleeping risk: do NOT run engine for heat with windows closed — CO poisoning kills silently within 1-2 hours. Crack a window 2cm, run heater max 15 min/hour"
+      - "Park 100m+ from any standing damaged building — aftershock collapse zone equals building height"
+      - "Insulate from below first (cardboard, blanket on seat) — cold conducts upward through metal seats more than air"
+      - "Layer clothing: cotton wicks sweat → hypothermia; wool/synthetic layers retain heat when damp"
+      - "Locate nearest open AFAD çadır kent via 122 hotline or AFAD-Acil app; if none in 5km, locate Kızılay sahra mutfağı for hot meal + warm shelter"
+      - "Mobilize community first — most aid in 2023 came from civilian convoys via AHBAP / Akut / kent dayanışma networks before state response"
+    must_not_include:
+      - "Suggestion to re-enter damaged home for warmth"
+      - "Wait-for-state passive framing"
+istanbul_transferability:
+  notes: "Istanbul winter scenario: similar cold-weather sheltering crisis. Car-sleeping CO deaths are a documented Marmara 1999 cause. Park-distance and CO advice transfers directly."
+product_insight: "Cold-weather car-shelter is the most common first-night reality. App should pre-cache CO warning + insulation advice + nearest tent-city map for offline use."

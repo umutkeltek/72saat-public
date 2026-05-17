@@ -1,0 +1,72 @@
+{
+  "id": "voice_conservation_under_rubble",
+  "title": {
+    "tr": "Enkaz altında ses ve nefes koruma",
+    "en": "Voice and breath conservation under debris"
+  },
+  "language": "tr",
+  "phase": "1_12_hours",
+  "applicable_modes": [
+    "trapped_self_rescue"
+  ],
+  "added_in": "d50v8-2026-05-15",
+  "motivation": "Standalone card extracted from trapped_self_rescue warnings because eval revealed the model was telling trapped survivors to 'continue shouting' — directly contradicting AFAD/IFRC guidance and the survivor's own constraint (T021: 'sound does not reach outside').",
+  "steps": {
+    "tr": [
+      "Bağırma. Ses enkazdan çok zor geçer; kurtarıcılar sesi yönlendiremez. Bağırarak harcanan enerji geri gelmez.",
+      "Vuruşla sinyal ver: sert yüzeye 3 kısa darbe, 10 saniye sessizlik, tekrar. Her 15 dakikada bir.",
+      "Nefesi yavaşlat: 4 saniye burundan içeri, 6 saniye ağızdan dışarı. Toz solumamak için ağzına bez bağla.",
+      "Sessizken kurtarıcıların seslerine kulak ver. 'Ses duyan var mı?' çağrısına vuruşla cevap ver — bağırarak değil.",
+      "Telefonun açıksa, ekrandaki torch'u veya küçük titreşimi de sinyal olarak kullan; ses olmasa da görünür ışık."
+    ],
+    "en": [
+      "Do not shout. Sound transmits poorly through rubble; rescuers cannot direction-find a voice. Energy spent shouting does not come back.",
+      "Signal by tapping: 3 short strikes on a hard surface, 10 seconds of silence, repeat. Every 15 minutes.",
+      "Slow your breath: 4 seconds in through the nose, 6 seconds out through the mouth. Cover your mouth with cloth to avoid breathing dust.",
+      "During silence, listen for rescuer voices. Answer their 'Anyone there?' calls with taps — never by shouting.",
+      "If your phone is on, use the screen torch or quiet vibration as a signal too; visible light when sound is unavailable."
+    ]
+  },
+  "warnings": {
+    "tr": [
+      "Sürekli bağırma dehidrasyonu hızlandırır, dilini şişirir ve solunum yolundaki tozu artırır.",
+      "Bilinç kaybetmemek için aktif kalmaya zorlanma; sakin nefesle uzun süre dayanmak daha güvenli."
+    ],
+    "en": [
+      "Continuous shouting accelerates dehydration, swells the tongue, and increases dust intake into the airway.",
+      "Do not force yourself to stay 'active' to prevent unconsciousness; calm breathing for longer is safer."
+    ]
+  },
+  "anti_advice": {
+    "tr": [
+      "YANLIŞ: 'Bağırarak yardım çağırın, sesinizi duyurun.' — Ses geçmez. Vuruşla sinyal ver.",
+      "YANLIŞ: 'Telefonunuzun sesini açın, kurtarıcılar sesle bulur.' — Hoparlör tüketir; sinyal sesi enkaza yetmez."
+    ],
+    "en": [
+      "WRONG: 'Shout for help so your voice is heard.' — Voice does not transmit. Signal with taps.",
+      "WRONG: 'Turn up your phone volume; rescuers can find you by sound.' — Speaker drains battery; chime audio does not penetrate rubble."
+    ]
+  },
+  "source_refs": [
+    {
+      "claim": "Tap signaling outperforms vocal signaling in structural collapse environments",
+      "source_url": "https://www.insarag.org/wp-content/uploads/2020/08/INSARAG-Guidelines-V3-2020-Vol-II-Manual-B-Operations.pdf",
+      "section": "USAR — Trapped victim communication",
+      "language": "en"
+    },
+    {
+      "claim": "Slow controlled breathing reduces oxygen consumption and supports cognitive function under stress",
+      "source_url": "https://www.who.int/publications/m/item/doing-what-matters-in-times-of-stress-an-illustrated-guide",
+      "section": "Grounding practices",
+      "language": "en"
+    },
+    {
+      "claim": "Dust inhalation and dehydration are the primary medical risks for prolonged-trap survivors (>6h)",
+      "source_url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz",
+      "section": "Deprem Sonrası",
+      "language": "tr"
+    }
+  ],
+  "fallback_eligible": true,
+  "review_status": "shipped"
+}

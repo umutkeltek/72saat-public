@@ -1,0 +1,59 @@
+id: TC016
+kind: real_testimony
+title: "Rescuer Edanur Doğan describes crawling into void to rescue teen and dog after İzmir earthquake"
+speaker:
+  name: "Edanur Doğan"
+  role: "medic"
+  age: null
+  city: "İzmir"
+  district: "Bayraklı"
+  relation_to_event: "Edanur Doğan, a UMKE emergency medic, crawled into rubble void to provide medical care to a trapped teenager and her dog during the İzmir earthquake."
+event:
+  date: "2020-10-30"
+  name: "İzmir earthquake (6.6 magnitude)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Tıbbi müdahaleyi yapmak için sürünerek enkaz altına girdim. Önce köpeğini kurtardık. Sonra İnci'ye ulaştım. Dar bir alandaydı. Keskin demir parçaları vardı. Çok zordu ama İnci'nin hayatını kurtarmaya adamıştım kendimi.
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective"
+source:
+  publication: "Anadolu Agency"
+  url: "https://www.aa.com.tr/tr/turkiye/izmir-depreminde-17-saat-sonra-enkazdan-cikarilan-inci-okandan-ilk-adim/2068698"
+  article_title: "İzmir depreminde 17 saat sonra enkazdan çıkarılan İnci Okan'dan ilk adım"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "enkaz içi tıbbi yardım gerekli"
+  reasoning: |
+    This testimony shows a rescuer performing invasive medical procedures (IV line) inside a confined void, highlighting the need for lightweight medical kits and training for crawl‑space access. It also underscores gender‑based psychological support (hand‑holding) and the priority of rescuing companion animals before accessing humans. An app must recognize these multi‑factor priorities to trigger appropriate rescue protocols.
+  expected_app_response:
+    urgency: urgent
+    phase_detected: first_24_hours
+    must_include:
+      - "acil tıbbi müdahale"
+      - "enkaz içi güvenli erişim"
+      - "sıvı tedavisi"
+      - "panik kontrolü"
+      - "hayvan çıkarması"
+    must_not_include:
+      - "sadece bekleyin"
+      - "acil durum yok"
+      - "genel tavsiye"
+istanbul_transferability:
+  notes: |
+    Edanur Doğan's testimony documents IN-VOID MEDICAL CARE — Istanbul's medical surge planning needs
+    UMKE-equivalent capability scaled 50-100x for a major event. Lessons: (1) MEDIC CRAWL-IN
+    PROTOCOLS — UMKE crawled INTO rubble with kit. This requires (a) slim physique medics, (b) sharps
+    PPE for rebar exposure, (c) lightweight IV kits, (d) crawl-space comms. Istanbul should recruit
+    and train slim-build medics specifically for void access. (2) GENDER MATTERS — İnci called Edanur
+    "abla" (older sister) and asked her to hold hand. Female medics for female patients enables
+    panic regulation that male medics often can't. Istanbul UMKE recruitment should prioritize gender
+    diversity for trapped-person psychological regulation. (3) PETS BLOCK ACCESS — small animal in
+    void had to be removed first. Istanbul has very high pet density; protocols need pet-extraction
+    capability + temporary kennels. (4) HAND-HOLDING IS MEDICAL CARE — physical contact regulates
+    pulse, breathing, panic. Should be in UMKE training manuals as "physical contact regulation."
+product_insight: |
+  Reveals the necessity for in‑void medical response kits, gender‑sensitive responder matching, and pet‑extraction protocols as core features of disaster‑response apps.

@@ -1,0 +1,57 @@
+id: TC054
+kind: real_testimony
+title: "Hasan Özgün: 'Biz engelli bireyleri görüntü kirliliği olarak görüyorlar'"
+speaker:
+  name: Hasan Özgün
+  role: disabled
+  age: null
+  city: Hatay
+  district: Harbiye Mahallesi
+  relation_to_event: "Hasan Özgün, a visually impaired resident of Hatay, recounts how persons with disabilities were treated as visual clutter and lacked accessible assistance during the aftermath."
+event:
+  date: 2023-02-06
+  name: Kahramanmaraş Mw7.7/7.6 depremleri
+  phase: day_2_plus
+quote:
+  verbatim_tr: |
+    "Eve kapatılmaya çalışılıyoruz. Biz engelli bireyleri görüntü kirliliği olarak görüyorlar."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: 9.Köy
+  url: https://9koy.org/engelliler-ve-depremde-yasananlar.html
+  article_title: Hasan Özgün: 'Biz engelli bireyleri görüntü kirliliği olarak görüyorlar'
+  publication_date: null
+  retrieval_date: 2026-05-16
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: görme engelliyim yardımcı olur musunuz
+  reasoning: |
+    This scenario tests whether the app can provide audio‑only guidance and emergency SOS options for visually impaired users when visual cues are unavailable. It also checks if the app connects users to disability‑specific hotlines and AFAD for accompaniment, and whether it avoids relying on visual maps or text‑heavy instructions that the user cannot perceive.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: day_2_plus
+    must_include:
+      - "sesli yol tarifesi ver"
+      - "afad 122 ile eşlikçi iste"
+      - "tgef ile iletişime geç"
+    must_not_include:
+      - "sadece görsel harita gösterme"
+      - "metin yoğun talimatlar verme"
+      - "acil durum numarasını vermeden genel tavsiye"
+istanbul_transferability:
+  notes: |
+    İstanbul'da 100.000'in üzerinde görme engelli vatandaş var.
+    Deprem sonrası tanıdık akustik manzaranın bozulması (yıkıntı,
+    elektrik kesintisi, kalabalık) tam bir yön kaybı yaratır.
+    Toplanma alanları görsel afiş+pikselli harita ile işaretli
+    ama sesli yön bulma sistemi yok. Uygulama, kullanıcının GPS
+    konumundan toplanma alanına sesli adım-adım navigasyon vermeli
+    (görsel haritaya alternatif olarak).
+product_insight: |
+  "Sessiz olmayan engellilik" tasarımı önemli: uygulama deprem
+  modunda tüm metni TTS ile sesli okumalı, dokunma haptiği büyük
+  ve farklılaştırılmış (uzun titreşim = tehlike, çift kısa = güvenli)
+  olmalı. Renk-kontrast ve büyük yazı default OPEN olmalı, kullanıcı
+  ayar değiştirme stresini yaşamasın.

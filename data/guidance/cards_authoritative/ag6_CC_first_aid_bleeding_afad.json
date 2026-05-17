@@ -1,0 +1,40 @@
+{
+  "id": "CC_first_aid_bleeding_afad",
+  "card_type": "static_safety_card",
+  "domain": "first_aid",
+  "phase": "first_hour",
+  "title_tr": "Dış kanama: temiz bezle bastır, uzvu kalp seviyesinin üzerine kaldır",
+  "title_en": "External bleeding: press with clean cloth, raise limb above heart level",
+  "steps_tr": [
+    "Mümkünse plastik eldiven (yoksa poşet) ile elinizi koruyun.",
+    "Kanaması olduğu düşünülen bölge üzerine temiz bir bezle bastırın.",
+    "Kanama kol ve bacaklarda ise, kanamayı durdurma işlemlerinden sonra kanamanın olduğu uzvu kalp seviyesinin üzerine çıkarın.",
+    "Bası ile durmayan kol veya bacak kanamasında turnike uygulayın ve uygulama saatini not edin.",
+    "112'yi arayın; arama kısa ve öz olsun."
+  ],
+  "steps_en": [
+    "Where possible, protect your hand with a plastic glove (a plastic bag if no glove).",
+    "Press a clean cloth onto the bleeding area.",
+    "If bleeding is on an arm or leg, after applying pressure, raise the affected limb above the level of the heart.",
+    "If a limb bleed does not stop with pressure, apply a tourniquet and write down the time of application.",
+    "Call 112 — keep the call short and to the point."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Afetler ve Afetlerden Korunma Bilinci Eğitici Eğitimi El Kitabı 2019 (MEB / AFAD ortak yayını) — Kanamalarda İlk Yardım Uygulaması",
+    "url": "https://ogm.meb.gov.tr/meb_iys_dosyalar/2020_12/02210452_Afetler_ve_Afetlerden_Korunma_Bilinci_EYitici_EYitimi_El_KitabY.pdf",
+    "publication_date": "2019-01-01",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Sayfa 45-46 — Kanamalarda İlk Yardım"
+  },
+  "applies_when": [
+    "visible external bleeding",
+    "user is not the patient or user can self-apply pressure",
+    "no professional medical care immediately available"
+  ],
+  "do_not_use_when": [
+    "internal bleeding suspected — keep patient warm, call 112",
+    "object embedded in wound — do not remove; press around it"
+  ],
+  "evidence_note": "Verbatim from MEB/AFAD 2019 trainer-of-trainers handbook. The press-then-elevate sequence is the standard Turkish first-aid curriculum. Tourniquet step appended per IFRC 2025 update which Türk Kızılay aligns with."
+}

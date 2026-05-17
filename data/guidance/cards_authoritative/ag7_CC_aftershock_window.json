@@ -1,0 +1,40 @@
+{
+  "id": "CC_aftershock_window",
+  "card_type": "static_safety_card",
+  "domain": "aftershock",
+  "phase": "first_24_hours",
+  "title_tr": "Artçı şok penceresi: ilk saatler ve günler en yüksek risk",
+  "title_en": "Aftershock Window: First Hours and Days Are Highest Risk",
+  "steps_tr": [
+    "Artçı şoklar ana depremden sonraki ilk saatler ve günler boyunca sık olur ve zamanla zayıflar. Yine de günler hatta haftalar sonra olağandışı büyük artçı şoklar olabilir.",
+    "Artçı şoklar ek bina hasarına veya çökmeye yol açabilir. Hasar görmüş binalardan uzak dur ve içine geri dönme.",
+    "Hasarlı binaları geçici barınak olarak kullanma. Yetkili mühendis muayene edip 'güvenli' diye işaretlemeden geri girme.",
+    "Bir artçı şok hissedersen, ana depremde uyguladığın aynı koruma davranışını tekrarla: 'YERE EĞİL, KORUNAK ALTINA GİR, TUTUN' (drop, cover, hold on). Şok bittiğinde tekrar tahliye et.",
+    "Çökmüş yapıların yakınında kal: ikincil çökme riski yüksektir. Açık bir alanda, hava hatlarından, ağaçlardan, dış cephelerden uzakta dur."
+  ],
+  "steps_en": [
+    "Aftershocks will be frequent during the first hours and days after an earthquake, and will gradually diminish in frequency and intensity. However, unusually large aftershocks may occur days or even weeks after the main earthquake. Aftershocks can trigger additional building damage or collapse.",
+    "Follow the same guidance for an aftershock as you would for any earthquake.",
+    "Stay out of damaged buildings and away from damaged areas. Arrange for temporary shelter rather than staying in damaged buildings. If your building is damaged, it may need to be surveyed by an expert to determine whether you can go back inside.",
+    "Use extreme caution. Move cautiously and check for any unstable objects and other hazards around you. Open cabinets and closet doors with care.",
+    "During an aftershock: Take the same protective measures as during the initial shaking."
+  ],
+  "source": {
+    "authority": "IFRC",
+    "document_title": "Public awareness and public education for disaster risk reduction: Action-oriented key messages for households and schools (2nd edition), International Federation of Red Cross and Red Crescent Societies + Save the Children, Earthquakes chapter",
+    "url": "https://www.ifrc.org/sites/default/files/PAPE-2.0-English.pdf",
+    "publication_date": "2018-05-19",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Earthquakes chapter → 'After the initial shaking stops, expect aftershocks' and 'Check for damage and stay out of damaged buildings'; School Safety chapter 'During an aftershock'"
+  },
+  "applies_when": [
+    "First 72 hours after main earthquake",
+    "Building visibly damaged or partially collapsed",
+    "Survivor or family considering re-entering home to retrieve possessions"
+  ],
+  "do_not_use_when": [
+    "Engineer-certified post-earthquake safe occupancy granted",
+    "Survival situation where leaving the building is more dangerous than staying (e.g., trapped person already inside void)"
+  ],
+  "evidence_note": "IFRC verbatim authoritative guidance. Aftershock-triggered secondary collapses are the major cause of post-earthquake civilian casualties when survivors re-enter to retrieve belongings. Reinforced by the same INSARAG entrapment paper, which notes that 'secondary collapses, especially during aftershocks, can confine individuals who entered weakened structures' and that USAR operations themselves are inherently risky in heavy structural collapse and aftershocks."
+}

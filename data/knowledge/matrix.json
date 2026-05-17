@@ -1,0 +1,1777 @@
+{
+  "version": "0.1",
+  "last_updated": "2026-05-16",
+  "schema_note": "30 cells = 5 phases × 6 concerns. Each cell tracks required-vs-actual evidence per authority tier + anti-pattern slot. Initial state: all zero. The MapArtifacts pass fills evidence_ids[] from existing testimonies, cards, statistical artifacts. The GapReport pass surfaces empty/underfilled cells for systematic crawl.",
+  "taxonomy_source": "data/knowledge/taxonomy.yaml v0.3",
+  "evidence_floor_per_cell": {
+    "international_protocol": 1,
+    "national_authority": 1,
+    "academic_peer_reviewed": 1,
+    "documented_case_study": 1,
+    "survivor_testimony": 3,
+    "anti_pattern": 1
+  },
+  "cells": [
+    {
+      "id": "pre_event.A_vulnerability",
+      "phase": "pre_event",
+      "concern": "A_vulnerability",
+      "label": "Pre-event preparedness for vulnerable household members",
+      "evidence_ids": [
+        {
+          "id": "assembly_area_preparation",
+          "source": "existing_static",
+          "tier": "national_authority"
+        },
+        {
+          "id": "emergency_kit_preparation",
+          "source": "existing_static",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_district_state_hospital_gap",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_esenyurt_density_bomb",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        }
+      ],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 4,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "pre_event.B_geographic_specificity",
+      "phase": "pre_event",
+      "concern": "B_geographic_specificity",
+      "label": "Pre-event prep by soil/structure/density",
+      "evidence_ids": [
+        {
+          "id": "ag9_CR_2025_april_silivri_warning",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_avcilar_soft_soil",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_bagcilar_mortality",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_bakirkoy_mortality",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_besiktas_mortality",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_beyoglu_mortality",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_building_stock_pre2000",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_esenyurt_mortality",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_fatih_mortality",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_gaziosmanpasa_mortality",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_istanbul_wide_mortality",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_jica_historical_baseline",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_kadikoy_mortality",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_kucukcekmece_mortality",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_lesson_1999",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_population_density_risk",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_pre_2000_buildings_class",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_sisli_mortality",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_sultangazi_mortality",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_uskudar_mortality",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_zeytinburnu_mortality",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag10_CR_istanbul_scenario_baseline",
+          "source": "agent_10_realistic",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag10_CR_mortality_1999_marmara",
+          "source": "agent_10_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag10_CR_primary_collapse_dominance",
+          "source": "agent_10_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag10_CR_tbmm_2023_commission_findings",
+          "source": "agent_10_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_1999_traffic_jam_lesson",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_2025_april_quake_warning",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_72hour_golden_window",
+          "source": "agent_11_realistic",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag11_CR_avcilar_kucukcekmece_alluvial",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_district_population_density_top10",
+          "source": "agent_11_realistic",
+          "tier": "academic_peer_reviewed"
+        },
+        {
+          "id": "ag11_CR_fire_station_distribution",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_gas_grid_seismic_valve_truth",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_high_risk_districts_5",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_hospital_capacity_istanbul",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_iski_water_treatment_alluvial_risk",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_istanbul_bridges_seismic_design",
+          "source": "agent_11_realistic",
+          "tier": "documented_case_study"
+        },
+        {
+          "id": "ag11_CR_istanbul_exit_capacity_truth",
+          "source": "agent_11_realistic",
+          "tier": "academic_peer_reviewed"
+        },
+        {
+          "id": "ag11_CR_istanbul_old_two_bridges",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_mahalle_first_responder_density",
+          "source": "agent_11_realistic",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag11_CR_marmaray_eurasia_tunnel_protocol",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_mosque_informal_shelter",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_pre1999_building_stock_istanbul",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_response_personnel_ratio_istanbul",
+          "source": "agent_11_realistic",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag11_CR_shelter_capacity_gap_istanbul",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_telecoms_collapse_2025",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_water_intake_single_points",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag11_CR_zeytinburnu_fatih_coastal_risk",
+          "source": "agent_11_realistic",
+          "tier": "national_authority"
+        }
+      ],
+      "filled": {
+        "international_protocol": 4,
+        "national_authority": 40,
+        "academic_peer_reviewed": 2,
+        "documented_case_study": 1,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "pre_event.C_authority_tier",
+      "phase": "pre_event",
+      "concern": "C_authority_tier",
+      "label": "Authority hierarchy for pre-event protocols",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "pre_event.D_geographic_transfer_class",
+      "phase": "pre_event",
+      "concern": "D_geographic_transfer_class",
+      "label": "Pre-event practice transfer between jurisdictions",
+      "evidence_ids": [
+        {
+          "id": "ag10_CR_duzce_1999_baseline",
+          "source": "agent_10_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag10_CR_mortality_2023_official",
+          "source": "agent_10_realistic",
+          "tier": "national_authority"
+        }
+      ],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 2,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "pre_event.E_anti_pattern",
+      "phase": "pre_event",
+      "concern": "E_anti_pattern",
+      "label": "Pre-event anti-patterns (denial, doorframe myth, etc.)",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "pre_event.F_contextual_adaptation",
+      "phase": "pre_event",
+      "concern": "F_contextual_adaptation",
+      "label": "Pre-event prep adapted by context cues",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "acute_response.A_vulnerability",
+      "phase": "acute_response",
+      "concern": "A_vulnerability",
+      "label": "0-60 min response for vulnerable members",
+      "evidence_ids": [
+        {
+          "id": "T027",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T030",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC020",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "norm_ag3_TC061",
+          "source": "normalized",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "coastal_shoreline_anomaly",
+          "source": "existing_static",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag7_CC_drop_cover_hold",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_school_response",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        }
+      ],
+      "filled": {
+        "international_protocol": 2,
+        "national_authority": 1,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 4,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "acute_response.B_geographic_specificity",
+      "phase": "acute_response",
+      "concern": "B_geographic_specificity",
+      "label": "0-60 min response by location/structure",
+      "evidence_ids": [
+        {
+          "id": "T001",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T002",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T006",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC003",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC006",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC016",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC017",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "shaking_in_vehicle",
+          "source": "existing_static",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag6_CC_after_exit_gas_afad",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag7_CC_outdoor_vehicle",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        }
+      ],
+      "filled": {
+        "international_protocol": 1,
+        "national_authority": 2,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 7,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "acute_response.C_authority_tier",
+      "phase": "acute_response",
+      "concern": "C_authority_tier",
+      "label": "Authority hierarchy for 0-60 min protocols",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "acute_response.D_geographic_transfer_class",
+      "phase": "acute_response",
+      "concern": "D_geographic_transfer_class",
+      "label": "Drop/cover/hold cross-jurisdiction transfer",
+      "evidence_ids": [
+        {
+          "id": "ag6_CC_during_outdoors_afad",
+          "source": "agent_6_protocol",
+          "tier": "international_protocol"
+        }
+      ],
+      "filled": {
+        "international_protocol": 1,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "acute_response.E_anti_pattern",
+      "phase": "acute_response",
+      "concern": "E_anti_pattern",
+      "label": "0-60 min anti-patterns (run, doorframe, light match)",
+      "evidence_ids": [
+        {
+          "id": "gas_smell_post_shake",
+          "source": "existing_static",
+          "tier": "national_authority"
+        },
+        {
+          "id": "shaking_indoors",
+          "source": "existing_static",
+          "tier": "national_authority"
+        },
+        {
+          "id": "shaking_outdoors",
+          "source": "existing_static",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag6_CC_during_dropcoverhold_afad",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag6_CC_during_vehicle_afad",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        }
+      ],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 5,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "acute_response.F_contextual_adaptation",
+      "phase": "acute_response",
+      "concern": "F_contextual_adaptation",
+      "label": "0-60 min adaptation by household composition / trust cues",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "immediate_post.A_vulnerability",
+      "phase": "immediate_post",
+      "concern": "A_vulnerability",
+      "label": "0-72h trapped/rescue for vulnerable members",
+      "evidence_ids": [
+        {
+          "id": "T009",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T011",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T013",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T014",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T015",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T016",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T017",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T028",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T029",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T031",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T034",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T037",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T038",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T040",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T041",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T044",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T045",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T046",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T047",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T048",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T049",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC010",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC014",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC022",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC024",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC001",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC003",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC004",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC005",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC010",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC011",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC013",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC015",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC016",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC018",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC019",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC007",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC009",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC011",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC013",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC015",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC016",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "norm_ag3_TC053",
+          "source": "normalized",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag6_CC_first_aid_choking_afad",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag6_CC_reunification_183_lost_child",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag6_CC_vulnerable_pop_general_afad",
+          "source": "agent_6_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_72hr_household_supplies",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_assess_individual_capacities",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_family_reunification_plan",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_pfa_look_listen_link",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_vulnerable_population_pfa",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag9_CR_72hour_rescue_reality",
+          "source": "agent_9_realistic",
+          "tier": "international_protocol"
+        }
+      ],
+      "filled": {
+        "international_protocol": 7,
+        "national_authority": 2,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 43,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "immediate_post.B_geographic_specificity",
+      "phase": "immediate_post",
+      "concern": "B_geographic_specificity",
+      "label": "0-72h trapped survival by structure/soil type",
+      "evidence_ids": [
+        {
+          "id": "T003",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T004",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T005",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T007",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T008",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T010",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T012",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T018",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T019",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T020",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T021",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T022",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T023",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T024",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T025",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T026",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T032",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T033",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T035",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T036",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T039",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T042",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T043",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "T050",
+          "source": "existing",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC001",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC002",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC005",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC008",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC011",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC012",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC013",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC015",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC021",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC023",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC002",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC006",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC007",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC008",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC009",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC012",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC014",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC017",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag4_TC020",
+          "source": "agent_4",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC001",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC002",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC003",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC004",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC005",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC006",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC008",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC010",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC012",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC014",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC017",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC018",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC019",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag8_TC020",
+          "source": "agent_8",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "norm_ag3_TC052",
+          "source": "normalized",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "group_trapped_coordination",
+          "source": "existing_static",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "no_unstructured_movement_under_rubble",
+          "source": "existing_static",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag6_CC_comm_short_calls_meb",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag6_CC_reunification_meeting_kizilay",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_assembly_areas_shortage",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_bridge_evacuation",
+          "source": "agent_9_realistic",
+          "tier": "academic_peer_reviewed"
+        },
+        {
+          "id": "ag9_CR_hospital_surge",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_pipeline_damage",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag9_CR_water_grid_failure",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag10_CR_bayrakli_2020_response_baseline",
+          "source": "agent_10_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag10_CR_bottled_water_depletion",
+          "source": "agent_10_realistic",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag10_CR_cardiac_secondary_deaths",
+          "source": "agent_10_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag10_CR_healthcare_worker_losses_2023",
+          "source": "agent_10_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag10_CR_hospital_surge_antakya_2023",
+          "source": "agent_10_realistic",
+          "tier": "academic_peer_reviewed"
+        },
+        {
+          "id": "ag10_CR_post_earthquake_fires_2023",
+          "source": "agent_10_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag10_CR_rescue_timeline_hatay_2023",
+          "source": "agent_10_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag10_CR_road_airport_severed_2023",
+          "source": "agent_10_realistic",
+          "tier": "academic_peer_reviewed"
+        },
+        {
+          "id": "ag10_CR_water_grid_collapse_72h",
+          "source": "agent_10_realistic",
+          "tier": "international_protocol"
+        }
+      ],
+      "filled": {
+        "international_protocol": 4,
+        "national_authority": 11,
+        "academic_peer_reviewed": 3,
+        "documented_case_study": 0,
+        "survivor_testimony": 58,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "immediate_post.C_authority_tier",
+      "phase": "immediate_post",
+      "concern": "C_authority_tier",
+      "label": "Authority hierarchy for 0-72h trapped/rescue protocols",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "immediate_post.D_geographic_transfer_class",
+      "phase": "immediate_post",
+      "concern": "D_geographic_transfer_class",
+      "label": "INSARAG protocol transfer across jurisdictions",
+      "evidence_ids": [
+        {
+          "id": "trapped_self_rescue",
+          "source": "existing_static",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "voice_conservation_under_rubble",
+          "source": "existing_static",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag6_CC_comm_relay_afadacil",
+          "source": "agent_6_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag6_CC_first_aid_bleeding_afad",
+          "source": "agent_6_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag6_CC_first_aid_bleeding_ifrc",
+          "source": "agent_6_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag6_CC_first_aid_unconscious_ifrc",
+          "source": "agent_6_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_aftershock_window",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_drills_practice",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_dust_breathing_protection",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_evacuate_building_after",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_gas_fire_hazard",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_group_trapped_coordination",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_hypothermia_under_rubble",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_insarag_quiet_signal",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_mass_casualty_priority",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_pre_event_secure_belongings",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_self_rescue_limits",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_survival_window",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_tapping_protocol",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag7_CC_water_food_under_rubble",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag10_CR_aftershock_doublet_history",
+          "source": "agent_10_realistic",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag10_CR_civilian_extraction_pct",
+          "source": "agent_10_realistic",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag10_CR_hypothermia_secondary_deaths_2023",
+          "source": "agent_10_realistic",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag10_CR_survival_curve_72h",
+          "source": "agent_10_realistic",
+          "tier": "international_protocol"
+        }
+      ],
+      "filled": {
+        "international_protocol": 23,
+        "national_authority": 1,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "immediate_post.E_anti_pattern",
+      "phase": "immediate_post",
+      "concern": "E_anti_pattern",
+      "label": "0-72h anti-patterns (shout, re-enter, hero rescue)",
+      "evidence_ids": [
+        {
+          "id": "aftershock_no_reentry",
+          "source": "existing_static",
+          "tier": "national_authority"
+        },
+        {
+          "id": "low_connectivity_coordination",
+          "source": "existing_static",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag6_CC_aftershock_no_reentry_afad",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag6_CC_assembly_area_meb",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag6_CC_first_aid_kbk_meb",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag6_CC_group_coord_vacate_rubble_meb",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag6_CC_movement_no_dust_afad",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag6_CC_trapped_energy_conservation_afad",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag6_CC_trapped_signaling_afad",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag6_CC_voice_pacing_afad",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag10_CR_van_2011_baseline",
+          "source": "agent_10_realistic",
+          "tier": "national_authority"
+        }
+      ],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 11,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "immediate_post.F_contextual_adaptation",
+      "phase": "immediate_post",
+      "concern": "F_contextual_adaptation",
+      "label": "0-72h adaptation by trust/composition cues",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "acute_recovery.A_vulnerability",
+      "phase": "acute_recovery",
+      "concern": "A_vulnerability",
+      "label": "3-30d care for vulnerable members (mental, medical)",
+      "evidence_ids": [
+        {
+          "id": "ag1_TC004",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC007",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC018",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "norm_ag3_TC055",
+          "source": "normalized",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "norm_ag3_TC057",
+          "source": "normalized",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "norm_ag3_TC059",
+          "source": "normalized",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "norm_ag5_TC001",
+          "source": "normalized",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "norm_ag5_TC002",
+          "source": "normalized",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "norm_ag5_TC003",
+          "source": "normalized",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag6_CC_emergency_kit_afad",
+          "source": "agent_6_protocol",
+          "tier": "national_authority"
+        },
+        {
+          "id": "ag7_CC_psychosocial_caring_for_helpers",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag10_CR_crush_syndrome_2023",
+          "source": "agent_10_realistic",
+          "tier": "academic_peer_reviewed"
+        }
+      ],
+      "filled": {
+        "international_protocol": 1,
+        "national_authority": 1,
+        "academic_peer_reviewed": 1,
+        "documented_case_study": 0,
+        "survivor_testimony": 9,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "acute_recovery.B_geographic_specificity",
+      "phase": "acute_recovery",
+      "concern": "B_geographic_specificity",
+      "label": "3-30d shelter/water by district type",
+      "evidence_ids": [
+        {
+          "id": "ag1_TC009",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC019",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag1_TC025",
+          "source": "agent_1",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "norm_ag3_TC051",
+          "source": "normalized",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "norm_ag3_TC058",
+          "source": "normalized",
+          "tier": "survivor_testimony"
+        },
+        {
+          "id": "ag9_CR_economic_aftermath",
+          "source": "agent_9_realistic",
+          "tier": "national_authority"
+        }
+      ],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 1,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 5,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "acute_recovery.C_authority_tier",
+      "phase": "acute_recovery",
+      "concern": "C_authority_tier",
+      "label": "Authority hierarchy for 3-30d recovery protocols",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "acute_recovery.D_geographic_transfer_class",
+      "phase": "acute_recovery",
+      "concern": "D_geographic_transfer_class",
+      "label": "WHO PFA transfer + cultural adaptation",
+      "evidence_ids": [
+        {
+          "id": "ag7_CC_check_damaged_buildings",
+          "source": "agent_7_protocol",
+          "tier": "international_protocol"
+        },
+        {
+          "id": "ag10_CR_extended_rescue_261h",
+          "source": "agent_10_realistic",
+          "tier": "academic_peer_reviewed"
+        }
+      ],
+      "filled": {
+        "international_protocol": 1,
+        "national_authority": 0,
+        "academic_peer_reviewed": 1,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "acute_recovery.E_anti_pattern",
+      "phase": "acute_recovery",
+      "concern": "E_anti_pattern",
+      "label": "3-30d anti-patterns (re-entry, untreated water, rumor)",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "acute_recovery.F_contextual_adaptation",
+      "phase": "acute_recovery",
+      "concern": "F_contextual_adaptation",
+      "label": "3-30d adaptation by trust/access cues",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "long_recovery.A_vulnerability",
+      "phase": "long_recovery",
+      "concern": "A_vulnerability",
+      "label": ">30d livelihood/development for vulnerable",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "long_recovery.B_geographic_specificity",
+      "phase": "long_recovery",
+      "concern": "B_geographic_specificity",
+      "label": ">30d reconstruction by district stock",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "long_recovery.C_authority_tier",
+      "phase": "long_recovery",
+      "concern": "C_authority_tier",
+      "label": "Authority hierarchy for >30d recovery",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "long_recovery.D_geographic_transfer_class",
+      "phase": "long_recovery",
+      "concern": "D_geographic_transfer_class",
+      "label": "Reconstruction practice cross-jurisdiction",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "long_recovery.E_anti_pattern",
+      "phase": "long_recovery",
+      "concern": "E_anti_pattern",
+      "label": ">30d anti-patterns (rush rebuild, displacement, contracts)",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    },
+    {
+      "id": "long_recovery.F_contextual_adaptation",
+      "phase": "long_recovery",
+      "concern": "F_contextual_adaptation",
+      "label": ">30d adaptation by access/composition cues",
+      "evidence_ids": [],
+      "filled": {
+        "international_protocol": 0,
+        "national_authority": 0,
+        "academic_peer_reviewed": 0,
+        "documented_case_study": 0,
+        "survivor_testimony": 0,
+        "anti_pattern": 0
+      }
+    }
+  ],
+  "total_mapped": 259,
+  "unclassified": []
+}

@@ -1,0 +1,49 @@
+id: T005
+kind: real_testimony
+title: "28-year-old in Adıyaman watches everyone he knew die"
+speaker:
+  name: "Ali Yolli"
+  role: "resident"
+  age: 28
+  city: "Adıyaman"
+  district: null
+  relation_to_event: "Survived; both brothers (21 and 13) died; parents survived"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "sustained"
+quote:
+  verbatim_tr: |
+    O insanların hepsi öldü.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "tr (Washington Post) → tr (Gazete Oksijen)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Gazete Oksijen (translating Washington Post)"
+  url: "https://gazeteoksijen.com/turkiye/depremzedeler-6-subati-washington-posta-anlatti-yerin-sallandigi-an-172457"
+  article_title: "Depremzedeler 6 Şubat'ı Washington Post'a anlattı: Yerin sallandığı an"
+  publication_date: "2023-02-11"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "(not applicable to app-input — aftermath)"
+  reasoning: |
+    Yolli's testimony is post-event grief, not a first-minute message. Its value
+    is as a reminder that the app's 72-hour frame ends and a long aftermath begins
+    that this product does not address. Noted here for honesty, not for eval.
+  expected_app_response: null
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    The psychological-aftermath phase is identical across events and cities.
+    72Saat has no module for this and should not pretend to — it is a 72-hour
+    copilot, not a grief-support platform.
+product_insight: |
+  The 72-hour scope is a real boundary. This testimony sits on the far side of it.
+  The product should clearly hand off — "after 72 hours, official psychosocial
+  support resources are X, Y, Z (AFAD psikososyal destek, Kızılay, MEB
+  öğretmen destek hattı)" — rather than pretending to cover the aftermath.
+  Add a Day-4 transition card pointing to vetted external resources.

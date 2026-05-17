@@ -1,0 +1,44 @@
+{
+  "id": "CC_check_damaged_buildings",
+  "card_type": "static_safety_card",
+  "domain": "post_quake_reentry",
+  "phase": "day_2_plus",
+  "title_tr": "Hasarlı binalar: girme, geri dönme — mühendis kontrolü olmadan",
+  "title_en": "Damaged Buildings: Do Not Enter, Do Not Return Without Expert Inspection",
+  "steps_tr": [
+    "Aşırı dikkatli ol. Dikkatli hareket et ve etrafındaki dengesiz nesneleri ve diğer tehlikeleri kontrol et. Dolap ve gardrop kapaklarını dikkatlice aç (içeride devrik eşyalar olabilir).",
+    "Hasarlı binalardan ve hasarlı alanlardan uzak dur. Hasarlı binalarda kalmak yerine geçici barınak ayarla.",
+    "Binan hasarlıysa, geri girip giremeyeceğini belirlemek için bir uzman tarafından incelenmesi gerekebilir.",
+    "Düşmüş elektrik hatlarına veya kırık gaz hatlarına dikkat et ve onlardan kaçın.",
+    "Diğer kamu veya özel binaların kendi acil planları olmalıdır ve yönetim tüm kullanıcılara tahliye edilip edilmeyeceğini bildirmelidir. Görsel inceleme orta veya ağır hasar belirtileri gösteriyorsa, bina tahliye edilmeli ve kalifiye mühendisler inceleyene kadar yeniden kullanılmamalıdır.",
+    "Okul binalarının tahliye edildiğinden ve insanların geri girmesine izin verilmeden önce görsel olarak incelendiğinden emin ol.",
+    "Asansörleri hiçbir koşulda kullanma."
+  ],
+  "steps_en": [
+    "Use extreme caution. Move cautiously and check for any unstable objects and other hazards around you. Open cabinets and closet doors with care.",
+    "Stay out of damaged buildings and away from damaged areas. Arrange for temporary shelter rather than staying in damaged buildings.",
+    "If your building is damaged, it may need to be surveyed by an expert to determine whether you can go back inside.",
+    "Watch out for and avoid fallen power lines or broken gas lines.",
+    "Other public or private buildings should have their own emergency plans and the management should inform all occupants whether to evacuate or not. If visual inspection shows signs of moderate or heavy damage, the building should be evacuated and should not be re-occupied until qualified engineers have inspected it.",
+    "Make sure school buildings are evacuated and have been visually inspected before people are allowed to go back inside.",
+    "Do not use elevators under any circumstances."
+  ],
+  "source": {
+    "authority": "IFRC",
+    "document_title": "Public awareness and public education for disaster risk reduction: Action-oriented key messages for households and schools (2nd edition), Earthquakes chapter",
+    "url": "https://www.ifrc.org/sites/default/files/PAPE-2.0-English.pdf",
+    "publication_date": "2018-05-19",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Earthquakes → 'Check for damage and stay out of damaged buildings'"
+  },
+  "applies_when": [
+    "Within 72 hours and ongoing after main earthquake",
+    "Building visible cracks, leaning, partial collapse, ceiling damage",
+    "Considering retrieving belongings"
+  ],
+  "do_not_use_when": [
+    "Engineer-certified safe occupancy granted",
+    "Active rescue from trapped person inside (specialized USAR teams)"
+  ],
+  "evidence_note": "IFRC verbatim. This is THE rule most violated by Turkish survivors in 2023 — re-entry to retrieve documents/possessions caused many aftershock casualties. The Turkish post-Kahramanmaraş 'kırmızı/sarı/yeşil etiket' (red/yellow/green tag) damage-assessment system implements this principle, but is often unfamiliar to ordinary citizens."
+}

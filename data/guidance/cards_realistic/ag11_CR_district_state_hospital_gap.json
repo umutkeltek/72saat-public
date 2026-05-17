@@ -1,0 +1,36 @@
+{
+  "id": "CR_district_state_hospital_gap",
+  "card_type": "realistic_context_card",
+  "domain": "medical_surge",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "Kağıthane + Güngören: İki Yoğun İlçede Devlet Hastanesi Sıfır",
+  "title_en": "Kağıthane + Güngören: Two Dense Districts Have Zero State Hospitals",
+  "headline_claim_tr": "İstanbul'un 39 ilçesinden Kağıthane (446K) ve Güngören (270K) — toplam ~716.000 kişi — devlet hastanesi yok; bu iki ilçe afet sonrası kamu acil servisine erişimde komşu ilçelere bağımlı.",
+  "headline_claim_en": "Of Istanbul's 39 districts, Kağıthane (446K) and Güngören (270K) — combined ~716,000 people — have zero state hospitals; both depend on neighboring districts for post-disaster public emergency access.",
+  "supporting_data": [
+    {"label_tr": "Kağıthane nüfusu (2023)", "label_en": "Kağıthane population (2023)", "value": "445,672", "unit": "kişi"},
+    {"label_tr": "Güngören nüfusu (2023)", "label_en": "Güngören population (2023)", "value": "269,944", "unit": "kişi"},
+    {"label_tr": "Toplam (iki ilçe)", "label_en": "Combined (two districts)", "value": "≈715,616", "unit": "kişi"},
+    {"label_tr": "Güngören yüzölçümü", "label_en": "Güngören area", "value": "7", "unit": "km² (en küçük)"},
+    {"label_tr": "Devlet hastanesi", "label_en": "State hospitals", "value": "0", "unit": "her iki ilçe"}
+  ],
+  "body_tr": [
+    "soL haber ve Medimagazin'in T.C. Sağlık Bakanlığı verilerine dayalı raporlarına göre İstanbul'un 39 ilçesinden Kağıthane ve Güngören'de devlet hastanesi yok.",
+    "Güngören sadece 7 km² (İstanbul'un en küçük ilçesi) ama 270.000 kişi barındırıyor; Kağıthane ise daha geniş ama yine 446.000 nüfus. Her ikisi de afet sonrası en yakın komşu ilçedeki devlet hastanesine (ör. Şişli Hamidiye Etfal, Bakırköy) yönelmek zorunda.",
+    "Bu açık önemlidir çünkü deprem sonrası özel hastaneler kamu acil triajına sınırlı erişim sunar; devlet hastanesi ana triaj kapısıdır. Bu iki ilçedeki hane halkı en yakın devlet hastanesine ulaşma rotasını şimdiden bilmek zorunda."
+  ],
+  "body_en": [
+    "Per soL haber and Medimagazin (citing Health Ministry data), of Istanbul's 39 districts, Kağıthane and Güngören have no state hospital.",
+    "Güngören is just 7 km² (smallest in Istanbul) yet packs 270,000 people; Kağıthane is larger but still 446,000 residents. Both districts must rely on neighboring districts' state hospitals (e.g., Şişli Hamidiye Etfal, Bakırköy) post-disaster.",
+    "This gap matters because private hospitals offer limited public-emergency triage access in a disaster; state hospitals are the main triage gateway. Households in these two districts must know the route to the nearest state hospital in advance."
+  ],
+  "actionable_implication_tr": "Kağıthane veya Güngören'deki ileri yaşlı/kronik hasta bir aile üyeniz varsa, en yakın devlet/şehir hastanesi rotasını ve yürüyüş süresini hane afet planına yazın.",
+  "actionable_implication_en": "If you have an elderly/chronic-patient family member in Kağıthane or Güngören, write the nearest state/city-hospital route and walk-time into your household disaster plan.",
+  "framing_warning": "Bu, ilçeleri vurmak için değil; sağlık altyapısının eşit dağılmadığı gerçeğinin ev planlamasını şekillendirmesi içindir.",
+  "source_refs": [
+    {"name_tr": "soL haber — İstanbul'da özel hastane oranı %70, 2 ilçede devlet hastanesi yok", "url": "https://haber.sol.org.tr/haber/istanbulda-ozel-hastane-orani-yuzde-70e-ulasti-iki-ilcede-devlet-hastanesi-yok-392049", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "Medimagazin — İstanbul özel hastane oranı %70", "url": "https://medimagazin.com.tr/hekim/istanbul-ozel-hastane-orani-yuzde-70-ne-yatak-yeterli-ne-de-hekim-108722", "year": 2024, "confidence": "MED"},
+    {"name_tr": "citypopulation.de — Istanbul districts 2023", "url": "https://www.citypopulation.de/en/turkey/istanbulcity/", "year": 2023, "confidence": "HIGH"}
+  ]
+}

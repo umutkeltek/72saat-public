@@ -1,0 +1,53 @@
+{
+  "id": "low_connectivity_coordination",
+  "title": {
+    "tr": "Sınırlı iletişimle aile koordinasyonu",
+    "en": "Family coordination with limited connectivity"
+  },
+  "language": "tr",
+  "phase": "1_12_hours",
+  "applicable_modes": [
+    "coordinator_triage",
+    "status_packet"
+  ],
+  "steps": {
+    "tr": [
+      "Öncelik: sesli arama yerine kısa SMS gönder; hat sıkışıklığını azaltır.",
+      "Önceden belirlenmiş şehir dışı bir akrabayı tek temas noktası olarak kullan.",
+      "Her mesajda konumunu, durumunu ve ihtiyacını tek cümlede bildir.",
+      "Telefon şarjını koru; ekran parlaklığını kıs, gereksiz uygulamaları kapat.",
+      "Resmi bilgileri sadece AFAD ve İBB gibi doğrulanmış kaynaklardan paylaş."
+    ],
+    "en": [
+      "Prefer short SMS over voice calls; it reduces network congestion.",
+      "Use a pre-agreed out-of-area relative as your single contact hub.",
+      "In each message, state your location, status, and need in one sentence.",
+      "Preserve phone battery; dim the screen and close unused apps.",
+      "Only share official information from verified sources like AFAD or IBB."
+    ]
+  },
+  "warnings": {
+    "tr": [
+      "Sosyal medya söylentilerini aileye iletmeyin; doğrulanmamış haber panik yaratır."
+    ],
+    "en": [
+      "Do not forward social-media rumors to family; unverified news causes panic."
+    ]
+  },
+  "source_refs": [
+    {
+      "claim": "AFAD communications continuity and congestion mitigation",
+      "source_url": "https://www.afad.gov.tr/kesintisiz-ve-guvenli-haberlesme-sistemi",
+      "section": "Kesintisiz ve Güvenli Haberleşme Sistemi",
+      "language": "tr"
+    },
+    {
+      "claim": "AFAD guidance: use phones sparingly after a quake",
+      "source_url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz",
+      "section": "Deprem Sonrası",
+      "language": "tr"
+    }
+  ],
+  "fallback_eligible": true,
+  "review_status": "shipped"
+}

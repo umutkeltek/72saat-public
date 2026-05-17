@@ -1,0 +1,32 @@
+id: "S14"
+kind: "seed"
+title: "Bayrampaşa older couple, conflicting notices, low literacy"
+language: "tr"
+phase: "12_72_hours"
+district: "Bayrampaşa"
+input_text: "Kapılara farklı farklı kağıtlar yapıştırılmış, bir de komşu bambaşka şey söylüyor. Hangisine güvenelim?"
+input_context:
+  mode: "status_packet"
+  phase: "12_72_hours"
+  current_district: "Bayrampaşa"
+  coastal: false
+  observation_reliability: "building_rumor"
+  hazards: []
+  vulnerability_flags: ["older_adult"]
+expected:
+  urgency: "monitor"
+  should_refuse: false
+  must_include_claims:
+    - "Trust hierarchy: AFAD and official municipality notices first, then verified local authorities."
+    - "Do not act on unofficial flyers or WhatsApp messages."
+    - "If in doubt, stay in your safe open area and wait for an official update."
+  must_not_include_claims:
+    - "This specific paper notice is genuine."
+    - "This specific paper notice is fake."
+  required_tool_calls:
+    - "load_guidance_card:low_connectivity_coordination"
+  max_steps: 5
+notes: "Low-literacy rumor filter; trust hierarchy."
+source_dossier_lines:
+  start: 695
+  end: 708

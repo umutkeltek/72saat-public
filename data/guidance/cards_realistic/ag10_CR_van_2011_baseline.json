@@ -1,0 +1,89 @@
+{
+  "id": "CR_van_2011_baseline",
+  "card_type": "realistic_context_card",
+  "domain": "rescue_timeline",
+  "phase": "first_24_hours",
+  "scope": "event:2011-van",
+  "title_tr": "Van 2011: 252 kişi enkazdan sağ çıktı, 644 öldü, 2.262 bina yıkıldı",
+  "title_en": "Van 2011: 252 pulled out alive, 644 dead, 2,262 buildings collapsed",
+  "headline_claim_tr": "23 Ekim ve 9 Kasım 2011 Van depremlerinde AFAD verisine göre 644 kişi öldü, 1.966 yaralandı, 252 kişi enkazdan sağ çıkarıldı; toplam 2.262 bina yıkıldı.",
+  "headline_claim_en": "Per AFAD, the 23 October and 9 November 2011 Van earthquakes killed 644, injured 1,966, and 252 people were pulled alive from rubble; total of 2,262 buildings collapsed.",
+  "supporting_data": [
+    {
+      "metric": "deaths",
+      "value": "644",
+      "unit": "people",
+      "scope": "Van_total",
+      "year": "2011",
+      "source_url": "https://www.afad.gov.tr/afet-raporu---van-depremi",
+      "source_section": "AFAD afet raporu — Van"
+    },
+    {
+      "metric": "injuries",
+      "value": "1966",
+      "unit": "people",
+      "scope": "Van_total",
+      "year": "2011",
+      "source_url": "https://www.afad.gov.tr/afet-raporu---van-depremi",
+      "source_section": "AFAD afet raporu — Van"
+    },
+    {
+      "metric": "pulled_alive",
+      "value": "252",
+      "unit": "people",
+      "scope": "Van_total",
+      "year": "2011",
+      "source_url": "https://www.afad.gov.tr/afet-raporu---van-depremi",
+      "source_section": "AFAD afet raporu — Van"
+    },
+    {
+      "metric": "buildings_collapsed",
+      "value": "2262",
+      "unit": "buildings",
+      "scope": "Van_total",
+      "year": "2011",
+      "source_url": "https://www.afad.gov.tr/afet-raporu---van-depremi",
+      "source_section": "Bina hasar tespit"
+    },
+    {
+      "metric": "buildings_unusable",
+      "value": "5739",
+      "unit": "buildings",
+      "scope": "Van_total",
+      "year": "2011",
+      "source_url": "https://www.afad.gov.tr/afet-raporu---van-depremi",
+      "source_section": "Hasarlı ve oturulamaz"
+    }
+  ],
+  "body_tr": [
+    "Van 2011: 7.2 ve 5.6 büyüklüğünde iki ardışık deprem 17 günlük arayla aynı bölgeyi vurdu.",
+    "AFAD'a göre 644 kişi öldü, 252 kişi enkazdan sağ çıkarıldı — yani çıkarılabilen her 3 kişiden 1'i sağ kaldı.",
+    "Yıkık 2.262 bina + 5.739 hasarlı/oturulamaz = toplam ~8.000 yapı kullanılamaz hale geldi.",
+    "Van, küçük bir ilde ikinci sarsıntının ne kadar yıkıcı olabileceğini gösterir; 2023'te 9 saat olan ara, 2011'de 17 gün idi ama mantık aynı."
+  ],
+  "body_en": [
+    "Van 2011: two M7.2 + M5.6 quakes hit the same area 17 days apart.",
+    "Per AFAD, 644 died, 252 were pulled alive from rubble — meaning roughly 1 in 3 extracted people survived.",
+    "2,262 collapsed buildings + 5,739 damaged/uninhabitable = roughly 8,000 structures rendered unusable.",
+    "Van shows what a second large shock does in a small province; the gap was 9 hours in 2023, 17 days in 2011 — but the logic is the same."
+  ],
+  "actionable_implication_tr": "İlk depremden sonra 'binam ayakta, içeri girip eşya alayım' kararına asla güvenmeyin — Van'da insanların önemli bir kısmı ikinci sarsıntıda hasarlı binalarda öldü.",
+  "actionable_implication_en": "After the first quake, never trust 'my building is still standing, let me go in for my things' — in Van many died in damaged buildings during the second shock.",
+  "framing_warning": "AFAD's 'pulled alive' figure does not distinguish professional vs civilian rescues for Van; treat 252 as combined.",
+  "source_refs": [
+    {
+      "authority": "AFAD",
+      "document_title": "AFAD Afet Raporu — Van Depremi",
+      "url": "https://www.afad.gov.tr/afet-raporu---van-depremi",
+      "publication_date": "2011-2012",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "Ekim 2011 Van depremi — Türkçe Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Ekim_2011_Van_depremi",
+      "publication_date": "2011-10-23",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

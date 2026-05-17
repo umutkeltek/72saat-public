@@ -1,0 +1,40 @@
+{
+  "id": "CC_pfa_look_listen_link",
+  "card_type": "static_safety_card",
+  "domain": "mental_health_stabilization",
+  "phase": "first_24_hours",
+  "title_tr": "Psikolojik İlk Yardım: Bak, Dinle, Bağla (WHO)",
+  "title_en": "Psychological First Aid: Look, Listen, Link (WHO)",
+  "steps_tr": [
+    "BAK: Güvenliği kontrol et — aktif çatışma, hasarlı yollar, dengesiz binalar, yangın, sel gibi tehlikeler var mı? Eğer alanın güvenliğinden emin değilsen GİTME; uzaktan yardım çağırmaya çalış. Acil tıbbi yardım gereken ağır yaralı var mı? Açıkça temel ihtiyacı olan kişi var mı (hava şartlarından korunma, yırtık kıyafet)?",
+    "DİNLE: Yardım gerekebilecek kişilere yaklaş. Kişinin ihtiyaç ve endişelerini sor. Dinle ve sakinleşmesine yardım et. Sessizliğe izin ver.",
+    "BAĞLA: Temel ihtiyaçların karşılanmasına ve hizmetlere erişime yardımcı ol. Sorunlarla başa çıkmaya yardım et. Bilgi ver. Kişiyi sevdikleri ve sosyal desteğiyle yeniden bağla.",
+    "YAPILACAKLAR: Konuşmak için sessiz bir yer bulmaya çalış, dış uyaranları azalt. Mahremiyetine saygı göster ve hikâyesini gizli tut. Yakınında dur ama yaş, cinsiyet ve kültüre göre uygun mesafeyi koru. Dinlediğini hissettir; başını sallayarak veya 'hmmm' diyerek. Sabırlı ve sakin ol. Elinde varsa olgusal bilgi ver; bilmediğin bir şey için 'Bilmiyorum, ama senin için öğrenmeye çalışacağım' de.",
+    "YAPILMAYACAKLAR: Hikâyesini anlatması için kişiye baskı YAPMA. Sözünü kesme veya aceleye getirme. Uygun olduğundan emin değilsen DOKUNMA. Ne hissettiği veya ne yapıp yapmadığı hakkında YARGILAMA. 'Böyle hissetmemelisin' veya 'Şanslı olmalısın, hayatta kaldın' DEME. Bilmediğin şeyleri UYDURMA. Aşırı teknik terimler KULLANMA. Başkasının hikâyesini ANLATMA. Kendi sıkıntılarından BAHSETME. Yanlış vaatler veya yanlış güvenceler VERME. Kişinin tüm sorunlarını çözmek zorunda olduğun gibi DAVRANMA. Kişinin kendine bakabilme gücünü ELİNDEN ALMA. İnsanları olumsuz terimlerle ('deli' gibi) ANMA."
+  ],
+  "steps_en": [
+    "LOOK: Check for safety. What dangers can you see in the environment, such as active conflict, damaged roads, unstable buildings, fire or flooding? Check for people with obvious urgent basic needs. Check for people with serious distress reactions. If you are not certain about the safety of the crisis site, then do not go. Try to get help for people in need.",
+    "LISTEN: Approach people who may need support. Ask about people's needs and concerns. Listen to people, and help them to feel calm.",
+    "LINK: Help people address basic needs and access services. Help people cope with problems. Give information. Connect people with loved ones and social support.",
+    "Things to do: Try to find a quiet place to talk, and minimize outside distractions. Respect privacy and keep the person's story confidential. Stay near the person but keep an appropriate distance depending on their age, gender and culture. Let them know you are listening; for example, nod your head or say 'hmmmm…'. Be patient and calm. Provide factual information, if you have it. Be honest about what you know and don't know. 'I don't know, but I will try to find out about that for you.' Acknowledge how they are feeling and any losses or important events they tell you about. Acknowledge the person's strengths. Allow for silence.",
+    "Things NOT to do: Don't pressure someone to tell their story. Don't interrupt or rush someone's story. Don't touch the person if you're not sure it is appropriate to do so. Don't judge what they have or haven't done, or how they are feeling. Don't say: 'You shouldn't feel that way,' or 'You should feel lucky you survived.' Don't make up things you don't know. Don't use terms that are too technical. Don't tell them someone else's story. Don't talk about your own troubles. Don't give false promises or false reassurances. Don't think and act as if you must solve all the person's problems for them. Don't take away the person's strength and sense of being able to care for themselves. Don't talk about people in negative terms (for example, don't call them 'crazy' or 'mad')."
+  ],
+  "source": {
+    "authority": "WHO",
+    "document_title": "Psychological first aid: Guide for field workers (WHO, War Trauma Foundation & World Vision International, 2011)",
+    "url": "https://www.who.int/publications/i/item/9789241548205",
+    "publication_date": "2011-01-01",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Chapter 3 — 'Action principles of PFA: look, listen and link'; Section 3.1 'Good communication' DO/DON'T table"
+  },
+  "applies_when": [
+    "First 72 hours after disaster — distressed survivors arriving at shelter",
+    "Community volunteer responding to neighbors who lost family members",
+    "Helping a child or elderly person in shock"
+  ],
+  "do_not_use_when": [
+    "Person is critically injured and needs medical (not psychological) first aid — refer to medical care",
+    "Mandatory mental health 'counseling' or 'debriefing' — PFA explicitly is NOT a clinical intervention and explicitly is NOT psychological debriefing"
+  ],
+  "evidence_note": "WHO global standard endorsed by 24 international agencies. The DO/DON'T list is one of the most copied frameworks in humanitarian work and translates well across cultures. 'You should feel lucky you survived' is named as an explicitly harmful statement — a common Turkish phrase in disaster contexts. PFA is humane, supportive, practical help and is NOT psychological debriefing (which has been shown to potentially harm)."
+}

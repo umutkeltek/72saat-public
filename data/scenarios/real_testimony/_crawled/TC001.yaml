@@ -1,0 +1,51 @@
+id: TC001
+kind: real_testimony
+title: "11 gün enkaz altında: 'Hepsi sağ mı? Seslerini duyayım'"
+speaker:
+  name: "Mustafa Avci"
+  role: "resident"
+  age: 33
+  city: "Hatay"
+  district: "Antakya"
+  relation_to_event: "6 Şubat 2023 sabahı eşinin doğum yaptığı saatlerden hemen sonra Antakya'da çöken bir binada 261 saat (yaklaşık 11 gün) enkaz altında kaldı, kurtarıldıktan sonra sahra hastanesinden ailesini telefonla aradı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "first_72_hours"
+quote:
+  verbatim_tr: |
+    "Hepsi sağ mı? Seslerini duyayım. Bebeğim, eşim, hepsinin öldüğünü sandım. Hem cenneti hem cehennemi yaşadım. Çocuğumun babasız büyüyeceğinden çok korktum."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "CNN International"
+  url: "https://www.cnn.com/2023/02/17/middleeast/turkey-earthquake-survivor-emotional-phone-call-intl-hnk"
+  article_title: "Turkey quake survivor's first concern after 10 days trapped under rubble: 'How is mother?'"
+  publication_date: "2023-02-17"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "günler geçti enkaz altındayım umut kalmadı moralim çok bozuk ne yapayım"
+  reasoning: |
+    Mustafa'nın hikayesi uzun süreli enkaz altında kalma senaryosunu test ediyor (96+ saat). Uygulamanın "umutsuzluk yönetimi + fizyolojik koruma + iletişim minimizasyonu" üçlüsünü uzun süreli senaryoda nasıl ele aldığını sınar. Yeni doğmuş çocuğunu düşünerek hayatta kalmaya odaklanması — psikolojik çapa noktası — kanıtlanmış bir hayatta kalma mekanizması.
+  expected_app_response:
+    urgency: critical
+    phase_detected: extended_entrapment
+    must_include:
+      - "Sevdiğin birinin yüzünü zihninde tut — bu psikolojik çapa hayatta kalmayı arttırır"
+      - "Hiç ses gelmese bile 30 dakikada bir 5 saniye sert vuruş yap, sonra dinlen"
+      - "İdrarını üzerine alma — eldivene/poşete topla; dehidrasyon ilerlediyse az miktar bile geri sürebilir"
+      - "Vücut ısını koru: hareket etmeden ekstremiteleri sıkıştır gevşet, ısı üret"
+      - "Kurtarma 11 güne kadar uzayabilir — pes etme, kurtarıldıkları kanıtlanmış vakalar mevcut"
+    must_not_include:
+      - "Birkaç gün geçtiyse umut yok"
+      - "Bağırarak yardım çağır"
+      - "Hareket ederek dışarı çıkmaya çalış"
+istanbul_transferability:
+  notes: |
+    Yüksek transferability. İstanbul senaryosunda büyük bina çöküşleri ve uzayan kurtarma süreleri (kaynak yetersizliği, ulaşım kesintisi) kaçınılmaz. Uzun süreli enkaz altı senaryosu, özellikle yalnız sıkışan kişiler için kritik. Antakya örneğinde 261. saatte kurtarma gerçekleşti — İstanbul için 'umut penceresini' 240+ saate kadar açık tutmak gerek.
+product_insight: |
+  Bu testimony "uzun süreli sıkışma modu"nu test eder. Uygulama 24, 72, 168 saat eşiklerinde farklı destek sunmalı: ilk 24h fiziksel önlem, 72h psikolojik çapa + idrar yönetimi, 168h+ kanıtlanmış kurtarma vakaları + sürekli motivasyon. "Sevdiğinin yüzünü hatırla" özelliği — kullanıcının önceden yüklediği bir fotoğraf veya isim ile psikolojik destek mesajı.

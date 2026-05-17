@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+title: "72Saat: Offline-first earthquake-response copilot for Istanbul households"
+message: "If you use this project, its data artifacts, or its safety-kernel architecture, please cite it as below."
+type: software
+authors:
+  - family-names: Keltek
+    given-names: Umut
+    country: TR
+repository-code: "https://github.com/umutkeltek/72saat-public"
+url: "https://72saat.pages.dev"
+license: CC-BY-4.0
+date-released: 2026-05-18
+version: "0.1.0"
+keywords:
+  - earthquake response
+  - disaster resilience
+  - Istanbul
+  - Gemma 4
+  - QLoRA fine-tuning
+  - Unsloth
+  - deterministic safety kernel
+  - LLM safety
+  - first 72 hours
+  - INSARAG
+  - AFAD
+abstract: >
+  72Saat is an offline-first first-72-hours earthquake-response copilot
+  for Istanbul households. A fine-tuned Gemma-4 E4B model parses messy
+  Turkish panic input into structured situational state; a deterministic
+  Python safety kernel — situation extractor, card router, forbidden-
+  action gate, and a 5-stage wrapper — authors every user-visible action
+  card from cited AFAD / Kızılay / INSARAG / IFRC / WHO / KOERI / IBB /
+  JICA / TBMM protocol cards. The submission's load-bearing claim is
+  that on a real published-journalism failure case (T021, İzmir
+  Bayraklı 2020), the kernel bypasses the model entirely and emits
+  cited cards instead, making the model's harmful raw output
+  unreachable by the user. Submitted to the Kaggle Gemma 4 Good
+  Hackathon (2026-05-18).
+preferred-citation:
+  type: software
+  authors:
+    - family-names: Keltek
+      given-names: Umut
+  title: "72Saat: Offline-first earthquake-response copilot for Istanbul households"
+  year: 2026
+  url: "https://github.com/umutkeltek/72saat-public"

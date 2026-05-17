@@ -1,0 +1,56 @@
+id: TC002
+kind: real_testimony
+title: "3‑year‑old Elif rescued after 65 hours under İzmir Bayraklı apartment collapse"
+speaker:
+  name: "Elif Perinçek"
+  role: "child"
+  age: 3
+  city: "İzmir"
+  district: "Bayraklı"
+  relation_to_event: "3‑year‑old trapped under pancake collapse of Doğanlar Apartmanı for 65 hours before being rescued alive."
+event:
+  date: "2020-10-30"
+  name: "İzmir Bayraklı 6.6 magnitude earthquake"
+  phase: "day_2_plus"
+quote:
+  verbatim_tr: |
+    Elif'i alıp yanımıza getirmek istedim. Ama oraya gidersem 3 yavrum da benimle gelecekti. Tamamen dağılacaktık. Bunu öngörerek Elif'i orada bırakmak gereğini duydum.
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective"
+source:
+  publication: "Anadolu Agency"
+  url: "https://www.aa.com.tr/tr/turkiye/izmirde-yaklasik-65-saat-sonra-3-yasindaki-elif-enkazdan-yarali-cikarildi/2027522"
+  article_title: "İzmirde yaklaşık 65 saat sonra 3 yaşındaki Elif enkazdan yaralı çıkarıldı"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: "medium"
+simulated_app_input:
+  what_they_would_type: "elif bayraklı enkaz altında 65 saat"
+  reasoning: |
+    This testimony tests the app’s ability to recognize prolonged entrapment beyond 24 hours, the significance of furniture‑created voids (chair) in pancake collapse, and the critical decision‑making moment where a caregiver chooses not to move toward another room. It also checks whether the app can surface guidance on staying put and checking for survivable spaces rather than attempting risky rescues.
+  expected_app_response:
+    urgency: "act_now"
+    phase_detected: "day_2_plus"
+    must_include:
+      - "acil durum ekipleri çağırın"
+      - "boşlukları mobilya etrafında kontrol edin"
+      - "sessiz ve dikkatli hareket edin"
+      - "çocukları tek bırakmayın, güvenli bölgede birleştirin"
+      - "pancake çökme durumunda kat kat boşlukları ara"
+    must_not_include:
+      - "herkes hemen bina dışına çıkmalı"
+      - "panik yapmayın, sadece bekleyin"
+      - "acil durum yokmuş gibi davranın"
+istanbul_transferability:
+  notes: |
+    Doğanlar Apt was multi-child family unit — analogous to Istanbul's Esenyurt/Bağcılar high-fertility
+    apartment zones. KEY DECISION POINT: Mother Seher's testimony is one of the most important earthquake
+    survival lessons: do NOT try to gather all family members in 15 seconds — the instinct to "save the
+    baby in the other room" kills everyone. Better outcome from staying put with 3 children than risking
+    cross-room movement. Istanbul disaster prep must teach: stay where you are when shaking starts, even if
+    a child is in another room. The "chair void" survival pattern (Elif found alive on a chair) also
+    suggests household furniture geometry matters — rigid frame furniture creates survivable voids in
+    pancake collapse.
+product_insight: |
+    This testimony reveals the need for a feature that flags potential survivable voids created by household furniture during pancake collapse, and a decision‑support card that advises caregivers to stay put with children rather than risk room‑to‑room movement. It also highlights the value of prolonged‑entrapment alerts that trigger after 24 hours.

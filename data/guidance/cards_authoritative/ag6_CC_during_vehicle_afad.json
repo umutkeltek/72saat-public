@@ -1,0 +1,38 @@
+{
+  "id": "CC_during_vehicle_afad",
+  "card_type": "static_safety_card",
+  "domain": "movement",
+  "phase": "first_10_minutes",
+  "title_tr": "Araç kullanırken deprem olursa: sağa çekin, içeride kalın",
+  "title_en": "Earthquake while driving: pull right, stay inside",
+  "steps_tr": [
+    "Aracınızı güvenli bir yerde sağa çekin; trafiği bloke etmeyin.",
+    "Tünel, alt geçit, üst geçit, köprü ve enerji hatları altında durmayın.",
+    "Camları kapalı tutarak sarsıntı bitene kadar araç içinde kalın.",
+    "Kapalı otopark içindeyseniz aracın yanına yere uzanın, ayaklarınızı göğsünüze çekin (cenin pozisyonu).",
+    "Metro veya toplu taşımadaysanız araçtan inmeyin; tutamağa sıkı tutunun ve görevlilerin yönlendirmesine uyun."
+  ],
+  "steps_en": [
+    "Pull your vehicle over safely to the right; do not block traffic.",
+    "Do not stop under tunnels, underpasses, overpasses, bridges or power lines.",
+    "Keep windows closed and stay inside the vehicle until shaking stops.",
+    "If in a covered car park, lie on the ground next to the vehicle and pull your knees up to your chest (foetal position).",
+    "If on the metro or public transport, do not get off; grip the handrail tightly and follow staff instructions."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Deprem Anında Neler Yapmalısınız?",
+    "url": "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Araç kullanıyorsan / Metroda veya diğer toplu taşıma araçlarındaysanız"
+  },
+  "applies_when": [
+    "earthquake shaking starts while driving",
+    "earthquake while on metro, train or bus"
+  ],
+  "do_not_use_when": [
+    "user is on foot — apply outdoor or indoor protocols instead"
+  ],
+  "evidence_note": "Verbatim from AFAD's Deprem Anında page. The on-foot-beside-vehicle protocol in covered parking decks specifically counters the collapse-pancake risk of slabs in such structures."
+}

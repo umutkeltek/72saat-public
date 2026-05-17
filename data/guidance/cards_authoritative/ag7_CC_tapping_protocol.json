@@ -1,0 +1,45 @@
+{
+  "id": "CC_tapping_protocol",
+  "card_type": "static_safety_card",
+  "domain": "trapped_signaling",
+  "phase": "trapped",
+  "title_tr": "Enkaz altında sinyal verme: üç darbe, birkaç dakikada bir",
+  "title_en": "If You Are Trapped: Signal Three Times Every Few Minutes",
+  "steps_tr": [
+    "Toz, duman, gaz ve cam zerrelerinden korunmak için ağzını, burnunu ve gözlerini bir bezle veya gömleğinin yakasıyla kapat.",
+    "Hareketsiz kal. Yer değiştirme; toz kaldırmak akciğerlerine zarar verir ve enerjini tüketir.",
+    "Bağırma. Bağırmak hem sesini hem enerjini bitirir, hem de tehlikeli miktarda toz solumana yol açar. Bağırmak yalnızca son çaredir.",
+    "Yardım sinyali vermenin doğru yolu: bir düdük, cep telefonu ya da sert bir cisimle birkaç dakikada bir, üç kez üst üste, binanın sert bir bölümüne (boru, beton kolon, duvar) vur.",
+    "Telefonun çalışıyorsa kısa bir SMS gönder veya konumunu bildir; arama yapmak yerine SMS çoğu zaman daha güvenilirdir.",
+    "Kurtarma ekipleri sessizlik dönemlerinde tıkırtı, kazıma ve seslenme aramak için cihaz kullanır; düzenli tekrar ('birkaç dakikada bir üç kez') saptanmayı kolaylaştırır.",
+    "Kibrit, çakmak veya çakmak yakma. Enkazda gaz birikmiş olabilir."
+  ],
+  "steps_en": [
+    "Protect your mouth, nose, and eyes from dust.",
+    "Do not move about or kick up dust.",
+    "Do not shout. Shouting can cause you to inhale dangerous amounts of dust. Shout only as a last resort.",
+    "Signal for help with your emergency whistle, a cell phone, or knock loudly on solid pieces of the building, three times every few minutes. Rescue personnel will be listening for such sounds.",
+    "If you are trapped, send a text or bang on a pipe or wall. Use a whistle if one is available.",
+    "Try to attract attention to yourself. Send a text, bang on a wall or a pipe, or use a whistle to help rescuers find you.",
+    "Do not light a match."
+  ],
+  "source": {
+    "authority": "INSARAG/USAR-endorsed (Earthquake Country Alliance + US CDC + FEMA Ready.gov)",
+    "document_title": "Step 6: Improve Safety After Earthquakes — Putting Down Roots in Earthquake Country (Earthquake Country Alliance / CUSEC); reinforced by US CDC 'Stay Safe After an Earthquake' and FEMA Ready.gov 'Earthquakes'",
+    "url": "https://cusec.org/earthquake-safety-preparedness/during-an-earthquake/6-improve-safety/",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Step 6 → 'If you get trapped'"
+  },
+  "applies_when": [
+    "Person is trapped under collapsed building debris after earthquake",
+    "Conscious and able to make sound or send a text",
+    "Awaiting professional USAR (search and rescue) team"
+  ],
+  "do_not_use_when": [
+    "Person is unconscious or unable to move at all",
+    "Active fire or visible gas leak inside the void space (signaling priority changes — get away from the gas source first)",
+    "Replaces the use of cell phone if it works — texts and direct calls are higher-bandwidth than tapping"
+  ],
+  "evidence_note": "Tapping pattern is the cross-authority standard: 'three times every few minutes' (Earthquake Country Alliance / Southern California Earthquake Center, the official source used by USGS, FEMA, the American Red Cross, and CUSEC). Reinforced verbatim by CDC ('bang on a wall or a pipe, or use a whistle to help rescuers find you') and Ready.gov / FEMA ('send a text or bang on a pipe or wall... cover your mouth with your shirt for protection and instead of shouting, use a whistle. Shout only as a last resort — shouting can cause you to inhale dangerous amounts of dust'). INSARAG search teams (Manual B, Annex B.26) use coordinated air-horn QUIET signals during which they actively listen for victim tapping. The 'three taps' is the universal acoustic distress pattern; rescuer-side hailing protocol (rescuers bang three times and listen for tap-back) is documented in INSARAG/IRIN OCHA reporting."
+}

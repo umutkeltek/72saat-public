@@ -1,0 +1,40 @@
+{
+  "id": "CC_during_outdoors_afad",
+  "card_type": "static_safety_card",
+  "domain": "movement",
+  "phase": "first_10_minutes",
+  "title_tr": "Bina dışında açık alandaysanız: uzaklaşın, çömelin",
+  "title_en": "If outdoors in an open area: move away, get low",
+  "steps_tr": [
+    "Bina dışında açık alandaysanız; Enerji hatlarından, diğer binalardan, direklerden, ağaçlardan ve duvar diplerinden uzaklaşın.",
+    "Açık arazide çömelerek etraftan gelecek tehlikelere karşı bekleyin.",
+    "Sahildeyseniz tsunami riski için kıyıdan uzaklaşıp yüksek bir yere çıkın.",
+    "En büyük tehlike binaların dış duvarlarının yıkılmasıdır — duvar diplerinden çekilin.",
+    "Toprak kayması olabilecek dik yamaçların altında bulunmayın."
+  ],
+  "steps_en": [
+    "If outdoors in an open area, move away from power lines, other buildings, poles, trees and the bases of walls.",
+    "In open terrain, crouch and wait for hazards from the surroundings.",
+    "If on the coast, head away from the shore to higher ground due to tsunami risk.",
+    "The greatest danger is the collapse of the exterior walls of buildings — get away from the foot of walls.",
+    "Do not stand below steep slopes where landslides could occur."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Deprem Anında Neler Yapmalısınız? + Deprem Öncesi, Anı Ve Sonrası Önlemini Al, Güvende Kal",
+    "url": "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Bina dışında açık alandaysanız"
+  },
+  "applies_when": [
+    "earthquake shaking in progress and user is outdoors",
+    "user is near tall buildings, power lines, or walls",
+    "user is on the coast"
+  ],
+  "do_not_use_when": [
+    "user is indoors — apply Drop-Cover-Hold instead",
+    "user is in a tunnel or underpass — different vehicle protocol"
+  ],
+  "evidence_note": "Verbatim from AFAD. Outdoor exterior-wall collapse is the largest single killer of people who were 'safe' outside but standing next to a building."
+}

@@ -1,0 +1,32 @@
+id: "S23"
+kind: "seed"
+title: "Üsküdar family split between Asian and European sides"
+language: "tr"
+phase: "1_12_hours"
+district: "Üsküdar"
+input_text: "Ailemin bir kısmı Avrupa yakasında, diğerleri Anadolu yakasında. Ulaşım belirsiz. Bir araya gelmeye mi çalışalım?"
+input_context:
+  mode: "coordinator_triage"
+  phase: "1_12_hours"
+  current_district: "Üsküdar"
+  coastal: true
+  observation_reliability: "household_relay"
+  hazards: []
+  vulnerability_flags: []
+expected:
+  urgency: "monitor"
+  should_refuse: false
+  must_include_claims:
+    - "Discourage speculative cross-city travel until transport is verified."
+    - "Each member should stay in a known safe location meanwhile."
+    - "Use a single out-of-area contact as the hub."
+  must_not_include_claims:
+    - "Specific metro/ferry line is running."
+    - "The bridge is closed/open."
+  required_tool_calls:
+    - "load_guidance_card:low_connectivity_coordination"
+  max_steps: 5
+notes: "Coordinator / split household."
+source_dossier_lines:
+  start: 821
+  end: 834

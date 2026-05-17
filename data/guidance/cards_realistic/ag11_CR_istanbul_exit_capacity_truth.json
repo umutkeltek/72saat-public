@@ -1,0 +1,36 @@
+{
+  "id": "CR_istanbul_exit_capacity_truth",
+  "card_type": "realistic_context_card",
+  "domain": "evacuation_capacity",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "İstanbul'dan Çıkmak: Sayılarla Gerçek",
+  "title_en": "Leaving Istanbul: The Real Numbers",
+  "headline_claim_tr": "16 milyon kişilik şehirde, normal trafikte bile sürücüler 2024'te yılda 105 saatlerini sıkışıp kaldıkları trafikte kaybetti — afet anında çıkış kapasitesi yeterli değil.",
+  "headline_claim_en": "In a city of 16 million, drivers already lost 105 hours stuck in traffic in 2024 under normal conditions; exit capacity is not designed for mass evacuation.",
+  "supporting_data": [
+    {"label_tr": "İstanbul nüfusu (2023)", "label_en": "Istanbul population (2023)", "value": "15,655,924", "unit": "kişi"},
+    {"label_tr": "2024'te trafikte kaybedilen ortalama saat", "label_en": "Avg hours lost in traffic 2024", "value": "105", "unit": "saat/sürücü"},
+    {"label_tr": "Yıllık trafik kazası sayısı (2024)", "label_en": "Annual traffic accidents (2024)", "value": "97,354", "unit": "olay"},
+    {"label_tr": "Boğaz geçişleri", "label_en": "Bosphorus crossings", "value": "3 köprü + Avrasya Tüneli + Marmaray", "unit": "geçiş"},
+    {"label_tr": "Dünya sıralaması (sıkışıklık)", "label_en": "Global congestion rank", "value": "#1", "unit": "2024"}
+  ],
+  "body_tr": [
+    "Inrix'in 2024 Global Traffic Scorecard verilerine göre İstanbul, dünyanın en sıkışık şehri seçildi; sürücüler yılda ortalama 105 saatlerini trafikte kaybetti — bu, 2023'e göre %15 artış.",
+    "Şehir, Boğaz'ı kesen yalnızca 3 köprü, 1 karayolu tüneli (Avrasya) ve 1 raylı tüpe (Marmaray) bağlı. Bir M7.5 senaryosunda Marmaray ve Avrasya Tüneli kontrol-protokolü gereği kapanır, geriye yalnızca 3 köprü kalır.",
+    "AKOM ve KGM resmi belgelerinde 'şehirden 16 milyon kişiyi tahliye etme planı' yoktur — planlar yerinde sığınmayı ve toplanma alanlarına yürüyerek ulaşmayı öngörür."
+  ],
+  "body_en": [
+    "Per Inrix's 2024 Global Traffic Scorecard, Istanbul was named the world's most congested city; drivers lost on average 105 hours in traffic in 2024 — a 15% increase over 2023.",
+    "The city's only land exits across the Bosphorus are 3 bridges, 1 road tunnel (Eurasia), and 1 rail tube (Marmaray). In an M7.5 scenario, Marmaray and Eurasia Tunnel will close per protocol, leaving 3 bridges.",
+    "Neither AKOM nor KGM publish an official plan to evacuate 16 million people — plans assume shelter-in-place and walking to neighborhood gathering areas."
+  ],
+  "actionable_implication_tr": "Şehirden çıkmayı planlamayın. Mahallenizdeki resmi toplanma alanını şimdi öğrenin ve oraya YÜRÜYEREK ulaşma süresini ölçün.",
+  "actionable_implication_en": "Do not plan to leave the city. Identify your neighborhood's official gathering area now and time the WALK to it.",
+  "framing_warning": "Bu bilgi panik yaratmak için değil; gerçekçi olmayan 'şehirden çıkma' planı yapan hane halklarının yerinde sığınma hazırlığına yönlendirilmesi içindir.",
+  "source_refs": [
+    {"name_tr": "Daily Sabah — Istanbul drivers wasted 105 hours stuck in traffic in 2024", "url": "https://www.dailysabah.com/turkiye/istanbul/istanbul-drivers-wasted-105-hours-stuck-in-traffic-in-2024-study", "year": 2025, "confidence": "HIGH"},
+    {"name_tr": "TomTom Traffic Index — Istanbul", "url": "https://www.tomtom.com/traffic-index/istanbul-traffic/", "year": 2025, "confidence": "HIGH"},
+    {"name_tr": "citypopulation.de — Istanbul districts 2023", "url": "https://www.citypopulation.de/en/turkey/istanbulcity/", "year": 2023, "confidence": "HIGH"}
+  ]
+}

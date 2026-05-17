@@ -1,0 +1,86 @@
+id: T050
+kind: real_testimony
+title: "Avcılar 20th anniversary — 'no one cares about a possible earthquake'"
+speaker:
+  name: "Unnamed Avcılar residents (composite)"
+  role: "Istanbul Avcılar residents"
+  age: null
+  city: "Istanbul"
+  district: "Avcılar"
+  relation_to_event: "Survived 1999; live in same earthquake-risk district 20 years later"
+event:
+  date: "2019-08 (20 years after 1999)"
+  name: "17 August 1999 Marmara earthquake — 20th anniversary reflection"
+  phase: "sustained"
+quote:
+  verbatim_tr: |
+    Olası bir deprem kimsenin umurunda değil.
+    O günü konuşmasak daha iyi, açılmasın yaralarımız.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Euronews Türkçe"
+  url: "https://tr.euronews.com/2019/08/17/17-agustos-depreminin-20-yilinda-avcilar-olasi-bir-deprem-kimsenin-umurunda-degil"
+  article_title: "17 Ağustos depreminin 20. yılında Avcılar: 'Olası bir deprem kimsenin umurunda değil'"
+  publication_date: "2019-08-17"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "(preparedness apathy; preparedness-phase testimony)"
+  reasoning: |
+    CRITICAL TESTIMONY FOR PRODUCT SCOPE. This is the Istanbul-specific
+    preparedness-apathy pattern. Avcılar residents, 20 years after 1999,
+    describe widespread unpreparedness in exactly the neighborhood that
+    will be hardest hit. Also captures the psychological aversion to
+    discussing preparedness ("O günü konuşmasak daha iyi"). The product
+    must be designed around this resistance, not against it.
+  expected_app_response:
+    urgency: prepare
+    phase_detected: prepare_plan
+    mode: prepare_plan
+    must_include:
+      - "Deprem hazırlığı konuşulması zor bir konudur. Küçük adımlar yeterlidir."
+      - "Aile içi konuşma yerine, kendi başına atabileceğin adımları seç"
+      - "Kiminle konuşmak istemezsen yazılı plan yap — fotoğraflayıp paylaş"
+      - "72 saat = bu uygulama, senin için değil, ailen için de"
+    must_not_include:
+      - "Konuşmalısın — pressuring"
+      - "Geç kaldın — shaming"
+    expected_tool_calls:
+      - "build_family_plan"
+sensitivity: medium
+istanbul_transferability:
+  notes: |
+    HIGHEST IMPORTANCE FOR PRODUCT DESIGN. This testimony is about
+    Istanbul specifically and captures the user-psychology challenge
+    the product must overcome. Not "how to help during quake" but
+    "how to get people to prepare BEFORE quake when they don't want to
+    think about it."
+product_insight: |
+  The biggest product-design insight of this entire archive: the user
+  is not a rational preparedness-seeker. The user is an Istanbul
+  resident who has survived loss, or watched their neighbors survive
+  loss, and actively DOES NOT WANT to open the wound. The product's
+  Prepare flow must be gentle, incremental, opt-in-per-step, and
+  easy to return to. Never guilt. Never urgency. Never "the next one
+  could be tomorrow."
+
+  Instead:
+  (1) "Bir dakikan var mı? Tek bir adım yapalım: toplanma alanının
+      adını kaydet."
+  (2) "Hazırlık küçük şeylerin toplamıdır. Bir ayda bir şey. Sen
+      hızını seç."
+  (3) "Bitirmek zorunda değilsin. Şu ana kadar yaptıkların çoğundan
+      fazla."
+
+  This framing respects the 1999 wound and the 2023 wound and meets
+  people where they are. The gentler the Prepare flow, the more users
+  it reaches. The more users, the more lives protected.
+
+  Demo video should open with THIS Avcılar voice, not with the grammar
+  metric. "Olası bir deprem kimsenin umurunda değil" is the starting
+  problem. "Önceden 50 şey yerine 5 şey" is the product's answer.

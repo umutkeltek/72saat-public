@@ -1,0 +1,59 @@
+id: T024
+kind: real_testimony
+title: "Couple embraces as upper floor falls next to them — 1999 Gölcük"
+speaker:
+  name: "Özlem Gökçek"
+  role: "resident"
+  age: null
+  city: "Gölcük (Marmara region)"
+  district: null
+  relation_to_event: "Woke with shaking; upper floor of building fell alongside them; survived with husband Bahadır; ~40 of ~100 residents of her building died"
+event:
+  date: "1999-08-17"
+  name: "17 August 1999 Marmara (Gölcük/İzmit) earthquake, M7.4, 03:02 local"
+  phase: "first_60_seconds"
+quote:
+  verbatim_tr: |
+    Sallantıyla uyandık. Aslında çok hayal meyal hatırlıyorum. Eşimle birbirimize sarıldık.
+    Üst kat, bir anda yanımıza düştü... Deprem sona erdikten sonra bir yerden hava geldiğini hissettim.
+    Apartmanımızda oturan 100 kişiden en az 40'ının kesin olarak öldüğünü biliyorum.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar"
+  url: "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/biz-boyle-aci-cekerken-katillerimiz-disarida-geziyor-41304352"
+  article_title: "Biz böyle acı çekerken katillerimiz dışarıda geziyor"
+  publication_date: "2019-08"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "(not applicable — during-shaking, couple woke)"
+  reasoning: |
+    Nighttime sleep-interrupted scenario. The Marmara 1999 quake struck
+    at 03:02 — people were asleep. The first physical input was shaking
+    waking them. No typing possible for 30+ seconds. Product insight
+    is about the sleep-state response: Prepare mode should cover
+    bedroom layout specifically (safe spot within arm's reach from bed).
+  expected_app_response: null
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    HIGHEST RELEVANCE. This is the event that the North Anatolian Fault
+    is expected to reproduce for Istanbul. Nighttime quake is statistically
+    common; Istanbul residents should plan for it specifically.
+product_insight: |
+  Prepare mode should collect a "night-time shaking response plan" per
+  sleeper: where they sleep, where the safe-spot is relative to the bed,
+  what they should do (stay in bed and cover head with pillow is
+  sometimes safer than trying to move in the dark). Add as a Prepare
+  subsection. Backed by AFAD "yatakta iseniz" guidance:
+  https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz
+
+  Also: "deprem sona erdikten sonra bir yerden hava geldiğini hissettim"
+  — air-gap detection is a real rubble-survival signal. Trapped card
+  should mention: "Havanın geldiği yönü fark et — ışık ya da açık alan
+  oradadır. Darbelerini o yöne doğrult."

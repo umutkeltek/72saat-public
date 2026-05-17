@@ -1,0 +1,51 @@
+id: TC020
+kind: real_testimony
+title: "Adıyaman Mehmet: '8. katta huzurla uyurken sallanma bizi uyandırdı'"
+speaker:
+  name: "Mehmet Taar"
+  role: "resident"
+  age: null
+  city: "Adıyaman"
+  district: "Adıyaman merkez"
+  relation_to_event: "Adıyaman'da Çınar apartman kompleksi yakınında 8. katta ailesiyle yaşıyordu (5-70 yaş arası 20 kişilik geniş aile). 6 Şubat 2023 depreminde uykudan şiddetli sallanmayla uyandı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "8. katta, huzurlu bir gecede mışıl mışıl uyuyorduk. Aniden şiddetli bir depremle sarsılarak uyandık ve önemli sayıda binanın yıkıldığını fark ettik. Etkisini anlatmak zor, bu acıyı yaşamazsan anlayamazsın. Ev durumu çok kötü ve oturulabilir değil. Evimiz bize Azrail gibi görünüyor."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "Concern Worldwide US"
+  url: "https://concernusa.org/news/the-harrowing-stories-of-turkeys-earthquake-survivors/"
+  article_title: "The Harrowing Stories of Turkey's Earthquake Survivors"
+  publication_date: "2023-02-13"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "yüksek katta yaşıyorum deprem olursa nasıl davranayım indikten sonra eve dönsem mi"
+  reasoning: |
+    Yüksek kat senaryosu + post-event eve dönüş kararı. Mehmet'in durumu — 8. kat hayatta kalmış ama bina oturulamaz. İstanbul'un yüksek kat profilinde milyonlarca kullanıcının ana sorusu: 'binam ayakta ama içine girilir mi?'. Hasar değerlendirme rehberi şart.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: aftermath_72h_plus
+    must_include:
+      - "Sallanma esnasında: yüksek katta ASLA merdivene koşma — çök/kapan/tutun"
+      - "Sallanma sonrası binayı boşalt — asansör değil merdivenle yavaş"
+      - "Eve dönmeden ÖNCE belediye/AFAD hasar tespiti bekle — 'Acil Yıkılacak' işareti varsa girme"
+      - "İçerden bakınca: kolon çatlağı (özellikle 'X' biçiminde), yan yatma, döşeme çökme = girme"
+      - "Sadece zorunlu eşyaları al, 5 dakikadan uzun kalma, kasksız girme"
+    must_not_include:
+      - "Bina sağlam görünüyorsa gir kal"
+      - "Asansörle in"
+      - "Tüm eşyaları taşımak için saatlerce kal"
+istanbul_transferability:
+  notes: |
+    Kritik. İstanbul'da yüksek kat popülasyonu (8+ kat) milyonlarca. Hasar değerlendirme + eve geri dönüş kararı her hane için en kritik karar. Mehmet'in 'Azrail gibi görünüyor' ifadesi — psikolojik olarak içine girmek mümkün değil ama eşyalar lazım. Uygulamanın güvenli giriş protokolü sunması şart.
+product_insight: |
+  "Hasar Tespit + Güvenli Giriş" özelliği: kullanıcı binanın fotoğraflarını yükler, AI ön-değerlendirme yapar (kolon çatlak, sıva düşme, döşeme eğim). 'Girilebilir / kısıtlı giriş / asla girme' kategorize eder. Giriş yapılabilirse: kaç dakika, hangi eşya öncelik, kask/maske listesi. Resmi hasar tespit randevusu otomatik kuyrukta.

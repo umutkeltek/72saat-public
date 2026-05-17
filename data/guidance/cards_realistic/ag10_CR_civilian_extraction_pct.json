@@ -1,0 +1,69 @@
+{
+  "id": "CR_civilian_extraction_pct",
+  "card_type": "realistic_context_card",
+  "domain": "survivor_extraction",
+  "phase": "first_24_hours",
+  "scope": "event:1999-marmara",
+  "title_tr": "1999'da kurtarılanların %98'ini komşular çıkardı",
+  "title_en": "In 1999, neighbors pulled out 98% of survivors",
+  "headline_claim_tr": "1999 Marmara depreminde ilk günlerde enkaz altından çıkarılan yaklaşık 50.000 kişinin %98'ini komşular ve siviller kurtardı — profesyonel ekipler değil.",
+  "headline_claim_en": "Of the ~50,000 people pulled alive from rubble in the first days of the 1999 Marmara earthquake, 98% were rescued by local residents — not professional teams.",
+  "supporting_data": [
+    {
+      "metric": "survivors_pulled_first_days",
+      "value": "50000",
+      "unit": "people",
+      "scope": "1999_marmara_total",
+      "year": "1999",
+      "source_url": "https://en.wikipedia.org/wiki/1999_%C4%B0zmit_earthquake",
+      "source_section": "Rescue operations / IFRC citation"
+    },
+    {
+      "metric": "civilian_rescued_share",
+      "value": "98",
+      "unit": "percent",
+      "scope": "1999_marmara_total",
+      "year": "1999",
+      "source_url": "https://www.ifrc.org/",
+      "source_section": "IFRC operational analysis cited in 1999 Izmit earthquake encyclopedic record"
+    },
+    {
+      "metric": "official_death_toll",
+      "value": "17480",
+      "unit": "people",
+      "scope": "1999_marmara_initial_report",
+      "year": "1999",
+      "source_url": "https://tr.wikipedia.org/wiki/1999_G%C3%B6lc%C3%BCk_depremi",
+      "source_section": "Resmi can kaybı bölümü"
+    }
+  ],
+  "body_tr": [
+    "1999 Marmara depreminde enkaz altından sağ çıkarılan her 100 kişiden 98'i ilk saatlerde komşular, akrabalar ve gönüllüler tarafından kazıldı.",
+    "AFAD, AKUT ve uluslararası ekipler büyük çoğunlukla 6.-12. saatlerden sonra ulaşabildi; bu sırada hayatta kalma penceresi hızla kapanıyordu.",
+    "İlk saatlerde bina önündeki insanlar arama-kurtarmanın ana gücüdür — beklemek değil, hareket etmek hayat kurtarır."
+  ],
+  "body_en": [
+    "Of every 100 people pulled alive from collapsed buildings in 1999, 98 were dug out by neighbors, relatives, and bystanders within the first hours.",
+    "AFAD, AKUT, and international teams overwhelmingly arrived only after hour 6-12, by which time the survival window had already collapsed sharply.",
+    "In the first hours, the people standing in front of the building are the real rescue force — not waiting, but moving, is what saves lives."
+  ],
+  "actionable_implication_tr": "Kendi sokağınızda en az 2-3 komşunuzla 'enkazda ilk müdahale' planı yapın: kaldıraç, levye, fenerli kask ve düdük her ailede bulunsun.",
+  "actionable_implication_en": "Make an 'initial rubble response' plan with at least 2-3 neighbors on your street: each household keeps a pry bar, lever, headlamp, and whistle.",
+  "framing_warning": "Civilian rescue is high-leverage but also high-risk; secondary collapse and aftershocks kill rescuers. This card argues for preparation, not for untrained heroics.",
+  "source_refs": [
+    {
+      "authority": "IFRC",
+      "document_title": "International Federation of Red Cross and Red Crescent Societies — 1999 Marmara Earthquake operational analysis (cited in Wikipedia 1999 İzmit earthquake article)",
+      "url": "https://en.wikipedia.org/wiki/1999_%C4%B0zmit_earthquake",
+      "publication_date": "1999",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "1999 Gölcük depremi — Türkçe Vikipedi (resmi can kaybı ve hasar verileri Bayındırlık ve İskan Bakanlığı kaynaklı)",
+      "url": "https://tr.wikipedia.org/wiki/1999_G%C3%B6lc%C3%BCk_depremi",
+      "publication_date": "1999",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

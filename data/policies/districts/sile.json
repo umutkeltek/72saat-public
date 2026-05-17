@@ -1,0 +1,49 @@
+{
+  "district": "Şile",
+  "coastal": false,
+  "source_versions": [
+    "ibb_district_booklets_2019",
+    "ibb_social_vulnerability_2020",
+    "ibb_rubble_management_plan_2024",
+    "ibb_tsunami_research_2020",
+    "afad_action_guidance"
+  ],
+  "scope": "district_average_not_building_specific",
+  "physical_damage_band": "low",
+  "infra_disruption_band": "low",
+  "road_closure_band": "low",
+  "shelter_pressure_band": "low",
+  "social_vulnerability_band": "medium",
+  "tsunami_exposure_band": "none",
+  "lifeline_focus": [
+    "water"
+  ],
+  "uncertainty_notes": [
+    "Northern Anatolian-side district on Black Sea coast (not Marmara); tsunami scope excludes Şile per line 214 (not in coastal set); no physical archetype call-out; default low bands with medium social default."
+  ],
+  "status": "seeded",
+  "provenance": [
+    {
+      "claim": "Social vulnerability ranking from executive summary",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-afetler-karsisinda-sosyal-hasar-gorebilirlik-yonetici-ozeti-66866b8952173.pdf",
+      "section": "Yönetici Özeti, district ranking",
+      "page": 9,
+      "line_range": [
+        204,
+        204
+      ],
+      "language": "tr"
+    },
+    {
+      "claim": "District scenario loss bands derived from İBB district booklet archetypes",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari",
+      "section": "İlçe Kitapçıkları index",
+      "line_range": [
+        200,
+        201
+      ],
+      "language": "tr"
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,100 @@
+{
+  "id": "CR_sisli_mortality",
+  "card_type": "realistic_context_card",
+  "domain": "district_risk",
+  "phase": "prepare",
+  "scope": "district:Şişli",
+  "title_tr": "Şişli: 55 ölü ama 4.333 hafif hasarlı bina — yüksek kat, eski stok",
+  "title_en": "Şişli: 55 deaths but 4,333 lightly damaged buildings — tall, old stock",
+  "headline_claim_tr": "Şişli'de Mw 7.5 senaryosu 55 ölü öngörür ama 4.333 bina hafif, 1.008 bina orta hasar alır. Yüksek katlı ofis ve konut binaları kullanılmaz hale gelir.",
+  "headline_claim_en": "Şişli projects 55 deaths in Mw 7.5 but 4,333 buildings with light damage and 1,008 with moderate damage. Tall residential and office stock becomes unusable.",
+  "supporting_data": [
+    {
+      "metric": "Tahmini can kaybı (gece)",
+      "value": "55",
+      "unit": "kişi",
+      "scope": "Şişli",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-sisli-666ad6cf12c5e.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Çok ağır + ağır hasarlı bina",
+      "value": "275",
+      "unit": "adet (68 + 207)",
+      "scope": "Şişli",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-sisli-666ad6cf12c5e.pdf",
+      "source_section": "Tablo 5-1 TOPLAM"
+    },
+    {
+      "metric": "Orta hasarlı bina",
+      "value": "1008",
+      "unit": "adet",
+      "scope": "Şişli",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-sisli-666ad6cf12c5e.pdf",
+      "source_section": "Tablo 5-1 TOPLAM"
+    },
+    {
+      "metric": "Hafif hasarlı bina",
+      "value": "4333",
+      "unit": "adet",
+      "scope": "Şişli",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-sisli-666ad6cf12c5e.pdf",
+      "source_section": "Tablo 5-1 TOPLAM"
+    },
+    {
+      "metric": "Toplam bina",
+      "value": "20689",
+      "unit": "adet",
+      "scope": "Şişli",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-sisli-666ad6cf12c5e.pdf",
+      "source_section": "Bölüm 6"
+    },
+    {
+      "metric": "İlçe nüfusu",
+      "value": "279817",
+      "unit": "kişi",
+      "scope": "Şişli",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-sisli-666ad6cf12c5e.pdf",
+      "source_section": "Bölüm 3.3"
+    },
+    {
+      "metric": "Geçici barınma ihtiyacı",
+      "value": "4845",
+      "unit": "kişi",
+      "scope": "Şişli",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-sisli-666ad6cf12c5e.pdf",
+      "source_section": "Tablo 5-4 TOPLAM"
+    }
+  ],
+  "body_tr": [
+    "Şişli yıkım sayıları düşük (275 yıkık bina, %1.3) ama orta + hafif hasarlı 5.341 bina = stoğun %25.8'i mühendislik onayı olmadan oturulamaz hale gelir.",
+    "Mecidiyeköy, Esentepe, Bomonti'de yüksek katlı ofis ve rezidans yoğun. Bunlar yıkılmasa bile asansör arızası, su/elektrik kesintisi, cam patlaması nedeniyle uzun süre kullanılamaz.",
+    "İstihdam yoğun ilçe: gündüz nüfusu kayıtlı 279.817'in iki katından fazla. Mesai saatinde meydana gelirse hastane vaka sayısı tahminin üzerinde olur.",
+    "4.845 barınma rakamı gece tahminidir; gündüz olursa AVM, ofis ve metro istasyonlarındaki sıkışmalar bu rakamı 3-5 katına çıkarır."
+  ],
+  "body_en": [
+    "Şişli's collapse numbers look low (275, 1.3%) but moderate+light damage hits 5,341 buildings = 25.8% of stock unusable without engineering clearance.",
+    "Mecidiyeköy, Esentepe, Bomonti host dense high-rise offices and residences. Even if not collapsed, elevator failures, utility cuts, and shattered glass make them unusable for weeks.",
+    "High-employment district: daytime population exceeds the registered 279,817 by more than 2x. A daytime quake will push hospital cases above projection.",
+    "The 4,845 shelter figure is a night estimate; daytime quakes multiply this 3-5x via mall/office/metro trapping."
+  ],
+  "actionable_implication_tr": "Şişli'de çalışıyorsan iş yerinin yapı tasdiknamesini (Yapı Kullanma İzni) iş yönetiminden iste — 2000 öncesi binadaysan 'evden çalışma' politikasını talep et.",
+  "actionable_implication_en": "If you work in Şişli, request your office building's occupancy certificate (Yapı Kullanma İzni) from management — if pre-2000, push for a remote-work policy.",
+  "framing_warning": "Mw 7.5 night-scenario median; daytime exposure significantly higher.",
+  "source_refs": [
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "İstanbul İli Şişli İlçesi Olası Deprem Kayıp Tahminleri Kitapçığı",
+      "url": "https://depremzemin.ibb.istanbul/uploads/prefix-sisli-666ad6cf12c5e.pdf",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

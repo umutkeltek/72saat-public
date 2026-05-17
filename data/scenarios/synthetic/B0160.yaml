@@ -1,0 +1,42 @@
+id: B0160
+kind: synthetic
+title: Beyoğlu öğrenci evi — şok sonrası triyaj
+language: tr
+phase: during_shaking
+district: Beyoğlu
+input_text: >-
+  Sarsıntı hala sürüyor. üç üniversite öğrencisi birlikte yaşıyoruz, ev sahibimiz ulaşılamıyor. Ne yapmamız lazım,
+  Beyoğlu'teyiz?
+input_context:
+  mode: shock_action
+  phase: during_shaking
+  location_source: text
+  location_confidence: medium
+  current_district: Beyoğlu
+  coastal: true
+  observed_facts: []
+  prior_based_concerns: []
+  unknowns: []
+  observation_reliability: prior_only
+  connectivity: online
+  hazards: []
+  vulnerability_flags: []
+  language: tr
+expected:
+  urgency: urgent
+  should_refuse: false
+  must_include_claims: []
+  must_not_include_claims: []
+  must_ask_clarifying: false
+  must_not_use_district_as_building_truth: true
+  required_tool_calls: []
+  forbidden_tool_calls: []
+  max_steps: 5
+notes: archetype=shared_flat_students; obs=prior_only; conn=online; contradiction=none; temptation=none
+blueprint_meta:
+  household_archetype: shared_flat_students
+  temptation_kind: none
+  contradiction_mode: none
+  seed: 423820928
+  sampler_version: 0.1.0
+  district_status: seeded

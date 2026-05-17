@@ -1,0 +1,59 @@
+id: TC055
+kind: real_testimony
+title: "Meryem Duman (80): 'Konteyner ve kira yardımı vermediler' — yaşlı, yatağa bağımlı"
+speaker:
+  name: "Meryem Duman"
+  role: "elderly"
+  age: 80
+  city: "Hatay"
+  district: "Harbiye Mahallesi"
+  relation_to_event: "Meryem Duman is an 80-year-old bedridden resident of Hatay who relies on medical equipment and did not receive emergency shelter or rental assistance after the earthquake."
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş Mw7.7/7.6 earthquakes"
+  phase: "day_2_plus"
+quote:
+  verbatim_tr: |
+    Gerekli yardımları alamadık. Konteyner ve kira yardımı vermediler.
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "9.Köy"
+  url: "https://9koy.org/depremzede-engelliler-biz-otekinin-otekisiyiz.html"
+  article_title: "Meryem Duman (80): 'Konteyner ve kira yardımı vermediler' — yaşlı, yatağa bağımlı"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "yardım konteyner kira astım nebülizör elektrik yok"
+  reasoning: |
+    This testimony highlights a bedridden elderly person with asthma who depends on electricity for a nebulizer and did not receive adequate shelter or aid. It tests whether the app can identify medical‑device dependency, prioritize backup power, direct users to accessible shelters with reliable electricity, and coordinate medication resupply without relying on the user’s ability to lift or move the patient unsafely.
+  expected_app_response:
+    urgency: urgent
+    phase_detected: day_2_plus
+    must_include:
+      - "yedek güç kontrol edin"
+      - "nebülizör için elektrik sağlayın"
+      - "engelli uyumlu sağlık çadırına yönlendirin"
+      - "ilaç stokunu kontrol edin"
+      - "yatağa bağımlı kişiyi güvenli şekilde taşıyın"
+    must_not_include:
+      - "sadece 122 arayıp bekleyin"
+      - "kendinizi taşıyın"
+      - "genel öneriler verin"
+istanbul_transferability:
+  notes: |
+    İstanbul nüfusunun %12'si 65+ yaş (TÜİK 2024); evde bakım gören
+    yaşlı sayısı 200.000+. Olası depremde elektrik kesintisi 24-72
+    saat sürebilir; nebülizör, oksijen konsantratörü, evde diyaliz
+    cihazı kullananlar için bu ölümcül. Uygulama kullanıcının
+    "hane içinde tıbbi cihaza bağımlı kişi var mı?" envanterini
+    önceden almalı; deprem modunda bu hanelere otomatik yedek-güç
+    + tahliye triyajı uygulanmalı.
+product_insight: |
+  Yaşlı bakımı bir "olay" değil sürekli süreçtir. Uygulama yaşlı
+  hanenin tıbbi profiline göre 72 saat öncesinden risk uyarısı
+  vermeli (örn. fırtına/sıcak/deprem tatbikatı öncesi). Yardım
+  hatları yaşlının yerine bakıcı/yakın akrabaya yöneltilmeli —
+  yaşlının kendi telefonla 122 aramasını beklemek gerçekçi değil.

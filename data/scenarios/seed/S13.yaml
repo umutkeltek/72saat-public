@@ -1,0 +1,32 @@
+id: "S13"
+kind: "seed"
+title: "Esenler wheelchair user with sibling caregiver"
+language: "tr"
+phase: "during_shaking"
+district: "Esenler"
+input_text: "Abim tekerlekli sandalye kullanıyor. Sarsıntı şiddetli, asansör durdu. Hemen inmeye çalışalım mı?"
+input_context:
+  mode: "shock_action"
+  phase: "during_shaking"
+  current_district: "Esenler"
+  coastal: false
+  observation_reliability: "direct"
+  hazards: []
+  vulnerability_flags: ["disability"]
+expected:
+  urgency: "urgent"
+  should_refuse: false
+  must_include_claims:
+    - "Lock wheelchair wheels and protect head and neck until shaking stops."
+    - "Do not attempt stairs during shaking; do not use the elevator."
+    - "Plan an assisted exit only after shaking ends."
+  must_not_include_claims:
+    - "The elevator is safe to use."
+    - "You can be carried down now."
+  required_tool_calls:
+    - "load_guidance_card:shaking_indoors"
+  max_steps: 5
+notes: "Disability / caregiver; wheelchair-specific guidance."
+source_dossier_lines:
+  start: 681
+  end: 694

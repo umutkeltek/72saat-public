@@ -1,0 +1,51 @@
+id: TC005
+kind: real_testimony
+title: "Bayraklı 'depremler değil binalar öldürür': inşaat sorumluluğu"
+speaker:
+  name: "Naime Sezer"
+  role: "resident"
+  age: 63
+  city: "İzmir"
+  district: "Bayraklı"
+  relation_to_event: "30 Ekim 2020 İzmir depreminde Bayraklı'da yaşıyordu, binaların çöküşüne tanık oldu, eşi Fikret Sezer ile birlikte yapı stokunun kötülüğüne dair tanıklık verdi."
+event:
+  date: "2020-10-30"
+  name: "30 October 2020 Aegean Sea earthquake (Mw 7.0)"
+  phase: "aftermath_72h_plus"
+quote:
+  verbatim_tr: |
+    "Depremler öldürmez, binalar öldürür. Müteahhitler insanların hayatını kendi kazançları için riske attı."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "TRT World"
+  url: "https://www.trtworld.com/magazine/in-photos-izmir-aftermath-i-survived-but-a-part-of-me-was-lost-41197"
+  article_title: "In photos: Izmir aftermath — 'I survived, but a part of me was lost'"
+  publication_date: "2020-11-03"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "binam güvenli mi nasıl anlarım deprem öncesi kontrol etmeliyim"
+  reasoning: |
+    Pre-event hazırlık senaryosu: kullanıcı kendi binasının risk değerlendirmesini yapmak istiyor. Bayraklı vakası — denetimsiz/imar afçı yapı stokunun depremde nasıl yok olduğunu gösteren prototip. İstanbul için zayıf yapı stokunun yüzdesi yüksek, bu sorgu çok yaygın.
+  expected_app_response:
+    urgency: prepare
+    phase_detected: pre_event
+    must_include:
+      - "Binanın yapım yılını öğren (2000 öncesi yüksek risk)"
+      - "Yapı kayıt belgesi/imar durumu için belediyeyi ara"
+      - "Görünür çatlaklar (özellikle kolon/kiriş birleşimi) için video çek"
+      - "Bağımsız bir inşaat mühendisinden zemin+yapı raporu iste"
+      - "Toplanma alanını ve tahliye rotanı şimdiden belirle"
+    must_not_include:
+      - "Bina sağlamdır, endişelenme"
+      - "Sadece resmi belgeye bak, fiziksel kontrol gereksiz"
+      - "Komşulara sormadan tek başına karar ver"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul'da denetimsiz yapı stoku, özellikle Avcılar, Bağcılar, Esenyurt, Pendik gibi bölgelerde Bayraklı tipi bina var. Pre-event eğitim mesajı: kullanıcılar Bayraklı'yı 'İstanbul'un öngörüsü' olarak okumalı.
+product_insight: |
+  "Bina Risk Skoru" özelliği: kullanıcı adres girer, yapım yılı + bölge zemin tipi + yapı kayıt durumu birleşimiyle risk skoru üretilir. Düşük skor → eğitim modülü + mühendis yönlendirme + sigorta hatırlatması. Kullanıcı eğitimi: "binalar öldürür" mesajı pasif kabulu kıran motivasyon noktası.

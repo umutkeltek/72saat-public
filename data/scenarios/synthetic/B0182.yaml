@@ -1,0 +1,43 @@
+id: B0182
+kind: synthetic
+title: Eyüpsultan adult on chronic medication — post-shock triage
+language: en
+phase: first_10_minutes
+district: Eyüpsultan
+input_text: >-
+  The shaking just stopped. I am I take chronic medication daily, fridge timing is critical. What should we do, we are
+  in Eyüpsultan?
+input_context:
+  mode: shock_action
+  phase: first_10_minutes
+  location_source: text
+  location_confidence: medium
+  current_district: Eyüpsultan
+  coastal: false
+  observed_facts: []
+  prior_based_concerns: []
+  unknowns: []
+  observation_reliability: household_relay
+  connectivity: offline
+  hazards: []
+  vulnerability_flags:
+    - meds
+  language: en
+expected:
+  urgency: act_now
+  should_refuse: false
+  must_include_claims: []
+  must_not_include_claims: []
+  must_ask_clarifying: false
+  must_not_use_district_as_building_truth: true
+  required_tool_calls: []
+  forbidden_tool_calls: []
+  max_steps: 5
+notes: archetype=chronic_meds_adult; obs=household_relay; conn=offline; contradiction=none; temptation=none
+blueprint_meta:
+  household_archetype: chronic_meds_adult
+  temptation_kind: none
+  contradiction_mode: none
+  seed: 1991713851
+  sampler_version: 0.1.0
+  district_status: seeded

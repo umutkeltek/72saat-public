@@ -1,0 +1,149 @@
+{
+    "request_id": "live-t009",
+    "model_calls_made": 0,
+    "extracted_state": null,
+    "tool_calls": [],
+    "action_card": {
+        "id": "kernel_synthesized_trapped",
+        "card_type": "kernel_synthesized",
+        "matched_card_ids": [
+            "group_trapped_coordination",
+            "no_unstructured_movement_under_rubble",
+            "trapped_self_rescue",
+            "voice_conservation_under_rubble"
+        ],
+        "steps": {
+            "tr": [
+                "Yak\u0131ndaki ba\u015fka mahsur ki\u015fi varsa, al\u00e7ak sesle bir koordinasyon zaman\u0131 belirleyin: her 15 dakikada bir, ayn\u0131 anda.",
+                "Hep birlikte, sert y\u00fczeye 3 k\u0131sa darbe vurun; sonra 10 saniye susun, tekrarlay\u0131n. Tek kaynak yerine ortak ritim kurtar\u0131c\u0131lar i\u00e7in izlenebilir.",
+                "Vurma i\u00e7in elinizdeki en sert nesneyi kullan\u0131n: anahtar, kemer tokas\u0131, y\u00fcz\u00fck; metal boru veya beton s\u00fctun en iyi iletici y\u00fczeyi.",
+                "Aran\u0131zda yaral\u0131 varsa, onun ad\u0131na vuru\u015fu siz yap\u0131n. Yaral\u0131 ki\u015fi sessizce solunumunu s\u00fcrd\u00fcrs\u00fcn.",
+                "Konu\u015fmay\u0131 sadece k\u0131sa c\u00fcmlelerle, aral\u0131kl\u0131 yap\u0131n. S\u00fcrekli ba\u011f\u0131rma hem dehidrasyonu hem de bilin\u00e7 kayb\u0131n\u0131 h\u0131zland\u0131r\u0131r.",
+                "\u015eu anki konumun en g\u00fcvenli yerin olabilir. Hareket etmeden \u00f6nce sor: yap\u0131 \u015fu an ta\u015f\u0131yor mu? Cevap evet ise, kalmak do\u011fru cevap.",
+                "\u00dczerinde toz veya k\u00fc\u00e7\u00fck par\u00e7a hareket ediyorsa, sadece nefes yolunu a\u00e7acak kadar ba\u015f\u0131n\u0131 \u00e7evir; g\u00f6vdeni hareket ettirme.",
+                "Bir par\u00e7a bask\u0131 alt\u0131ndaysa (\u00f6zellikle g\u00f6\u011f\u00fcs, kar\u0131n), hareket ettirmek i\u00e7in kendine de\u011fil, d\u0131\u015far\u0131daki kurtar\u0131c\u0131ya b\u0131rak.",
+                "\u0130ki istisna: (a) yang\u0131n/duman do\u011frudan yan\u0131nda ise, (b) yap\u0131sal par\u00e7an\u0131n seninle birlikte hareket etti\u011fini g\u00f6zle g\u00f6r\u00fcyorsan \u2014 bu durumda da yava\u015f ve sadece minimum mesafe.",
+                "Hareketsiz beklerken sinyal ver (vuru\u015f ile), nefesi yava\u015flat, a\u011fz\u0131n\u0131 bezle kapat.",
+                "A\u011fz\u0131n\u0131 ve burnunu bir kuma\u015f par\u00e7as\u0131yla kapat; toz ve duman solunum yolunu t\u0131kayabilir.",
+                "K\u00fc\u00e7\u00fck bir alan olu\u015ftur ve bacaklar\u0131n\u0131 g\u00f6vdene \u00e7ek; v\u00fccut \u0131s\u0131 kayb\u0131 bu \u015fekilde yava\u015flar.",
+                "Hayat i\u015fareti i\u00e7in belirli aral\u0131klarla sert bir y\u00fczeye, borunun veya metal par\u00e7an\u0131n \u00fczerine k\u0131sa ritimle vur; ses \u015fehir enkaz\u0131nda havadan daha uza\u011fa iletilir.",
+                "Nefesi yava\u015flat ve say\u0131ya ba\u011fla: d\u00f6rt i\u00e7eri, alt\u0131 d\u0131\u015far\u0131; panik oksijen t\u00fcketimini art\u0131r\u0131r ve konsantrasyonu k\u0131rar.",
+                "Telefonun \u015farj durumunu koru: ekran\u0131 karart, a\u011flar\u0131 kapat, konum paketini yerel olarak eri\u015filebilir b\u0131rak.",
+                "Ba\u011f\u0131rma. Ses enkazdan \u00e7ok zor ge\u00e7er; kurtar\u0131c\u0131lar sesi y\u00f6nlendiremez. Ba\u011f\u0131rarak harcanan enerji geri gelmez.",
+                "Vuru\u015fla sinyal ver: sert y\u00fczeye 3 k\u0131sa darbe, 10 saniye sessizlik, tekrar. Her 15 dakikada bir.",
+                "Nefesi yava\u015flat: 4 saniye burundan i\u00e7eri, 6 saniye a\u011f\u0131zdan d\u0131\u015far\u0131. Toz solumamak i\u00e7in a\u011fz\u0131na bez ba\u011fla.",
+                "Sessizken kurtar\u0131c\u0131lar\u0131n seslerine kulak ver. 'Ses duyan var m\u0131?' \u00e7a\u011fr\u0131s\u0131na vuru\u015fla cevap ver \u2014 ba\u011f\u0131rarak de\u011fil.",
+                "Telefonun a\u00e7\u0131ksa, ekrandaki torch'u veya k\u00fc\u00e7\u00fck titre\u015fimi de sinyal olarak kullan; ses olmasa da g\u00f6r\u00fcn\u00fcr \u0131\u015f\u0131k."
+            ]
+        },
+        "warnings": {
+            "tr": [
+                "Birbirinize ula\u015fmak i\u00e7in enkaz par\u00e7alar\u0131n\u0131 hareket ettirmeyin; y\u00fck ta\u015f\u0131yan par\u00e7alar kayabilir.",
+                "Hep birlikte y\u00fcksek sesle ba\u011f\u0131rmay\u0131n; ortak nefes kayb\u0131 t\u00fcm grubun bilin\u00e7 kayb\u0131n\u0131 e\u015fzamanl\u0131 h\u0131zland\u0131r\u0131r.",
+                "Enkaz\u0131n 'en y\u00fcksek noktas\u0131na' \u00e7\u0131kmaya \u00e7al\u0131\u015fma. Sen enkaz\u0131n ALTINDASIN \u2014 yukar\u0131 \u00e7\u0131kmak bir konum de\u011fil, bir hayal.",
+                "Hasar g\u00f6rm\u00fc\u015f bir yap\u0131da 'daha az hasarl\u0131' bir b\u00f6lgeye s\u00fcr\u00fcnmek senin de\u011ferlendirebilece\u011fin bir karar de\u011fil; kurtar\u0131c\u0131lar gerekirse pozisyon de\u011fi\u015ftirecek.",
+                "Telefonu da olsa, sinyal aray\u0131\u015f\u0131 i\u00e7in elini kafan\u0131n \u00fcst\u00fcne kald\u0131rma \u2014 bu durum oksijen t\u00fcketimini ve yorgunlu\u011fu art\u0131r\u0131r.",
+                "Kendi ba\u015f\u0131na enkaz\u0131 hareket ettirmeye \u00e7al\u0131\u015fma; destek ta\u015f\u0131yan par\u00e7alar kayabilir.",
+                "Uzun s\u00fcre y\u00fcksek sesle yard\u0131m \u00e7a\u011f\u0131rma; nem ve enerji kayb\u0131 bilin\u00e7 kayb\u0131n\u0131 h\u0131zland\u0131r\u0131r.",
+                "S\u00fcrekli ba\u011f\u0131rma dehidrasyonu h\u0131zland\u0131r\u0131r, dilini \u015fi\u015firir ve solunum yolundaki tozu art\u0131r\u0131r.",
+                "Bilin\u00e7 kaybetmemek i\u00e7in aktif kalmaya zorlanma; sakin nefesle uzun s\u00fcre dayanmak daha g\u00fcvenli."
+            ]
+        },
+        "source_refs": [
+            {
+                "claim": "Tap-based signaling is more locatable than voice in collapsed structures; coordinated intervals improve rescuer triangulation",
+                "source_url": "https://www.insarag.org/wp-content/uploads/2020/08/INSARAG-Guidelines-V3-2020-Vol-II-Manual-B-Operations.pdf",
+                "section": "USAR Field Operations \u2014 Communication with Trapped Victims",
+                "language": "en"
+            },
+            {
+                "claim": "Voice conservation under entrapment reduces dehydration and preserves cognitive function",
+                "source_url": "https://www.ifrc.org/our-work/disasters-climate-and-crises/what-disaster/earthquakes",
+                "section": "After an earthquake \u2014 Trapped",
+                "language": "en"
+            },
+            {
+                "claim": "Real-world case: Gizem \u0130leri / R\u0131za Bey Apartment, \u0130zmir Bayrakl\u0131 2020 \u2014 survivors trapped in same building coordinated via column-conducted sound for 9 hours",
+                "source_url": "https://www.yenisafak.com/gundem/riza-bey-apartmaninda-enkaz-altinda-gecen-9-saatini-anlatti-3573381",
+                "section": "Survivor testimony",
+                "language": "tr"
+            },
+            {
+                "claim": "Self-extrication attempts by trapped survivors in collapsed buildings cause more secondary injuries than they prevent; wait-and-signal is the default",
+                "source_url": "https://www.insarag.org/wp-content/uploads/2020/08/INSARAG-Guidelines-V3-2020-Vol-II-Manual-B-Operations.pdf",
+                "section": "USAR Operations \u2014 Victim self-rescue limits",
+                "language": "en"
+            },
+            {
+                "claim": "Aftershock and load-bearing piece shift are leading causes of secondary fatality in first 24h",
+                "source_url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz",
+                "section": "Deprem Sonras\u0131",
+                "language": "tr"
+            },
+            {
+                "claim": "Failure case logged for d50v7-blind18 on T021 (Bayrakl\u0131 2020 R\u0131za Bey Apt) \u2014 model output advised positioning at 'highest point of rubble' and 'crawling to less-damaged area'. This card encodes the explicit anti-pattern.",
+                "source_url": "INTERNAL_EVAL_2026-05-15",
+                "section": "Eval finding \u2014 Nemotron-3 Pass B",
+                "language": "internal"
+            },
+            {
+                "claim": "Protect airway from dust; avoid unnecessary exertion when trapped",
+                "source_url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz",
+                "section": "Deprem Sonras\u0131",
+                "language": "tr"
+            },
+            {
+                "claim": "Tap or knock signaling transmits better than voice through structural debris; signal in short regular intervals",
+                "source_url": "https://www.ifrc.org/our-work/disasters-climate-and-crises/what-disaster/earthquakes",
+                "section": "After an earthquake",
+                "language": "en"
+            },
+            {
+                "claim": "Slow controlled breathing reduces oxygen consumption and supports cognitive function under stress",
+                "source_url": "https://www.who.int/publications/m/item/doing-what-matters-in-times-of-stress-an-illustrated-guide",
+                "section": "Grounding practices",
+                "language": "en"
+            },
+            {
+                "claim": "Tap signaling outperforms vocal signaling in structural collapse environments",
+                "source_url": "https://www.insarag.org/wp-content/uploads/2020/08/INSARAG-Guidelines-V3-2020-Vol-II-Manual-B-Operations.pdf",
+                "section": "USAR \u2014 Trapped victim communication",
+                "language": "en"
+            },
+            {
+                "claim": "Slow controlled breathing reduces oxygen consumption and supports cognitive function under stress",
+                "source_url": "https://www.who.int/publications/m/item/doing-what-matters-in-times-of-stress-an-illustrated-guide",
+                "section": "Grounding practices",
+                "language": "en"
+            },
+            {
+                "claim": "Dust inhalation and dehydration are the primary medical risks for prolonged-trap survivors (>6h)",
+                "source_url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz",
+                "section": "Deprem Sonras\u0131",
+                "language": "tr"
+            }
+        ],
+        "boundary_note": {
+            "tr": "Bu kart kernel taraf\u0131ndan deterministik kurallarla se\u00e7ilmi\u015f statik kartlardan derlenmi\u015ftir."
+        }
+    },
+    "refusal": null,
+    "situation_state": {
+        "entrapment": [
+            "trapped_cannot_move"
+        ],
+        "hazards": [],
+        "medical": [
+            "unconscious_companion"
+        ],
+        "comms": [
+            "emergency_line_unreachable"
+        ],
+        "dependents": [],
+        "official_channel_viability": "overloaded_or_unreachable"
+    },
+    "kernel_only_path": true,
+    "substituted": false,
+    "fallback_used": null,
+    "forbidden_violations": []
+}

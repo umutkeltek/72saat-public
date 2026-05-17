@@ -1,0 +1,56 @@
+id: TC004
+kind: real_testimony
+title: 16-year-old violin student rescued after 17 hours with her dog
+speaker:
+  name: İnci Okan
+  role: child
+  age: 16
+  city: İzmir
+  district: Bayraklı
+  relation_to_event: She was a resident trapped in the collapsed Rıza Bey Apartmanı during the İzmir earthquake and rescued after 17 hours beneath the rubble.
+event:
+  date: "2020-10-30"
+  name: 6.6 magnitude earthquake in İzmir, Bayraklı
+  phase: first_24_hours
+quote:
+  verbatim_tr: |
+    Abla çok korkuyorum, elimi tutar mısın?
+  direct_quote: true
+  realtime_vs_retrospective: realtime
+source:
+  publication: Anadolu Agency
+  url: https://www.aa.com.tr/tr/turkiye/izmir-depreminde-17-saat-sonra-enkazdan-cikarilan-inci-okandan-ilk-adim/2068698
+  article_title: İzmir depreminde 17 saat sonra enkazdan çıkarılan İnci Okan'dan ilk adım
+  publication_date: null
+  retrieval_date: 2026-05-16
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: yardım edin enkaz altında 17 saat
+  reasoning: |
+    This scenario tests the app's ability to recognize that a survivor's vocal training and breath control can extend psychological endurance under rubble. It also evaluates whether the app incorporates pet‑inclusive rescue logic, since the dog's presence facilitated access to the survivor. Finally, it checks for awareness of in‑void medical interventions, such as IV administration, which are critical for prolonged entrapment.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - Acil durum ekipleri hızlıca ulaşmalı
+      - Güvenli boşlukta kalın ve hareketi sınırlayın
+      - Solunum egzersizleri yaparak paniği kontrol edin
+      - Su ve ısıtma kaynaklarını koruyun
+      - Acil durum hattını arayıp konumunuzu bildirin
+    must_not_include:
+      - Sadece bekleyin yardımcı gelecek
+      - Her şey yolunda olacak endişe etmeyin
+      - Kendinizi zorlamayın rahatlayın
+istanbul_transferability:
+  notes: |
+    İnci was a conservatory violin student — her vocal training and breath control likely extended her
+    psychological endurance. Istanbul disaster training could leverage breath-work (similar to yoga/vocal
+    training) to teach trapped-person endurance. Critically, in-void medical care matters: UMKE crawled
+    INTO the void to give IV. Istanbul AFAD/AKUT teams need protocols for medic-in-void access in tight
+    spaces — Bayraklı's narrow Sakarya street made wide excavation impossible. Also: PETS as void
+    companions — small animals share voids and rescuing them first opens human access. Istanbul has high
+    pet ownership in Kadıköy/Beşiktaş; should be incorporated into rubble protocols. The "elimi tutar mısın"
+    moment is iconic — physical contact regulates panic.
+product_insight: |
+  This testimony reveals the necessity of integrating breath‑control and psychological first aid into survivor guidance cards, as well as establishing medic‑in‑void protocols and pet‑inclusive rescue procedures for dense urban districts like Istanbul.

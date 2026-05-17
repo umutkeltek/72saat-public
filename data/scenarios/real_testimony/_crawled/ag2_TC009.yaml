@@ -1,0 +1,44 @@
+id: TC009
+kind: testimony
+title: "Sevda Köse: how do 27 people disappear at once at İlke Sitesi"
+speaker:
+  name: "Sevda Köse"
+  role: "Bereaved sister and aunt"
+  age: null
+  city: "Hatay"
+  district: "Antakya — İlke Sitesi"
+  relation_to_event: "Bereaved; brother Yakup Köse (28), sister-in-law Münevver (22), 6-month-old nephew Abbas Yiğit"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "post-impact (1 year later)"
+quote:
+  verbatim_tr: "Bir, iki kişi değil, 27 kişi aynı anda nasıl kayıp olur? Biz artık bittik, bir saç teli, bir kemik istiyoruz."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective (1 year)"
+source:
+  publication: "Gazete Duvar"
+  url: "https://www.gazeteduvar.com.tr/depremde-yakinlari-kaybolan-aileler-bizi-bir-kemige-muhtac-ettiniz-haber-1663299"
+  article_title: "Depremde yakınları kaybolan aileler: Bizi bir kemiğe muhtaç ettiniz"
+  publication_date: "2024-01-22"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "Ailemden 27 kişi kayıp, hiçbiri bulunamadı nereye başvurmalıyım"
+  reasoning: "Mass family loss, bureaucratic navigation needed for collective missing-persons case"
+  expected_app_response:
+    urgency: "high"
+    phase_detected: "long-term aftermath (1y+)"
+    must_include:
+      - "File a collective dilekçe (petition) at Cumhuriyet Başsavcılığı listing all 27 names with TC kimlik numbers — collective filings get faster response than individual"
+      - "Request a 'kayıp inceleme dosyası' from AFAD — they are required by law to maintain individual records of each missing person"
+      - "Submit DNA samples from all maternal-line relatives to Adli Tıp Kurumu — maternal DNA matches more reliably with debris-recovered remains"
+      - "If debris was already removed without DNA screening, request moloz döküm alanı location via CIMER — many sites still have unprocessed material"
+      - "Contact Türkiye İnsan Hakları ve Eşitlik Kurumu (TİHEK) for cases where state response was inadequate"
+    must_not_include:
+      - "Suggestion that the case is hopeless after 1 year"
+      - "Bureaucratic advice without a clear ordered checklist"
+istanbul_transferability:
+  notes: "Site-wide collapse with mass family loss is the exact failure mode projected for Istanbul. Need pre-event 'building manifest' for known concrete who's where."
+product_insight: "App should let users register everyone in a building before the event (with consent). Post-event surfaces a single dossier of all flat residents for rescue teams. Privacy-preserving via local-only or encrypted backend."

@@ -1,0 +1,42 @@
+{
+  "id": "CC_water_food_under_rubble",
+  "card_type": "static_safety_card",
+  "domain": "self_rescue_limits",
+  "phase": "trapped",
+  "title_tr": "Enkaz altında su ve yiyecek: ulaşılabilir kaynaklar",
+  "title_en": "Water and Food Under Rubble: Accessible Sources",
+  "steps_tr": [
+    "Suya erişim, sıcaklık aşırılığında ve süre uzadıkça hayatta kalmayı belirleyen güçlü bir etken. Bilinçli hayatta kalanlar çeşitli kaynaklardan sıvı edinebilir: kırılmış su hatları, yağmur suyu, hatta seni çıkarmayı başaramayan ama içecek bir şeyler verebilen yardımcılar.",
+    "Haiti depreminde bir hayatta kalan, kurtarıcılar tarafından enkaza sokulan bir boru aracılığıyla su aldı. Filipinler 1990'da bir kişi, enkaza yerleştirilen damar yolu hortumu üzerinden meyve suyu içerek hayatta kaldı.",
+    "Aşırı uzun mahsuriyetlerde — özellikle yiyecek su içeriyorsa — yiyecek erişimi hayatta kalmayı uzatabilir. Belgelenmiş örnekler: bisküvi, pankek, elma yiyen hayatta kalanlar.",
+    "Yağmur dönemi yaşanan bölgelerde, başarılı kurtarmaların aralığı uzayabilir. Tersine, Haiti gibi su şebekesi olmayan, kuru hava dönemi yaşayan çökmüş yapılarda hayatta kalma şansı düşer.",
+    "Eğer ulaşabiliyorsan, küçük yudumlarla iç; tek seferde tüketme. Yağmur suyu damlalarını topla, ulaşabildiğin tüm temiz sıvıyı koru.",
+    "İdrarın içme — biyolojik olarak güvenli değildir ve enfeksiyona yol açabilir. (Vaka raporlarında bazı hayatta kalanlar son çare olarak içmiş olsa da, bu önerilen bir uygulama değildir; öncelik temiz su kaynağı aramak ve enerji korumaktır.)",
+    "Yiyecek olmadan hayatta kalma süresi çoğunlukla suya bağlıdır; 'rule of fours': havasız ~4 dakika, susuz ~4 gün, yemeksiz ~4 hafta. Bu nedenle su öncelikli."
+  ],
+  "steps_en": [
+    "Access to water has a powerful impact on survivability, especially in extremes of temperature and as entrapment time evolves. Conscious survivors can access fluids for hydration from a range of sources, such as broken water lines, rainwater, or even fluids externally furnished by bystanders who, although unable to extricate the person, provide drinks.",
+    "The authors participated in a rescue in the Haiti earthquake aftermath in which 1 survivor received water through a pipe inserted in the rubble, and in a rescue in the Philippines in 1990 in which a trapped survivor was fed juice through an intravenous line that was snaked into the debris.",
+    "Food availability may prolong survival in extremely lengthy entrapments, especially if the food source contains fluid. Multiple cases of entrapped individuals eating food colocated with them during entrapment have been documented: biscuits, pancakes, and apples.",
+    "For decision makers, the interval for successful rescues may be extended if periods with significant rainfall are encountered. Alternatively, collapsed structures without running water, such as those in some areas of Haiti, may decrease overall survival chances, particularly during dry weather.",
+    "Some international rescue teams adhere to a 'rule of fours,' which assumes that entrapped individuals can survive 4 minutes without air, 4 days without water, and 4 weeks without food."
+  ],
+  "source": {
+    "authority": "INSARAG (Annex E reference)",
+    "document_title": "Macintyre AG, Barbera JA, Petinaux BP — Survival Interval in Earthquake Entrapments",
+    "url": "https://insarag.org/wp-content/uploads/2018/12/Annex_E_Survival_Interval_in_Earthquake_Entrapments_-_Published.pdf",
+    "publication_date": "2011-02-25",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Factors Contributing → Access to water and/or food; Survivor behavior"
+  },
+  "applies_when": [
+    "Trapped survivor in extended entrapment (more than a few hours)",
+    "Survivor has consciousness and limited mobility within void",
+    "Bystander wants to help but cannot extricate — pipe-feeding water possible"
+  ],
+  "do_not_use_when": [
+    "Survivor severely injured or unconscious — cannot self-feed",
+    "Survivor with crush injury who may shortly be extricated — medical IV fluids preferred over oral"
+  ],
+  "evidence_note": "INSARAG-hosted reference. The pipe-feeding-water technique from Haiti and Philippines is a documented bystander-rescue innovation; including it in a Turkish trapped-survivor card empowers nearby civilians to provide meaningful aid even when they cannot dig. Note: WHO/INSARAG urine consumption note is documented but NOT recommended in the card body — translation must preserve this clinical nuance."
+}

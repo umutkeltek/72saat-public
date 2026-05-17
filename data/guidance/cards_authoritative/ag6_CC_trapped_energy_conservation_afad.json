@@ -1,0 +1,42 @@
+{
+  "id": "CC_trapped_energy_conservation_afad",
+  "card_type": "static_safety_card",
+  "domain": "voice_conservation",
+  "phase": "trapped",
+  "title_tr": "Enkaz altındaysanız: Enerjinizi koruyun",
+  "title_en": "If trapped under rubble: conserve your energy",
+  "steps_tr": [
+    "Paniklemeden durumunuzu kontrol edin.",
+    "Hareket kabiliyetiniz kısıtlanmışsa çıkış için hayatınızı riske atacak hareketlere kalkışmayın.",
+    "Enerjinizi en tasarruflu şekilde kullanmak için hareketlerinizi kontrol altında tutun.",
+    "Sesinizi kullanabiliyorsanız kurtarma ekiplerinin seslerini duymaya ve onlara seslenmeye çalışınız. Ancak enerjinizi kontrollü kullanın.",
+    "El ve ayaklarınızı kullanabiliyorsanız su, kalorifer, gaz tesisatlarına, zemine vurmak suretiyle varlığınızı duyurmaya çalışın.",
+    "Biliniz ki kurtarma ekipleri en kısa zamanda size ulaşmak için çaba gösterecektir."
+  ],
+  "steps_en": [
+    "Do not panic; assess your situation.",
+    "If your ability to move is restricted, do not attempt actions to escape that would risk your life.",
+    "Keep your movements under control in order to use your energy in the most efficient way.",
+    "If you can use your voice, listen for rescue teams and try to call out to them — but use your energy in a controlled way.",
+    "If you can use your hands and feet, tap on water, heating or gas pipes or on the floor to make your presence known.",
+    "Know that rescue teams will do their utmost to reach you as soon as possible."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "AFADEM - Deprem (Eğitim ve Bilgilendirme Sayfası)",
+    "url": "https://www.afad.gov.tr/afadem/deprem",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Yıkıntı altında mahsur kaldıysanız"
+  },
+  "applies_when": [
+    "user is trapped under rubble",
+    "rescue may take hours or days",
+    "limited air and water available"
+  ],
+  "do_not_use_when": [
+    "user is uninjured and on open ground",
+    "immediate fire or gas leak risk requiring movement"
+  ],
+  "evidence_note": "Verbatim from AFAD AFADEM (official disaster education library). Doctrine: controlled, intermittent signaling — not continuous shouting. Listening for rescuers and pacing voice use is explicit policy, designed for hours-to-days survival windows."
+}

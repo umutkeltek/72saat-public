@@ -1,0 +1,37 @@
+{
+  "id": "CC_insarag_quiet_signal",
+  "card_type": "static_safety_card",
+  "domain": "trapped_signaling",
+  "phase": "trapped",
+  "title_tr": "INSARAG sessizlik sinyallerini tanı: dinleme aralıklarında vur",
+  "title_en": "Recognize INSARAG Emergency Signals: Tap During the Quiet",
+  "steps_tr": [
+    "Üç saniye süren tek uzun korna sesi: 'Operasyonları Durdur — Sessizlik'. Bu, kurtarma ekibinin enkaz altındaki yaşam belirtisini dinlediği andır.",
+    "Uzun korna sesini duyduğunda elindeki sert cisimle ya da düdüğünle hemen üç kez ardarda binanın sert bir kısmına vur ve dinlenmek için ara ver; tekrar et.",
+    "Bir saniye süren üç kısa korna sesi: 'Tahliye'. Bu sinyal kurtarma ekiplerinin uzaklaşmasını ister, kendin için bir tehlike işareti değildir; sinyal vermeye devam et.",
+    "Bir uzun + bir kısa korna sesi: 'Operasyonlara Devam'. Ekip yeniden çalışıyor demektir; sessizlik dönemlerinde sinyal vermeyi sürdür."
+  ],
+  "steps_en": [
+    "Cease Operations — Quiet: one long signal, three seconds long. (Air horns or other appropriate hailing devices are used.)",
+    "Evacuate: three short signals, one second each — repeatedly until site is cleared.",
+    "Resume Operations: one long signal + one short signal.",
+    "Emergency signals should be universal for all USAR Teams. Signals must be clear and concise. Team members are required to immediately respond to all emergency signals."
+  ],
+  "source": {
+    "authority": "INSARAG",
+    "document_title": "INSARAG Guidelines — Volume III, Annex B.26: USAR Team Marking System and Signalling (UN OCHA / INSARAG)",
+    "url": "https://insarag.org/wp-content/uploads/2022/05/INSARAG-Guidelines_Vol-III_Annex-B26_USAR-Team-Marking-System-and-Signalling_200403.docx",
+    "publication_date": "2020-04-03",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "INSARAG Signalling — Emergency signals (air horn signals)"
+  },
+  "applies_when": [
+    "Trapped survivor hears air horns or whistles from rescue teams",
+    "International USAR teams (any nationality) are on scene"
+  ],
+  "do_not_use_when": [
+    "No rescue teams nearby (use standard 'three times every few minutes' tapping instead)",
+    "Air-horn signal cannot be heard — fall back to continuous interval tapping"
+  ],
+  "evidence_note": "INSARAG (UN OCHA) emergency air-horn signals are the global standard for all USAR teams worldwide. The 'Cease Operations — Quiet' single long three-second signal exists specifically to create the silence in which technical search devices and human ears can detect victim taps. The Turkish trapped-survivor knowledge gap centers exactly here: knowing what 'one long blast' means converts a passive survivor into a coordinated one."
+}

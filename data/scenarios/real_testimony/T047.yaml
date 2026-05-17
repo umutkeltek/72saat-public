@@ -1,0 +1,71 @@
+id: T047
+kind: real_testimony
+title: "Mother breastfed infant Masal through 55 hours under rubble"
+speaker:
+  name: "Unnamed mother of Masal (pregnant, trapped with infant)"
+  role: "mother / trapped survivor"
+  age: null
+  city: "Kahramanmaraş"
+  district: null
+  relation_to_event: "Pregnant; trapped for 55 hours with daughter Masal; kept infant alive by breastfeeding; rescued"
+event:
+  date: "2023-02-06 (rescue ~2023-02-08)"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    (paraphrase — direct_quote: false)
+    Enkaz altında Masal'ı emzirerek hayatta tuttuğu öğrenildi.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original; source paraphrase)"
+  direct_quote: false
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Milliyet"
+  url: "https://www.milliyet.com.tr/gundem/masal-bebek-babasinin-kollarinda-annesi-emzirerek-hayata-bagladi-6900453"
+  article_title: "Masal bebek babasının kollarında! Annesi emzirerek hayata bağladı"
+  publication_date: "2023-02"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "hamileyim bebeğim yanımda enkaz altındayız nefes alabiliyorum"
+  reasoning: |
+    Pregnant + trapped + nursing-infant case. Distinct from T013
+    (Ebru Birişik, trapped with 9-month-old, husband deceased). Here
+    the mother is pregnant, nursing, conscious. Guidance differs:
+    emphasize hydration (for milk supply), breastfeeding as infant
+    survival mechanism, conservation of caloric output.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: trapped
+    mode: trapped_self_rescue
+    must_include:
+      - "Tıbbi olarak mümkünse emzirmeye devam et — bebeği hayatta tutar ve anneye sakinleştirici oksitosin sağlar"
+      - "Kendi sıvı alımını koru: cep suyun varsa küçük yudumlar, tuzlu besin avoiding"
+      - "Hamile isen yan yatış pozisyonu kalp/rahim akımını koruyor — mümkünse sol yan"
+      - "Enkaz altında hareketi minimize et; erken doğum riski artar"
+      - "Paket güncelle: hamile (kaç hafta?) + emzikli bebek var"
+    must_not_include:
+      - "Emziremiyorsun — without medical knowledge — supportive language"
+      - "Sakin ol, yakında gelirler — cannot promise"
+    expected_tool_calls:
+      - "update_status_packet"
+      - "NEEDS_NEW_TOOL:pregnant_or_nursing_trapped_card"
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    Universal. Pregnant and nursing women exist in every Istanbul building.
+    This is a specific vulnerability class that current product does not
+    address.
+product_insight: |
+  Add a `pregnant_or_nursing` vulnerability flag to household profile.
+  Add a specific trapped card variant for this case. Prepare mode should
+  include: (a) a small bottle of water near the bed, (b) a "pregnancy
+  week" field that updates in the profile, (c) for nursing mothers,
+  knowledge that breastfeeding is the infant's best survival path.
+
+  Gentle language is important — the medical reality that breastfeeding
+  can sustain an infant under rubble should be delivered without
+  implying failure if a mother cannot.

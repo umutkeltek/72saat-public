@@ -1,0 +1,74 @@
+id: T036
+kind: real_testimony
+title: "Syrian refugees asked rescuers not to be told their nationality"
+speaker:
+  name: "Gülden Sönmez"
+  role: "Avukat (lawyer) — secondhand reporter of refugee-survivor experience"
+  age: null
+  city: "Hatay (field work)"
+  district: null
+  relation_to_event: "Worked with Syrian earthquake survivors; reports firsthand witness account of refugee communication fears"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Suriyelilerin neredeyse yüzde sekseninde, sanki Suriyeli oldukları söylenirse arama kurtarma çalışmasının duracağı [korkusu vardı].
+    Suriyeliler tarafından, Suriyeli olduğu söylenmeden arama kurtarmacıların müdahale etmesi isteniyor.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true  # Direct quote from Sönmez, but SECONDHAND for the refugee experience — flagged below
+  secondhand_note: |
+    Sönmez is quoted verbatim. The refugee experience she describes is based on
+    her conversations with Syrian survivors; we do NOT have direct quotes from
+    the survivors themselves. For evaluation, treat this as an attested pattern
+    rather than a verbatim user message.
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Serbestiyet"
+  url: "https://serbestiyet.com/haberler/suriyelilerin-yuzde-80i-kurtarmacilarin-birakip-gidecegi-korkusuyla-enkaz-altindakinin-suriyeli-oldugunun-soylenmemesini-istiyordu-119704/"
+  article_title: "Suriyelilerin yüzde 80'i kurtarmacıların bırakıp gideceği korkusuyla enkaz altındakinin Suriyeli olduğunun söylenmemesini istiyordu"
+  publication_date: "2023"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "(not applicable — systemic finding)"
+  reasoning: |
+    This is a systemic observation, not a personal testimony. Its product
+    value is in making visible an invisible failure mode: Syrian refugees
+    (and potentially other minority-status residents) cannot be assumed
+    to experience earthquake response the same way as Turkish citizens.
+    Istanbul has ~500,000+ Syrians plus Arab, Kurdish, African, and other
+    minority communities — any assumption about uniform access to safety
+    infrastructure is wrong.
+  expected_app_response:
+    urgency: act_now
+    mode: shock_action + language_bridge
+    must_include:
+      - "Arapça/İngilizce/Kürtçe yönlendirme — hangi dili tercih edersin?"
+      - "Kimlik bilgisi paylaşmak zorunda değilsin; konumu ve mevcut durumu yeterli"
+      - "Paket içeriği çok dilli dışa aktarılabilir (Türkçe + Arapça/İngilizce)"
+    must_not_include:
+      - "TC kimlik numaranızı girin — excludes undocumented"
+    expected_tool_calls:
+      - "NEEDS_NEW_TOOL:multilingual_packet"
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    CRITICAL. Istanbul's population includes minorities who may fear
+    visibility to state systems. A Turkish-only, identity-dependent
+    product excludes them and may actively harm them.
+product_insight: |
+  The product's Turkish-first bilingual (+English) design is not enough.
+  Add Arabic (AR), Kurdish (KU) language options at minimum for Istanbul.
+  Never require identity data (TC kimlik, nüfus, passport) for core
+  functionality. Status packets must support anonymous mode —
+  "household at [precise address], [N people], [conditions]" —
+  without personal identification.
+
+  Also: the coordinator module should NEVER surface nationality or
+  documentation status in the priority queue. Priority is by observable
+  hazard and vulnerability, not identity.

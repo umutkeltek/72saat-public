@@ -1,0 +1,39 @@
+{
+  "id": "CC_reunification_meeting_kizilay",
+  "card_type": "static_safety_card",
+  "domain": "reunification",
+  "phase": "first_24_hours",
+  "title_tr": "Aile buluşma noktası ve bölge dışı irtibat",
+  "title_en": "Family meeting point and out-of-region contact",
+  "steps_tr": [
+    "Evin içinde ve dışında tekrar buluşma yerleri belirleyin.",
+    "Afet anında bir arada değilsek; evimizin içinde, evimiz ve mahallemizin dışında ailemizle buluşabileceğimiz buluşma yerleri belirlenmelidir.",
+    "Bölge ve başkent dışında bağlantı kuracağınız kişileri ve telefon numaralarını belirleyin.",
+    "Önemli evraklarınızın, adreslerin ve telefon numaralarının bir kopyası bölge dışı bağlantı kişisinde bulunmalıdır.",
+    "Bir afet ve acil durumda eve ulaşılamayacak durumlar için aile bireyleri ile iletişimin nasıl sağlanacağı, alternatif buluşma yerleri ve bireylerin ulaşabileceği bölge dışı bağlantı kişisi belirlenmelidir."
+  ],
+  "steps_en": [
+    "Set meeting points both inside and outside the home.",
+    "If you are not together at the moment of the disaster, agree in advance on places to reunite inside the home, outside the home, and outside the neighbourhood.",
+    "Identify a contact person and phone numbers outside your region and outside the capital.",
+    "Keep a copy of important documents, addresses and phone numbers with your out-of-region contact.",
+    "Define in advance how family members will communicate when home is unreachable, plus alternative meeting points and the out-of-region contact every member can call."
+  ],
+  "source": {
+    "authority": "Kızılay",
+    "document_title": "Afette İlk 72 Saat — Aile",
+    "url": "https://afetyonetimi.kizilay.org.tr/tr/afette-ilk-72-saat/aile.html",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Aile Afet Planı / Buluşma Yerleri / Bölge Dışı İrtibat"
+  },
+  "applies_when": [
+    "family members separated at time of disaster",
+    "local communication infrastructure down",
+    "before-disaster planning phase"
+  ],
+  "do_not_use_when": [
+    "active rescue in progress and movement to meeting point is itself unsafe"
+  ],
+  "evidence_note": "Türk Kızılay Afet Yönetimi official 'First 72 Hours' family plan. The out-of-region contact is the canonical workaround when local 112 / cellular network is congested in the impact zone but reachable from outside. Cross-referenced on AFAD's pre-earthquake measures page."
+}

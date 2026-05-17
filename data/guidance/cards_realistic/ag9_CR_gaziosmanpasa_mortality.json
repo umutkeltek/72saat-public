@@ -1,0 +1,116 @@
+{
+  "id": "CR_gaziosmanpasa_mortality",
+  "card_type": "realistic_context_card",
+  "domain": "district_risk",
+  "phase": "prepare",
+  "scope": "district:Gaziosmanpaşa",
+  "title_tr": "Gaziosmanpaşa: konutların 2/3'ü 1999 öncesi, 140 ölü tahmin",
+  "title_en": "Gaziosmanpaşa: 2/3 of housing is pre-1999, 140 deaths projected",
+  "headline_claim_tr": "Gaziosmanpaşa'da 263.602 bağımsız bölümün yaklaşık üçte ikisi 1999 öncesi inşa; Mw 7.5 senaryosu 140 ölü, 532 yıkık bina, 13.963 evsiz öngörür.",
+  "headline_claim_en": "About 2/3 of Gaziosmanpaşa's 263,602 housing units are pre-1999; the Mw 7.5 scenario forecasts 140 deaths, 532 collapsed buildings, 13,963 displaced.",
+  "supporting_data": [
+    {
+      "metric": "1999 öncesi konut oranı",
+      "value": "~67",
+      "unit": "% (263.602 bağımsız bölümün ~2/3'ü)",
+      "scope": "Gaziosmanpaşa",
+      "year": "2023",
+      "source_url": "https://www.aa.com.tr/tr/gundem/istanbulda-ilce-bazli-kentsel-donusum-calismalari-farkli-asamalarda-suruyor/2975965",
+      "source_section": "Çevre Şehircilik ilçe açıklaması"
+    },
+    {
+      "metric": "Tahmini can kaybı (gece)",
+      "value": "140",
+      "unit": "kişi",
+      "scope": "Gaziosmanpaşa",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-gaziosmanpasa-666ad5b993eca.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Hastane gerektiren yaralı",
+      "value": "418",
+      "unit": "kişi",
+      "scope": "Gaziosmanpaşa",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-gaziosmanpasa-666ad5b993eca.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Çok ağır + ağır hasarlı bina",
+      "value": "532",
+      "unit": "adet (129 + 403)",
+      "scope": "Gaziosmanpaşa",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-gaziosmanpasa-666ad5b993eca.pdf",
+      "source_section": "Tablo 5-1 TOPLAM"
+    },
+    {
+      "metric": "Toplam bina",
+      "value": "29283",
+      "unit": "adet",
+      "scope": "Gaziosmanpaşa",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-gaziosmanpasa-666ad5b993eca.pdf",
+      "source_section": "Bölüm 6"
+    },
+    {
+      "metric": "İlçe nüfusu",
+      "value": "491962",
+      "unit": "kişi",
+      "scope": "Gaziosmanpaşa",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-gaziosmanpasa-666ad5b993eca.pdf",
+      "source_section": "Bölüm 3.3"
+    },
+    {
+      "metric": "Geçici barınma ihtiyacı",
+      "value": "13963",
+      "unit": "kişi",
+      "scope": "Gaziosmanpaşa",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-gaziosmanpasa-666ad5b993eca.pdf",
+      "source_section": "Tablo 5-4 TOPLAM"
+    },
+    {
+      "metric": "Kentsel dönüşümde tamamlanan konut",
+      "value": "5502",
+      "unit": "konut",
+      "scope": "Gaziosmanpaşa",
+      "year": "2023",
+      "source_url": "https://www.aa.com.tr/tr/gundem/istanbulda-ilce-bazli-kentsel-donusum-calismalari-farkli-asamalarda-suruyor/2975965",
+      "source_section": "Çevre Şehircilik tamamlanan kentsel dönüşüm sayısı"
+    }
+  ],
+  "body_tr": [
+    "Gaziosmanpaşa'da 263.602 bağımsız bölümün ~175 bini 1999 öncesi yapıda — kentsel dönüşümde tamamlanan 5.502 konut tüm stoğun sadece %2'sini değiştirir.",
+    "Senaryo: 532 bina onarılamaz + 2.276 bina orta hasar. İlçenin %9.6'sı (2.808 bina) ya yıkılır ya da içine girilemez.",
+    "Anadolu fay merkezine yakın değil ama yoğun konut + zayıf yapı kalitesi nedeniyle ölü/100k oranı 28 — Sultangazi'nin 2.7 katı.",
+    "13.963 kişi geçici barınma kuyruğunda; ilçe sınırları içinde park ve açık alan rezervi sınırlı, Sarıyer/Kâğıthane'ye taşma olasılığı var."
+  ],
+  "body_en": [
+    "Of Gaziosmanpaşa's 263,602 housing units, ~175,000 are pre-1999 — the 5,502 units completed via urban renewal cover just 2% of the total.",
+    "Scenario: 532 buildings beyond repair + 2,276 with moderate damage. 9.6% of the district (2,808 buildings) is either collapsed or uninhabitable.",
+    "Not close to the fault but dense housing + weak quality yields a mortality rate of 28 per 100,000 — 2.7x Sultangazi's.",
+    "13,963 in shelter queue; park and open-space reserves are limited, with likely overflow into Sarıyer/Kâğıthane."
+  ],
+  "actionable_implication_tr": "Apartmanın kentsel dönüşüm başvurusu yoksa bu yıl başlat — komşularla bir karar alıp dilekçe versen yıkım onayına 6-12 ay içinde ulaşırsın.",
+  "actionable_implication_en": "If your building has no urban-renewal application, start one this year — a collective decision and petition can reach a demolition approval in 6-12 months.",
+  "framing_warning": "Mw 7.5 median; high uncertainty given the volume of legalized informal stock.",
+  "source_refs": [
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "İstanbul İli Gaziosmanpaşa İlçesi Olası Deprem Kayıp Tahminleri Kitapçığı",
+      "url": "https://depremzemin.ibb.istanbul/uploads/prefix-gaziosmanpasa-666ad5b993eca.pdf",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "Çevre Şehircilik ve İklim Değişikliği Bakanlığı",
+      "document_title": "İstanbul ilçe bazlı kentsel dönüşüm açıklaması (Gaziosmanpaşa)",
+      "url": "https://www.aa.com.tr/tr/gundem/istanbulda-ilce-bazli-kentsel-donusum-calismalari-farkli-asamalarda-suruyor/2975965",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

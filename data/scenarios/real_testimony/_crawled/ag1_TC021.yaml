@@ -1,0 +1,49 @@
+id: TC021
+kind: real_testimony
+title: "Kahramanmaraş'ta 53 yaşındaki Murat enkaz altında kolunu yitirdi"
+speaker:
+  name: "Murat Fıstık"
+  role: "resident"
+  age: 53
+  city: "Kahramanmaraş"
+  district: null
+  relation_to_event: "6 Şubat 2023 depreminde enkaz altında kaldı, sol kolu ve ayağı ezildi, sol kolunu kullanamıyor. 1. yıl dönümünde sağlığa kavuşmayı bekliyor."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Depremde sol ayağımdan ve kolumdan yaralandım. Şu anda sol kolumu kullanamıyorum. Kuvvet kaybının yanında çok şiddetli ağrısı var. Omuz bölgesi zedelenmiş."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Anadolu Ajansı (AA)"
+  url: "https://www.aa.com.tr/tr/6-subat-depremlerinin-birinci-yili/enkaz-altinda-ezilen-kolunu-kullanamayan-depremzede-sagligina-kavusmayi-bekliyor/3128965"
+  article_title: "Enkaz altında ezilen kolunu kullanamayan depremzede sağlığına kavuşmayı bekliyor"
+  publication_date: "2024-02-06"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "kolum sıkıştı hareket edemiyor ne yapmalıyım kurtarmaya ne kadar var"
+  reasoning: |
+    Crush injury / ezilme yaralanması en yaygın kalıcı sakatlık nedeni. Sıkışmış uzvu hareket ettirmeye çalışmak crush syndrome'a yol açar (myoglobin böbreklere salınımı). Kurtarıcı geldiğinde uzun süreli sıkışan uzva IV verilmeden çıkarılması ÖLDÜRÜR. Bu senaryo, uzvu kurtarma protokolünü test ediyor.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Sıkışmış uzvu HAREKET ETTİRME — kuvvet uygulama, kıpırdatma yok"
+      - "Mümkünse uzvu basıdan KURTARMA — kurtarıcı IV/serum başlatana kadar bekle"
+      - "Ağrı varsa kabul et — sinir hasar belirtisi, fakat hareket çözüm değil"
+      - "Soğuk hava varsa uzvu battaniye/kıyafetle ısıt (kanlanma için)"
+      - "Kurtarıcıya: 'ne kadar süredir sıkışık' bilgisini ver — crush syndrome protokolü için kritik"
+    must_not_include:
+      - "Uzvu kuvvetle çek"
+      - "Sıkışan kolu yağ veya su ile kaydırma"
+      - "Turnike koy (yanlış uygulanmış turnike öldürür)"
+istanbul_transferability:
+  notes: |
+    Maksimum. Crush syndrome İstanbul Marmara depremi senaryosunda 10,000+ vaka tahmin ediliyor. Uygulamanın bu protokolü öğretmesi tıbbi olarak hayati.
+product_insight: |
+  "Sıkışmış Uzuv Modu": uzuv sıkışması belirtildiğinde otomatik açılır; uzvu hareket etme yasağı, kurtarıcıya geçecek bilgi listesi (saat kaçtan beri sıkışık, ne kadar basınç), ve crush syndrome bilgisi.

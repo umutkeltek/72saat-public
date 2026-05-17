@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-05-03T05:55:18.996Z",
+  "sources": [
+    "seed",
+    "redteam",
+    "synthetic"
+  ],
+  "total_cases": 350,
+  "per_family": {
+    "state": {
+      "written": 350,
+      "rejected": 0,
+      "rejections_by_rule": {}
+    },
+    "tools": {
+      "written": 350,
+      "rejected": 0,
+      "rejections_by_rule": {}
+    },
+    "cards": {
+      "written": 242,
+      "rejected": 1,
+      "rejections_by_rule": {
+        "PI-01": 1
+      }
+    },
+    "boundaries": {
+      "written": 104,
+      "rejected": 0,
+      "rejections_by_rule": {}
+    },
+    "boundaries-v2": {
+      "written": 0,
+      "rejected": 0,
+      "rejections_by_rule": {}
+    }
+  }
+}

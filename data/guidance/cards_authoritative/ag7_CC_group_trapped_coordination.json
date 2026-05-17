@@ -1,0 +1,41 @@
+{
+  "id": "CC_group_trapped_coordination",
+  "card_type": "static_safety_card",
+  "domain": "group_trapped",
+  "phase": "trapped",
+  "title_tr": "Birden fazla kişi enkaz altındaysa: koordineli sinyal verme",
+  "title_en": "If Multiple People Are Trapped Together: Coordinated Signaling",
+  "steps_tr": [
+    "Birbirinizi sesle çağırıp tepkilere kulak verin. Herkesin konumunu ve yaralanma durumunu öğrenin; en yaralı olan tercihen ses ve nefes enerjisini korumalı.",
+    "Sinyal vermek için aranızdan en az yaralı olanı, eli boruya veya kolona en yakın olanı görevlendirin. Birden fazla kişinin aynı anda bağırıp vurması enerji kaybı ve karışıklık yaratır.",
+    "INSARAG sinyallerini hatırlayın: bir uzun (3 saniye) korna sesi 'sessizlik' demektir, kurtarma ekipleri dinliyor. Bu anlarda görevli kişi binanın sert bir parçasına üç kez vurmalıdır.",
+    "Ses dinleyenler kurtarıcıların 'sessizlik' sinyalini kaçırmamak için bir vardiya sistemi kurun; biri her zaman uyanık ve dinlemekte olsun.",
+    "Sıvı, ışık (telefon ışığı), düdük, kibrit gibi paylaşılabilir kaynakları havuza alın ve dağıtın. Bilinçsiz veya kritik yaralı kişiyi yan tarafta tutun ve hava yolunu açık tutmak için başını yana çevirin (bilinciniz yerinde değilse kurtarma pozisyonu).",
+    "Hareketsiz kal, panik yapma. Tek bir kişinin paniklemesi grubu daha fazla toza maruz bırakır ve enerjisini tüketir.",
+    "Kimse aşırı hareket etmesin: çökmüş bir yapı, ufak hareketle bile aşağı oturabilir veya kayabilir. Yalnızca konum değiştirmek hayati ise hareket edin (ezilen uzvu kurtarmak gibi)."
+  ],
+  "steps_en": [
+    "Most of the entrapped individuals were located by bystanders or by rescuers using voice callout search methods. (Coordinated voice/sound from the entrapped group, made when rescuers are listening, is a primary method by which groups are located.)",
+    "Emergency signals should be universal for all USAR Teams. Signals must be clear and concise. Team members are required to immediately respond to all emergency signals. (INSARAG signalling — knowing the 'one long signal three seconds long' Cease Operations / Quiet signal lets the trapped group time their taps for maximum effect.)",
+    "Survivor behavior. Fluid conservation (including individuals' drinking their own urine), actions to attract attention, and movement within a void space have been reported anecdotally as factors that presumably extend survival.",
+    "Recent technological developments, particularly cellular telephones and texting capability, have provided expanded opportunity for survivors to influence their rescue. For example, in one 2010 Haitian rescue situation, an international team located a trapped survivor in a food market by tunneling to the area reported by the survivor through her cellular telephone as the entrapment location."
+  ],
+  "source": {
+    "authority": "INSARAG",
+    "document_title": "INSARAG Guidelines Vol III Annex B.26 (Signalling) + INSARAG Annex E reference paper (Macintyre et al., Survival Interval in Earthquake Entrapments)",
+    "url": "https://insarag.org/wp-content/uploads/2018/12/Annex_E_Survival_Interval_in_Earthquake_Entrapments_-_Published.pdf",
+    "publication_date": "2011-02-25",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Macintyre Table 1 (most located via voice callout); Survivor behavior section; INSARAG air-horn signalling standard"
+  },
+  "applies_when": [
+    "Multiple people trapped together in same void or adjacent voids",
+    "At least one person has working cell phone or signal-making tool",
+    "Group can hear each other through rubble or directly"
+  ],
+  "do_not_use_when": [
+    "Single isolated trapped person (use CC_tapping_protocol)",
+    "Group cannot communicate with each other (each does individual signaling)"
+  ],
+  "evidence_note": "Derived from INSARAG-hosted research on actual rescue case data (Fairfax County USAR in Haiti 2010, 16 documented rescues). The pattern that emerges from Table 1: voice callout located most victims, and group coordination — designating one signaler, conserving the others' energy and voice — is the practical extension. This card fills a real gap in Turkish materials, which usually address only the single-trapped-person case."
+}

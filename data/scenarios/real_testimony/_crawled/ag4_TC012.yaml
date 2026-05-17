@@ -1,0 +1,49 @@
+id: TC012
+kind: real_testimony
+title: "İtfaiyeci olarak görevdeydi: iki bacağını kaybetti, 22 yaşında yürümeyi öğrendi"
+speaker:
+  name: "Ufuk Koçak"
+  role: "firefighter_life_coach"
+  age: 21
+  city: "Kocaeli"
+  district: "(itfaiye karakolu, görev sırasında)"
+  relation_to_event: "17 Ağustos 1999 gecesi itfaiyeci olarak görevdeydi; deprem sırasında iki bacağını da kaybetti; kurtarma operasyonlarına bacaksız katıldı; 22 yaşında yeniden yürümeyi öğrendi."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "22 yaşımda yeniden yürümeyi öğrendim."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar (Kelebek)"
+  url: "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/1999-marmara-depremini-yasayanlar-o-gunleri-anlatti-ve-6-subat-depremzedelerine-seslendi-sizi-en-iyi-biz-anlariz-42221829"
+  article_title: "1999 Marmara depremini yaşayanlar o günleri anlattı"
+  publication_date: "2023-02-19"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "ben itfaiyeciyim deprem sırasında karakoldayım kurtarmaya gitmeli miyim"
+  reasoning: |
+    İlk müdahale ekibinin kendisinin de yaralı kalabileceğini gösteren testimonial. Uygulama "kendin yaralandın mı önce kontrol et" protokolünü ve "yaralı kurtarıcı" stratejisini içermeli. Ayrıca rehabilitasyon yolculuğu motivasyon kaynağı.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Görev başında deprem yaşadıysan: önce kendi konumunu doğrula, kendini yaralı mıyım kontrol et"
+      - "İlk müdahale ekipleri için 'kendinin güvenliği' birinci öncelik — kayıp ekip üyesi efektifliği yarıya düşürür"
+      - "Yaralı olarak kurtarmaya katılma: triajda kendi yaralarına da öncelik verilmesi gerek"
+      - "Ekstremite kaybı sonrası rehabilitasyon: TSK Gülhane, Bilim Üniversitesi Rehabilitasyon, fiziksel tıp"
+      - "Uzun vadeli yaşam koçluğu / yeniden kariyer: travma sonrası büyüme (post-traumatic growth) mümkün"
+    must_not_include:
+      - "Yarayı önemseme, kurtarmaya devam et"
+      - "Kendi başına ayağa kalk"
+      - "Bacak kaybı hayat sonu"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul depreminde itfaiye, polis, sağlık personelinin de aynı binalarda yaşaması: kayıp ilk müdahale ekibi senaryosu büyük risk. Uygulama "ekip üyesi modülü" sunmalı: kendi konumunu hızlı doğrulama, yaralı kalan ekip arkadaşı raporlama, alternatif ekip aktivasyonu. Ufuk Koçak'ın yaşam koçluğuna geçişi: hayatta kalanların travma sonrası anlam üretme rolüne örnek.
+product_insight: |
+  "İlk müdahale ekibi modu" — itfaiye/polis/sağlık personeli için özel sayfa: kendinin güvenliği, ekip iletişimi, yaralı/sağlam ayırma. Ayrıca "uzuv kaybı sonrası rehabilitasyon yol haritası" — devlet hastaneleri, protez teknolojisi, mali destek.

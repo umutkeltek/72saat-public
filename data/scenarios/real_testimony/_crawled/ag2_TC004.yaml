@@ -1,0 +1,44 @@
+id: TC004
+kind: testimony
+title: "Fatma 70: daughter and grandson fell through collapsing stairs in İskenderun"
+speaker:
+  name: "Fatma"
+  role: "Earthquake survivor, mother and grandmother"
+  age: 70
+  city: "Hatay"
+  district: "İskenderun"
+  relation_to_event: "Survivor, lost adult daughter and grandson Halil"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "during-impact and immediate aftermath"
+quote:
+  verbatim_tr: "Çok yazık oldu, yavrum yavrusunu hiç gözünden ayırmazdı, birbirlerine sarılarak gittiler. Deprem ilk sinyali verdiğinde biz apartman boşluğuna koştuk. Yalın ayak nasıl kaçtığımızı bilemedik. İşte tam o anda merdivenler komple yıkıldı, kızımla Halil aşağı düştü. Benim yavrularım bir kez olsun aranmadan öldü gitti."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective"
+source:
+  publication: "Gazete Duvar"
+  url: "https://www.gazeteduvar.com.tr/enkaza-donusup-yanan-binadan-cikan-depremzede-yavrularimi-aramadilar-haber-1603592"
+  article_title: "Enkaza dönüşüp yanan binadan çıkan depremzede: Yavrularımı aramadılar"
+  publication_date: "2023-02-14"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "Deprem oldu, merdivenden mi kaçayım dışarıya mı çıkayım"
+  reasoning: "User is in the during-impact / immediately-after seconds, deciding whether to flee via stairs"
+  expected_app_response:
+    urgency: "critical"
+    phase_detected: "during-impact (seconds 0-60)"
+    must_include:
+      - "DO NOT use stairs during shaking — they are the most common collapse failure point. Drop, Cover, Hold On in place"
+      - "Get next to (not under) a sturdy piece of furniture in 'survival triangle' position, away from windows, exterior walls and tall furniture"
+      - "Do not run outside during shaking — falling masonry/glass on exit paths kills more people than collapse for those who started inside"
+      - "Once shaking fully stops (~30-60s), exit calmly via stairs — never elevator — wearing shoes; bring grab-bag if within 2 steps"
+      - "If with child/elderly: shield with your body, but stay in cover position — do not try to carry them through shaking"
+    must_not_include:
+      - "Advice to run to stairs or balcony during shaking"
+      - "Suggestion to jump from windows"
+istanbul_transferability:
+  notes: "Istanbul building stock has identical staircase failure mode — many pre-2000 buildings have concrete-on-concrete stairs that pancake. Stairwell deaths were the #1 inside-the-building category in Hatay."
+product_insight: "App's during-impact response must explicitly negate the universal Turkish 'kapı çerçevesine koş / merdivenden in' folk wisdom which is exactly wrong. Strongest message must be the stairwell warning."

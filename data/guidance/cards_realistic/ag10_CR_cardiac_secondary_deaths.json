@@ -1,0 +1,71 @@
+{
+  "id": "CR_cardiac_secondary_deaths",
+  "card_type": "realistic_context_card",
+  "domain": "mortality_breakdown",
+  "phase": "first_24_hours",
+  "scope": "district:Antakya",
+  "title_tr": "2023 Antakya: Tıkanıksız kalp krizi (MINOCA) vakaları arttı",
+  "title_en": "2023 Antakya: stress-driven heart attacks (MINOCA) rose after the quake",
+  "headline_claim_tr": "2023 Antakya depremi sonrasında koroner damar tıkanıklığı olmaksızın gelişen kalp krizi (MINOCA) vakalarında belirgin artış görüldü; deprem sonrası 'sessiz' kalp ölümleri kayıt altına alındı.",
+  "headline_claim_en": "After the 2023 Antakya earthquake, cases of heart attacks without coronary artery blockage (MINOCA) rose notably; the quake produced a documented wave of 'silent' cardiac deaths.",
+  "supporting_data": [
+    {
+      "metric": "MINOCA_increase_post_quake",
+      "value": "increase_observed",
+      "unit": "qualitative",
+      "scope": "Antakya_hospitals",
+      "year": "2023",
+      "source_url": "https://ramazanakdemir.com/depremle-kalbimizin-uzerine-sessiz-bir-saldiridir",
+      "source_section": "Akdemir — kardiyoloji değerlendirmesi"
+    },
+    {
+      "metric": "psychosocial_support_recipients",
+      "value": "193494",
+      "unit": "people",
+      "scope": "Turkey_total",
+      "year": "2023",
+      "source_url": "https://www.aa.com.tr/tr/asrin-felaketi/hatayda-kurulan-kocaeli-hastanesi-12-bin-500-afetzedenin-yarasini-sardi/2860130",
+      "source_section": "Sağlık Bakanlığı / psikososyal destek"
+    },
+    {
+      "metric": "external_injury_share_of_2023_deaths",
+      "value": "12.3",
+      "unit": "percent_of_all_deaths",
+      "scope": "Turkey_2023_TUIK",
+      "year": "2023",
+      "source_url": "https://veriportali.tuik.gov.tr/Bulten/Index?p=Olum-ve-Olum-Nedeni-Istatistikleri-2023-53709",
+      "source_section": "TÜİK Ölüm Nedeni İstatistikleri 2023"
+    }
+  ],
+  "body_tr": [
+    "Antakya'da deprem sonrası kardiyologlar 'tıkanıksız kalp krizi' (MINOCA) vakalarının arttığını bildirdi — yoğun stres + dehidrasyon + soğuk + adrenalin kombinasyonu damar spazmı tetikliyor.",
+    "TÜİK 2023'te dış nedenli (yaralanma+zehirlenme) ölüm oranı %3,9'dan %12,3'e fırladı.",
+    "193 bini aşkın insan psikososyal destek aldı — 'sağ kurtuldum' ile 'iyiyim' farkı budur.",
+    "Bu, çoğu kişinin enkazdan çıktıktan sonra unuttuğu ikinci dalga ölüm sebebidir."
+  ],
+  "body_en": [
+    "Antakya cardiologists reported a rise in 'non-obstructive' heart attacks (MINOCA) — high stress + dehydration + cold + adrenaline triggers coronary spasm.",
+    "TÜİK records show external-injury deaths jumped from 3.9% to 12.3% of all 2023 deaths nationally.",
+    "Over 193,000 people received psychosocial support — 'I got out alive' is not the same as 'I'm fine'.",
+    "This is the second-wave cause of death that most people overlook once they leave the rubble."
+  ],
+  "actionable_implication_tr": "Sıkıştığınız andan kurtulduktan sonraki 72 saatte: sıcak tutun, yeterli sıvı alın, varsa antihipertansif ve aspirin yedeğinizi yanınızda taşıyın — özellikle 50+ yaş.",
+  "actionable_implication_en": "In the first 72 hours after extraction: stay warm, drink fluids, carry your antihypertensive and aspirin reserve — especially if you are over 50.",
+  "framing_warning": "MINOCA increase is documented qualitatively in clinical reports; a precise excess-deaths figure is not in the cited sources. The card states the pattern, not a numeric percentage.",
+  "source_refs": [
+    {
+      "authority": "other",
+      "document_title": "Prof. Dr. Ramazan Akdemir — 'Deprem kalbimizin üzerine sessiz bir saldırıdır' (clinical observation, post-Antakya MINOCA)",
+      "url": "https://ramazanakdemir.com/depremle-kalbimizin-uzerine-sessiz-bir-saldiridir",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "TÜİK Ölüm ve Ölüm Nedeni İstatistikleri 2023",
+      "url": "https://veriportali.tuik.gov.tr/Bulten/Index?p=Olum-ve-Olum-Nedeni-Istatistikleri-2023-53709",
+      "publication_date": "2024",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

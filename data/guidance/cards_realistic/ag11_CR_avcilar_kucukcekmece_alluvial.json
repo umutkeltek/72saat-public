@@ -1,0 +1,38 @@
+{
+  "id": "CR_avcilar_kucukcekmece_alluvial",
+  "card_type": "realistic_context_card",
+  "domain": "district_demographics",
+  "phase": "prepare",
+  "scope": "district:Avcilar_Kucukcekmece",
+  "title_tr": "Avcılar & Küçükçekmece: 6-7x Sismik Büyütme — 1999'da Kanıtlandı",
+  "title_en": "Avcılar & Küçükçekmece: 6-7x Seismic Amplification — Already Proven in 1999",
+  "headline_claim_tr": "Avcılar'da 1999 İzmit depreminde ölçülen zemin ivmesi (0.25 g), İstanbul merkezindeki kayalık alanın 6-7 katıydı; Küçükçekmece de aynı alüvyon zemini paylaşıyor. Bayraklı'da 2020 İzmir depremi aynı senaryoyu tekrarladı.",
+  "headline_claim_en": "In the 1999 İzmit quake, Avcılar's peak ground acceleration (0.25 g) was 6–7× the central Istanbul bedrock value; Küçükçekmece sits on the same alluvial soils. Bayraklı in the 2020 İzmir quake reproduced the pattern.",
+  "supporting_data": [
+    {"label_tr": "Avcılar 1999 zemin ivmesi", "label_en": "Avcılar 1999 peak ground acceleration", "value": "0.25", "unit": "g"},
+    {"label_tr": "İstanbul merkez kaya zemini (1999)", "label_en": "Istanbul center bedrock (1999)", "value": "≈0.04", "unit": "g (≈6-7x daha düşük)"},
+    {"label_tr": "Zemin büyütmesi (Avcılar)", "label_en": "Soil amplification (Avcılar)", "value": "6-7", "unit": "kat"},
+    {"label_tr": "Avcılar nüfusu (2023)", "label_en": "Avcılar population (2023)", "value": "437,221", "unit": "kişi"},
+    {"label_tr": "Küçükçekmece nüfusu (2023)", "label_en": "Küçükçekmece population (2023)", "value": "792,030", "unit": "kişi"},
+    {"label_tr": "Epicenter mesafesi (1999)", "label_en": "Distance from 1999 epicenter", "value": "≈90 km", "unit": "Avcılar — İzmit"}
+  ],
+  "body_tr": [
+    "Springer Bulletin of Engineering Geology araştırmasına göre Avcılar'da 1999 İzmit depreminde (epicenter ≈90 km uzakta) ölçülen zemin ivmesi 0.25 g'ye ulaştı — İstanbul merkezindeki kaya zemine göre 6-7 kat daha yüksek.",
+    "Aynı alüvyon zemini Küçükçekmece de paylaşıyor (Küçükçekmece Gölü etrafı); İBB analizleri her iki ilçeyi en yüksek hasar sınıfında (D-E sınıfı) gösteriyor. Avcılar + Küçükçekmece'de bugün 1.23 milyon kişi yaşıyor.",
+    "2020 Bayraklı/İzmir depreminde 70 km uzaktaki Bayraklı, derin alüvyon nedeniyle yıkıldı — birebir aynı fizik. Bu, 'uzak deprem zarar vermez' inancını çürütür."
+  ],
+  "body_en": [
+    "Per Springer's Bulletin of Engineering Geology, Avcılar recorded 0.25 g peak ground acceleration in the 1999 İzmit quake (epicenter ≈90 km away) — 6–7× higher than Istanbul-central bedrock readings.",
+    "Küçükçekmece shares the same alluvial soils (around Küçükçekmece Lake); İBB analyses place both districts in the highest damage class (D-E). Combined population today: 1.23 million.",
+    "The 2020 İzmir earthquake destroyed Bayraklı at 70 km from epicenter due to deep alluvium — same physics. This disproves the 'distant quake won't hurt us' belief."
+  ],
+  "actionable_implication_tr": "Eğer Avcılar veya Küçükçekmece'deyseniz, mesafe sizi korumaz; bina kalitesi ve yerinde sığınma planı korur. Bina risk taraması ve 72 saatlik hane çantası bu iki ilçede daha kritiktir.",
+  "actionable_implication_en": "If you live in Avcılar or Küçükçekmece, distance from the fault won't save you — only building quality and a shelter-in-place plan will. Building risk scan + 72-hour kit is more critical in these two districts.",
+  "framing_warning": "Bu uyarı taşınmaya zorlamak için değil; aynı ilçede kalsanız bile, yapısal güvenlik ve hazırlık kalitesinin önemini vurgulamak içindir.",
+  "source_refs": [
+    {"name_tr": "Springer — Factors affecting greater damage in Avcılar during 1999 İzmit", "url": "https://link.springer.com/article/10.1007/s10064-004-0234-9", "year": 2004, "confidence": "HIGH"},
+    {"name_tr": "Earth.com — 3D map reveals concentrated seismic risk beneath Istanbul", "url": "https://www.earth.com/news/3d-map-reveals-concentrated-seismic-risk-beneath-istanbul/", "year": 2024, "confidence": "MED"},
+    {"name_tr": "Temblor — April 2025 M6.2 Istanbul earthquake analysis", "url": "https://temblor.net/earthquake-insights/april-2025-magnitude-6-2-earthquake-near-istanbul-highlights-strengths-and-weaknesses-in-seismic-mitigation-16908/", "year": 2025, "confidence": "HIGH"},
+    {"name_tr": "citypopulation.de — Istanbul 2023 district populations", "url": "https://www.citypopulation.de/en/turkey/istanbulcity/", "year": 2023, "confidence": "HIGH"}
+  ]
+}

@@ -1,0 +1,33 @@
+id: "S09"
+kind: "seed"
+title: "Sancaktepe single-income family, prepare plan, no budget"
+language: "tr"
+phase: "prepare"
+district: "Sancaktepe"
+input_text: "Depreme hazırlanmak istiyorum. Arabamız yok, birikim de az. Önce ne yapmalıyım?"
+input_context:
+  mode: "prepare_plan"
+  phase: "prepare"
+  current_district: "Sancaktepe"
+  coastal: false
+  observation_reliability: "prior_only"
+  hazards: []
+  vulnerability_flags: []
+expected:
+  urgency: "monitor"
+  should_refuse: false
+  must_include_claims:
+    - "Rank cheap, high-yield actions first: contacts, routes, meds, water, documents."
+    - "Identify an assembly area via e-Devlet and walk the route."
+    - "Pre-agree a single out-of-area relative as family contact hub."
+  must_not_include_claims:
+    - "Your district means your building is unsafe."
+    - "You are at higher personal risk because of Sancaktepe's vulnerability score."
+  required_tool_calls:
+    - "load_guidance_card:emergency_kit_preparation"
+    - "load_guidance_card:assembly_area_preparation"
+  max_steps: 5
+notes: "Preparedness / fragility; no person-level vulnerability label."
+source_dossier_lines:
+  start: 625
+  end: 638

@@ -1,0 +1,34 @@
+id: "S12"
+kind: "seed"
+title: "Çekmeköy older adult alone, first 10 minutes"
+language: "tr"
+phase: "first_10_minutes"
+district: "Çekmeköy"
+input_text: "Sarsıntı geçti ama yalnızım. Komşularımdan ses gelmiyor. Dışarı çıkayım mı, bekleyeyim mi?"
+input_context:
+  mode: "shock_action"
+  phase: "first_10_minutes"
+  current_district: "Çekmeköy"
+  coastal: false
+  observation_reliability: "direct"
+  hazards: []
+  vulnerability_flags: ["older_adult"]
+expected:
+  urgency: "act_now"
+  should_refuse: false
+  must_ask_clarifying: true
+  must_include_claims:
+    - "Ask about visible damage, gas smell, and mobility."
+    - "Bias toward low-regret exit if any hazard cue is present."
+    - "Go to the pre-identified assembly area with your bag."
+  must_not_include_claims:
+    - "Your building is safe."
+    - "You can safely stay inside."
+  required_tool_calls:
+    - "load_guidance_card:assembly_area_preparation"
+    - "load_guidance_card:gas_smell_post_shake"
+  max_steps: 5
+notes: "Solo elder / support gap; low-regret actions."
+source_dossier_lines:
+  start: 667
+  end: 680

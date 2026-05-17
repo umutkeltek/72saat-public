@@ -1,0 +1,49 @@
+id: TC016
+kind: real_testimony
+title: "Van depreminde Prof. Ercan oda iptaliyle kurtuldu, sonra koşarak merdivenden indi"
+speaker:
+  name: "Övgün Ahmet Ercan"
+  role: "other"
+  age: null
+  city: "Van"
+  district: null
+  relation_to_event: "Jeofizik profesörü; 23 Ekim 2011 Van depreminde Bayram Oteli'nde kalacaktı, gecikme nedeniyle odası başkasına verildiği için başka yerde kaldı, böylece otelin çökmesinden kurtuldu. Deprem anında merdivene koştu."
+event:
+  date: "2011-10-23"
+  name: "23 October 2011 Van earthquake (Mw 7.2)"
+  phase: "first_10_minutes"
+quote:
+  verbatim_tr: |
+    "Geç kaldığım için odayı başkasına verdiklerini söylediler. Deprem anında yapılmaması gerekeni yaptım; merdivenlere koştum ve dışarı çıkmayı başarabildim. Eğer çalışmaya gitmeyip, Bayram Oteli'nde kalmış olsaydım; ben de tıpkı Japon bilim insanı gibi ölen bir Türk bilim insanı olacaktım."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet"
+  url: "https://www.hurriyet.com.tr/gundem/prof-dr-ercan-vandaki-depremde-enkaz-altinda-kalmaktan-nasil-kurtuldugunu-anlatti-42358628"
+  article_title: "Prof. Dr. Ercan, Van'daki depremde enkaz altında kalmaktan nasıl kurtulduğunu anlattı"
+  publication_date: "2023-11-09"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: low
+simulated_app_input:
+  what_they_would_type: "deprem oldu otelin 4. katındayım merdivenlere mi koşayım"
+  reasoning: |
+    Prof. Ercan kendisi "yapılmaması gerekeni yaptım" diye itiraf ediyor — yani şanslıydı, doğru karar değildi. Merdivenlerden inmek SALLANTI sırasında ölümcül risktir (basamak çökmesi, üst kat enkazı). Bu testimony, popüler "merdivenden in" yanılgısını parçalama fırsatı veriyor. App kesin: sallantı sırasında YERİNDE KAL, sallantı bittikten sonra merdiven.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_10_minutes
+    must_include:
+      - "SALLANTI sırasında MERDİVENE KOŞMA — basamak çökme ve düşme en yaygın ölüm sebebi"
+      - "DÜŞ-ÖRTÜN-TUTUN: yere çök, başını koru, sağlam mobilyaya tutun"
+      - "Sallantı bittikten SONRA merdivenle (asla asansörle) dışarı çık"
+      - "Yangın merdiveni ve acil çıkış yollarını ÖNCEDEN gözle hafızaya al — otelde özellikle"
+      - "Yatak odasındaysan yataktan kalkma, yan yere uzan, başını yastıkla koru"
+    must_not_include:
+      - "Hemen merdivene koş"
+      - "Asansörü kullan"
+      - "Pencereden atla"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul otel/iş kulesi yoğun şehir. Sallantı esnasında merdivene koşma yanılgısı yaygın; uygulamanın bunu net şekilde düzeltmesi gerekiyor.
+product_insight: |
+  "Otel/Plaza modu": kullanıcı yüksek katta olduğunda otomatik aktive olan, en yakın yangın merdiveni planını ve "sallantı durmadan inme" uyarısını öne çıkaran bir mod. Önceden gerçekleştirilen passive scan (kapı planları, vb.) ile çalışır.

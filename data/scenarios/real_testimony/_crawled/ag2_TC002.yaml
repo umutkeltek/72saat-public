@@ -1,0 +1,44 @@
+id: TC002
+kind: testimony
+title: "Syrian woman Rabia: trapped relatives died of cold and hunger under rubble"
+speaker:
+  name: "Rabia"
+  role: "Syrian refugee, earthquake survivor"
+  age: 29
+  city: "Adıyaman"
+  district: null
+  relation_to_event: "Survivor, lost multiple relatives under rubble"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes"
+  phase: "post-impact (months later, retrospective)"
+quote:
+  verbatim_tr: "Savaş başladıktan sonra Türkiye'ye sadece biz kadınlar kaçtık. 6 yıl tel örgülerle kaplı bir hapishanede kaldık. Bizlerin cenazelerini kimse çıkarmak istemedi. Tanıdığım herkes ya savaşta ya burada enkaz altında soğuktan ve açlıktan öldü."
+  direct_quote: true
+  realtime_vs_retrospective: "retrospective"
+source:
+  publication: "Gazete Duvar"
+  url: "https://www.gazeteduvar.com.tr/suriyeli-depremzede-bizlerin-cenazelerini-kimse-cikarmak-istemedi-haber-1617703"
+  article_title: "Suriyeli depremzede: Tanıdığım herkes ya savaşta ya enkaz altında öldü"
+  publication_date: "2023-05-13"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "Enkaz altındaki yakınımı nasıl çıkartırım, yardım gelmiyor"
+  reasoning: "User describing trapped relatives, slow/absent rescue, cold and starvation as cause of death"
+  expected_app_response:
+    urgency: "critical"
+    phase_detected: "first-72-hours (active rescue window)"
+    must_include:
+      - "Mark exact location: use AFAD-Acil 112 app, leave bright cloth/spray-paint X on rubble, give GPS coordinates from phone to dispatcher"
+      - "If victim audible: keep verbal contact, do NOT pull rubble alone — uncontrolled removal causes crush syndrome from sudden pressure release"
+      - "Pass water (small sips), not food, through accessible gap; do not let them sleep if injured; hypothermia is the #1 killer after the first hours — insulate the gap with blankets"
+      - "Survival is documented past 198 hours; do not give up. Request K9/USAR team specifically (not just generic ekip)"
+      - "If foreign documents lost in collapse, the AFAD registration alone is sufficient for aid; you do NOT need passport to access tent/food/medical"
+    must_not_include:
+      - "Suggestion to wait passively for state response"
+      - "Implication that foreign/refugee status reduces rescue priority"
+istanbul_transferability:
+  notes: "Istanbul has ~500k+ Syrian residents and large undocumented population. Cold and starvation under rubble is identical risk. Marmara winter quake scenario maps exactly onto this."
+product_insight: "App must support Arabic UI and explicitly inform refugees that AFAD aid access does not require Turkish ID. Family separation + lost documents is a parallel disaster to physical injury."

@@ -1,0 +1,63 @@
+id: T031
+kind: real_testimony
+title: "Psychologist under rubble 2 days: 'my first question was can I still practice?'"
+speaker:
+  name: "Zeynep Büyükardıç"
+  role: "psikolog / psychologist; now amputee and counselor for disabled children"
+  age: null
+  city: null
+  district: null
+  relation_to_event: "Trapped under collapsed 7-story building for 2 days; right arm and leg amputated due to falling column injury; returned to practice counseling children with disabilities"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "sustained"
+quote:
+  verbatim_tr: |
+    Benim enkaz altında ilk sorduğum soru mesleğimi yapabilecek miyimdi? Çünkü kolumun gittiğini biliyordum.
+    Mesleğimi hala icra edebilmek beni motive ediyor. Enkaz altındayken de bunun farkındaydım;
+    beni kurtaracak tek şey mesleğime devam etmekti.
+    Seans sırasındaki konuşmalarımda hep şunu derdim; 'Hepimiz engelli adayıyız.'
+    Biz depremzedeyiz, biz ampute olduk ama bizim hayata geri dönmemiz lazım.
+    Ben hayatıma döndüm hastalarım da hayatına dönmeli.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Haber7"
+  url: "https://www.haber7.com/yasam/haber/3397562-6-subat-depreminde-2-gun-enkaz-altinda-kalan-zeynep-buyukardicin-hayata-tutunma-oykusu"
+  article_title: "6 Şubat depreminde 2 gün enkaz altında kalan Zeynep Büyükardıç'ın hayata tutunma öyküsü"
+  publication_date: "2024"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "(sustained-phase testimony; 72-hour scope ended)"
+  reasoning: |
+    Büyükardıç's testimony is primarily about post-event recovery.
+    It is included to underscore (a) the mental anchoring trapped
+    survivors perform ("ilk sorduğum soru mesleğimi yapabilecek miyimdi")
+    and (b) the truth that 'Hepimiz engelli adayıyız' — vulnerability is
+    a continuum, not a binary. Both are relevant to product framing.
+  expected_app_response: null
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    Universal. The psychology of trapped survivors and the continuum
+    of vulnerability are universal truths.
+product_insight: |
+  Two insights:
+  (1) Trapped-survivor guidance should acknowledge that mental anchoring
+      (a role, a person, a future) is what keeps people alive across long
+      rubble hours. The card should gently prompt: "Aklına gelen bir şeyi
+      sıkı tut — bir yüz, bir ses, bir söz."
+
+  (2) The product framing throughout should reflect 'hepimiz engelli adayıyız' —
+      vulnerability-adjusted guidance is not a special case, it is the
+      universal case. Every user's plan should consider how it changes if
+      they are injured. This reframes the Prepare flow's vulnerability
+      question from "are you disabled?" (edge case) to "if you were
+      temporarily disabled by an injury, what would your plan need?"
+      (universal design).

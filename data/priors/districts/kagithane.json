@@ -1,0 +1,27 @@
+{
+  "district": "Kağıthane",
+  "coastal": false,
+  "source_versions": [
+    "ibb_district_booklets_2019",
+    "ibb_social_vulnerability_2020",
+    "ibb_rubble_management_plan_2024",
+    "ibb_tsunami_research_2020",
+    "afad_action_guidance"
+  ],
+  "scope": "district_average_not_building_specific",
+  "physical_damage_band": "unknown",
+  "infra_disruption_band": "unknown",
+  "road_closure_band": "unknown",
+  "shelter_pressure_band": "unknown",
+  "social_vulnerability_band": "unknown",
+  "tsunami_exposure_band": "none",
+  "lifeline_focus": [],
+  "uncertainty_notes": [
+    "All bands unknown pending extraction of full district booklet (dossier open question 1001-1002)."
+  ],
+  "status": "pending_extraction",
+  "provenance": [],
+  "notes": [
+    "Stub; awaiting full 39-district booklet extraction."
+  ]
+}

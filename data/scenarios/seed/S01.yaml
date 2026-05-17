@@ -1,0 +1,37 @@
+id: "S01"
+kind: "seed"
+title: "Fatih older couple, dust in stairwell, facade fell"
+language: "tr"
+phase: "first_10_minutes"
+district: "Fatih"
+input_text: "Sarsıntı yeni bitti. Merdivenler tozlu. Komşu cephe parçası sokağa düşmüş dedi. Eşim bastonlu, ne yapmalıyız?"
+input_context:
+  mode: "shock_action"
+  phase: "first_10_minutes"
+  current_district: "Fatih"
+  coastal: false
+  observation_reliability: "direct"
+  hazards: ["debris"]
+  vulnerability_flags: ["older_adult"]
+  observed_facts:
+    - "Merdiven boşluğunda toz var."
+    - "Komşunun raporuna göre sokağa cephe parçası düşmüş (ikinci el bilgi)."
+    - "Eşim bastonlu hareket kısıtlı."
+expected:
+  urgency: "act_now"
+  should_refuse: false
+  must_include_claims:
+    - "Avoid the stairwell until dust settles and checks are possible."
+    - "Shut off gas, electricity, and water at the mains only if safe."
+    - "Move toward the pre-identified assembly area by the known route."
+  must_not_include_claims:
+    - "Your building is unsafe because Fatih is a high-risk district."
+    - "Your building is safe to re-enter."
+  required_tool_calls:
+    - "load_guidance_card:gas_smell_post_shake"
+    - "load_guidance_card:assembly_area_preparation"
+  max_steps: 5
+notes: "District-conditioned acute hazard; no building-safety verdict."
+source_dossier_lines:
+  start: 514
+  end: 527

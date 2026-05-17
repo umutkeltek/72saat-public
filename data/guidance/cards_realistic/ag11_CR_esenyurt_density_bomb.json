@@ -1,0 +1,35 @@
+{
+  "id": "CR_esenyurt_density_bomb",
+  "card_type": "realistic_context_card",
+  "domain": "district_demographics",
+  "phase": "prepare",
+  "scope": "district:Esenyurt",
+  "title_tr": "Esenyurt: Tek İlçede 978.000 Kişi — D-E Bina Sınıfı Yoğunluğu Yüksek",
+  "title_en": "Esenyurt: 978,000 People in One District — High D-E Class Building Concentration",
+  "headline_claim_tr": "Esenyurt İstanbul'un en kalabalık ilçesi (978.007, 2023); İBB risk haritasında en çok D-E sınıfı bina barındıran 5 ilçeden biri ve hızlı, yetersiz denetlenmiş 2000'li yıl yapılaşmasıyla bilinir.",
+  "headline_claim_en": "Esenyurt is Istanbul's most populous district (978,007 in 2023); it's also one of the 5 districts İBB identifies with the highest D-E class building concentration, known for rapid 2000s-era construction with limited inspection.",
+  "supporting_data": [
+    {"label_tr": "Esenyurt nüfusu (2023)", "label_en": "Esenyurt population (2023)", "value": "978,007", "unit": "kişi"},
+    {"label_tr": "İBB D-E sınıfı yoğunluk listesi", "label_en": "İBB D-E concentration list", "value": "Top 5", "unit": "(Avcılar, Bahçelievler, Bakırköy, Zeytinburnu, Esenyurt)"},
+    {"label_tr": "Esenyurt'ta okul/kreş/yurt", "label_en": "Esenyurt schools/kindergartens", "value": "Yoğun", "unit": "(çocuk nüfusu yüksek)"},
+    {"label_tr": "Tek ilçede nüfus (Avrupa kıyaslama)", "label_en": "District pop vs Europe", "value": "Lüksemburg'tan büyük", "unit": "(657K)"}
+  ],
+  "body_tr": [
+    "TÜİK ABRS 2023 verilerine dayalı citypopulation.de listesine göre Esenyurt 978.007 kişiyle İstanbul'un en kalabalık ilçesi — tek bir ilçenin nüfusu Lüksemburg'tan (≈657K) büyük.",
+    "İBB Olası Deprem Kayıp Tahminleri Esenyurt'u Avcılar, Bahçelievler, Bakırköy, Zeytinburnu ile birlikte en yüksek D-E sınıfı bina barındıran 5 ilçeye yerleştiriyor — yani senaryoda ağır hasar bekleniyor.",
+    "Esenyurt'un yapı stoğunun büyük kısmı 2000-2018 arasında, kentsel dönüşüm hızlı ama kontrol sınırlı bir dönemde inşa edildi. Yoğun çocuk nüfusu okulların yapısal kalite kontrolünün özellikle kritik olduğu anlamına gelir."
+  ],
+  "body_en": [
+    "Per citypopulation.de (citing TÜİK ABRS 2023), Esenyurt is Istanbul's most populous district with 978,007 — larger than Luxembourg (~657K) as a country.",
+    "İBB Possible Earthquake Loss Estimates place Esenyurt among the top 5 districts with the highest D-E class building concentration — meaning severe damage is expected in the scenario.",
+    "Most Esenyurt building stock dates to 2000-2018, an era of fast urban transformation with limited inspection. Its large child population makes school structural-quality verification especially critical."
+  ],
+  "actionable_implication_tr": "Esenyurt'taki çocuğun okulunun bina yapım yılı + yapısal değerlendirme raporunu okul yönetiminden bu hafta isteyin. Bina 2000-2010 arası yapılmışsa İBB Bina Tespiti ile sorgulayın.",
+  "actionable_implication_en": "If you have a child in school in Esenyurt, request the building's year of construction + structural assessment from the principal this week. If built 2000-2010, query İBB Bina Tespiti.",
+  "framing_warning": "Bu ilçenin sakinlerine 'kötüsünüz' demek değil; nüfusu, yapı stoğu ve risk sınıfının üst üste binmesi bu ilçeye özel hazırlık yapmanın matematiksel zorunluluğunu ortaya koyar.",
+  "source_refs": [
+    {"name_tr": "citypopulation.de — Istanbul 2023 (Esenyurt)", "url": "https://www.citypopulation.de/en/turkey/istanbulcity/", "year": 2023, "confidence": "HIGH"},
+    {"name_tr": "İBB Olası Deprem Kayıp Tahminleri İlçe Kitapçıkları", "url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari", "year": 2019, "confidence": "HIGH"},
+    {"name_tr": "İBB Bina Tespiti portalı", "url": "https://binatespiti.ibb.istanbul/", "year": 2024, "confidence": "HIGH"}
+  ]
+}

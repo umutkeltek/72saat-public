@@ -1,0 +1,50 @@
+id: TC016
+kind: real_testimony
+title: "Gölcük itfaiye amiri: 7 katlı binadan 7 yaşındaki kızı çıkardı"
+speaker:
+  name: "Alkan Özdemir"
+  role: "search_and_rescue_fire_chief"
+  age: 23
+  city: "Kocaeli"
+  district: "Gölcük (arama-kurtarma operasyonu)"
+  relation_to_event: "17 Ağustos 1999 gecesi görevdeydi; Gölcük'te çöken 7 katlı binadan 7 yaşındaki bir kızı enkazdan çıkardı; sonradan Kahramanmaraş depreminde de görev aldı."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "first_72_hours"
+quote:
+  verbatim_tr: |
+    "7 yaşındaki kızı enkazdan çıkardığım gün, hâlâ rüyalarımda."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar (Kelebek)"
+  url: "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/1999-marmara-depremini-yasayanlar-o-gunleri-anlatti-ve-6-subat-depremzedelerine-seslendi-sizi-en-iyi-biz-anlariz-42221829"
+  article_title: "1999 Marmara depremini yaşayanlar o günleri anlattı"
+  publication_date: "2023-02-19"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "komşumuz enkazda kazmaya başladım nasıl güvenli yaparım"
+  reasoning: |
+    Sivil enkaz kazma davranışı 1999'da çok yaygındı ve hem yardım hem zarar etti. Profesyonel kurtarma eğitimi olmayan kişilerin enkaza yaklaşımı için uygulamanın "yapısal güvenlik + lokalize kazma + altyapı tehlikesi" rehberi olmalı.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_72_hours
+    must_include:
+      - "Enkaza yaklaşmadan önce: gaz/elektrik/su tehlikesi kontrol — koklama, ses, görsel"
+      - "Çökmüş bina çevresinde 'bir kat = bir kişi boyu' güvenli mesafe kuralı"
+      - "Sesi izolasyona dayalı dinleme: 1 dakika tam sessizlik, 3 vuruş duy/yap, lokasyon işaretle"
+      - "Üstten kazma değil, yan/zemin seviyesinden yaklaşma — duvardaki açıklıkları kullan"
+      - "AFAD/110 gelene kadar ses-bağlantı koru, malzeme/su iste — kendi başına çıkarmaya çalışma"
+      - "Çocuk kurban için: ebeveyn sesi öncelik. Onu söyleyene bağırt değil, sakin tut"
+    must_not_include:
+      - "Üstteki betonu kaldır"
+      - "Açık alev/lighter kullan görme için"
+      - "Kurbanı çek çıkar (omurga riski)"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul depreminde ilk 72 saatte profesyonel kurtarma ekipleri yetersiz kalacağı için sivil kurtarmanın rolü kritik olacak. 1999'da Gölcük itfaiye amiri Alkan Özdemir gibi profesyoneller binlerce sivile rehberlik etti. Uygulama "mahalle bazlı sivil kurtarma" rehberi: en yakın enkaza güvenli yaklaşım, malzeme listesi (kazma, levye, fener, eldivenler), psikolojik dayanıklılık.
+product_insight: |
+  "Sivil kurtarma protokolü" — mahalle bazlı katmanlı eğitim: ev (kendi aile), komşu (yan daire), bina (zemin kat altı), mahalle (50m yarıçap). Her katman için risk/kapasite tabanlı rehber. Profesyonel ekip gelene kadar yaşam destek + güvenli sinyalizasyon.

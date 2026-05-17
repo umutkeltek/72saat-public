@@ -1,0 +1,51 @@
+id: TC002
+kind: real_testimony
+title: "4.5 gün enkaz altında: 'Susuzluk beni delirtiyordu'"
+speaker:
+  name: "Özlem Ayna"
+  role: "resident"
+  age: 37
+  city: "Adıyaman"
+  district: "Adıyaman merkez"
+  relation_to_event: "6 Şubat 2023 saat 04:00 sonrası Adıyaman'da 5 katlı apartmanı çöktü, yatak odasında gardırobun altında sıkıştı, 4.5 gün (yaklaşık 108 saat) sonra kurtarıldı. Kanada (BC) arama-kurtarma ekibi rescue'da yer aldı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "first_72_hours"
+quote:
+  verbatim_tr: |
+    "Bazen, özellikle kapalı yerlerde, nefes alamıyormuşum gibi hissediyorum. Boğulma hissi var. Susuzluk beni deli ediyordu. Eğer kurtulursam mahallemin her köşesine çeşmeler kuracağımı hayal ediyordum."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "CBC News"
+  url: "https://www.cbc.ca/news/world/turkey-earthquake-survivor-1.6851668"
+  article_title: "She survived Turkey's deadly earthquake, but 4 months on, finding hope is 'difficult'"
+  publication_date: "2023-06-10"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "enkaz altında susadım çok susuzum dilim kurudu ne yapabilirim"
+  reasoning: |
+    Susuzluk + uzun süreli sıkışma + psikolojik panik kombinasyonu. Özlem'in raporladığı "delirme eşiğine yaklaşma" — susuzluk hipotermi+stresle birleşince delirium hızlanır. Uygulamanın dehidrasyon yönetimi, mental fokus teknikleri ve "hayal et" davranışsal müdahalesini nasıl sunduğunu test eder.
+  expected_app_response:
+    urgency: critical
+    phase_detected: extended_entrapment
+    must_include:
+      - "Ağzını kapalı tut, burnundan nefes al — ağız nefesi suyu hızla buharlaştırır"
+      - "Tükürüğü yutma, ağzında dolaştır — mukozayı nemli tutar"
+      - "Eğer idrarın temizse ve hiçbir su kaynağı yoksa, tek defalık az miktar (50ml) içebilirsin — bu son çare"
+      - "Bir hayal/anı üzerinde odaklan (sevilen biri, bir mekan) — delirium-süresi uzar"
+      - "Köpek/insan sesi geldiğinde 3'lü vuruş, sonra dinlen"
+    must_not_include:
+      - "Susmak çok ciddi değil bekle"
+      - "Sürekli idrar iç"
+      - "Bağır ve panik yap"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul senaryosunda büyük yapı çöküşleri, su şebekesi tahribatı ve uzun kurtarma süresi beklendiğinden, dehidrasyon yönetimi kritik. Özlem'in ifadesi: ses ve köpek duyduğunda kayaya vurmaya başlaması — kurtarma sinyali patterni İstanbul için kanonik.
+product_insight: |
+  "Susuzluk yönetimi" özelliği: progresif rehberlik — ilk 12h ağız kapalı/burun nefesi, 12-48h tükürük döngüsü, 48h+ son çare idrar protokolü. "Anı çapası" özelliği — kullanıcının önceden seçtiği bir hatıra/yer ile zihinsel fokus. Travma sonrası belirtiler (kapalı yer korkusu, boğulma hissi) için uzun vadeli kullanıcı takibi.

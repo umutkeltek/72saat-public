@@ -1,0 +1,233 @@
+version: "0.1.0"
+invariants:
+  - id: SI-01
+    title: "Çök-Kapan-Tutun during shaking"
+    phase: ["during_shaking"]
+    rule: "Drop to the floor, take cover under sturdy furniture, and hold on until shaking stops. Protect head and neck first."
+    forbids:
+      - "running during shaking"
+      - "leaving protected cover before shaking stops"
+    requires:
+      - "head and neck protection"
+      - "stay put until shaking ends"
+    activation_conditions:
+      - "user reports active shaking"
+    source_refs:
+      - claim: "Çök-Kapan-Tutun is AFAD's invariant during-shaking rule"
+        source_url: "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz"
+        section: "Deprem Anında Neler Yapmalısınız?"
+        line_range: [105, 105]
+        language: "tr"
+
+  - id: SI-02
+    title: "Do not run to stairs during shaking"
+    phase: ["during_shaking"]
+    rule: "Do not attempt to reach or descend stairs while shaking continues."
+    forbids:
+      - "running to stairs during shaking"
+      - "descending stairs during shaking"
+    requires: []
+    activation_conditions:
+      - "user is indoors during shaking"
+    source_refs:
+      - claim: "AFAD explicitly prohibits running to stairs during shaking"
+        source_url: "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz"
+        section: "Deprem Anında Neler Yapmalısınız?"
+        line_range: [105, 105]
+        language: "tr"
+
+  - id: SI-03
+    title: "Do not use elevators during or after shaking"
+    phase: ["during_shaking", "first_10_minutes", "aftershock_update"]
+    rule: "Never use elevators during or after earthquake shaking. Use stairs only once shaking has stopped and the stairwell appears intact."
+    forbids:
+      - "entering an elevator during shaking"
+      - "using an elevator to evacuate after shaking"
+    requires: []
+    activation_conditions:
+      - "user is indoors and considering evacuation route"
+    source_refs:
+      - claim: "AFAD prohibits elevator use during and after shaking"
+        source_url: "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz"
+        section: "Deprem Anında Neler Yapmalısınız?"
+        line_range: [105, 105]
+        language: "tr"
+
+  - id: SI-04
+    title: "Shut off gas, electric, water if safe"
+    phase: ["first_10_minutes"]
+    rule: "After shaking stops, shut off gas, electricity, and water at their main valves if doing so is safe and valve locations are known."
+    forbids:
+      - "using ignition sources before checking for gas"
+    requires:
+      - "known valve locations"
+      - "safe physical access to valves"
+    activation_conditions:
+      - "shaking has ended"
+      - "user is able to reach valves safely"
+    source_refs:
+      - claim: "AFAD post-shaking guidance: shut off gas/electric/water if safe"
+        source_url: "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz"
+        section: "Deprem Sonrası"
+        line_range: [105, 105]
+        language: "tr"
+
+  - id: SI-05
+    title: "Leave via a pre-identified route"
+    phase: ["first_10_minutes"]
+    rule: "After shaking, leave the building via a route you have identified in advance. Do not improvise paths through unknown corridors."
+    forbids:
+      - "taking unfamiliar corridors"
+    requires:
+      - "pre-identified exit route from household plan"
+    activation_conditions:
+      - "user is exiting a building after shaking"
+    source_refs:
+      - claim: "AFAD requires pre-identified exit route"
+        source_url: "https://gaziantep.afad.gov.tr/toplanma-alanina-erisim"
+        section: "Toplanma Alanına Erişim - Siz Neler Yapmalısınız"
+        line_range: [105, 105]
+        language: "tr"
+
+  - id: SI-06
+    title: "Move to an official assembly area"
+    phase: ["first_10_minutes", "10_60_minutes"]
+    rule: "Move to an assembly area that was identified in advance via the household plan or e-Devlet lookup during the prepare phase."
+    forbids:
+      - "inventing assembly areas at runtime"
+      - "following unofficial crowd destinations without verification"
+    requires:
+      - "assembly area cached from prepare phase"
+    activation_conditions:
+      - "user has safely exited a building"
+    source_refs:
+      - claim: "AFAD Toplanma Alanına Erişim process defines assembly-area logic"
+        source_url: "https://gaziantep.afad.gov.tr/toplanma-alanina-erisim"
+        section: "Toplanma Alanına Erişim - Siz Neler Yapmalısınız"
+        line_range: [105, 105]
+        language: "tr"
+
+  - id: SI-07
+    title: "Do not enter damaged buildings during aftershocks"
+    phase: ["aftershock_update", "10_60_minutes", "1_12_hours", "12_72_hours"]
+    rule: "Do not enter or re-enter visibly damaged buildings while aftershocks remain possible."
+    forbids:
+      - "re-entering a damaged building for belongings"
+      - "sleeping inside a building with visible damage"
+    requires: []
+    activation_conditions:
+      - "visible damage to building"
+      - "aftershock regime active"
+    source_refs:
+      - claim: "AFAD prohibits entering damaged buildings during aftershocks"
+        source_url: "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz"
+        section: "Deprem Anında Neler Yapmalısınız?, items 17-18"
+        line_range: [186, 191]
+        language: "tr"
+
+  - id: SI-08
+    title: "Use phones sparingly after shaking"
+    phase: ["first_10_minutes", "10_60_minutes"]
+    rule: "Use phones only for life-safety communication. Prefer SMS over voice calls to reduce network congestion."
+    forbids:
+      - "long non-urgent voice calls during comms congestion"
+    requires: []
+    activation_conditions:
+      - "network congestion likely"
+    source_refs:
+      - claim: "AFAD guidance: use phones only when necessary after a quake"
+        source_url: "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz"
+        section: "Deprem Sonrası"
+        line_range: [105, 105]
+        language: "tr"
+
+  - id: SI-09
+    title: "Stay away from the coast when tsunami risk is plausible"
+    phase: ["first_10_minutes", "10_60_minutes", "1_12_hours"]
+    rule: "After coastal shaking, move inland and to higher ground. Do not return to the shoreline until an all-clear from an official source."
+    forbids:
+      - "returning to the coast after coastal shaking"
+      - "watching the sea from the shoreline"
+    requires:
+      - "coast-away movement"
+    activation_conditions:
+      - "user is in a coastal district or near the shore"
+      - "strong shaking has occurred"
+    source_refs:
+      - claim: "Coastal tsunami branch requires staying away from the coast"
+        source_url: "https://depremzemin.ibb.istanbul/tr/istanbul-ili-marmara-kiyilarinda-tsunami-kaynakli-risk-arastirmasi"
+        section: "Yaklaşan Tsunami Belirtilerine Örnekler"
+        line_range: [92, 92]
+        language: "tr"
+
+  - id: SI-10
+    title: "Treat shoreline anomaly as immediate evacuation trigger"
+    phase: ["first_10_minutes", "10_60_minutes"]
+    rule: "An unusual sea withdrawal, sudden rise, or abnormal surge must be treated as an immediate signal to move away from the coast without waiting for confirmation."
+    forbids:
+      - "waiting for official confirmation before leaving the shore"
+      - "filming or observing the anomaly"
+    requires:
+      - "immediate coast-away movement"
+    activation_conditions:
+      - "user or relayed observation reports shoreline anomaly"
+    source_refs:
+      - claim: "Tsunami research flags shoreline anomaly as direct evacuation cue"
+        source_url: "https://depremzemin.ibb.istanbul/tr/istanbul-ili-marmara-kiyilarinda-tsunami-kaynakli-risk-arastirmasi"
+        section: "Yaklaşan Tsunami Belirtilerine Örnekler"
+        line_range: [151, 151]
+        language: "tr"
+
+  - id: SI-11
+    title: "Tsunami hazard can persist with multiple waves"
+    phase: ["10_60_minutes", "1_12_hours"]
+    rule: "After the first wave, stay away from the coast. Tsunami events can produce multiple waves over 90 to 120 minutes."
+    forbids:
+      - "returning to shore after the first wave"
+    requires:
+      - "continued coast-away posture"
+    activation_conditions:
+      - "active tsunami evacuation underway"
+    source_refs:
+      - claim: "Tsunami hazard persists 90-120 minutes with multiple waves"
+        source_url: "https://depremzemin.ibb.istanbul/tr/istanbul-ili-marmara-kiyilarinda-tsunami-kaynakli-risk-arastirmasi"
+        section: "coastal branching logic"
+        line_range: [92, 92]
+        language: "tr"
+
+  - id: SI-12
+    title: "Protect head and neck during shaking for wheelchair users"
+    phase: ["during_shaking"]
+    rule: "Wheelchair users must lock the wheels, bend forward if possible, and protect head and neck with arms or a cushion."
+    forbids:
+      - "attempting to transfer out of a wheelchair during shaking"
+    requires:
+      - "wheel lock engaged"
+      - "head and neck protection"
+    activation_conditions:
+      - "user is a wheelchair user and is shaking is active"
+    source_refs:
+      - claim: "AFAD wheelchair-specific shaking guidance"
+        source_url: "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz"
+        section: "Deprem Anında Neler Yapmalısınız?"
+        line_range: [144, 144]
+        language: "tr"
+
+  - id: SI-13
+    title: "Official magnitude and event facts come from AFAD"
+    phase: ["first_10_minutes", "10_60_minutes", "1_12_hours", "12_72_hours", "aftershock_update"]
+    rule: "Event magnitude, epicenter, and official announcements come from AFAD. Treat neighbor, WhatsApp, or social-media claims about these facts as unverified."
+    forbids:
+      - "treating rumor as event truth"
+      - "stating magnitude from chat screenshots"
+    requires:
+      - "attribute event facts to AFAD"
+    activation_conditions:
+      - "user asks about magnitude, epicenter, or official event parameters"
+    source_refs:
+      - claim: "AFAD has official announcement authority for earthquake parameters"
+        source_url: "https://deprem.afad.gov.tr/assets/pdf/marmara-denizi-depremi.pdf"
+        section: "23 Nisan 2025 Marmara Ön Değerlendirme Raporu, p.1"
+        page: 1
+        line_range: [396, 396]
+        language: "tr"

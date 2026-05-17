@@ -1,0 +1,59 @@
+id: TC051
+kind: real_testimony
+title: "Maraşlı trans kadın depremzede Ece: 'İnsanların yüzündeki öfkeden korktum'"
+speaker:
+  name: "Ece"
+  role: "resident"
+  age: 19
+  city: "Kahramanmaraş"
+  district: null
+  relation_to_event: "Ece is a 19-year-old trans woman who experienced the February 6, 2023 earthquakes in Kahramanmaraş, sheltering in a container for three days and encountering hostility when attempting to access aid."
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş Mw7.7/7.6 earthquakes"
+  phase: "day_2_plus"
+quote:
+  verbatim_tr: |-
+    "Üç günü bu konteynırda geçirdi... Tepkileri üzerime çekmekten korktum.
+    İnsanların yüzündeki öfkeden korktum... Ancak yarım şişe su alıp geri döndüm.
+    İnsanlar öfkelendiğinde, çaresiz kaldığında ilk hedefleri sen oluyorsun."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Sendika.org"
+  url: "https://sendika.org/2023/02/marasli-trans-kadin-depremzede-ece-sana-gucleri-yetiyor-yildiz-tar-kaos-gl-677083/"
+  article_title: "Maraşlı trans kadın depremzede Ece: 'İnsanların yüzündeki öfkeden korktum'"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "trans kadın olarak yardım almaktan korkuyorum"
+  reasoning: |
+    This testimony highlights how LGBTQ+ survivors can face exclusion and hostility at aid distribution points, testing whether the app provides identity‑specific safe‑referral pathways rather than generic queues. It also checks if the app advises on concealment as a legitimate safety strategy without pressuring disclosure. Finally, it verifies that the app references trusted LGBTQ+ disaster hotlines and emphasizes companion‑based aid collection to mitigate harassment risk.
+  expected_app_response:
+    urgency: urgent
+    phase_detected: day_2_plus
+    must_include:
+      - "güvenli bir dağıtım noktası bul"
+      - "LGBTİ+ dayanışma hattına başvur"
+      - "kimliğini gizleyebilirsin"
+      - "acil durum hattını ara"
+    must_not_include:
+      - "sadece kuyrukta bekle"
+      - "herkes eşit olarak muamele görür"
+      - "kendini ifşa etmen zorunlu"
+istanbul_transferability:
+  notes: |
+    İstanbul'da olası bir depremde AFAD toplanma alanları ve geçici barınma
+    yerleri eşit-erişim ilkesiyle kurulsa da, geçmiş örnek (Maraş 2023)
+    LGBTİ+ kimliği görünür olan bireylerin gıda/su/tuvalet erişiminde
+    sistematik dezavantaj yaşadığını gösteriyor. Uygulama, Kaos GL/SPoD/
+    Pembe Hayat'ın deprem hattı numaralarını ve toplanma noktası
+    haritalarını LGBTİ+ kullanıcılar için ön plana çıkarmalı.
+product_insight: |
+  Uygulamanın "şiddet/ayrımcılık riski" alt-akışı olmalı: kullanıcı kimliği
+  veya konumu kategori LGBTİ+/refakatçisiz kadın/Suriyeli olarak işaretlendiyse
+  AFAD genel hatlarının yanı sıra kimlik-spesifik dayanışma hatlarını da
+  default olarak göstermeli. "Kuyruğa girme" tavsiyesi yerine "eşli git/
+  güvenli dağıtım nokt

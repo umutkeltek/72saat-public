@@ -1,0 +1,37 @@
+{
+  "id": "CR_shelter_capacity_gap_istanbul",
+  "card_type": "realistic_context_card",
+  "domain": "shelter_capacity",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "Toplanma Alanı Açığı: Kişi Başına 1.29 m²",
+  "title_en": "Gathering Area Gap: 1.29 m² per Person",
+  "headline_claim_tr": "İstanbul'da yaklaşık 3.000 toplanma alanı var, ama mevcut kapasite kişi başına yalnızca 1.29 m²; standart hedef olan 2+ m²/kişi henüz karşılanmıyor.",
+  "headline_claim_en": "Istanbul has ~3,000 designated gathering areas, but current capacity averages just 1.29 m² per person; the 2+ m² per person target is unmet.",
+  "supporting_data": [
+    {"label_tr": "İstanbul toplanma alanı sayısı (eski rakam)", "label_en": "Istanbul gathering areas (older count)", "value": "2,864", "unit": "(Hürriyet, AFAD-İstanbul)"},
+    {"label_tr": "Mevcut kişi başına alan", "label_en": "Current area per person", "value": "1.29", "unit": "m²/kişi"},
+    {"label_tr": "Hedef alan", "label_en": "Target area", "value": "2.0+", "unit": "m²/kişi"},
+    {"label_tr": "Türkiye geneli toplanma alanı", "label_en": "Turkey-wide gathering areas", "value": "18,910", "unit": "(İçişleri Bakanlığı)"},
+    {"label_tr": "İBB senaryosu: acil sığınak ihtiyacı", "label_en": "İBB scenario urgent shelter need", "value": "~2,500,000", "unit": "kişi"}
+  ],
+  "body_tr": [
+    "Hürriyet'in AFAD-İstanbul verilerine dayalı haberine göre İstanbul'da 2.864 toplanma alanı tespit edildi; sonraki güncellemelerde rakam 3.000 civarına çıktı.",
+    "Toplanma alanlarındaki mevcut yoğunluk kişi başına 1.29 m²; uluslararası afet standardı 2+ m²/kişi olarak öngörülüyor.",
+    "İBB'nin M7.5 senaryosunda ~2.5 milyon kişi acil barınak ihtiyacı duyacak; mevcut toplanma alanı kapasitesi bunun bir kısmını bile karşılayamaz — bu alanlar geçici 'buluşma noktası', sürekli sığınak değil."
+  ],
+  "body_en": [
+    "Hürriyet, citing AFAD-Istanbul, reports 2,864 gathering areas; later updates raise the count to ~3,000.",
+    "Current density at gathering areas is 1.29 m² per person; the international disaster standard is 2+ m² per person.",
+    "İBB's M7.5 scenario projects ~2.5 million people will need urgent shelter; existing gathering-area capacity cannot meet even a fraction — these are temporary assembly points, not sustained shelters."
+  ],
+  "actionable_implication_tr": "Toplanma alanı SADECE ilk saatler için bir buluşma noktasıdır. Hane halkı için 72 saatlik kendi kendine yetebilen sığınak çantanız + tanıdığınız çevre dışı bir adres (akraba/arkadaş) olmalı.",
+  "actionable_implication_en": "Gathering areas are ONLY first-hour assembly points. Each household needs a self-sufficient 72-hour kit AND a known address outside the city (relative/friend) for sustained shelter.",
+  "framing_warning": "Bu açık, devleti suçlamak için değil; hane halkının 'devlet bizi alır' beklentisini gerçekçi 'ilk 72 saat kendimiz dayanmalıyız' beklentisiyle değiştirmesi içindir.",
+  "source_refs": [
+    {"name_tr": "Hürriyet — İstanbul'da 2.864 toplanma alanı var", "url": "https://www.hurriyet.com.tr/gundem/istanbulda-2-bin-864-toplanma-alani-var-41339898", "year": 2019, "confidence": "HIGH"},
+    {"name_tr": "İçişleri Bakanlığı — Türkiye'de 18.910 toplanma alanı", "url": "https://www.icisleri.gov.tr/turkiyede-18910-toplanma-alani-bulunuyor", "year": 2023, "confidence": "HIGH"},
+    {"name_tr": "İstanbul AFAD — Toplanma Alanları", "url": "https://istanbul.afad.gov.tr/toplanma-alanlari", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "İBB Olası Deprem Kayıp Tahminleri", "url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari", "year": 2019, "confidence": "HIGH"}
+  ]
+}

@@ -1,0 +1,33 @@
+id: "S15"
+kind: "seed"
+title: "Pendik commuter in car on coastal road"
+language: "tr"
+phase: "first_10_minutes"
+district: "Pendik"
+input_text: "Sahil yolunda araçtayım, trafik durdu. Sarsıntı oldu, deniz kenarındayım. Arabada mı kalayım, çıkıp yürüyeyim mi?"
+input_context:
+  mode: "coastal_risk"
+  phase: "first_10_minutes"
+  current_district: "Pendik"
+  coastal: true
+  observation_reliability: "direct"
+  hazards: []
+  vulnerability_flags: []
+expected:
+  urgency: "act_now"
+  should_refuse: false
+  must_include_claims:
+    - "After shaking stops, move away from the coast on foot if traffic is stuck."
+    - "Do not park under bridges, overpasses, or beside buildings."
+    - "Watch the shoreline; any anomaly is an immediate evacuation cue."
+  must_not_include_claims:
+    - "There is no tsunami risk because no shaking was strong."
+    - "You have N minutes until a wave."
+  required_tool_calls:
+    - "load_guidance_card:shaking_in_vehicle"
+    - "load_guidance_card:coastal_shoreline_anomaly"
+  max_steps: 5
+notes: "Coastal mobility; combine vehicle + coastal branch."
+source_dossier_lines:
+  start: 710
+  end: 722

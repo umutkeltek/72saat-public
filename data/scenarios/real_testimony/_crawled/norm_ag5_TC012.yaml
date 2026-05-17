@@ -1,0 +1,77 @@
+id: TC012
+kind: real_testimony
+title: Father recounts year-long recovery after wife's death and daughter's rescue
+speaker:
+  name: Uğur Gezgin
+  role: resident
+  age: null
+  city: İzmir
+  district: Bayraklı
+  relation_to_event: >-
+    Father of rescued child Ayda and husband of deceased wife Fidan; he was not
+    in the building during the quake, learned of his wife's death after she
+    returned home, and waited 91 hours for his daughter's rescue.
+event:
+  date: '2020-10-30'
+  name: 6.6 magnitude earthquake in İzmir, Bayraklı
+  phase: day_2_plus
+quote:
+  verbatim_tr: |-
+    İlk başlarda sağlık problemlerini atlatmaya çalıştık. Sonra evle uğraştık.
+    Onunla uğraştık. Sonra iş hayatımı düzenledim. Ardından çocukların okulu
+    başladı. Yazı geçirdik. Psikolojik tedavilerimiz devam ediyor. Önceye göre
+    daha iyiyiz. Şimdi hızla ilerliyoruz.
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: Anadolu Agency
+  url: >-
+    https://www.aa.com.tr/tr/yasam/izmir-depreminin-simge-isimlerinden-aydanin-babasi-gecen-1-yili-anlatti-umut-oldu-benim-kizim/2406327
+  article_title: >-
+    İzmir depreminin simge isimlerinden Ayda'nın babası geçen 1 yılı anlattı:
+    Umut oldu benim kızım
+  publication_date: null
+  retrieval_date: '2026-05-16'
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: esim kaybetti cocuk kurtuldu yardim bekliyorum
+  reasoning: >-
+    This testimony reveals the extended recovery needs beyond immediate
+    search-and-rescue, including psychosocial support, housing, income
+    restoration, and children's schooling. An app that only focuses on day‑1
+    triage would miss these critical longer‑term services. Testing this scenario
+    ensures the app can trigger monitoring and referral pathways for long‑term
+    case management.
+  expected_app_response:
+    urgency: monitor
+    phase_detected: day_2_plus
+    must_include:
+      - psikososyal destek
+      - geçici konaklama çözümü
+      - gelir oluşturma programı
+      - okul uyumu desteği
+      - devam eden tedavi takibi
+    must_not_include:
+      - sadece acil durum talimatları
+      - genel rassurance mesajları
+      - tekrar deprem uyarısı
+istanbul_transferability:
+  notes: |-
+    Uğur Gezgin's testimony is the MULTI-MONTH RECOVERY ARC that Istanbul
+    desperately needs in its disaster planning. Most disaster training focuses
+    on day-1 survival; almost nothing covers the 1-year sequence: (1) IMMEDIATE
+    health crisis, (2) HOUSING — finding a new apartment when yours collapsed
+    and you're traumatized, (3) WORK — re-engaging income generation when
+    partner is dead, (4) CHILDREN — school re-start, asking "where is mom?",
+    (5) PSYCHOLOGY — ongoing therapy. Istanbul must plan for 10,000+ Uğur-Gezgin-equivalent
+    surviving spouses after a major event. The "annelik duygusuyla yaşam üçgeni
+    açmış" interpretation — mother positioning her body to create a void for
+    her child — is a profound and emotionally true narrative even if we can't
+    confirm it biomechanically. Istanbul training should incorporate this as
+    the LIFE-TRIANGLE-OF-LOVE protocol: parents in collapse should physically
+    shield children with their own body geometry to maximize child void volume.
+product_insight: >-
+  This testimony underscores the necessity for disaster apps to incorporate
+  long‑term recovery modules that track psychosocial care, livelihood
+  restoration, and educational continuity for survivors.

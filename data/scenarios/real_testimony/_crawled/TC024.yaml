@@ -1,0 +1,45 @@
+id: TC024
+kind: testimony
+title: "Anonymous Samandağ resident: trees uprooted for expropriation"
+speaker:
+  name: "Anonymous Samandağ resident"
+  role: "Survivor protesting expropriation"
+  age: null
+  city: "Hatay"
+  district: "Samandağ"
+  relation_to_event: "Survivor losing land + crops to expropriation"
+event:
+  date: "2023-02-06"
+  name: "Kahramanmaraş earthquakes (expropriation 2025)"
+  phase: "long-term aftermath / displacement"
+quote:
+  verbatim_tr: "Bize haber dahi verilmeden ağaçlarımızı söktüler. Hak mı, hukuk mu, adalet mi bu? Deprem bizi öldürmedi, hükümet öldürdü."
+  direct_quote: true
+  realtime_vs_retrospective: "realtime (during expropriation)"
+source:
+  publication: "bianet"
+  url: "https://bianet.org/haber/samandagda-kamulastirma-tepkisi-deprem-bizi-oldurmedi-hukumet-oldurdu-306505"
+  article_title: "Samandağ'da kamulaştırma tepkisi: Deprem bizi öldürmedi, hükümet öldürdü"
+  publication_date: "2025-04-16"
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "Arazimi rezerv alan ilan etmişler haberim olmadan ne yapmalıyım"
+  reasoning: "Survivor with land threatened by post-disaster reserve-zone declaration"
+  expected_app_response:
+    urgency: "medium"
+    phase_detected: "long-term legal/property defense"
+    must_include:
+      - "Reserve-area declarations and expropriations can be challenged at İdare Mahkemesi within 60 days of notification — clock starts when you are formally notified, not when work begins"
+      - "Photograph and timestamp every tree, structure, and pipe before demolition starts — these are required evidence in compensation hearings"
+      - "Request the official ekspertiz raporu from the assigned ekspertiz heyeti; if not provided, file at CIMER demanding it"
+      - "Engage a lawyer specializing in idare hukuku — Baro CMK service offers free legal aid for afetzede property cases; ask for 'afetzede dosyası' specifically"
+      - "Join collective legal action — neighborhood-wide objections cost less per family and create class-action evidence patterns"
+      - "Do not accept the first compensation offer; expropriation pricing is usually 30-60% below market and is subject to mahkeme adjustment"
+    must_not_include:
+      - "Suggestion to accept first state offer"
+      - "Inflammatory framing in operational legal advice"
+istanbul_transferability:
+  notes: "Post-Marmara, Istanbul will see massive 'rezerv alan' declarations. Same İmar Kanunu 6306 framework. Legal pathways are identical."
+product_insight: "App must include property-rights track activated by 'kamulaştırma' / 'rezerv alan' / 'tebligat' keywords. Should auto-template a Cumhuriyet Başsavcılığı / İdare Mahkemesi objection petition."

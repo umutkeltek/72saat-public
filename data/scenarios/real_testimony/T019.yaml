@@ -1,0 +1,49 @@
+id: T019
+kind: real_testimony
+title: "Paramedics slept in body bags for warmth and shelter"
+speaker:
+  name: "Sevda Kaya"
+  role: "Paramedik"
+  age: null
+  city: "Şanlıurfa (deployed to affected zone)"
+  district: null
+  relation_to_event: "Slept in body bags during the response due to lack of accommodations in freezing temperatures"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake response"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Arkadaşımla ceset torbasının içinde uyumaya karar verdik. 2 saat kadar ceset torbasında uyuduk.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Yeni Urfa Gazetesi"
+  url: "https://www.yeniurfagazetesi.com/infinite-haber-devam-64809-haberi"
+  article_title: "112 ve UMKE gönüllüleri deprem bölgesinde hafızalarına kazınan anları anlattı"
+  publication_date: "2024-02-06"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: low
+simulated_app_input:
+  what_they_would_type: "(not applicable)"
+  reasoning: |
+    Responder logistics testimony. Cold-weather shelter improvisation is
+    a reality this product does not yet address.
+  expected_app_response: null
+sensitivity: low
+istanbul_transferability:
+  notes: |
+    Istanbul's Marmara quakes historically occur year-round. February Istanbul
+    is 2-10°C overnight. Cold-weather survival during 72 hours outside is a
+    real need.
+product_insight: |
+  The emergency_kit_preparation card references "blankets" but does not
+  enumerate cold-weather specifics. Add: (1) mylar emergency blanket (space
+  blanket) — folds to pocket-size, lightweight, high-leverage. (2) Hand/foot
+  warmers. (3) Wool layer recommendation over cotton. These are cheap
+  items that can make the difference between a survivable night and
+  hypothermia during outside-sleeping periods.

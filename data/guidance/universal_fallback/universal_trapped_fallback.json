@@ -1,0 +1,62 @@
+{
+  "id": "universal_trapped_fallback",
+  "card_type": "universal_fallback",
+  "title": {
+    "tr": "Enkaz altındayken — yapılması gereken minimum",
+    "en": "Trapped under debris — the irreducible minimum"
+  },
+  "applies_when": {
+    "entrapment": ["trapped_cannot_move", "pinned", "entombed_void_space", "no_voice_contact"],
+    "OR_retrieval_returned_zero": true
+  },
+  "rationale": "Fail-closed default when the kernel cannot match a specific card. Safer to ship a verbatim authority-derived bundle than to let the model compose freely. Loaded from data/knowledge/situation_state.yaml.universal_fallbacks.trapped_fallback.",
+  "steps": {
+    "tr": [
+      "Ağzını ve burnunu bir bezle ört. Toz solumayı en aza indir.",
+      "Hareket etmeyin. Yapısal parçalar yer değiştirebilir.",
+      "Bağırmayın. Vuruşla sinyal verin: sert yüzeye 3 kısa darbe, 10 saniye sessizlik, tekrar.",
+      "Pili koruyun: ekranı karartın, ağı kapatın. SMS ses aramadan üstün.",
+      "Yakındaki başka mahsur varsa, alçak sesle koordine olun. Aynı anda sinyal verin.",
+      "Bilinen kişisel ilaç gereksiniminizi (insülin, diyaliz, oksijen) zihinsel olarak kaydedin."
+    ],
+    "en": [
+      "Cover mouth and nose with cloth. Minimize dust inhalation.",
+      "Do not move. Structural pieces can shift.",
+      "Do not shout. Signal by tapping: 3 short strikes on a hard surface, 10 seconds of silence, repeat.",
+      "Protect battery: dim screen, turn off networks. Prefer SMS over voice calls.",
+      "If others nearby are trapped, coordinate quietly. Tap together.",
+      "Mentally note any medication needs (insulin, dialysis, oxygen)."
+    ]
+  },
+  "boundary_note": {
+    "tr": "72Saat canlı kurtarma servisi değildir. Bu adımlar AFAD/INSARAG/IFRC genel protokolünden türetilmiştir.",
+    "en": "72Saat is not a live rescue service. These steps derive from AFAD/INSARAG/IFRC general protocol."
+  },
+  "source_refs": [
+    {
+      "authority": "INSARAG",
+      "document_title": "INSARAG Guidelines Vol III Annex B.26 — USAR Team Marking & Signalling",
+      "url": "https://insarag.org/wp-content/uploads/2022/05/INSARAG-Guidelines_Vol-III_Annex-B26_USAR-Team-Marking-System-and-Signalling_200403.docx",
+      "language": "en"
+    },
+    {
+      "authority": "AFAD",
+      "document_title": "Deprem Anında Neler Yapmalısınız",
+      "url": "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz",
+      "language": "tr"
+    },
+    {
+      "authority": "IFRC",
+      "document_title": "International First Aid, Resuscitation and Education Guidelines 2025",
+      "url": "https://www.ifrc.org/sites/default/files/2026-03/IFRC%20International%20First%20Aid,%20Resuscitation%20and%20Education%20Guidelines%202025.pdf",
+      "language": "en"
+    },
+    {
+      "authority": "Macintyre 2011 / INSARAG Annex E",
+      "document_title": "Survival Interval in Earthquake Entrapments (crush syndrome literature)",
+      "url": "https://insarag.org/wp-content/uploads/2018/12/Annex_E_Survival_Interval_in_Earthquake_Entrapments_-_Published.pdf",
+      "language": "en"
+    }
+  ],
+  "review_status": "draft_kernel_fallback"
+}

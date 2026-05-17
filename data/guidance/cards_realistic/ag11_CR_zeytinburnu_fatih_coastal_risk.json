@@ -1,0 +1,36 @@
+{
+  "id": "CR_zeytinburnu_fatih_coastal_risk",
+  "card_type": "realistic_context_card",
+  "domain": "district_demographics",
+  "phase": "prepare",
+  "scope": "district:Zeytinburnu_Fatih",
+  "title_tr": "Zeytinburnu + Fatih: Marmara'ya En Yakın Yüksek-Yoğunluklu İlçeler",
+  "title_en": "Zeytinburnu + Fatih: Highest-Density Districts Closest to the Marmara",
+  "headline_claim_tr": "Zeytinburnu (281K) ve Fatih (356K) Marmara Denizi'ne en yakın yoğun yapılı ilçeler; ikisi de Marmara fayına ≤20 km uzaklıkta ve İBB risk listesinde en üst sınıfta.",
+  "headline_claim_en": "Zeytinburnu (281K) and Fatih (356K) are the densest built-up districts closest to the Marmara Sea; both lie ≤20 km from the Marmara fault and rank in İBB's highest risk class.",
+  "supporting_data": [
+    {"label_tr": "Zeytinburnu nüfusu (2023)", "label_en": "Zeytinburnu population (2023)", "value": "280,896", "unit": "kişi"},
+    {"label_tr": "Fatih nüfusu (2023)", "label_en": "Fatih population (2023)", "value": "356,025", "unit": "kişi"},
+    {"label_tr": "Marmara fayına mesafe (yaklaşık)", "label_en": "Distance to Marmara fault (approx)", "value": "≤20", "unit": "km"},
+    {"label_tr": "Zeytinburnu Toplanma Alanı (ilçe sitesi)", "label_en": "Zeytinburnu Gathering Areas (district)", "value": "afet.zeytinburnu.istanbul", "unit": "(resmi liste)"},
+    {"label_tr": "İBB risk sınıfı", "label_en": "İBB risk class", "value": "D-E (en yüksek)", "unit": "M7.5 senaryosunda"}
+  ],
+  "body_tr": [
+    "İBB Olası Deprem Kayıp Tahminleri raporlarına göre Zeytinburnu, en yüksek 'D-E' bina sınıfı yoğunluğuna sahip 5 ilçeden biri; Fatih de Marmara sahili dahil sahil hattının önde gelen yüksek risk ilçesi.",
+    "1999 İzmit depremi sonrası Avcılar-Küçükçekmece'de görülen alüvyon zemin büyütmesi, aynı kıyı şeridinin bir devamı olan Zeytinburnu ve Fatih'in eski mahallelerinde de geçerli.",
+    "Zeytinburnu Afet Yönetim Merkezi sitesi (afet.zeytinburnu.istanbul) ilçe toplanma alanları listesi sunar; her hane bu listeyi şimdi kontrol etmeli."
+  ],
+  "body_en": [
+    "Per İBB Possible Earthquake Loss Estimates, Zeytinburnu is one of the 5 districts with the highest concentration of D-E class buildings; Fatih, including its Marmara coastline, is another leading high-risk coastal district.",
+    "The alluvial soil amplification documented at Avcılar-Küçükçekmece after 1999 continues along the same coast through Zeytinburnu and old Fatih neighborhoods.",
+    "Zeytinburnu's Disaster Management Center site (afet.zeytinburnu.istanbul) lists the district's gathering areas; every household should check this list now."
+  ],
+  "actionable_implication_tr": "Zeytinburnu veya Fatih'in eski mahallelerinde yaşıyorsanız, ilçe afet merkezi sitesinden şu hafta toplanma alanınızı işaretleyin ve oraya yürüyüş süresini ölçün.",
+  "actionable_implication_en": "If you live in Zeytinburnu or old Fatih, this week pin your gathering area on the district disaster site and time the walk to it.",
+  "framing_warning": "Bu uyarı bu ilçelerden taşınmaya zorlama değil; oradaki çoğu binanın eski dönem olduğu için yapısal kontrol önceliklendirmesi içindir.",
+  "source_refs": [
+    {"name_tr": "İBB Olası Deprem Kayıp Tahminleri İlçe Kitapçıkları", "url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari", "year": 2019, "confidence": "HIGH"},
+    {"name_tr": "Zeytinburnu Afet ve Acil Durum Yönetim Merkezi — Toplanma Alanları", "url": "https://afet.zeytinburnu.istanbul/toplanma-alanlari/", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "citypopulation.de — Istanbul districts 2023", "url": "https://www.citypopulation.de/en/turkey/istanbulcity/", "year": 2023, "confidence": "HIGH"}
+  ]
+}

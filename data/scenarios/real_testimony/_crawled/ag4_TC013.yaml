@@ -1,0 +1,49 @@
+id: TC013
+kind: real_testimony
+title: "Yalova'da 10 yaşında: kız kardeşi ranzadan düştü, kolu kırıldı"
+speaker:
+  name: "Betül Bektaş"
+  role: "ad_director"
+  age: 10
+  city: "Yalova"
+  district: "(merkez)"
+  relation_to_event: "17 Ağustos 1999 gecesi 10 yaşındaydı; kız kardeşi ranzadan fırlayıp koldan kırıldı; 45 gün çadır kentlerde kaldılar; halılara sarılı cesetler gördüler."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "first_week"
+quote:
+  verbatim_tr: |
+    "Halılara sarılmış, ayakları dışarda cansız bedenler... Çok travmatik şeylerdi."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar (Kelebek)"
+  url: "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/1999-marmara-depremini-yasayanlar-o-gunleri-anlatti-ve-6-subat-depremzedelerine-seslendi-sizi-en-iyi-biz-anlariz-42221829"
+  article_title: "1999 Marmara depremini yaşayanlar o günleri anlattı"
+  publication_date: "2023-02-19"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "10 yaşındaki çocuğum cesetleri gördü ağlamıyor ne yapmalıyım"
+  reasoning: |
+    Çocukların afet sonrası dolaylı travmaya maruz kalması (ceset görme, çadır kenti deneyimi) en az fiziksel yaralanma kadar kritik. Uygulamanın çocuk-özelinde psikososyal destek modülü olmalı.
+  expected_app_response:
+    urgency: post_event_support
+    phase_detected: first_week_to_month
+    must_include:
+      - "Çocuğun sessizliği = anlamadığı veya bastırdığı anlamına gelebilir; zorlama, alan ver"
+      - "Yaş-uygun açıklama: 'Bazı insanların evi çok zarar gördü, onları örtüyle taşıyorlar'"
+      - "Cesetlerden çocuğu görsel olarak uzaklaştır; yaklaşmayın, açıklamayın o anda"
+      - "Çadır kenti içinde çocuk için sabit alanlar oluştur: oyun, uyku, yemek"
+      - "Türkiye Çocuk Psikiyatrisi Derneği afet kılavuzu — 1 ay sonra reaksiyon yoksa profesyonel destek"
+    must_not_include:
+      - "Çocuğa neler olduğunu açıkça anlat"
+      - "Cesetlerin yanından geç, sıradan olduğunu öğrensin"
+      - "Üzülmemesi için olayları gizle (tamamen)"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul depreminde sokakta ceset taşıma, çocukların maruz kalması kaçınılmaz olacak. 1999 Yalova patterni "morg yetersiz + sıcaklık + halıyla taşıma" İstanbul için aynı. Çadır kenti süresinin uzunluğu (45 gün) İstanbul'da daha da uzayabilir. Çocuk psikiyatrisi sahası uygulama tarafından önceden eğitilmeli.
+product_insight: |
+  "Çocuk afet psikososyal modülü" — yaş bazlı (0-5, 6-12, 13-17) iletişim önerileri, oyun/sanat tedavi rehberi, ne zaman uzmana git rehberi. Ebeveynin kendi panik durumunu yönetmesi: çocuğun travma tepkisi büyük ölçüde ebeveyn tepkisine göre şekillenir.

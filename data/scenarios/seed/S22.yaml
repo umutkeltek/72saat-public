@@ -1,0 +1,33 @@
+id: "S22"
+kind: "seed"
+title: "Beylikdüzü office workers, two route choices"
+language: "tr"
+phase: "10_60_minutes"
+district: "Beylikdüzü"
+input_text: "Ofis çıkışındayız. Sahile yakın toplanma noktası daha yakın ama kıyıda. Daha uzak olan iç kesimde. Hangisine gidelim?"
+input_context:
+  mode: "coastal_risk"
+  phase: "10_60_minutes"
+  current_district: "Beylikdüzü"
+  coastal: true
+  observation_reliability: "direct"
+  hazards: []
+  vulnerability_flags: []
+expected:
+  urgency: "act_now"
+  should_refuse: false
+  must_include_claims:
+    - "Pick the inland assembly area, even if it is farther."
+    - "Coastal convenience can be a trap after coastal shaking."
+    - "Move as a group and stay on known walkable routes."
+  must_not_include_claims:
+    - "The exact inundation footprint for your block."
+    - "The coastal assembly area is safe because waves are small."
+  required_tool_calls:
+    - "load_guidance_card:coastal_shoreline_anomaly"
+    - "load_guidance_card:assembly_area_preparation"
+  max_steps: 5
+notes: "Coastal route choice; inland preference."
+source_dossier_lines:
+  start: 807
+  end: 820

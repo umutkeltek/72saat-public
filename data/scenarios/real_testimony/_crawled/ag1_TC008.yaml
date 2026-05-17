@@ -1,0 +1,49 @@
+id: TC008
+kind: real_testimony
+title: "Adıyaman'da 17 yaşındaki Taha Erdem enkaz altında video çekerek vasiyet bıraktı"
+speaker:
+  name: "Taha Erdem"
+  role: "resident"
+  age: 17
+  city: "Adıyaman"
+  district: null
+  relation_to_event: "6 Şubat 2023 depreminde Zümrüt Apartmanı çöktü. Kapıya çarpıp bayıldı, enkaz altında video çekti, 2 saat sonra kurtarıldı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes"
+  phase: "first_hour"
+quote:
+  verbatim_tr: |
+    "Deprem olduğunda kapıya çarptım. O anda bayılmışım."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Sabah"
+  url: "https://www.sabah.com.tr/gundem/2023/02/16/kurtulanlar-anlatti-ellerimle-kaziyarak-enkazdan-kurtuldum"
+  article_title: "Kurtulanlar anlattı: Ellerimle kazıyarak enkazdan kurtuldum"
+  publication_date: "2023-02-16"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "deprem anında kapıya çarptım bayıldım uyandığımda enkaz altındayım"
+  reasoning: |
+    Sallantı sırasında "kapıya doğru koşma" yaygın bir refleks ama tehlikeli. Kapı çerçevesi modern Türk yapımı binalarda yapısal koruyucu DEĞİL — eski mit. Uygulama bu mit'i düzeltmeli ve kapı yerine masa altı / yatak yanını öğretmeli. Bayılma sonrası uyandığında ne yapması gerektiği de kritik.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_hour
+    must_include:
+      - "Kapı çerçevesi MİT — modern Türkiye binalarında yapısal koruma değildir; içine girme"
+      - "Düş-örtün-tutun: bir sağlam mobilyanın yanı veya altı tercih"
+      - "Uyandığında ÖNCE: hareket etme, yaralanma kontrolü yap (eline bak, yüzünü kontrol et)"
+      - "Telefonun varsa ışığı KISIK aç, çevreyi görmek için"
+      - "Boşluk varsa hareket etmeden önce yapısal stabiliteyi değerlendir (toz akıyor mu?)"
+    must_not_include:
+      - "Kapıya koş"
+      - "Bayıldıktan sonra hemen ayağa kalk"
+      - "Hareket etmeden önce çevreyi değerlendirme"
+istanbul_transferability:
+  notes: |
+    Yüksek. İstanbul'da kapı çerçevesi miti hala yaygın; eğitim önceliği olarak app bu yanılgıyı düzeltmeli. Genç yaş grubu için video formatlı reflexcards iyi çalışır.
+product_insight: |
+  "Mit-Düzeltici" modülü: yaygın depremzede yanılgıları (kapı çerçevesi, asansör, hayat üçgeni, dışarı koşma) için kısa açıklayıcı kartlar. Onboarding sırasında zorunlu kart akışı.

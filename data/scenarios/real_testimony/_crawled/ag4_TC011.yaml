@@ -1,0 +1,49 @@
+id: TC011
+kind: real_testimony
+title: "Çınarcık'ta 13 yaşındaydı: 5 gün arabada ve sokakta yattılar"
+speaker:
+  name: "Serena Karamızrak"
+  role: "communication_consultant"
+  age: 13
+  city: "Yalova"
+  district: "Çınarcık (yazlık)"
+  relation_to_event: "17 Ağustos 1999 gecesi 13 yaşındayken Çınarcık'taki yazlıklarındaydı; bina hasarlıydı ama yıkılmadı; 5 gün arabada ve sokakta yattılar."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "first_week"
+quote:
+  verbatim_tr: |
+    "5 gün boyunca arabada ve sokakta yattık."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar (Kelebek)"
+  url: "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/1999-marmara-depremini-yasayanlar-o-gunleri-anlatti-ve-6-subat-depremzedelerine-seslendi-sizi-en-iyi-biz-anlariz-42221829"
+  article_title: "1999 Marmara depremini yaşayanlar o günleri anlattı"
+  publication_date: "2023-02-19"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "evimiz çatladı ama yıkılmadı içeri girmek güvenli mi nerede yatacağız"
+  reasoning: |
+    Hasarlı ama çökmemiş binaya geri dönme sorusu en yaygın deprem sonrası 24-72 saat dilemmasıdır. Uygulama "hızlı yapı tarama" protokolünü ve geçici barınma seçeneklerini netleştirmelidir.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_72_hours
+    must_include:
+      - "Belediye / AFAD hasar tespit ekibi tarafından 'orta hasar' veya 'az hasar' damgalanmadan binaya GİRME"
+      - "Araç barınması: yağmur/soğuk için yeterli değil, 2-3 günden uzun sağlık riski (kan dolaşımı, hijyen)"
+      - "Resmi çadır kentlerine kaydolun: AFAD 122 veya valilik koordinasyon"
+      - "Eğer yağmur yağacaksa branda + iki direkli geçici barınak — sokak ortasında değil bina enkazından uzak"
+      - "Çocuk varsa: sıcak su şişesi, kuru kıyafet, kuru zemin (palet veya kalın gazete üzeri)"
+    must_not_include:
+      - "Hasarlı binaya geri girip eşyaları kurtar"
+      - "Aile parçalanmasın, hepiniz tek araçta yatın"
+      - "Çatlak küçük, içeri girmek güvenli"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul depreminde çoklu hasarlı (ama çökmemiş) bina senaryosu en geniş ihtimal — milyonlarca insanın geçici barınma ihtiyacı olacak. Çınarcık tatil bölgesi olduğu için ek kaynak vardı; İstanbul kıyısında benzer durumla milyon insan karşılaşacak. Soğuk mevsim depreminde 5 günlük araç barınması ciddi sağlık sorunu (DVT, hipotermi).
+product_insight: |
+  "Hasarlı bina karar ağacı" — kullanıcının bina hasarını fotoğraf/video ile belirtip hızlı tarama (kolon çatlağı yatay/dikey, eğim, çatı kayması) sonrası kabaca güvenlik notu alması. Resmi hasar tespit beklenir. Geçici barınma yer/kaynak haritası (AFAD çadır kentleri, açık alanlar).

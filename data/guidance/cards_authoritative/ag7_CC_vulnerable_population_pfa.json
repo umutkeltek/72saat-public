@@ -1,0 +1,42 @@
+{
+  "id": "CC_vulnerable_population_pfa",
+  "card_type": "static_safety_card",
+  "domain": "vulnerable_populations",
+  "phase": "first_24_hours",
+  "title_tr": "Çocuklar, yaşlılar, engelliler ve hamilelere özel dikkat",
+  "title_en": "Children, Elderly, People with Disabilities, and Pregnant Women: Special Attention",
+  "steps_tr": [
+    "ÇOCUKLAR — Sevdikleriyle birlikte tut: Mümkün olduğunca onları bakım verenleri ve aileleriyle bir arada tut. Ayrılmalarına izin verme. Refakatsizse, güvenilir bir çocuk koruma ağına veya kurumuna bağla. Çocuğu yalnız bırakma.",
+    "ÇOCUKLAR — Güvende tut: Yaralı insanlar veya korkunç yıkım gibi vahşi sahnelere maruz kalmalarını engelle. Olay hakkında üzücü hikâyeleri dinlemelerinden koru. Acil müdahale ekibinin parçası olmayan medyadan veya onları görüşmek isteyenlerden koru.",
+    "ÇOCUKLAR — Dinle, konuş ve oyna: Sakin ol, yumuşak ses tonuyla ve nazikçe konuş. Mümkünse göz hizalarında konuş. Anlayabilecekleri kelime ve açıklamalar kullan. Adınla tanış ve yardım etmek için orada olduğunu söyle. Adlarını, nereden olduklarını ve bakım verenlerini bulmaya yardımcı olacak bilgileri öğren.",
+    "KRONİK HASTALIK / FİZİKSEL VEYA MENTAL ENGEL / YAŞLILAR — Güvenli yere ulaşmalarına yardım et. Temel ihtiyaçlarını karşılamalarına yardım et (yeme, içme, temiz su, barınak). Sağlık sorunları olup olmadığını ve düzenli ilaç kullanıp kullanmadıklarını sor. Mümkünse ilaçlarını veya tıbbi hizmetlere erişimi sağla.",
+    "HAMİLE VE EMZİREN KADINLAR — Krizden kaynaklanan şiddetli stres gebeliği ya da kendilerinin ve bebeklerinin sağlığını etkileyebilir; öncelikli psikososyal destek ve sağlık hizmetine bağla.",
+    "AYRIMCILIK VEYA ŞİDDET RİSKİ ALTINDAKİ KİŞİLER — kadınlar, belirli etnik veya dini gruplardan kişiler, mental engelli kişiler: kalmaları için güvenli yerler bulmalarına yardım et; sevdikleri ve diğer güvenilir kişilerle bağlantı kurmalarına yardım et; mevcut hizmetler hakkında bilgi ver."
+  ],
+  "steps_en": [
+    "Children — Keep together with loved ones: Keep them together with their caregivers and family whenever possible. Try not to let them get separated. When unaccompanied, link them with a trustworthy child protection network or agency. Don't leave the child unattended.",
+    "Children — Keep safe: Protect them from being exposed to any gruesome scenes, like injured people or terrible destruction. Protect them from hearing upsetting stories about the event. Protect them from the media or from people who want to interview them who are not part of the emergency response.",
+    "Children — Listen, talk and play: Be calm, talk softly and be kind. Try to talk with them on their eye level, and use words and explanations they can understand. Introduce yourself by name and let them know you are there to help.",
+    "People with chronic health conditions, physical or mental disabilities, or elderly: Help them to get to a safe place. Help them to meet their basic needs. Ask people if they have any health conditions, or if they regularly take medication. Try to help people get their medication or access medical services.",
+    "Pregnant and nursing women may experience severe stress from the crisis that can affect their pregnancy, or their own and their infant's health.",
+    "People at risk of discrimination or violence (may include women, people from certain ethnic or religious groups, and people with mental disabilities): help them to find safe places to stay; help them to connect with their loved ones and other trusted people; provide them with information on available services and help them to link directly with those services when necessary."
+  ],
+  "source": {
+    "authority": "WHO",
+    "document_title": "Psychological first aid: Guide for field workers (WHO, War Trauma Foundation & World Vision International, 2011)",
+    "url": "https://www.who.int/publications/i/item/9789241548205",
+    "publication_date": "2011-01-01",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Section 3.5 — People who likely need special attention; Children (pp. 33-34); People with health conditions or disabilities (p. 35); People at risk of discrimination or violence (p. 36)"
+  },
+  "applies_when": [
+    "Volunteer or family member encountering vulnerable survivors in shelter or rubble area",
+    "Separated child found unaccompanied",
+    "Elderly person needs evacuation assistance"
+  ],
+  "do_not_use_when": [
+    "Person needs primary medical care first (refer)",
+    "Active danger zone — get them to safety before psychosocial support"
+  ],
+  "evidence_note": "WHO authoritative. The Turkish context particularly suffers from: (1) children separated from parents in school collapse, (2) elderly trapped on upper floors of unreinforced concrete apartments, (3) pregnant women in shelters without continued antenatal care. The 'protect from gruesome scenes / media' guideline directly addresses a known harmful pattern of media interviewing traumatized children at disaster sites."
+}

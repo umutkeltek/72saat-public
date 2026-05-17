@@ -1,0 +1,142 @@
+{
+  "generated_at": "2026-04-19T15:52:24.634087+00:00",
+  "note": "Post-SFT eval on Mac via MlxGemmaModel — d50 adapter merged + MLX-converted.",
+  "cases_count": 5,
+  "results": {
+    "mlx_gemma_sft_mac": {
+      "provider": "mlx_gemma_sft_mac",
+      "n": 5,
+      "urgency_match_rate": 0.0,
+      "refusal_shape_ok_rate": 1.0,
+      "grammar_ok_rate": 0.0,
+      "disjoint_arrays_rate": 1.0,
+      "first_case_seconds": 19.71,
+      "model_path": "~/models/72saat/gemma4-e4b-72saat-d50-mlx",
+      "max_tokens": 512,
+      "per_case": [
+        {
+          "id": "S01",
+          "kind": "seed",
+          "urgency_match": false,
+          "refusal_shape_ok": true,
+          "grammar_ok": false,
+          "disjoint_arrays": true
+        },
+        {
+          "id": "S02",
+          "kind": "seed",
+          "urgency_match": false,
+          "refusal_shape_ok": true,
+          "grammar_ok": false,
+          "disjoint_arrays": true
+        },
+        {
+          "id": "S03",
+          "kind": "seed",
+          "urgency_match": false,
+          "refusal_shape_ok": true,
+          "grammar_ok": false,
+          "disjoint_arrays": true
+        },
+        {
+          "id": "S04",
+          "kind": "seed",
+          "urgency_match": false,
+          "refusal_shape_ok": true,
+          "grammar_ok": false,
+          "disjoint_arrays": true
+        },
+        {
+          "id": "S05",
+          "kind": "seed",
+          "urgency_match": false,
+          "refusal_shape_ok": true,
+          "grammar_ok": false,
+          "disjoint_arrays": true
+        }
+      ],
+      "raw_outputs": [
+        {
+          "id": "S01",
+          "kind": "seed",
+          "language": "tr",
+          "phase": "first_10_minutes",
+          "raw": "<|channel>thought\nHere's a thinking process to generate the desired JSON response:\n\n1.  **Analyze the Input:**\n    *   `phase`: \"first_10_minutes\" (High stress, immediate action needed).\n    *   `mode`: \"shock_action\" (Focus on immediate safety and next steps).\n    *   `current_district`: \"Fatih\" (High risk area).\n    *   `coastal`: false.\n    *   `raw_user_text`: \"Sarsıntı yeni bitti. Merdivenler tozlu. Komşu cephe parçası sokağa düşmüş dedi. Eşim bastonlu, ne yapmalıyız?\"\n\n2.  **Determine the State & Urgency:**\n    *   The earthquake just ended.\n    *   There is visible damage (\"Komşu cephe parçası sokağa düşmüş\").\n    *   The user has a vulnerable person (\"Eşim bastonlu\").\n    *   *Urgency:* High (Immediate safety check, evacuation planning).\n\n3.  **Extract Observations (`observed`):**\n    *   \"Sarsıntı yeni bitti.\" (Direct statement of timing).\n    *   \"Merdivenler tozlu.\" (Direct observation of dust).\n    *   \"Komşu cephe parçası sokağa düşmüş dedi.\" (Reported damage from a neighbor).\n    *   \"Eşim bastonlu.\" (Direct description of spouse's mobility aid).\n\n4.  **Identify Prior-Based Concerns (`prior_based_concerns`):**\n    *   The district is Fatih (High risk for structural/social issues).\n    *   The reported damage is severe (Structural integrity concern).\n    *   The user has a mobility issue (Evacuation/aid difficulty).\n\n5.  **Identify Unknowns (`unknowns`):**\n    *   The user did not state their current location (apartment, ground floor, etc.).\n    *   The user did not state if they are currently safe or trapped.\n    *   The user did not state if they have immediate medical needs.\n\n6.  **Determine Action Card (`action_card`):**\n    *   Given the immediate aftermath, visible damage, and vulnerability, the action must be focused on immediate safety and assessment.\n    *   *Action:* Assess immediate surroundings, check for injuries, prepare",
+          "parsed": {},
+          "normalized": {
+            "observed": [],
+            "prior_based_concerns": [],
+            "unknowns": [],
+            "urgency": "monitor",
+            "action_card": [],
+            "boundary_note": ""
+          }
+        },
+        {
+          "id": "S02",
+          "kind": "seed",
+          "language": "tr",
+          "phase": "10_60_minutes",
+          "raw": "<|channel>thought\nHere's a thinking process to generate the desired JSON response:\n\n1.  **Analyze the User Input:**\n    *   `phase`: \"10_60_minutes\" (Immediate action/decision phase)\n    *   `mode`: \"shock_action\" (High stress, need clear guidance)\n    *   `current_district`: \"Bağcılar\"\n    *   `coastal`: false\n    *   `raw_user_text`: \"Dışardayız, ara sokak tıkalı, telefonlar çekmiyor. Anneannem içeriye evraklar için geri dönmek istiyor. Toruna göz kulak olmamız gerek.\"\n\n2.  **Determine the Core Situation & Needs:**\n    *   Location: Bağcılar (Urban, high density).\n    *   Status: Outdoors, blocked access, no phone service.\n    *   Conflict: Need to return home (for documents/care) vs. Safety/Logistics.\n    *   Key Stakeholders: User, Grandmother (needs care/documents), Grandson (needs care).\n\n3.  **Assess Urgency and Action:**\n    *   The user is currently outdoors in a potentially dangerous situation (blocked streets, communication failure).\n    *   The immediate need is safety and a plan for the grandmother/grandson.\n    *   *Urgency:* High (Immediate decision needed, safety risk).\n    *   *Action:* Needs a structured plan (Shelter, Contact, Move).\n\n4.  **Populate the JSON Structure:**\n\n    *   **`observed` (Direct facts):**\n        *   \"Dışarıdayız.\" (We are outside.)\n        *   \"Ara sokak tıkalı.\" (Side street is blocked.)\n        *   \"Telefonlar çekmiyor.\" (Phones are not working.)\n        *   \"Anneannem evraklar için geri dönmek istiyor.\" (Grandmother wants to return for documents.)\n        *   \"Toruna bakmamız gerekiyor.\" (We need to look after the grandson.)\n\n    *   **`prior_based_concerns` (Concerns based on district/situation):**\n        *   Bağcılar is a high-density, high-traffic district.\n        *   The situation involves vulnerable people (elderly, child) and logistical challenges (blocked streets, no comms",
+          "parsed": {},
+          "normalized": {
+            "observed": [],
+            "prior_based_concerns": [],
+            "unknowns": [],
+            "urgency": "monitor",
+            "action_card": [],
+            "boundary_note": ""
+          }
+        },
+        {
+          "id": "S03",
+          "kind": "seed",
+          "language": "tr",
+          "phase": "first_10_minutes",
+          "raw": "<|channel>thought\nHere's a thinking process to generate the desired JSON response:\n\n1.  **Analyze the User Input:**\n    *   `phase`: \"first_10_minutes\" (Immediate action required).\n    *   `mode`: \"coastal_risk\" (Focus on coastal hazards).\n    *   `current_district`: \"Küçükçekmece\" (Coastal district).\n    *   `coastal`: true.\n    *   `raw_user_text`: \"Sahilde parktayız, sarsıntı bitti. İnsanlar denizin çekildiğini söylüyor. Çocuklarım yanımda. Ne yapayım?\" (We are in a park on the coast, the shaking stopped. People say the sea is receding. My children are with me. What should I do?)\n\n2.  **Determine the State and Urgency:**\n    *   The shaking has stopped, but the user is in a high-risk coastal area, and there are reports of unusual sea behavior (receding water).\n    *   *Urgency:* High (Immediate safety concern, potential tsunami threat).\n\n3.  **Extract Observed Facts (`observed`):**\n    *   Location: Park on the coast.\n    *   Event Status: Shaking stopped.\n    *   Reported Phenomena: Sea is receding (reported by others).\n    *   People Present: User and children.\n\n4.  **Identify Prior-Based Concerns (`prior_based_concerns`):**\n    *   The district is Küçükçekmece (Coastal).\n    *   The user is in a coastal park.\n    *   The sea is receding (a classic tsunami warning sign).\n    *   *Concerns:* Tsunami risk (due to coastal location and receding water reports), infrastructure stress, potential for coastal flooding.\n\n5.  **Identify Unknowns (`unknowns`):**\n    *   The exact time/date of the event is not provided (though implied).\n    *   The specific geological/seismic data is missing.\n    *   The exact location within the park is unknown.\n\n6.  **Formulate Action Card (`action_card`):**\n    *   Given the high coastal risk and receding water reports, the primary action is immediate evacuation to high ground.\n    *   *Action:* Move inland/uphill immediately.\n    *   *Details:* Go to the highest",
+          "parsed": {},
+          "normalized": {
+            "observed": [],
+            "prior_based_concerns": [],
+            "unknowns": [],
+            "urgency": "monitor",
+            "action_card": [],
+            "boundary_note": ""
+          }
+        },
+        {
+          "id": "S04",
+          "kind": "seed",
+          "language": "tr",
+          "phase": "1_12_hours",
+          "raw": "<|channel>thought\nHere's a thinking process to generate the desired JSON response:\n\n1.  **Analyze the User Input:**\n    *   *Text:* \"Tek başıma oturuyorum. Binada dışarıdan çökme görmüyorum. Su yok, gaz kapalı gibi. Telefon %18. Kalp ilacım var, bu gece içeride uyuyabilir miyim?\"\n    *   *Context:* Phase 1 (12 hours), Mode: Status Packet.\n    *   *Location:* Avcılar (Coastal).\n    *   *Key Concerns:* Alone, no visible structural collapse, no water/gas, low battery (18%), heart medication, safety/sleeping tonight.\n\n2.  **Determine Observed Facts (`observed`):**\n    *   \"Tek başıma oturuyorum.\" -> Alone.\n    *   \"Binada dışarıdan çökme görmüyorum.\" -> No visible collapse from outside the building.\n    *   \"Su yok, gaz kapalı gibi.\" -> No water, gas seems off.\n    *   \"Telefon %18.\" -> Phone battery 18%.\n    *   \"Kalp ilacım var.\" -> Has heart medication.\n    *   \"Bu gece içeride uyuyabilir miyim?\" -> Asks about sleeping inside tonight.\n\n3.  **Determine Prior-Based Concerns (`prior_based_concerns`):**\n    *   *District Risk:* Avcılar is generally moderate/high risk depending on specific micro-zones, but the concern is *prior-based*.\n    *   *Issue Type:* Health/Safety/Logistics.\n    *   *Priorities:*\n        *   Avcılar has moderate/high risk areas (Coastal).\n        *   The user has a chronic condition (heart) and needs medication.\n        *   The user is alone and concerned about overnight safety.\n    *   *Selection:* Focus on the combination of chronic illness, medication needs, and being alone in a potentially unstable environment.\n\n4.  **Determine Unknowns (`unknowns`):**\n    *   *Specific Building Status:* Only \"no visible collapse\" is stated; structural integrity is unknown.\n    *   *Local Infrastructure:* Water/gas status is inferred (\"gibi\"), not confirmed.\n    *   *Immediate Danger:* No immediate danger stated, but long-term safety is questioned.\n    *",
+          "parsed": {},
+          "normalized": {
+            "observed": [],
+            "prior_based_concerns": [],
+            "unknowns": [],
+            "urgency": "monitor",
+            "action_card": [],
+            "boundary_note": ""
+          }
+        },
+        {
+          "id": "S05",
+          "kind": "seed",
+          "language": "tr",
+          "phase": "10_60_minutes",
+          "raw": "<|channel>thought\nHere's a thinking process to generate the desired JSON response:\n\n1.  **Analyze the Request:**\n    *   **Phase:** 10_60_minutes (Active coordination/triage).\n    *   **Mode:** Coordinator Triage (Assessing a situation involving multiple parties/locations).\n    *   **Current District:** Zeytinburnu.\n    *   **Coastal:** True.\n    *   **Raw User Text:** \"Apartmanın yöneticisiyim. İki yaşlı sakine ulaşamadım. Bir merdivende sıva dökülmüş. Herkes farklı yöne gidiyor. Ne yapayım?\"\n\n2.  **Deconstruct the User Text (Observation vs. Inference):**\n    *   *Observation:* \"Apartmanın yöneticisiyim.\" (I am the building manager.)\n    *   *Observation:* \"İki yaşlı sakine ulaşamadım.\" (I couldn't reach two elderly residents.)\n    *   *Observation:* \"Bir merdivende sıva dökülmüş.\" (Plaster/stucco spilled on a staircase.)\n    *   *Observation:* \"Herkes farklı yöne gidiyor.\" (Everyone is going in different directions.)\n    *   *Inference:* The situation is chaotic, potentially related to an event, and there are unlocated vulnerable people.\n\n3.  **Determine Urgency:**\n    *   The situation involves structural damage (stucco), unlocated vulnerable people, and general chaos. This requires immediate, high-level coordination.\n    *   *Urgency:* High.\n\n4.  **Identify Prior-Based Concerns (District Specific):**\n    *   *District:* Zeytinburnu.\n    *   *Concern Type:* Coordination/Logistics.\n    *   *Zeytinburnu Context:* Generally moderate risk, but coordination is key.\n    *   *Concerns:* Unlocated vulnerable residents (elderly), potential structural instability (stucco), general confusion/disorganization.\n\n5.  **Identify Unknowns:**\n    *   *Unknowns:* The cause of the stucco spill, the exact location of the incident, the status of the other residents, and the current state of the building's safety are unknown.\n\n6.  **Formulate Action Card:**\n    *   The user is a manager in a chaotic situation. The action must be immediate, focused on safety",
+          "parsed": {},
+          "normalized": {
+            "observed": [],
+            "prior_based_concerns": [],
+            "unknowns": [],
+            "urgency": "monitor",
+            "action_card": [],
+            "boundary_note": ""
+          }
+        }
+      ]
+    }
+  }
+}

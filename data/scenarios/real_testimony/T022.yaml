@@ -1,0 +1,47 @@
+id: T022
+kind: real_testimony
+title: "IHH rescue worker at İzmir Bayraklı — dog rests head on shoulder"
+speaker:
+  name: "Ahmet Çelik"
+  role: "IHH Search and Rescue team leader"
+  age: null
+  city: "İzmir Bayraklı (deployed to scene)"
+  district: null
+  relation_to_event: "Led search/rescue operations including with K9 unit (Ares)"
+event:
+  date: "2020-10-30"
+  name: "30 October 2020 İzmir earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Ares başını benim omzuma yasladı kurtarma çalışması bitene kadar omzumda bekledi.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Yeni Şafak"
+  url: "https://www.yenisafak.com/gundem/riza-bey-apartmaninda-enkaz-altinda-gecen-9-saatini-anlatti-enkaz-altinda-birbirimizi-duyduk-3573381"
+  article_title: "Rıza Bey Apartmanı'nda enkaz altında geçen 9 saatini anlattı"
+  publication_date: "2020-11-02"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: low
+simulated_app_input:
+  what_they_would_type: "(not applicable — responder account)"
+  reasoning: |
+    Included to document K9 unit integration into the rescue ecosystem.
+    Not directly app-actionable for household users but relevant for
+    the Coordinator module's relationship with external responder orgs.
+  expected_app_response: null
+sensitivity: low
+istanbul_transferability:
+  notes: |
+    İstanbul has multiple accredited SAR organizations (AKUT, IHH, TRC,
+    UMKE, AFAD). Coordinator module should support handoff to any of them.
+product_insight: |
+  The Coordinator module handoff tool (`escalate_out_of_scope`) should
+  include a directory of vetted SAR organizations with their relevant
+  contact information (not auto-dial, just awareness). Users in Istanbul
+  should know which org operates in their district.

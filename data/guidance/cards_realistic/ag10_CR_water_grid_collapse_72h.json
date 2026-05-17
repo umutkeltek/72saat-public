@@ -1,0 +1,71 @@
+{
+  "id": "CR_water_grid_collapse_72h",
+  "card_type": "realistic_context_card",
+  "domain": "water_food_scarcity",
+  "phase": "first_24_hours",
+  "scope": "event:2023-kahramanmaras",
+  "title_tr": "Hatay 2023: Şebeke suyu deprem anında kesildi, hijyen aylarca çadır su tankıyla idare edildi",
+  "title_en": "Hatay 2023: Tap water cut at the moment of quake; hygiene relied on tent-camp water tanks for months",
+  "headline_claim_tr": "6 Şubat 2023'te Hatay'ın Antakya, Defne, Kırıkhan, Payas gibi ilçelerinde içme suyu şebekesi deprem anında çöktü; içme/yemek/temizlik için aylarca şişe ve tankerlere bağımlı kalındı, bazı bölgelerde su kesintisi tam bir ay sürdü.",
+  "headline_claim_en": "On 6 February 2023 the tap-water grid in Hatay's Antakya, Defne, Kırıkhan, and Payas districts collapsed at the moment of the quake; residents relied on bottled and tankered water for drinking, cooking, and washing for months — and in some areas the full cutoff lasted a month.",
+  "supporting_data": [
+    {
+      "metric": "tap_water_failure_at_quake",
+      "value": "immediate",
+      "unit": "binary",
+      "scope": "Hatay_centers",
+      "year": "2023",
+      "source_url": "https://www.aljazeera.com/news/2023/8/6/in-scorching-earthquake-ravaged-hatay-water-shortages-lead-to-illnesses",
+      "source_section": "Al Jazeera Hatay water reporting"
+    },
+    {
+      "metric": "full_cutoff_duration_payas",
+      "value": "~30",
+      "unit": "days",
+      "scope": "district:Payas",
+      "year": "2023",
+      "source_url": "https://www.sikayetvar.com/hatay-buyuksehir-belediyesi/payas-hatsu-su-kesintisi",
+      "source_section": "Payas HATSU su kesintisi şikayet kayıtları"
+    },
+    {
+      "metric": "public_health_risk_warning",
+      "value": "issued",
+      "unit": "binary",
+      "scope": "Hatay_province",
+      "year": "2023",
+      "source_url": "https://reliefweb.int/report/turkiye/acaps-briefing-note-turkiye-earthquake-and-flooding-impact-hatay-province-02-may-2023",
+      "source_section": "ACAPS Türkiye Earthquake briefing — Hatay province"
+    }
+  ],
+  "body_tr": [
+    "Hatay'da deprem anında ana borular kırıldı, depo ve pompalar çöktü; musluktan su gelmesi hemen durdu.",
+    "Sonraki haftalar boyunca temel su kaynağı: HATSU/Kızılay tankerleri + market şişe suyu + çadır kenti su deposu.",
+    "Bazı ilçelerde (Payas dahil) 'şebeke tamamen kesik' durumu yaklaşık 1 ay sürdü; içme dışında banyo, tuvalet, çamaşır da şişe suyuna döndü.",
+    "WHO/ACAPS bu nedenle bölgede salgın hastalık riski yükseldiğini kayıt altına aldı."
+  ],
+  "body_en": [
+    "Mains pipes broke, reservoirs and pumps failed instantly at the moment of the quake; tap water in Hatay simply stopped.",
+    "For the following weeks the primary water supply was HATSU/Red Crescent water trucks + bottled water from shops + tent-camp tanks.",
+    "In some districts (Payas included) the 'full grid cutoff' lasted roughly a month; bathing, toilets, and laundry, not just drinking, all reverted to bottled water.",
+    "WHO/ACAPS recorded elevated outbreak risk in the province as a result."
+  ],
+  "actionable_implication_tr": "Evinizde minimum 4 gün × kişi başına 4 litre = bir kişi için 16 L, dört kişilik aile için 64 L içme suyu stoklayın; ayrıca 50 L'lik bir banyo/tuvalet suyu için boş bidon hazırlayın.",
+  "actionable_implication_en": "Stock at minimum 4 days × 4 L per person of drinking water — 16 L for one person, 64 L for a family of four; plus a 50 L empty jerrycan for bath/toilet greywater.",
+  "framing_warning": "Hatay's full-cutoff duration varied by district; '~30 days' applies to worst-hit areas. Istanbul's exact failure profile will depend on which transmission mains rupture.",
+  "source_refs": [
+    {
+      "authority": "WHO",
+      "document_title": "ACAPS Briefing Note: Türkiye Earthquake and flooding impact in Hatay province (relayed via ReliefWeb / WHO partnership)",
+      "url": "https://reliefweb.int/report/turkiye/acaps-briefing-note-turkiye-earthquake-and-flooding-impact-hatay-province-02-may-2023",
+      "publication_date": "2023-05-02",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "In scorching, earthquake-ravaged Hatay, water shortages lead to illnesses — Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2023/8/6/in-scorching-earthquake-ravaged-hatay-water-shortages-lead-to-illnesses",
+      "publication_date": "2023-08-06",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

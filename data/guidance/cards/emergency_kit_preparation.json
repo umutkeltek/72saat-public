@@ -1,0 +1,53 @@
+{
+  "id": "emergency_kit_preparation",
+  "title": {
+    "tr": "Afet ve acil durum çantası",
+    "en": "Emergency kit preparation"
+  },
+  "language": "tr",
+  "phase": "prepare",
+  "applicable_modes": [
+    "prepare_plan"
+  ],
+  "steps": {
+    "tr": [
+      "Kişi başı en az 3 günlük su (günde 3 litre) ve bozulmayan yiyecek hazırla.",
+      "Düzenli ilaçların yedeğini, reçete kopyasını ve su bardağını çantaya ekle.",
+      "El feneri, yedek pil, düdük, ilk yardım seti ve çok amaçlı bıçak koy.",
+      "Kimlik, pasaport, sağlık kartı, sigorta ve tapu fotokopilerini su geçirmez poşette tut.",
+      "Bebek/çocuk/yaşlı/evcil hayvan için özel bakım malzemesini ayrı kutuda tut."
+    ],
+    "en": [
+      "Stock at least 3 days of water per person (3 liters/day) and non-perishable food.",
+      "Add spares of daily medication, a printed prescription, and a dosing cup.",
+      "Pack a flashlight, spare batteries, whistle, first-aid kit, and multi-tool.",
+      "Keep copies of ID, passport, health card, insurance, and deed in a waterproof pouch.",
+      "Keep dedicated care supplies for infants, children, older adults, and pets in a separate box."
+    ]
+  },
+  "warnings": {
+    "tr": [
+      "Çantayı yılda iki kez kontrol et; tarih geçmiş ilaç, yiyecek, pili yenile."
+    ],
+    "en": [
+      "Review the kit twice a year; replace expired medication, food, and batteries."
+    ]
+  },
+  "source_refs": [
+    {
+      "claim": "AFAD emergency bag contents list",
+      "source_url": "https://www.afad.gov.tr/afet-ve-acil-durum-cantasi-nasil-hazirlanmali",
+      "section": "Afet ve Acil Durum Çantası Nasıl Hazırlanmalı?",
+      "language": "tr"
+    },
+    {
+      "claim": "Social vulnerability study on preparedness and household dependency",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-afetler-karsisinda-sosyal-hasar-gorebilirlik-sonuc-raporu-66866b95c4679.pdf",
+      "section": "pp.24-26, 65-71",
+      "page": 25,
+      "language": "tr"
+    }
+  ],
+  "fallback_eligible": true,
+  "review_status": "shipped"
+}

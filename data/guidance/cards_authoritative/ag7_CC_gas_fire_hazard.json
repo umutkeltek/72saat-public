@@ -1,0 +1,47 @@
+{
+  "id": "CC_gas_fire_hazard",
+  "card_type": "static_safety_card",
+  "domain": "post_quake_hazards",
+  "phase": "first_hour",
+  "title_tr": "Yangın ve gaz tehlikesi: alev yakma, ışıkları açma",
+  "title_en": "Fire and Gas Hazard: Do Not Light Flames, Do Not Switch Lights",
+  "steps_tr": [
+    "Tüm açık alevleri hemen söndür.",
+    "Gaz sızıntısı olmadığından emin olana kadar HİÇBİR kibrit, mum, çakmak, alev veya sigara YAKMA.",
+    "Gaz bağlantılarında sızıntı olup olmadığını kontrol et. Herhangi bir şüphe varsa ana bağlantıyı kapat.",
+    "Gaz sızıntısı tehlikesi varsa hiçbir elektrik anahtarına, cihaza veya telefona DOKUNMA. Gaz kokusu duyarsan veya sızıntı sesi duyarsan ve kaynağı hemen bulup kapatamazsan, derhal tahliye et.",
+    "Doğal gaz yükselir ve pencerelerden ve kapılardan kaçabilir; ancak sıvılaştırılmış propan, gazyağı ve karbonmonoksit gazları çöker ve alt katlarda hapsolabilir.",
+    "Devrik elektrik hatlarından uzak dur. Yerde duran veya sallanan tellere veya bunlara temas eden nesnelere DOKUNMA.",
+    "Ev elektrik tesisatında hasar şüphesi varsa ana elektrik anahtarından elektriği kapat.",
+    "İçeride jeneratör çalıştırma; yanıcı yakıt kullanırken dikkatli ol.",
+    "Yangın deprem sonrası yaygın bir tehlikedir. Ahşap yapılı bölgelerde, depremi izleyen yangınlar depremin kendisinden daha fazla hasara neden olabilir. Küçük yangınları kontrol et ve bulduklarını söndür."
+  ],
+  "steps_en": [
+    "Extinguish all flames immediately.",
+    "Do not light any match, candle, lighter, flame or cigarette until you are sure there is no danger of a gas leak.",
+    "Check for gas leaks and turn off any gas connections. If there is any doubt, shut off main connections.",
+    "Do not use any electrical switch, appliance or phone if there is danger of a gas leak. Evacuate immediately if you hear or smell gas and cannot immediately locate the source and shut it off.",
+    "Remember that natural gas rises and can escape through windows and doors, but that liquefied propane, kerosene and carbon monoxide gases sink, and can be trapped on lower floors.",
+    "Stay away from downed power lines. Do not touch wires that are lying on the ground or hanging, or any objects touching them.",
+    "Shut off power at the main electrical switch if you suspect any damage to household electrical wiring.",
+    "Do not refuel or operate generators indoors. Take care when handling flammable fuel.",
+    "Fire is a common hazard following earthquakes. In areas with wooden construction, fires following an earthquake can cause more damage than the earthquake itself. Check for small fires and extinguish any that you find."
+  ],
+  "source": {
+    "authority": "IFRC",
+    "document_title": "Public awareness and public education for disaster risk reduction: Action-oriented key messages for households and schools (2nd edition), Earthquakes chapter",
+    "url": "https://www.ifrc.org/sites/default/files/PAPE-2.0-English.pdf",
+    "publication_date": "2018-05-19",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Earthquakes → 'Look for and prevent fire hazards' and 'Extinguish flames and put out small fires'"
+  },
+  "applies_when": [
+    "Immediately after shaking has stopped, inside building",
+    "Smell of gas or hearing hissing",
+    "Power lines visibly down outside"
+  ],
+  "do_not_use_when": [
+    "Trapped survivor scenario (different priorities — see CC_tapping_protocol)"
+  ],
+  "evidence_note": "IFRC verbatim. The 'natural gas rises / propane and CO sink' detail is critical for Turkish apartment buildings where many use LPG (liquefied propane) tüp; propane pools at floor level and asphyxiates without smell warning. Fire is statistically the dominant secondary killer after major urban earthquakes (Kobe 1995, San Francisco 1906)."
+}

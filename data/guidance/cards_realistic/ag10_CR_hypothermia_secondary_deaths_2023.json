@@ -1,0 +1,71 @@
+{
+  "id": "CR_hypothermia_secondary_deaths_2023",
+  "card_type": "realistic_context_card",
+  "domain": "mortality_breakdown",
+  "phase": "first_24_hours",
+  "scope": "event:2023-kahramanmaras",
+  "title_tr": "6-7 Şubat 2023: Enkaz altında 'donarak ölme' ikinci dalga oldu",
+  "title_en": "6-7 Feb 2023: Hypothermia under rubble became the second wave of death",
+  "headline_claim_tr": "Şubat 2023 depremlerinde sıkışan canlı kişilerin önemli bir kısmı, çarpma değil, gece sıcaklığı eksilere düştüğü için hipotermiden öldü.",
+  "headline_claim_en": "In the February 2023 quakes, a significant share of people who were alive when trapped died not from impact but from hypothermia as overnight temperatures fell below zero.",
+  "supporting_data": [
+    {
+      "metric": "core_temp_for_consciousness_loss",
+      "value": "28",
+      "unit": "celsius",
+      "scope": "human_physiology",
+      "year": "2023",
+      "source_url": "https://www.hurriyet.com.tr/gundem/deprem-bolgesinde-zamanla-yarista-en-buyuk-risk-hipotermi-kafa-ve-el-ayak-kisimlari-korunmali-42216405",
+      "source_section": "Hipotermi tıbbi açıklama"
+    },
+    {
+      "metric": "hypothermia_threshold",
+      "value": "35",
+      "unit": "celsius_core_body",
+      "scope": "human_physiology",
+      "year": "2023",
+      "source_url": "https://www.hurriyet.com.tr/gundem/deprem-bolgesinde-zamanla-yarista-en-buyuk-risk-hipotermi-kafa-ve-el-ayak-kisimlari-korunmali-42216405",
+      "source_section": "Tanım"
+    },
+    {
+      "metric": "earthquake_local_time",
+      "value": "04:17",
+      "unit": "local_time",
+      "scope": "event:2023-kahramanmaras",
+      "year": "2023",
+      "source_url": "https://www.usgs.gov/news/featured-story/m78-and-m75-kahramanmaras-earthquake-sequence-near-nurdagi-turkey-turkiye",
+      "source_section": "Event timing"
+    }
+  ],
+  "body_tr": [
+    "6-7 Şubat gecesi Kahramanmaraş, Hatay ve Adıyaman'da hava ekside, kar/yağmurlu idi.",
+    "Vücut iç sıcaklığı 35°C altına düşünce hipotermi başlar; 28°C altında bilinç kaybı ve ölüm gelir.",
+    "Enkaz altında nefes alıyor olmak yetmedi: dışarıdan giysi, battaniye, sıcak içecek ve solunum yolu uzantısı olmayan kişiler ilk geceyi geçemedi.",
+    "İlk müdahale 'kurtarma' kadar 'ısıtma' demektir — enkazda sesi duyduğunuzda battaniye atın, çıkarmaya çalışmadan önce."
+  ],
+  "body_en": [
+    "On the night of 6-7 February, temperatures across Kahramanmaraş, Hatay and Adıyaman were below zero with snow/rain.",
+    "Core body temperature below 35°C is hypothermia; below 28°C brings loss of consciousness and death.",
+    "Breathing under rubble was not enough: those without external clothing, blanket, warm drink, or insulated air passage did not survive the first night.",
+    "First response is as much 'warm them' as 'extract them' — when you hear a voice in rubble, push blankets in before trying to pull them out."
+  ],
+  "actionable_implication_tr": "Yatağınızın yanına bir survival foliosu (NATO/Mylar battaniye) + kalın yün çorap + bir litrelik termos koyun — bunlar enkazda 6 saat içinde hayatınızı kurtaran üçlüdür.",
+  "actionable_implication_en": "Beside your bed keep a Mylar/NATO emergency blanket + thick wool socks + a 1-liter thermos — under rubble these three things buy you the first 6 cold hours.",
+  "framing_warning": "Exact share of hypothermia deaths vs. other secondary causes is not officially tabulated; Turkish medical (TTB) reports document the phenomenon without quantifying a percentage.",
+  "source_refs": [
+    {
+      "authority": "other",
+      "document_title": "Deprem bölgesinde zamanla yarışta en büyük risk: Hipotermi — Hürriyet (citing emergency medicine specialists)",
+      "url": "https://www.hurriyet.com.tr/gundem/deprem-bolgesinde-zamanla-yarista-en-buyuk-risk-hipotermi-kafa-ve-el-ayak-kisimlari-korunmali-42216405",
+      "publication_date": "2023-02-07",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "TTB",
+      "document_title": "6 Şubat 2023 Kahramanmaraş ve 20 Şubat 2023 Hatay Depremleri 1. Ay Raporu — Türk Tabipleri Birliği",
+      "url": "https://www.ttb.org.tr/userfiles/files/1ayraporu.pdf",
+      "publication_date": "2023-03",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

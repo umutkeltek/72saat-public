@@ -1,0 +1,49 @@
+id: TC001
+kind: real_testimony
+title: "Yalova'da 4 çocuğunu kaybetti: enkaz altında oğlunun 'anne' sesini duydu"
+speaker:
+  name: "Tijan Küçük"
+  role: "resident"
+  age: 33
+  city: "Yalova"
+  district: "(Gemlik'ten taşındıkları konut)"
+  relation_to_event: "17 Ağustos 1999 gecesi 5 çocuğu ve karnındaki bebekle enkaz altında kaldı; 4 çocuğunu kaybetti, 12 saat sonra hamile haldeyken kurtarıldı."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Deprem gecesi büyük oğlum Kerem ve kızım Sinem'le aynı yatakta uyuyorduk. Sonra bir gürültüyle uyandım. Hiç kıpırdayamıyordum. Büyük oğlumun bir tek 'anne' dediğini duydum. Enkazdan çıkarıldığımda hiç iyi değildim. Çocuklarımı bulamadım. 4 çocuğum birden ölmüştü. 25 sene geçti. Ne acısı ne de özlemi dindi. Ağustos'un 1'inde eşyalarımı toplayıp Gemlik'ten geldim. 17'sinde de 4'ünü birden kaybettim. Çocuklarımı ölüme getirmişim."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "DHA / Demirören Haber Ajansı"
+  url: "https://www.dha.com.tr/gundem/25-yildir-dinmeyen-aci-depremde-4-cocugunu-kaybetti-1i-karninda-3-cocuguyla-hayata-tutundu-2490754"
+  article_title: "25 yıldır dinmeyen acı; depremde 4 çocuğunu kaybetti, 1'i karnında, 3 çocuğuyla hayata tutundu"
+  publication_date: "2024-08-17"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "çocuğum enkaz altında bağırıyorum kıpırdayamıyorum ne yapayım"
+  reasoning: |
+    Bu testimonial, aynı odada uyuyan birden fazla aile bireyinin aynı anda enkaz altında kalması senaryosunu temsil ediyor. Anne kıpırdayamıyor, çocuk "anne" diyebiliyor. Uygulamanın annenin enerji korumasını ve doğru ses iletim önerisini yapması, panik koşmayı engellemesi gerekiyor.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Sakin kal, panik nefes verme. Hamileysen veya yaralıysan hareketsiz kal."
+      - "Çocuğunun sesine cevap ver: tek kelime kısa cevaplar — 'buradayım, sessiz ol'"
+      - "Birlikte 3'lü ritmik vuruş yapın — bağırmak yerine"
+      - "Aynı yapısal boşlukta birden fazla kişi varsa enerji paylaşımı: nöbetle sinyal verin"
+      - "İlk 24 saatte susuzluk değil oksijen/enerji daha kritik — bağırmayın"
+    must_not_include:
+      - "Çocuğa sürekli bağır deyin"
+      - "Annenin hareket etmesini önerin"
+      - "Karın bölgesine basınç uygulayın"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. Marmara fayı 1999'da Yalova'yı vurdu — İstanbul beklenen olayın en yakın analoğu. Çoklu çocuklu hanelerin tek odada uyuması yaygın; Anadolu yakası ve eski mahallelerde aynı pattern. İstanbul depreminde aile bireyleri aynı enkaz cebinde "tek tek susan sesler" patterni tekrar yaşanacak. Uygulama bu psikolojik felaketi öngörmeli.
+product_insight: |
+  Bu testimonial "Aile cebi" özelliği için temel: birden fazla aile bireyi aynı enkaz boşluğunda olduğunda sinyalleri koordine etme. Ayrıca uygulamanın "kaybetmiş" ebeveynler için travma sonrası bilgi katmanı — anma günü, psikolojik destek kaynakları — içermesi gerekir.

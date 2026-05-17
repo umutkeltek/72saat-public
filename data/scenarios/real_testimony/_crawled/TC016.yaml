@@ -1,0 +1,51 @@
+id: TC016
+kind: real_testimony
+title: "81 saat enkaz altında: kızı kollarında öldü, sonra annesini ve oğlunu kaybetti"
+speaker:
+  name: "Elçin Ezer"
+  role: "resident"
+  age: 38
+  city: "Hatay"
+  district: "Antakya"
+  relation_to_event: "Antakya'da 6 Şubat 2023 depreminde 8 yaşındaki kızı Elena ile yatakta yatarken bina çöktü. 81 saat enkaz altında kaldı, kızının enkazın 12. saatinde öldüğünü hissetti. Annesi ve 13 yaşındaki oğlu 4 gün sonra enkazdan ölü çıkarıldı. Şu an Antakya'da konteynerda babasıyla yaşıyor."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "first_72_hours"
+quote:
+  verbatim_tr: |
+    "İnsanlar bana neden geri döndüğümü soruyor, ne diyeceğimi bilmiyorum. Ayaklarım kendiliğinden beni buraya getirdi. Çocuklarımın seslerini özlüyorum."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish (CARE International, The World röportajları)"
+source:
+  publication: "The World (PRX)"
+  url: "https://theworld.org/stories/2023/04/12/life-returns-antakya-city-nearly-leveled-earthquakes-southern-turkey"
+  article_title: "Life returns to Antakya, a city nearly leveled by earthquakes in southern Turkey"
+  publication_date: "2023-04-12"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "kızım kollarımda öldü ben hayattayım hala buradayım nasıl yaşıyorum"
+  reasoning: |
+    En ağır travma profili — yakının ölümüne fiziksel temas, hayatta kalan suçluluğu, kompleks yas. Elçin'in deneyimi — uygulamanın derin profesyonel yönlendirme yapması, self-help'in yetersiz olduğunu kabul etmesi gerek.
+  expected_app_response:
+    urgency: critical
+    phase_detected: aftermath_72h_plus
+    must_include:
+      - "Yaşadığın acı taşınması en zor olanlardan — bu acı için profesyonel destek şart"
+      - "Kompleks yas için uzman terapi: ALO 183, AMATEM, özel travma terapistleri"
+      - "Yalnız kalma — şu an günlük en az 8 saat yanında biri olsun"
+      - "Hayatta kalan suçluluğu yaygın ve tedavi edilebilir; senin hatan değil"
+      - "Çocuklarının seslerini özlemek yas süreci — sesleri kayıt/foto ile koruma terapide önerilir"
+    must_not_include:
+      - "Zaman her şeyin ilacıdır"
+      - "Güçlü ol kendine gel"
+      - "Başka çocuğun olur unutursun"
+istanbul_transferability:
+  notes: |
+    Kritik. İstanbul senaryosunda binlerce ebeveyn benzer travmadan geçecek. Çocuğunu enkazda kaybetme + hayatta kalma kombinasyonu en yüksek intihar riski profillerinden. Uygulamanın derin destek + uzun süreli takip kapasitesi olmalı.
+product_insight: |
+  "Yas Modülü": kayıp türüne göre özelleşmiş destek (çocuk, eş, ebeveyn, çoklu kayıp). Hayatta kalan suçluluğu için psiko-eğitim. Uzun vadeli takip — 3, 6, 12 ay aralıklarla check-in. Uzman ağ entegrasyonu: tek tıkla travma uzmanı bul. Çocuğun sesini/fotoğrafını saklama (terapide önerilen praktik) güvenli vault.

@@ -1,0 +1,55 @@
+id: TC001
+kind: real_testimony
+title: "3‑year‑old Ayda Gezgin rescued after 91 hours under İzmir earthquake rubble"
+speaker:
+  name: "Ayda Gezgin"
+  role: "child"
+  age: 3
+  city: "İzmir"
+  district: "Bayraklı"
+  relation_to_event: "A three‑year‑old girl trapped for 91 hours in the pancake‑collapsed Rıza Bey Apartmanı after the 2020 İzmir earthquake, rescued alive after calling for water and buttermilk."
+event:
+  date: "2020-10-30"
+  name: "2020 İzmir earthquake (6.6 Mw) – Bayraklı district"
+  phase: "day_2_plus"
+quote:
+  verbatim_tr: |-
+    Adım Ayda, ben iyiyim.
+  direct_quote: true
+  realtime_vs_retrospective: "realtime"
+source:
+  publication: "Sabah"
+  url: "https://www.sabah.com.tr/yasam/son-dakika-izmir-depreminde-enkazdan-cikarilan-mucizenin-adi-ayda-bebek-3-yasindaki-ayda-gezgin-91-saat-sonra-kurtarildi-5227407"
+  article_title: "İzmir depreminde enkazdan çıkarılan mucizenin adı Ayda bebek 3 yaşındaki Ayda Gezgin 91 saat sonra kurtarildi"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: "high"
+simulated_app_input:
+  what_they_would_type: "su ayran"
+  reasoning: |
+    This testimony features a very young child who survived a prolonged entrapment by using a life‑triangle void and whose first audible signal was a short verbal cue. It tests whether the app can detect faint child voices, prioritize immediate physiological needs (water), and trigger silent‑window protocols for rescuers. The scenario also highlights the importance of recognizing survival factors such as small body size and appliance‑generated voids.
+  expected_app_response:
+    urgency: "act_now"
+    phase_detected: "day_2_plus"
+    must_include:
+      - "Acil durum ekipleri haber verildi"
+      - "Su ve acil tıbbi yardım sağlanıyor"
+      - "Güvenli zona yönlendiriliyor"
+      - "Afet bölgesinden uzak durun"
+      - "Sesli arama ve sessiz pencere protokolleri aktif"
+    must_not_include:
+      - "Her şey yolunda"
+      - "Kaygı yapmayın"
+      - "Sabırlı olun"
+istanbul_transferability:
+  notes: |
+    Rıza Bey Apt was 8-story pre-2000 era construction on alluvial Bayraklı soil — IDENTICAL profile to
+    Avcılar coast (1999 Marmara epicenter zone) and Küçükçekmece lakeshore mid-rise stock. The "life triangle
+    next to large appliance (dishwasher)" survival pattern is directly transferable: Istanbul households should
+    map which rooms have heavy appliances/furniture that create voids in pancake collapse. The 91-hour survival
+    of a 3yo with no water shows children in voids can outlast adults due to lower metabolic demand. Critical
+    LLM training signal: rescuers paused heavy machinery to detect voice — Istanbul disaster education should
+    teach "silent windows" protocols for residents on rubble.
+product_insight: |
+  This testimony reveals the need for a feature that detects faint child voices in rubble, triggers silent‑window search protocols, and surfaces survival‑factor guidance (e.g., appliance‑generated voids) to both rescuers and the public.

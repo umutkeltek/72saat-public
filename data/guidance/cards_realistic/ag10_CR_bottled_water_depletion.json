@@ -1,0 +1,78 @@
+{
+  "id": "CR_bottled_water_depletion",
+  "card_type": "realistic_context_card",
+  "domain": "water_food_scarcity",
+  "phase": "first_24_hours",
+  "scope": "district:Antakya",
+  "title_tr": "Hatay 2023: Şişe suyu rafları boşaldı, tankerle uzun mesafe yürünmek zorunda kalındı",
+  "title_en": "Hatay 2023: bottled-water shelves emptied; residents had to walk long distances to water trucks",
+  "headline_claim_tr": "Hatay'da 6 Şubat 2023 depremi sonrası market rafları kısa sürede boşaldı; sakinler içme suyu için HATSU/Kızılay tankerlerine uzun mesafeler yürümek zorunda kaldı, bu durum aylarca devam etti.",
+  "headline_claim_en": "In Hatay after 6 February 2023, shop shelves emptied quickly; residents had to walk long distances to HATSU/Red Crescent water trucks for drinking water — a state that lasted for months.",
+  "supporting_data": [
+    {
+      "metric": "bottled_water_shelf_status",
+      "value": "depleted",
+      "unit": "qualitative",
+      "scope": "Hatay_centers",
+      "year": "2023",
+      "source_url": "https://www.aljazeera.com/news/2023/8/6/in-scorching-earthquake-ravaged-hatay-water-shortages-lead-to-illnesses",
+      "source_section": "Al Jazeera Hatay water reporting"
+    },
+    {
+      "metric": "long_distance_to_water_truck",
+      "value": "long_distance",
+      "unit": "qualitative",
+      "scope": "Hatay_districts",
+      "year": "2023",
+      "source_url": "https://www.aljazeera.com/news/2023/2/8/devastation-in-turkeys-hatay-as-rescue-workers-slowly-arrive",
+      "source_section": "Devastation in Turkey's Hatay reporting"
+    },
+    {
+      "metric": "ACAPS_health_risk_report",
+      "value": "issued",
+      "unit": "binary",
+      "scope": "Hatay_province",
+      "year": "2023",
+      "source_url": "https://reliefweb.int/report/turkiye/acaps-briefing-note-turkiye-earthquake-and-flooding-impact-hatay-province-02-may-2023",
+      "source_section": "ACAPS briefing note 02 May 2023"
+    }
+  ],
+  "body_tr": [
+    "Deprem anında elektrik gitti, soğutucular durdu, sonraki saatlerde panik alışverişi başladı.",
+    "Market rafları (özellikle Antakya, Defne, Kırıkhan) bir gün içinde şişe suyundan boşaldı; lojistik koridoru kapalı olduğundan yeni stok günlerce gelmedi.",
+    "İnsanlar HATSU/Kızılay tankerlerine kilometrelerce yürümek zorunda kaldı; yaz aylarına gelindiğinde bu durum salgın hastalık riski yarattı.",
+    "Yani 'çıkıp markete gideriz' planı, ilk 12 saatten sonra geçersizdir."
+  ],
+  "body_en": [
+    "When the quake hit, power went, refrigerators stopped, and panic-buying followed within hours.",
+    "Shop shelves in Antakya, Defne, and Kırıkhan emptied of bottled water within a day; with logistics corridors closed, new stock did not arrive for days.",
+    "People had to walk kilometers to HATSU/Red Crescent water trucks; by summer this had become a public-health risk.",
+    "The 'we'll just go to the shop' plan stops working after the first 12 hours."
+  ],
+  "actionable_implication_tr": "Şişe suyu deponuzu (kişi başına 4 gün × 4 L) marketten gelecek 'tampon' olarak görmeyin; depremden önce evde olsun, çünkü deprem sonrası markette olmayacak.",
+  "actionable_implication_en": "Do not treat your bottled-water stash (4 days × 4 L per person) as a 'buffer until the shop' — keep it in the home before the quake, because it will not be in the shop afterwards.",
+  "framing_warning": "Sources confirm the qualitative shortage pattern but do not provide an hour-precise depletion timeline (e.g., 'empty by hour 18'). Treat 'within ~24 hours' as a directional estimate.",
+  "source_refs": [
+    {
+      "authority": "other",
+      "document_title": "In scorching, earthquake-ravaged Hatay, water shortages lead to illnesses — Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2023/8/6/in-scorching-earthquake-ravaged-hatay-water-shortages-lead-to-illnesses",
+      "publication_date": "2023-08-06",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "WHO",
+      "document_title": "ACAPS Briefing Note: Türkiye Earthquake and flooding impact in Hatay province (relayed via ReliefWeb)",
+      "url": "https://reliefweb.int/report/turkiye/acaps-briefing-note-turkiye-earthquake-and-flooding-impact-hatay-province-02-may-2023",
+      "publication_date": "2023-05-02",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "Devastation in Turkey's Hatay as rescue workers slowly arrive — Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2023/2/8/devastation-in-turkeys-hatay-as-rescue-workers-slowly-arrive",
+      "publication_date": "2023-02-08",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

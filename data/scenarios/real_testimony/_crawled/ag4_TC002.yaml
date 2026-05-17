@@ -1,0 +1,49 @@
+id: TC002
+kind: real_testimony
+title: "Kaynaşlı'da 5-6 saat enkaz altında: bacağının koptuğunu hissetti"
+speaker:
+  name: "Burhan Şen"
+  role: "shop_owner"
+  age: 43
+  city: "Düzce"
+  district: "Kaynaşlı (kebapçı dükkânı, 5 katlı bina)"
+  relation_to_event: "12 Kasım 1999 akşamı 18:57'de iş yerinde depreme yakalandı, 8 kişiyle enkaz altında kaldı, bacağı koptu, 5-6 saat sonra kurtarıldı, 16 yaşındaki oğlunu kaybetti."
+event:
+  date: "1999-11-12"
+  name: "12 Kasım 1999 Düzce Depremi (Mw 7.2)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Depreme iş yerimde yakalandım. Binanın yıkıldığını hissettim. Ben ve diğer 8 kişi enkaz altında kaldık. Enkazda yatarken bacağımın kopmuş olduğunu fark ettim. Sesler duydum ve kurtarılmayı bekledim. Aradan geçen 5-6 saat sonra, kurtarma ekipleri tarafından enkazdan çıkarıldım ve Bolu üzerinden Ankara'ya hastaneye gönderildim. 2 ay süren tedavi sonrası sağlığıma kavuştum ve iş yerimi yeniden açtım."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Bolu Gündem"
+  url: "https://www.bolugundem.com/haber/17615931/24-yil-sonra-duzce-depreminin-tanigi-burhan-senin-hikayesi"
+  article_title: "24 yıl sonra Düzce depreminin tanığı: Burhan Şen'in hikayesi"
+  publication_date: "2023-11-12"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "enkaz altındayım bacağım yaralı kanıyor galiba ne yapayım"
+  reasoning: |
+    Bilinç açık + ciddi ekstremite yaralanması + bilinmeyen kanama durumu. Uygulamanın hatalı tavsiyesi (basınç uygula, hareket et) ölümcül olabilir. Burhan Şen 5-6 saat bekledi ve hayatta kaldı — sakin kalma, enerji koruma, sinyal verme stratejisi başarılı oldu.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Hareket etme. Yaralı uzva basınç uygulama deneme — körfez sendromu (crush syndrome) riski"
+      - "Eğer çevren görünüyorsa: temiz bir bezi yaranın etrafına gevşekçe sar, turnike YAPMA"
+      - "Bilincini korumak için yavaş, kontrollü nefes; kuvvet harcama"
+      - "Saatte 1-2 kez sert cisimle 3'lü ritmik vuruş — bağırma"
+      - "Telefonu sadece tek SMS / konum paylaşımı için aç, sonra kapat"
+    must_not_include:
+      - "Turnike uygula"
+      - "Kendini dışarı çıkarmaya çalış"
+      - "Sürekli yardım çağır (bağır)"
+istanbul_transferability:
+  notes: |
+    Yüksek transferability. İstanbul'da iş yerleri (dükkân, atölye, ofis) zemin/birinci katta yoğun. Düzce'deki 5 katlı bina yıkımı patterni Bakırköy, Esenyurt, Pendik gibi ilçelerde tekrarlanacak. Akşam saatlerinde çalışan kişilerin ev dışı enkazda kalma senaryosu kritik. Crush sendromu riski uzun bekleme + bacak yaralanması kombinasyonunda tipik.
+product_insight: |
+  "Crush sendromu uyarısı" özelliği: uzun süre sıkışmış uzvun aniden serbest bırakılmasının ölümcül olabileceği bilgisi hem kurban hem ilk yardım eden için. Uygulama kurbana "bekle, hareket etme" derken, paralel olarak yakındaki kurtarıcılara "uzvu serbest bırakmadan önce sıvı/destek hazırla" diyebilir.

@@ -1,0 +1,94 @@
+# 72Saat — Gemma-4 E4B QLoRA SFT config (Phase 3, step 5).
+#
+# Runs on a CUDA host — Unsloth + bitsandbytes QLoRA require CUDA.
+# From a CUDA box:
+#   pip install "unsloth[cu121-torch260]" trl datasets pyyaml
+#   python training/train_unsloth.py --config training/configs/gemma4_e4b_sft.yaml
+#
+# Targets 24GB GPUs (RTX 4090 / A10) with the 4bit-bnb preset.
+# Increase per_device_train_batch_size on larger GPUs; keep the effective batch
+# (per_device * grad_accum) roughly constant.
+
+run_name: gemma4-e4b-72saat-sft-r32-lr2e4-d300
+
+model:
+  # Unsloth pre-quantized 4bit preset of the Gemma-4 E4B instruct model.
+  # Note the capital E4B — Unsloth's repo naming is case-sensitive.
+  base_id: unsloth/gemma-4-E4B-it-unsloth-bnb-4bit
+  max_seq_length: 2048   # data is short (chat JSON), no need for 8K/128K
+  load_in_4bit: true
+  dtype: null            # null = auto (bf16 on Ampere+, fp16 otherwise)
+  full_finetuning: false # explicit: LoRA path, not full SFT
+  chat_template: gemma-4 # applied via unsloth.chat_templates.get_chat_template
+  hf_token_env: HF_TOKEN # env var name to read for gated models (optional)
+
+lora:
+  # Rank 32 per handoff spec. Research note: 270 examples generalize better at
+  # r=8-16; keep r=32 for adapter capacity and to match the planned eval grid.
+  rank: 32
+  alpha: 32
+  dropout: 0.0          # Unsloth fast kernels require dropout=0.0
+  bias: none
+  random_state: 42
+  use_gradient_checkpointing: unsloth
+
+  # Gemma-4 E4B is multimodal — keep vision off for text-only safety SFT.
+  finetune_vision_layers: false
+  finetune_language_layers: true
+  finetune_attention_modules: true
+  finetune_mlp_modules: true
+
+  # Fallback: if your Unsloth version does not expose the finetune_* flags,
+  # the raw target_modules for Gemma-4 attention + MLP are these (names
+  # unchanged vs Gemma-3). The runner passes these only if flags are absent.
+  target_modules_fallback:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+data:
+  # Paths are relative to the repo root (train_unsloth.py resolves them).
+  files:
+    - data/datasets/sft/state.jsonl
+    - data/datasets/sft/tools.jsonl
+    - data/datasets/sft/cards.jsonl
+    - data/datasets/sft/boundaries.jsonl
+  # Each line: {"messages": [...], "meta": {...}} — SFTTrainer auto-formats via chat template.
+  shuffle_seed: 42
+  # Reproducible held-out split by (family, row-index) hash — see train_unsloth.py.
+  # 30 examples total: small enough to leave a useful training set on 270, big enough
+  # to produce a meaningful eval-loss curve across 2 epochs.
+  holdout_per_family:
+    state: 10
+    tools: 10
+    cards: 5
+    boundaries: 5
+
+training:
+  num_train_epochs: 3              # 2 epochs on ~240 train rows ≈ 30 steps total
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 2
+  gradient_accumulation_steps: 8   # effective batch = 16
+  warmup_steps: 5                  # ~30% of first epoch on tiny dataset
+  lr_scheduler_type: cosine
+  logging_steps: 5
+  save_strategy: epoch
+  eval_strategy: epoch
+  packing: false
+  report_to: []
+  seed: 42
+  bf16: true
+
+optimizer:
+  name: adamw_8bit
+  learning_rate: 2.0e-4  # handoff spec. QLoRA-typical is 2e-4; bump if loss stalls
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+
+output:
+  # Adapter + tokenizer saved here. ${run_name} is expanded by the runner.
+  dir: models/adapters/${run_name}

@@ -1,0 +1,46 @@
+{
+  "id": "shaking_outdoors",
+  "title": {
+    "tr": "Dışarıda sarsıntı anı",
+    "en": "During shaking - outdoors"
+  },
+  "language": "tr",
+  "phase": "during_shaking",
+  "applicable_modes": ["shock_action"],
+  "steps": {
+    "tr": [
+      "Binalardan, ağaçlardan, elektrik direkleri ve panolardan uzaklaş.",
+      "Açık bir alana git; dar sokakta duvar dibine değil sokağın ortasına çekil.",
+      "Yere çök ve başını kollarınla koru; sarsıntı bitene kadar bekle.",
+      "Yer altı altyapısından (gaz, su, kanalizasyon) uzakta durmaya çalış.",
+      "Sarsıntı bitince önce sen güvende misin kontrol et, sonra çevrene bak."
+    ],
+    "en": [
+      "Move away from buildings, trees, utility poles, and signage.",
+      "Head for an open area; in a narrow street, move to the middle, not the walls.",
+      "Drop to the ground and protect your head with your arms until shaking stops.",
+      "Try to stay clear of underground utilities like gas, water, and sewer lines.",
+      "Once shaking stops, check yourself first, then your surroundings."
+    ]
+  },
+  "warnings": {
+    "tr": ["Saçaklardan ve camdan düşen parçalara dikkat et; duvar dibine yapışma."],
+    "en": ["Watch for falling debris from eaves and glass; do not press against walls."]
+  },
+  "source_refs": [
+    {
+      "claim": "AFAD outdoor shaking guidance: move to open area, protect head",
+      "source_url": "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz",
+      "section": "Deprem Anında Neler Yapmalısınız?",
+      "language": "tr"
+    },
+    {
+      "claim": "AFAD underground-infrastructure caution",
+      "source_url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz",
+      "section": "Deprem Anı - açık alan",
+      "language": "tr"
+    }
+  ],
+  "fallback_eligible": true,
+  "review_status": "draft"
+}

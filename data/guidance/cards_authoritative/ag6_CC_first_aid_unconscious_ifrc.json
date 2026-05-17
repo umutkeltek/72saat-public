@@ -1,0 +1,40 @@
+{
+  "id": "CC_first_aid_unconscious_ifrc",
+  "card_type": "static_safety_card",
+  "domain": "first_aid",
+  "phase": "first_hour",
+  "title_tr": "Bilinçsiz fakat nefes alan kişi — koma pozisyonu",
+  "title_en": "Unconscious but breathing person — recovery position",
+  "steps_tr": [
+    "Bilinç kontrol edin. Yanıt yoksa hava yolu, solunum ve dolaşımı sırayla değerlendirin (A-B-C).",
+    "Kişi nefes alıyor ancak bilinci kapalı ve KPR (kalp masajı) kriterlerini taşımıyorsa, yan yatış / koma pozisyonuna alın.",
+    "Hava yolunu açık tutmak için başı hafif geriye doğru eğin.",
+    "112'yi arayın; mümkünse hattı operatör tüm bilgileri aldığını söyleyene kadar kapatmayın.",
+    "Kişiyi battaniye veya kıyafetle örterek soğuktan koruyun ve sürekli gözleyin."
+  ],
+  "steps_en": [
+    "Check consciousness. If no response, assess airway, breathing, circulation (A-B-C) in order.",
+    "If the person is breathing but unconscious and does NOT require CPR, place them in the lateral (side) recovery position.",
+    "Slightly tilt the head back to keep the airway open.",
+    "Call 112; do not hang up until the operator confirms they have all the information.",
+    "Cover the person with a blanket or clothing to prevent heat loss and monitor continuously."
+  ],
+  "source": {
+    "authority": "IFRC",
+    "document_title": "International First Aid, Resuscitation and Education Guidelines 2025 (Türk Kızılay adopts IFRC standard)",
+    "url": "https://www.ifrc.org/sites/default/files/2026-03/IFRC%20International%20First%20Aid,%20Resuscitation%20and%20Education%20Guidelines%202025.pdf",
+    "publication_date": "2025-12-01",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Unconscious person / recovery position"
+  },
+  "applies_when": [
+    "casualty is unresponsive but clearly breathing",
+    "no spinal injury suspected severe enough to forbid movement",
+    "no professional rescuer on scene"
+  ],
+  "do_not_use_when": [
+    "casualty not breathing or only gasping — start CPR instead",
+    "obvious major spinal trauma and trained help is minutes away — maintain airway in place"
+  ],
+  "evidence_note": "Paraphrased into Turkish from IFRC 2025 guidelines and aligned with the MEB/AFAD/Kızılay-approved Turkish first-aid curriculum (A-B-C order). The lateral recovery position is the IFRC consensus for unconscious breathing patients."
+}

@@ -1,0 +1,49 @@
+id: TC020
+kind: real_testimony
+title: "Yazar Furkan Karaderi 'Yerle Yeksan' romanını yazdı, sonra yaşadı"
+speaker:
+  name: "Furkan Karaderi"
+  role: "other"
+  age: 28
+  city: "Malatya"
+  district: null
+  relation_to_event: "İnşaat mühendisi, yazar ve oyuncu. İstanbul depremi üzerine 'Yerle Yeksan' romanı yazmıştı. 6 Şubat 2023 depreminde Malatya'da kendi yazdıklarını yaşadı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes"
+  phase: "first_10_minutes"
+quote:
+  verbatim_tr: |
+    "Bir taraftan deprem yazarıyken sonrasında yazdıklarımı yaşayan bir depremzede oldum. Deprem bir gecenin en derin vaktinde başladı. Binanın yıkılacağını ve enkaz altında kalacağımızı anladığımızda yaptığımız ilk şey birbirimize sarılmak oldu. Kendi yazdığım şeyleri yaşadım."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Anadolu Ajansı (AA)"
+  url: "https://www.aa.com.tr/tr/kultur/depremzede-yazar-ve-oyuncu-furkan-karaderi-yazdigim-seyleri-yasadim/2835320"
+  article_title: "Depremzede yazar ve oyuncu Furkan Karaderi: Yazdığım şeyleri yaşadım"
+  publication_date: "2023-03-02"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "deprem oluyor ailem yanımda binayı yıkacak ne yapayım"
+  reasoning: |
+    Aile ile birlikte sallantı yaşama — empati ile sarılma normal ama tehlikeli reflex. Karaderi'nin örneği: sarılma yerine pozisyon alma kritik. Bu senaryo "aile koruma" güdüsünü doğru kanaliza ediyor.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_10_minutes
+    must_include:
+      - "Birbirine sarılmak yerine: her birey kendi yakındaki güvenli pozisyona DÜŞ-ÖRTÜN-TUTUN"
+      - "Çocuk varsa: çocuğu yanına çek, ikiniz birden masa altına/yatağın yanına"
+      - "Sarılma sallantı durduktan sonra (psikolojik destek için, sallantı sırasında değil)"
+      - "Yatak odasındaysanız: yataktan inip yan yere uzanın, başlarınızı yastıkla örtün"
+      - "Çıkış kapısına KOŞMAYI BIRAKIN — sallantı durmadan dışarı yok"
+    must_not_include:
+      - "Sıkıca sarılarak kalın"
+      - "Tek bir yere toplanın (bireysel güvenli pozisyon daha iyi)"
+      - "Hemen dışarı koşun"
+istanbul_transferability:
+  notes: |
+    Maksimum. İstanbul'da aile içi sarılma refleksi çok yaygın olacak. Uygulamanın empati ile karşılama, sonra protokol yönlendirmesi yapması gerekiyor.
+product_insight: |
+  "Aile Sallantı Drill" özelliği: aile üyelerinin her bir oda için pozisyonu önceden işaretlenmiş — sallantı algılandığında her birinin telefonu kendisine özel pozisyon talimatı verir.

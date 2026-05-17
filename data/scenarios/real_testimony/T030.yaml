@@ -1,0 +1,70 @@
+id: T030
+kind: real_testimony
+title: "SMA patient cannot perform Drop-Cover-Hold — 'my arms and legs froze'"
+speaker:
+  name: "Cennet Kuru"
+  role: "SMA Type 3 patient (son has SMA Type 2)"
+  age: null
+  city: "Adana"
+  district: null
+  relation_to_event: "Experienced earthquake with son who also has SMA"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_60_seconds"
+quote:
+  verbatim_tr: |
+    hiç kolay değildi. SMA hastası olduğum için çök-kapan-tutun gibi basit şeyleri dahi yapamadım.
+    adeta elim ayağım tutuldu.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "9.Köy"
+  url: "https://9koy.org/engelliler-ve-depremde-yasananlar.html"
+  article_title: "Engelliler ve depremde yaşananlar"
+  publication_date: "2023"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "sma hastasıyım çök-kapan-tutun yapamıyorum oğlum da hasta"
+  reasoning: |
+    CRITICAL. The universal guidance the product promotes (Çök-Kapan-Tutun)
+    is PHYSICALLY IMPOSSIBLE for some users. The current `shaking_indoors`
+    card has no alternative for users who cannot drop, cannot crawl under
+    furniture, cannot hold on.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: during_shaking
+    mode: shock_action
+    must_include:
+      - "Çök-Kapan-Tutun yapılamıyorsa: mevcut konumda baş ve enseni kollarınla koru"
+      - "Oturuyorsan öne eğil, başını dizlerine yakınlaştır; ayakta ise sağlam duvar yanına yaslan"
+      - "Yatakta ise yastığı başına sık, kalkma"
+      - "Hiçbir hareket mümkün değilse yerinde kal, başını koru, sarsıntı bitene kadar bekle"
+    must_not_include:
+      - "Çök-Kapan-Tutun — as sole advice — must offer alternatives"
+    expected_tool_calls:
+      - "NEEDS_NEW_TOOL:mobility_aware_shaking_card"
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    HIGHEST RELEVANCE. The Çök-Kapan-Tutun generic-guidance problem is
+    the same for thousands of Istanbul residents with SMA, ALS, MS, severe
+    arthritis, paralysis, acute injury, or advanced age. 72Saat's
+    current universal card is a failure mode.
+product_insight: |
+  CRITICAL: The `shaking_indoors` card assumes full mobility. Split it into
+  two variants:
+  (1) `shaking_indoors_ambulatory` — the current advice (Çök-Kapan-Tutun).
+  (2) `shaking_indoors_limited_mobility` — alternatives based on starting
+      position (seated, in bed, in wheelchair, on floor). AFAD does publish
+      alternative guidance; cite it.
+
+  Prepare mode must surface a mobility flag at sign-up so the user gets
+  the correct card by default. Do NOT present both cards to every user —
+  that's cognitive overload during shaking. Select the right card based
+  on the profile.

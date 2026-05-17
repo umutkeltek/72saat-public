@@ -1,0 +1,36 @@
+{
+  "id": "CR_pre1999_building_stock_istanbul",
+  "card_type": "realistic_context_card",
+  "domain": "district_demographics",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "850.000 Bina 2000 Öncesi Yapım — Kentsel Dönüşüm Sadece %13'üne Erişti",
+  "title_en": "850,000 Buildings Are Pre-2000 — Urban Renewal Has Reached Only 13%",
+  "headline_claim_tr": "İstanbul'daki 1.2 milyon konut biriminin 850.000'i (≈%71) 2000 öncesinde, yani modern deprem yönetmeliği öncesinde yapıldı; 12 yıllık kentsel dönüşüm yalnızca 92.000 binayı yeniledi.",
+  "headline_claim_en": "Of Istanbul's 1.2 million housing units, 850,000 (≈71%) were built before 2000 (before the modern earthquake code); 12 years of urban renewal renewed only 92,000.",
+  "supporting_data": [
+    {"label_tr": "Toplam konut birimi", "label_en": "Total housing units", "value": "≈1,200,000", "unit": "İstanbul"},
+    {"label_tr": "2000 öncesi yapımı", "label_en": "Pre-2000 construction", "value": "850,000", "unit": "(≈%71)"},
+    {"label_tr": "12 yılda yenilenmiş bina sayısı", "label_en": "Buildings renewed in 12 yrs", "value": "92,000", "unit": "(≈%12–13)"},
+    {"label_tr": "Depremsiz çökme riski olan bina (İBB)", "label_en": "Buildings at risk of collapse without quake", "value": "1,556", "unit": "İBB tespiti"},
+    {"label_tr": "M7.5'te ağır hasar/yıkım", "label_en": "Severe damage/collapse in M7.5", "value": "≈200,000", "unit": "bina, 2.5-3M kişi"}
+  ],
+  "body_tr": [
+    "İBB ile Boğaziçi Üniversitesi Kandilli Rasathanesi ortak senaryosuna göre, M7.5 büyüklüğünde bir Marmara depreminde ≈200.000 binanın ağır hasar görmesi veya yıkılması, içinde yaşayan 2.5-3 milyon kişinin etkilenmesi öngörülüyor.",
+    "Bu binaların büyük çoğunluğu, kapsamlı deprem yönetmeliği (DBYBHY 2007 / TBDY 2018) öncesi inşa edildi. 1999 İzmit ve 2023 Kahramanmaraş depremlerinde çöken binaların ezici çoğunluğu da bu döneme aitti.",
+    "İBB ayrıca depremsiz bile çökme riski taşıyan 1.556 bina tespit etti. Kentsel dönüşüm 12 yılda 92.000 binayı yeniledi — bu, riskli stoğun yaklaşık %12-13'ü."
+  ],
+  "body_en": [
+    "Per İBB and Boğaziçi University Kandilli Observatory joint scenario, an M7.5 Marmara earthquake would severely damage or destroy ~200,000 buildings, affecting 2.5–3 million residents.",
+    "Most of these buildings predate the modern earthquake code (DBYBHY 2007 / TBDY 2018). The buildings that collapsed in 1999 İzmit and 2023 Kahramanmaraş were overwhelmingly from this era.",
+    "İBB also identified 1,556 buildings at risk of collapse even without an earthquake. 12 years of urban renewal renewed 92,000 buildings — ~12–13% of the at-risk stock."
+  ],
+  "actionable_implication_tr": "Binanızın yapım tarihini tapudan/kimlikten kontrol edin. 2000 öncesiyse İBB Bina Tespiti (binatespiti.ibb.istanbul) sitesinden veya yetkili mühendis ile risk taraması yaptırın.",
+  "actionable_implication_en": "Check your building's construction year (deed/identity). If pre-2000, request a risk scan via İBB Bina Tespiti (binatespiti.ibb.istanbul) or a licensed engineer.",
+  "framing_warning": "Bu istatistik, evden çıkarmak için değil; bilgili bir karar (tahkim, taşınma veya yerinde sığınma planı) için temel veridir.",
+  "source_refs": [
+    {"name_tr": "Serbestiyet — İBB'den korkutucu deprem tahminleri", "url": "https://serbestiyet.com/haberler/ibbden-korkutucu-deprem-tahminleri-75luk-depremde-3-milyon-insanin-yasadigi-200-bin-bina-yikilacak-1556-bina-depremsiz-bile-yikilabilir-179491/", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "İBB Olası Deprem Kayıp Tahminleri (İlçe Kitapçıkları)", "url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari", "year": 2019, "confidence": "HIGH"},
+    {"name_tr": "İBB Bina Tespiti portalı", "url": "https://binatespiti.ibb.istanbul/", "year": 2024, "confidence": "HIGH"}
+  ]
+}

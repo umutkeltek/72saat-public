@@ -1,0 +1,40 @@
+{
+  "id": "CC_after_exit_gas_afad",
+  "card_type": "static_safety_card",
+  "domain": "aftershock",
+  "phase": "first_10_minutes",
+  "title_tr": "Sarsıntı bittikten sonra: güvenli çıkış ve gaz kontrolü",
+  "title_en": "After shaking stops: safe exit and gas check",
+  "steps_tr": [
+    "Sarsıntı durduğunda, etrafınıza bakarak çevreniz ve kendi emniyetinizden emin olduktan sonra binayı terk edin.",
+    "Eğer gaz kokusu alırsanız, gaz vanasını kapatın, camları ve kapıları açın, hemen binayı terk edin.",
+    "Sarsıntı bittikten sonra elektrik, gaz ve su vanalarını kapatın; soba ve ısıtıcıları söndürün.",
+    "Afet ve acil durum çantanızı alın ve toplanma alanına gidin.",
+    "Sahildeyseniz tsunami riskine karşı kıyıdan uzaklaşıp yüksek bir yere çıkın."
+  ],
+  "steps_en": [
+    "When shaking stops, look around and leave the building only after confirming your surroundings and your own safety.",
+    "If you smell gas, shut the gas valve, open windows and doors, and leave the building immediately.",
+    "After shaking stops, shut off electricity, gas and water valves; extinguish stoves and heaters.",
+    "Take your disaster-and-emergency kit and move to the assembly area.",
+    "If you are on the coast, move away from the shore and head to higher ground because of tsunami risk."
+  ],
+  "source": {
+    "authority": "AFAD",
+    "document_title": "Deprem Öncesi, Anı Ve Sonrası Önlemini Al, Güvende Kal",
+    "url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-onlemini-al-guvende-kal",
+    "publication_date": null,
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "Deprem sonrası"
+  },
+  "applies_when": [
+    "main shaking has stopped",
+    "user is inside an undamaged or lightly damaged building",
+    "able to walk"
+  ],
+  "do_not_use_when": [
+    "user is trapped — apply trapped-survivor protocols instead",
+    "building is severely damaged and exit path is itself unsafe — signal for help in place"
+  ],
+  "evidence_note": "Verbatim from AFAD. The gas-leak protocol is unconditional: no flame, no light switches; open ventilation and evacuate. Cross-referenced with the AFAD 'Önlemlerini Biliyor Musunuz?' page."
+}

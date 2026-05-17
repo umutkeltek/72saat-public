@@ -1,0 +1,67 @@
+id: T028
+kind: real_testimony
+title: "Motorized wheelchair user spends three cold days outside"
+speaker:
+  name: "Ali Haydar Koyun"
+  role: "motorized wheelchair user, 80% disabled"
+  age: null
+  city: "Malatya"
+  district: null
+  relation_to_event: "Caught by earthquake while in bed; evacuated to street; remained outdoors in cold for three days on motorized wheelchair"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Depreme yatakta yakalandık, Büyük bir korku ve şok yaşadık.
+    üç gün boyunca dışarıda, soğukta akülü tekerlekli sandalyenin üzerinde kaldım.
+    akülü sandalyeme oturabildim.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "9.Köy"
+  url: "https://9koy.org/engelliler-ve-depremde-yasananlar.html"
+  article_title: "Engelliler ve depremde yaşananlar"
+  publication_date: "2023"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "akülü sandalye kullanıcısıyım dışarıdayım üç gündür şarj edemiyorum soğuk"
+  reasoning: |
+    Motorized wheelchair users face a specific combined problem:
+    power dependency + cold exposure + limited mobility. 72Saat's
+    emergency-kit card does not address power backup for mobility
+    devices. This is a critical omission.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    mode: sustained_72h
+    must_include:
+      - "Akülü sandalye pili için harici power bank ve UPS Prepare'de kayıtlı olsun"
+      - "Dış mekan açık ısı kaynakları (kamp sobası, sıcak içecek) ve mylar battaniye Prepare'de listede"
+      - "72 saati aşan dış yaşam gerekirse yakınlardaki mahalle çadır kampları ve belediye destek noktaları (Prepare'de önceden kayıtlı)"
+    must_not_include:
+      - "Binanıza dönün — no structural verdict"
+      - "Elektrik yakında gelir — cannot promise"
+    expected_tool_calls:
+      - "compute_kit_gaps"
+      - "load_guidance_card:emergency_kit_preparation"
+sensitivity: medium
+istanbul_transferability:
+  notes: |
+    Highly relevant. Istanbul's winter temperatures (0-5°C Jan-Feb) create
+    the same 72-hour exposure risk. Motorized wheelchair users need
+    specific planning.
+product_insight: |
+  Emergency kit card must add: (1) portable power bank rated for
+  motorized wheelchair capacity (typ. 24V / 12Ah battery; power bank
+  should support at least one charge cycle), (2) mylar emergency
+  blanket (pocket-sized, reflects body heat, ~50g), (3) chemical hand
+  warmers (8-hour, disposable), (4) insulated outer layer. For
+  wheelchair users specifically, these items stay in a bag attached to
+  the chair, not in a closet.

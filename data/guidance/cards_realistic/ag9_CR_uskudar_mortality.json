@@ -1,0 +1,91 @@
+{
+  "id": "CR_uskudar_mortality",
+  "card_type": "realistic_context_card",
+  "domain": "district_risk",
+  "phase": "prepare",
+  "scope": "district:Üsküdar",
+  "title_tr": "Üsküdar: 531 bin nüfus, 95 ölü tahmin — Anadolu yakasının en düşük oranı",
+  "title_en": "Üsküdar: 531K residents, 95 deaths projected — lowest rate on the Asian side",
+  "headline_claim_tr": "531.825 nüfuslu Üsküdar Mw 7.5 senaryosunda 95 can kaybı verir — Anadolu yakasının en düşük ölüm oranı. Sebep: kayalık zemin ve görece yeni bina stoku.",
+  "headline_claim_en": "Üsküdar (531,825) projects 95 deaths in the Mw 7.5 scenario — the lowest mortality rate on the Asian side. Reason: rock-class soil and relatively newer building stock.",
+  "supporting_data": [
+    {
+      "metric": "Tahmini can kaybı (gece)",
+      "value": "95",
+      "unit": "kişi",
+      "scope": "Üsküdar",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-uskudar-666ad6f564edf.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Hastane gerektiren yaralı",
+      "value": "365",
+      "unit": "kişi",
+      "scope": "Üsküdar",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-uskudar-666ad6f564edf.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Çok ağır + ağır hasarlı bina",
+      "value": "639",
+      "unit": "adet (146 + 493)",
+      "scope": "Üsküdar",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-uskudar-666ad6f564edf.pdf",
+      "source_section": "Tablo 5-1 TOPLAM"
+    },
+    {
+      "metric": "Toplam bina",
+      "value": "41731",
+      "unit": "adet",
+      "scope": "Üsküdar",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-uskudar-666ad6f564edf.pdf",
+      "source_section": "Bölüm 6"
+    },
+    {
+      "metric": "İlçe nüfusu",
+      "value": "531825",
+      "unit": "kişi",
+      "scope": "Üsküdar",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-uskudar-666ad6f564edf.pdf",
+      "source_section": "Bölüm 3.3"
+    },
+    {
+      "metric": "Geçici barınma ihtiyacı",
+      "value": "15087",
+      "unit": "kişi",
+      "scope": "Üsküdar",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-uskudar-666ad6f564edf.pdf",
+      "source_section": "Tablo 5-4 TOPLAM"
+    }
+  ],
+  "body_tr": [
+    "Üsküdar'da ölüm oranı: 17.9 / 100.000 kişi — Fatih'inkinin (334) 18 katı düşük. Sebep zemin: yamaç boyunca kayalık formasyonlar baskın.",
+    "Yine de 639 bina onarılamaz, 365 yaralı hastane gerektirir, 15.087 kişi geçici barınma kuyruğuna girer. 'Düşük risk' = 'sıfır risk' demek değildir.",
+    "Köprü ulaşımı kesilirse Üsküdar'dan deniz yoluyla (Üsküdar-Beşiktaş, Üsküdar-Eminönü) Avrupa yakasına geçiş tek alternatif.",
+    "Cumhuriyet, Selami Ali, Acıbadem ve sahil mahallelerinde yumuşak zon var — ilçe ortalamasının üstünde risk taşırlar."
+  ],
+  "body_en": [
+    "Üsküdar mortality rate: 17.9 per 100,000 — 18x lower than Fatih (334). The reason is soil: rocky slopes dominate.",
+    "Still: 639 buildings beyond repair, 365 hospital-level injuries, 15,087 in shelter queue. 'Low risk' does not mean 'no risk.'",
+    "If bridges close, ferries (Üsküdar-Beşiktaş, Üsküdar-Eminönü) are the only Asia-to-Europe crossing.",
+    "Cumhuriyet, Selami Ali, Acıbadem, and coastal neighborhoods have softer zones and exceed the district average."
+  ],
+  "actionable_implication_tr": "Üsküdar'da 'şanslı' hisset ama yine de evindeki en ağır eşyaları (gardrop, dolap) duvara sabitle — düşük ölüm oranı zorunlu yaralanma anlamına gelmiyor.",
+  "actionable_implication_en": "In Üsküdar, feel relatively safer but still anchor your heaviest furniture (wardrobes, cabinets) to walls — low mortality does not mean zero injuries.",
+  "framing_warning": "Mw 7.5 median; some Üsküdar neighborhoods deviate upward.",
+  "source_refs": [
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "İstanbul İli Üsküdar İlçesi Olası Deprem Kayıp Tahminleri Kitapçığı",
+      "url": "https://depremzemin.ibb.istanbul/uploads/prefix-uskudar-666ad6f564edf.pdf",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

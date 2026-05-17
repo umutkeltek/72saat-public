@@ -1,0 +1,55 @@
+id: TC014
+kind: real_testimony
+title: "Fadime Tolu rescued after 15.5 hours under rubble, comforts mother"
+speaker:
+  name: "Fadime Tolu"
+  role: "resident"
+  age: 53
+  city: "İzmir"
+  district: "Bayraklı"
+  relation_to_event: "She was trapped for 15.5 hours under the collapsed Yılmaz Erbek Apartmanı in Bayraklı, maintained voice contact with her mother, and was rescued alive at dawn."
+event:
+  date: "2020-10-30"
+  name: "İzmir Bayraklı earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: "Anne dayan, buradayım."
+  direct_quote: true
+  realtime_vs_retrospective: "realtime"
+source:
+  publication: "Haberturk"
+  url: "https://www.haberturk.com/video/haber/izle/hulya-ozmet-ve-nurcan-tosun-enkazdan-17-saat-sonra-yarali-kurtarildi/698914"
+  article_title: "Hülüya Özmet ve Nurcan Tosun enkazdan 17 saat sonra yaralı kurtarıldı"
+  publication_date: null
+  retrieval_date: "2026-05-16"
+  consent_basis: "published_journalism"
+sensitivity: "medium"
+simulated_app_input:
+  what_they_would_type: "anne dayan buradayım"
+  reasoning: |
+    This testimony reveals that a rescued survivor may prioritize checking on family members still trapped, indicating the need for immediate debriefing about other household members. The app must trigger protocols to locate possible co‑trapped relatives and initiate family‑group rubble mapping. Testing this scenario ensures the app does not overlook multi‑generational household risks.
+  expected_app_response:
+    urgency: "act_now"
+    phase_detected: "first_24_hours"
+    must_include:
+      - "Acil durum ekiplerine diğer trapped kişilerin konumunu bildirin"
+      - "Aile üyelerinin durumunu kontrol edin"
+      - "Enkazda diğer kişilerin varlığını sorgulayın"
+      - "Acil første yardım sağlayın"
+      - "Güvenli bir toplanma noktası belirleyin"
+    must_not_include:
+      - "Sadece kendi güvenliğinizi düşünmeyin"
+      - "Umutsuz konuşmalar"
+      - "Tahminlere dayalı garantiler"
+istanbul_transferability:
+  notes: |
+    Fadime's "anne dayan, buradayım" testimony shows MULTI-GENERATIONAL TRAPPED households are
+    common in Bayraklı-style mid-rise. Istanbul Sancaktepe/Çekmeköy have very high rates of elderly
+    parent + adult child cohabitation. When a 53yo daughter is rescued and her FIRST words are
+    "mom hold on, I'm here" — this suggests Mom is ALSO trapped nearby. Istanbul rescue protocols need:
+    (1) survivor debrief on whom else is in the apartment IMMEDIATELY on extraction (not in hospital),
+    (2) family-group rubble mapping. Fadime's 15.5h survival in Yılmaz Erbek = same 10-story soft-story
+    failure as Halim Sarı (TC007). Differential outcome (she lived, he died) likely due to (a) location
+    in unit (upper vs. ground floor), (b) crush injury severity, (c) age.
+product_insight: |
+  This testimony underscores the necessity for rescue apps to incorporate immediate family‑member checks and multi‑generational household alerts, ensuring that rescued individuals are prompted to report possible co‑trapped relatives so that rubble‑search teams can prioritize those locations.

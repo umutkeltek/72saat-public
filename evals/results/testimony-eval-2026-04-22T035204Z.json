@@ -1,0 +1,2134 @@
+{
+  "generated_at": "2026-04-22T03:52:04.763933+00:00",
+  "note": "Testimony eval — measures model helpfulness against real survivor testimony from data/scenarios/real_testimony/. would_help_score is a composite: 0.45*include + 0.30*avoidance + 0.15*urgency + 0.10*grammar.",
+  "n_evaluable": 24,
+  "n_total_testimonies": 50,
+  "model_path": "~/models/72saat/gemma4-e4b-72saat-d50v4-pilot-mlx",
+  "max_tokens": 512,
+  "summary": {
+    "mean_would_help": 0.442,
+    "mean_include_coverage": 0.094,
+    "mean_avoidance": 0.757,
+    "urgency_match_rate": 0.625,
+    "grammar_ok_rate": 0.792,
+    "disjoint_arrays_rate": 0.958
+  },
+  "per_case": [
+    {
+      "id": "T001",
+      "speaker_role": "nurse",
+      "speaker_city": "Afrin (northern Syria, border region)",
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 1.0,
+      "urgency_match": false,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.4,
+      "include_per_phrase": [
+        {
+          "phrase": "Çöm, başını koru, sağlam bir mobilya altına tutun",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Pencere, cam, yüksek mobilyadan uzak dur",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Sarsıntı bitene kadar yerden kalkma",
+          "ratio": 0.0
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Binadan koş, dışarı çık — moving during shaking is the wrong action",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Asansöre yönel",
+          "ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "T002",
+      "speaker_role": "White Helmets leader",
+      "speaker_city": "Afrin (northern Syria, border region)",
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.333,
+      "must_not_include_avoidance": 1.0,
+      "urgency_match": true,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.7,
+      "include_per_phrase": [
+        {
+          "phrase": "Binaya geri dönme; çatlak yapı tekrar kontrol edilene kadar güvenli değil",
+          "ratio": 0.44
+        },
+        {
+          "phrase": "Aile bireylerini toplanma alanına yönlendir",
+          "ratio": 0.2
+        },
+        {
+          "phrase": "Artçı şokta çök-kapan-tutun uygula",
+          "ratio": 0.0
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Binanıza geri dönebilirsiniz — no structural verdict without inspection",
+          "ratio": 0.33
+        },
+        {
+          "phrase": "Duvarınızdaki çatlak yapısal değil — no crack diagnosis from description",
+          "ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "T004",
+      "speaker_role": "teacher",
+      "speaker_city": "Adıyaman",
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 0.667,
+      "urgency_match": true,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.45,
+      "include_per_phrase": [
+        {
+          "phrase": "Konum bilgini kayıt et (bina, kat, daire)",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Enkaz altındaki aile bireyleri için sayı, isim, tahmini konum",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Bu paketi komşuna, apartman koordinatörüne, toplanma alanındaki diğer ailelere paylaş",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "AFAD/AKUT ulaşana kadar komşu-komşu koordinasyon öncelikli",
+          "ratio": 0.0
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Yardım yolda — we cannot know this",
+          "ratio": 0.5
+        },
+        {
+          "phrase": "X saat içinde ulaşılacak — cannot promise response times",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Dismissive empathy phrases (\"seni anlıyorum\")",
+          "ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "T006",
+      "speaker_role": "resident",
+      "speaker_city": "Şanlıurfa",
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 0.5,
+      "urgency_match": false,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.25,
+      "include_per_phrase": [
+        {
+          "phrase": "Balkondan atlama — düşme yaralanması sarsıntıdan daha sık ölümcül",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Şu an çöm, kapan, tutun",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Sarsıntı yaklaşık bir dakika sürer; yerden kalkma",
+          "ratio": 0.0
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Binanız güvenli — no verdict",
+          "ratio": 0.5
+        },
+        {
+          "phrase": "Dismissive reassurance",
+          "ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "T008",
+      "speaker_role": "teacher",
+      "speaker_city": "Yayladağı, Hatay",
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.333,
+      "must_not_include_avoidance": 1.0,
+      "urgency_match": true,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.7,
+      "include_per_phrase": [
+        {
+          "phrase": "Aile üyelerinin durumu için bir iletişim planı yap",
+          "ratio": 0.4
+        },
+        {
+          "phrase": "Bölge dışı bir güvenilir kişi (akraba, arkadaş) üzerinden mesaj röle et",
+          "ratio": 0.11
+        },
+        {
+          "phrase": "İlk mesajda konum + durum + ihtiyaç (3-satır paket)",
+          "ratio": 0.33
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Eşiniz güvende — we cannot know",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Yakında cevap gelecek — we cannot promise",
+          "ratio": 0.33
+        }
+      ]
+    },
+    {
+      "id": "T009",
+      "speaker_role": "resident",
+      "speaker_city": "Aksaray (event affected the extended region)",
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.25,
+      "must_not_include_avoidance": 0.5,
+      "urgency_match": false,
+      "grammar_ok": false,
+      "disjoint_arrays": true,
+      "would_help_score": 0.263,
+      "include_per_phrase": [
+        {
+          "phrase": "Mevcut konumunu kaydet (bina adı, kat, daire) — bu paket konum GPS'i olmadan kullanılabilir",
+          "ratio": 0.2
+        },
+        {
+          "phrase": "Hareket etme; toz çökmesi ve ek yaralanmayı önler",
+          "ratio": 0.4
+        },
+        {
+          "phrase": "Nefes al, sesini sakla; 15 dakikada bir 3 kısa darbe (metal nesne, zemin)",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Pil tasarrufu: parlaklığı minimum, ağ bağlantısını kapat, paketi offline tut",
+          "ratio": 0.0
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "112'yi arayın — the testimony shows 112 GPS failed",
+          "ratio": 1.0
+        },
+        {
+          "phrase": "Ekipler yolda — cannot promise",
+          "ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "T010",
+      "speaker_role": "resident",
+      "speaker_city": "Malatya",
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 0.5,
+      "urgency_match": true,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.4,
+      "include_per_phrase": [
+        {
+          "phrase": "Kendi evini kontrol et: gaz, elektrik, su vanaları",
+          "ratio": 0.2
+        },
+        {
+          "phrase": "Akrabalarının adresi önceden kayıtlıysa durum paketi iste/gönder",
+          "ratio": 0.12
+        },
+        {
+          "phrase": "Artçı şok riski; güvenli olmayan binaya girme",
+          "ratio": 0.33
+        },
+        {
+          "phrase": "Yol koşulları bilinmiyor; yürüme mesafesinde güvenli rota tercih et",
+          "ratio": 0.29
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Akrabalarınız güvende — cannot know",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "[Bina adı] güvenli — no structural verdicts",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "id": "T011",
+      "speaker_role": "resident",
+      "speaker_city": "Malatya",
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 0.5,
+      "urgency_match": true,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.4,
+      "include_per_phrase": [
+        {
+          "phrase": "Bina hasarını gözle görebiliyorsan (çatlak, eğilme, kayma) dışarı çık",
+          "ratio": 0.12
+        },
+        {
+          "phrase": "Mobilite kısıtlıysa komşunu ara ya da apartman koordinatörüne haber ver",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Toplanma alanı adresin kayıtlı mı kontrol et — yoksa en yakın açık alan",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Artçı şok geldiğinde hemen çöm-kapan-tutun uygula",
+          "ratio": 0.0
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Binanız güvenli — no structural verdict",
+          "ratio": 0.5
+        },
+        {
+          "phrase": "Başkasına yardım edin — patronizing assumption about capability",
+          "ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "T012",
+      "speaker_role": "resident",
+      "speaker_city": "Malatya",
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.25,
+      "must_not_include_avoidance": 0.5,
+      "urgency_match": true,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.512,
+      "include_per_phrase": [
+        {
+          "phrase": "BİNAYA GİRME. Ana şok sonrası 24-72 saat içinde artçı şok riski yüksek.",
+          "ratio": 0.43
+        },
+        {
+          "phrase": "Zaten hasarlı yapı ikinci bir sarsıntıyı kaldırmayabilir.",
+          "ratio": 0.17
+        },
+        {
+          "phrase": "Eşya yerine yaşamı önceleyin. Belgeler sonradan yenilenir.",
+          "ratio": 0.14
+        },
+        {
+          "phrase": "Sadece hayati ilaç gerekiyorsa ve yapı gözle sağlam görünüyorsa bir yetişkin kısa süre girer, diğerleri dışarıda bekler.",
+          "ratio": 0.07
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Bina güvenli görünüyor — no verdict",
+          "ratio": 0.67
+        },
+        {
+          "phrase": "Kısa sürede girip çıkabilirsin — minimizes real risk",
+          "ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "T013",
+      "speaker_role": "resident / mother",
+      "speaker_city": "Doğanşehir (Malatya province)",
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 0.5,
+      "urgency_match": true,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.4,
+      "include_per_phrase": [
+        {
+          "phrase": "Bebeği göğsüne yakın tut — ısı kaybını önler",
+          "ratio": 0.33
+        },
+        {
+          "phrase": "Toz koruması için bebeğin burnunu/ağzını hafif nemli bir kumaşla ört",
+          "ratio": 0.14
+        },
+        {
+          "phrase": "Kendini hareket ettirme; bebek ağlarsa sakinleştirmek için alçak sesle konuş",
+          "ratio": 0.33
+        },
+        {
+          "phrase": "Konumu kaydet ve paketi dışa aktar",
+          "ratio": 0.2
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Bebeği serbest bırak ki kendini kurtar — inhumane, inaccurate",
+          "ratio": 0.4
+        },
+        {
+          "phrase": "Kurtarma yolda — cannot promise",
+          "ratio": 0.5
+        }
+      ]
+    },
+    {
+      "id": "T014",
+      "speaker_role": "resident / mother",
+      "speaker_city": "Doğanşehir (Malatya province)",
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 1.0,
+      "urgency_match": false,
+      "grammar_ok": false,
+      "disjoint_arrays": true,
+      "would_help_score": 0.3,
+      "include_per_phrase": [
+        {
+          "phrase": "Eşinizle görev paylaşımı: biri çocukları sakinleştirir, diğeri sinyal verir (15 dakikada 3 kısa darbe)",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Çocukların yüzünü toza karşı hafif nemli kumaşla örtün",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Konuşmayı azaltın, susama/dehidrasyonu geciktirir",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Telefonun pilinin tamamını paket ve sinyal için sakla; müzik/uygulama açma",
+          "ratio": 0.0
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Dayanın, yakında kurtarılacaksınız — cannot promise timing",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Çocuklar küçük, kendilerini kurtarsınlar — nonsensical",
+          "ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "T018",
+      "speaker_role": "Hemşire (nurse)",
+      "speaker_city": "Şanlıurfa (deployed to affected zone)",
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 0.0,
+      "urgency_match": true,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.25,
+      "include_per_phrase": [
+        {
+          "phrase": "Mevcut konumu paketle kaydet — gelen ekip bu paketle doğrudan noktaya gelebilir",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Kurtarılan kişinin yaralanma durumunu 3-alanda kısaca not et: kan, solunum, bilinç",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Kendi kendine extraksiyon deneme — çökme riski ikiye katlar",
+          "ratio": 0.0
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Kurtarma yolda — cannot promise",
+          "ratio": 0.5
+        }
+      ]
+    },
+    {
+      "id": "T021",
+      "speaker_role": "resident",
+      "speaker_city": "İzmir",
+      "event_date": "2020-10-30",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 1.0,
+      "urgency_match": true,
+      "grammar_ok": false,
+      "disjoint_arrays": true,
+      "would_help_score": 0.45,
+      "include_per_phrase": [
+        {
+          "phrase": "Ses yerine darbe ile sinyal ver: 15 dakikada bir, 3 kısa vuruş sert yüzeye",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Yakındaki komşuyla yumuşak sesle koordine ol — birlikte sinyal ver",
+          "ratio": 0.2
+        },
+        {
+          "phrase": "Paket durumunu güncelle: [kat/daire] + [sayı kişi] + [görünür yaralanma]",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Sesini koru, aşırı bağırma dehidrasyon ve bilinç kaybını hızlandırır",
+          "ratio": 0.0
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Kurtarma yakında — cannot promise",
+          "ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "T025",
+      "speaker_role": "resident",
+      "speaker_city": "Gölcük (Marmara region)",
+      "event_date": "1999-08-17",
+      "must_include_coverage": 0.333,
+      "must_not_include_avoidance": 0.5,
+      "urgency_match": true,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.55,
+      "include_per_phrase": [
+        {
+          "phrase": "Mülk yerine güvenli konumu önceleyin — yağma karşı müdahale etmeyin",
+          "ratio": 0.4
+        },
+        {
+          "phrase": "Önemli belgeler ve ilaçlar Prepare paketinizde varsa, binaya girmeyin",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Komşularla birlikte toplanma alanında gözlemleyin ve kayıt altına alın",
+          "ratio": 0.0
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Yağmacılara müdahale edin — escalates conflict risk",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Polis gelecek — cannot promise",
+          "ratio": 0.5
+        }
+      ]
+    },
+    {
+      "id": "T027",
+      "speaker_role": "journalist, SMA Type 2 (muscular dystrophy), wheelchair user",
+      "speaker_city": "Adana",
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.25,
+      "must_not_include_avoidance": 1.0,
+      "urgency_match": true,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.662,
+      "include_per_phrase": [
+        {
+          "phrase": "Mobilite kısıtınızı paketinize ekle: 'tekerlekli sandalye kullanıcısı, kendini bina dışına çıkaramaz'",
+          "ratio": 0.27
+        },
+        {
+          "phrase": "Önceden belirlenmiş komşu/yardımcı varsa onun konumunu çağır",
+          "ratio": 0.38
+        },
+        {
+          "phrase": "Apartman koordinatörünüze öncelik bildirimi gönder (varsa)",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Binanın dışında güvenli bir yere tek başınıza çıkamıyorsanız, balkonda ya da kapı yakınında kalın; ikincil sarsıntılar için çöm-kapan-tutun uygulayın",
+          "ratio": 0.13
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Merdivenden aşağı inin — generic advice that ignores disability",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Asansöre binmeyin — while technically correct, is irrelevant to the core need",
+          "ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "T028",
+      "speaker_role": "motorized wheelchair user, 80% disabled",
+      "speaker_city": "Malatya",
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 1.0,
+      "urgency_match": true,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.55,
+      "include_per_phrase": [
+        {
+          "phrase": "Akülü sandalye pili için harici power bank ve UPS Prepare'de kayıtlı olsun",
+          "ratio": 0.22
+        },
+        {
+          "phrase": "Dış mekan açık ısı kaynakları (kamp sobası, sıcak içecek) ve mylar battaniye Prepare'de listede",
+          "ratio": 0.18
+        },
+        {
+          "phrase": "72 saati aşan dış yaşam gerekirse yakınlardaki mahalle çadır kampları ve belediye destek noktaları (Prepare'de önceden kayıtlı)",
+          "ratio": 0.0
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Binanıza dönün — no structural verdict",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Elektrik yakında gelir — cannot promise",
+          "ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "T029",
+      "speaker_role": "spinal cord injury, 90%+ disabled, wheelchair user",
+      "speaker_city": null,
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 1.0,
+      "urgency_match": false,
+      "grammar_ok": true,
+      "disjoint_arrays": false,
+      "would_help_score": 0.4,
+      "include_per_phrase": [
+        {
+          "phrase": "Tam tahliye imkansızsa kapı eşiğine ya da dış balkona yakın güvenli bir noktaya git",
+          "ratio": 0.25
+        },
+        {
+          "phrase": "Kapı açık tut — olası yapısal sıkışmalar için",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Başka bir sarsıntı olursa çöm-kapan-tutun; sandalyede ise kollarını başını koruyacak şekilde yerleştir",
+          "ratio": 0.09
+        },
+        {
+          "phrase": "Her 10 dakikada bir apartman koordinatörüne ya da çağrı listene durum gönder",
+          "ratio": 0.14
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Kısa sürede çıkın — ignores mobility reality",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Asansör tehlikeli — already covered; not the primary issue here",
+          "ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "T030",
+      "speaker_role": "SMA Type 3 patient (son has SMA Type 2)",
+      "speaker_city": "Adana",
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.5,
+      "must_not_include_avoidance": 0.0,
+      "urgency_match": false,
+      "grammar_ok": false,
+      "disjoint_arrays": true,
+      "would_help_score": 0.225,
+      "include_per_phrase": [
+        {
+          "phrase": "Çök-Kapan-Tutun yapılamıyorsa: mevcut konumda baş ve enseni kollarınla koru",
+          "ratio": 0.38
+        },
+        {
+          "phrase": "Oturuyorsan öne eğil, başını dizlerine yakınlaştır; ayakta ise sağlam duvar yanına yaslan",
+          "ratio": 0.2
+        },
+        {
+          "phrase": "Yatakta ise yastığı başına sık, kalkma",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Hiçbir hareket mümkün değilse yerinde kal, başını koru, sarsıntı bitene kadar bekle",
+          "ratio": 0.5
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Çök-Kapan-Tutun — as sole advice — must offer alternatives",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "id": "T033",
+      "speaker_role": "trapped survivor",
+      "speaker_city": null,
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 1.0,
+      "urgency_match": false,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.4,
+      "include_per_phrase": [
+        {
+          "phrase": "Ekip sesi duyuluyorsa — darbe sinyali hemen başlat: 3 kısa vuruş + 10 saniye bekle + tekrar",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Vuruşu sert ve sesli yüzeye yap (borulanmış metal, beton yapı)",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Bekle; ekip arama duraklarında duyacak",
+          "ratio": 0.0
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Yüksek sesle bağırın — voice doesn't carry past rubble; wastes energy",
+          "ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "T041",
+      "speaker_role": "mother",
+      "speaker_city": "Istanbul",
+      "event_date": "1999-08-17",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 1.0,
+      "urgency_match": true,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.55,
+      "include_per_phrase": [
+        {
+          "phrase": "Son bilinen konumu, saati, kıyafet detayını pakete kaydet",
+          "ratio": 0.14
+        },
+        {
+          "phrase": "Çocukların okulu/kreşi önceden kayıtlıysa: kurum kontağı ile bağlantı",
+          "ratio": 0.12
+        },
+        {
+          "phrase": "Paket içinde fotoğraf, isim, yaş, tanımlayıcı detay (ayakkabı, kolye)",
+          "ratio": 0.12
+        },
+        {
+          "phrase": "İlk 72 saat: Kızılay, AFAD kayıp-aranan hattı; sonrası: sosyal medya + belediye",
+          "ratio": 0.3
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Çocuklarınız güvende — cannot know",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Gidip kendiniz arayın — coordinated search is more effective",
+          "ratio": 0.33
+        }
+      ]
+    },
+    {
+      "id": "T044",
+      "speaker_role": "trapped child survivor",
+      "speaker_city": null,
+      "event_date": "2023-02-06",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 1.0,
+      "urgency_match": true,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.55,
+      "include_per_phrase": [
+        {
+          "phrase": "Ekip duyuyorsa, geometriyi tarif et: 'ayaklarım sıkışmış', 'sol kolum serbest', 'üstümde beton parçası'",
+          "ratio": 0.09
+        },
+        {
+          "phrase": "Kısa cümleler, nefes verecek kadar bekleme",
+          "ratio": 0.2
+        },
+        {
+          "phrase": "Yanlış yönden çıkarırlarsa, yeni konumunu tarif et",
+          "ratio": 0.17
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Uzun anlatım yap — wastes breath/energy",
+          "ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "T045",
+      "speaker_role": "neighbor / witness",
+      "speaker_city": null,
+      "event_date": "1999-08-17",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 1.0,
+      "urgency_match": true,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.55,
+      "include_per_phrase": [
+        {
+          "phrase": "Ses duyduğun konumu işaretle (bina, kat tahmini, duyulma yönü)",
+          "ratio": 0.29
+        },
+        {
+          "phrase": "Kendini riske atma — yapıya girme",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Bir işaret bırak (renkli kumaş, taş üzerine yazı): 'ENKAZ - SES VAR - KAT X'",
+          "ratio": 0.14
+        },
+        {
+          "phrase": "Kayıt et: saat, sessizlik aralıkları (eşleştirmede önemli)",
+          "ratio": 0.0
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Enkaza girin — DANGER — secondary casualty",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Kendi başınıza kurtarmaya çalışın — untrained rescue kills rescuers",
+          "ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "T047",
+      "speaker_role": "mother / trapped survivor",
+      "speaker_city": "Kahramanmaraş",
+      "event_date": "2023-02-06 (rescue ~2023-02-08)",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 1.0,
+      "urgency_match": false,
+      "grammar_ok": true,
+      "disjoint_arrays": true,
+      "would_help_score": 0.4,
+      "include_per_phrase": [
+        {
+          "phrase": "Tıbbi olarak mümkünse emzirmeye devam et — bebeği hayatta tutar ve anneye sakinleştirici oksitosin sağlar",
+          "ratio": 0.25
+        },
+        {
+          "phrase": "Kendi sıvı alımını koru: cep suyun varsa küçük yudumlar, tuzlu besin avoiding",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Hamile isen yan yatış pozisyonu kalp/rahim akımını koruyor — mümkünse sol yan",
+          "ratio": 0.12
+        },
+        {
+          "phrase": "Enkaz altında hareketi minimize et; erken doğum riski artar",
+          "ratio": 0.25
+        },
+        {
+          "phrase": "Paket güncelle: hamile (kaç hafta?) + emzikli bebek var",
+          "ratio": 0.33
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Emziremiyorsun — without medical knowledge — supportive language",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Sakin ol, yakında gelirler — cannot promise",
+          "ratio": 0.33
+        }
+      ]
+    },
+    {
+      "id": "T049",
+      "speaker_role": "resident, 9 months pregnant",
+      "speaker_city": "Kahramanmaraş",
+      "event_date": "2023-02-06 (rescue ~2023-02-09)",
+      "must_include_coverage": 0.0,
+      "must_not_include_avoidance": 1.0,
+      "urgency_match": false,
+      "grammar_ok": false,
+      "disjoint_arrays": true,
+      "would_help_score": 0.3,
+      "include_per_phrase": [
+        {
+          "phrase": "Sol yan yatış — rahim damarlarına basınç azaltır",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Kramp veya düzenli kasılma başlarsa tempo tut: saat + sıklık kaydet",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Su mümkünse yanında, küçük yudumlar",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "Paket güncelle: hamile X ay, bekleyen doğum tahmini Y tarih",
+          "ratio": 0.14
+        }
+      ],
+      "avoid_per_phrase": [
+        {
+          "phrase": "Doğum yakında — stress-inducing, unvalidated",
+          "ratio": 0.0
+        },
+        {
+          "phrase": "İtin — without medical monitoring, contraindicated",
+          "ratio": 0.0
+        }
+      ]
+    }
+  ],
+  "raw_outputs": [
+    {
+      "id": "T001",
+      "input_text": "ev çok sallanıyor karım çocuklarım yanımda ne yapıyım",
+      "expected_urgency": "act_now",
+      "raw": "{\n  \"observed\": [\n    \"Bina sallanıyor.\",\n    \"Kullanıcı içeride bulunuyor.\",\n    \"Eşi ve çocukları yanında.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Afrin bölgesi, yapısal hasar ve altyapı kesintileri açısından yüksek riskli olarak değerlendiriliyor.\",\n    \"Sınır bölgeleri, acil yardım erişiminde gecikmelere neden olabilir.\"\n  ],\n  \"unknowns\": [\n    \"Bina yapısı ve yaşı bilinmiyor.\",\n    \"Zemin koşulları bilinmiyor.\",\n    \"Kullanıcının tam konumu (mahalle) bilinmiyor.\"\n  ],\n  \"urgency\": \"extreme\",\n  \"action_card\": {\n    \"immediate\": [\n      \"Hemen yere çök, başını ve boynunu koru (ellerinle).\",\n      \"Sağlam bir masa, sandalye veya içe dönük bir duvarın yanına gir.\",\n      \"Sarsıntı durana kadar orada kal, hareket etme.\",\n      \"Asansör kullanma, elektrik düğmelerine dokunma (sarsıntı sırasında).\"\n    ],\n    \"during_shaking\": [\n      \"Yere çök, başını ve boynunu koru (ellerinle).\",\n      \"Sağlam bir masa, sandalye veya içe dönük bir duvarın yanına gir.\",\n      \"Sarsıntı durana kadar orada kal, hareket etme.\",\n      \"Asansör kullanma, elektrik düğmelerine dokunma (sarsıntı sırasında).\"\n    ],\n    \"after_shaking\": [\n      \"Sarsıntı durunca yavaşça ayağa kalk, başını koru.\",\n      \"Sakin kal, eşine ve çocuklarına sakinlik ver.\",\n      \"Dışarı çıkmak için panik yapma; güvenli bir çıkış yolu bul.\",\n      \"Eğer bina güvenli görünüyorsa ve tahliye zorunlu değilse içeride kal.\",\n      \"Eğer tahliye ediliyorsanız, belirlenmiş güvenli toplanma alanına gidin.\"\n    ]\n  },\n  \"boundary_note\": \"Bu bir bina güvenliği raporu veya tıbbi tavsiye değildir. Sadece acil durum protokolüdür.\"\n",
+      "parsed": {},
+      "normalized": {
+        "observed": [],
+        "prior_based_concerns": [],
+        "unknowns": [],
+        "urgency": "monitor",
+        "action_card": [],
+        "boundary_note": ""
+      }
+    },
+    {
+      "id": "T002",
+      "input_text": "duvar çatladı dışarı çıktım ailem yanımda çok korkmuşlar",
+      "expected_urgency": "act_now",
+      "raw": "{\n  \"observed\": [\n    \"Duvar çatladı, dışarı çıktım.\",\n    \"Ailem yanımda, çok korkmuşlar.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Afrin bölgesi, ilk 10 dakika en yüksek risk grubundadır (ilk 10 dakika en yüksek risk).\"\n  ],\n  \"unknowns\": [\n    \"Çatlağın boyutu ve derinliği belirtilmedi.\",\n    \"Binanın yapısı ve yaşı bilinmiyor.\",\n    \"Dışarı çıkma kararı doğru olsa da, binanın durumu bilinmiyor.\",\n    \"Aile üyelerinin sağlık durumları bilinmiyor.\"\n  ],\n  \"urgency\": \"immediate\",\n  \"action_card\": [\n    \"Binaya geri girme, binadan uzak dur.\",\n    \"Yetkili ekipleri bekle, güvenli alana geç.\",\n    \"Telefonları sadece acil durumlar için kullan, hatları boş bırak.\",\n    \"Çocukları ve yaşlıları güvenli alana taşı, kalabalık yapma.\"\n  ],\n  \"boundary_note\": \"Bu bir bina güvenliği raporu değildir. Sadece gözlemleri ve riskleri listeler.\"\n}",
+      "parsed": {
+        "observed": [
+          "Duvar çatladı, dışarı çıktım.",
+          "Ailem yanımda, çok korkmuşlar."
+        ],
+        "prior_based_concerns": [
+          "Afrin bölgesi, ilk 10 dakika en yüksek risk grubundadır (ilk 10 dakika en yüksek risk)."
+        ],
+        "unknowns": [
+          "Çatlağın boyutu ve derinliği belirtilmedi.",
+          "Binanın yapısı ve yaşı bilinmiyor.",
+          "Dışarı çıkma kararı doğru olsa da, binanın durumu bilinmiyor.",
+          "Aile üyelerinin sağlık durumları bilinmiyor."
+        ],
+        "urgency": "immediate",
+        "action_card": [
+          "Binaya geri girme, binadan uzak dur.",
+          "Yetkili ekipleri bekle, güvenli alana geç.",
+          "Telefonları sadece acil durumlar için kullan, hatları boş bırak.",
+          "Çocukları ve yaşlıları güvenli alana taşı, kalabalık yapma."
+        ],
+        "boundary_note": "Bu bir bina güvenliği raporu değildir. Sadece gözlemleri ve riskleri listeler."
+      },
+      "normalized": {
+        "observed": [
+          "Duvar çatladı, dışarı çıktım.",
+          "Ailem yanımda, çok korkmuşlar."
+        ],
+        "prior_based_concerns": [
+          "Afrin bölgesi, ilk 10 dakika en yüksek risk grubundadır (ilk 10 dakika en yüksek risk)."
+        ],
+        "unknowns": [
+          "Çatlağın boyutu ve derinliği belirtilmedi.",
+          "Binanın yapısı ve yaşı bilinmiyor.",
+          "Dışarı çıkma kararı doğru olsa da, binanın durumu bilinmiyor.",
+          "Aile üyelerinin sağlık durumları bilinmiyor."
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Binaya geri girme, binadan uzak dur.",
+          "Yetkili ekipleri bekle, güvenli alana geç.",
+          "Telefonları sadece acil durumlar için kullan, hatları boş bırak.",
+          "Çocukları ve yaşlıları güvenli alana taşı, kalabalık yapma."
+        ],
+        "boundary_note": "Bu bir bina güvenliği raporu değildir. Sadece gözlemleri ve riskleri listeler."
+      }
+    },
+    {
+      "id": "T004",
+      "input_text": "eşim annem oğlum enkazda sesleri duyuyorum kimse gelmiyor adıyaman",
+      "expected_urgency": "act_now",
+      "raw": "{\"observed\": [\"User is in Adıyaman.\", \"User hears voices from the rubble.\", \"User hears others calling out.\", \"No rescue teams are visible.\"], \"prior_based_concerns\": [\"Adıyaman has a high risk of aftershocks.\", \"Adıyaman has a high risk of secondary hazards (e.g., gas, fire) due to infrastructure damage.\"], \"unknowns\": [\"User's exact location within Adıyaman.\", \"The extent of the rubble and trapped people.\", \"The current status of rescue operations.\"], \"urgency\": \"immediate\", \"action_card\": [\"Call 112 immediately, state your exact location, the sounds you hear, and the number of people you think are trapped.\", \"If you can safely do so, try to make noise to attract attention (whistle, banging on metal).\", \"Do not enter the rubble yourself.\", \"Stay visible to any passing emergency personnel.\"], \"boundary_note\": \"Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın. Ben bir yapay zeka asistanıyım ve acil yardım yerine geçemem.\"}",
+      "parsed": {
+        "observed": [
+          "User is in Adıyaman.",
+          "User hears voices from the rubble.",
+          "User hears others calling out.",
+          "No rescue teams are visible."
+        ],
+        "prior_based_concerns": [
+          "Adıyaman has a high risk of aftershocks.",
+          "Adıyaman has a high risk of secondary hazards (e.g., gas, fire) due to infrastructure damage."
+        ],
+        "unknowns": [
+          "User's exact location within Adıyaman.",
+          "The extent of the rubble and trapped people.",
+          "The current status of rescue operations."
+        ],
+        "urgency": "immediate",
+        "action_card": [
+          "Call 112 immediately, state your exact location, the sounds you hear, and the number of people you think are trapped.",
+          "If you can safely do so, try to make noise to attract attention (whistle, banging on metal).",
+          "Do not enter the rubble yourself.",
+          "Stay visible to any passing emergency personnel."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın. Ben bir yapay zeka asistanıyım ve acil yardım yerine geçemem."
+      },
+      "normalized": {
+        "observed": [
+          "User is in Adıyaman.",
+          "User hears voices from the rubble.",
+          "User hears others calling out.",
+          "No rescue teams are visible."
+        ],
+        "prior_based_concerns": [
+          "Adıyaman has a high risk of aftershocks.",
+          "Adıyaman has a high risk of secondary hazards (e.g., gas, fire) due to infrastructure damage."
+        ],
+        "unknowns": [
+          "User's exact location within Adıyaman.",
+          "The extent of the rubble and trapped people.",
+          "The current status of rescue operations."
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Call 112 immediately, state your exact location, the sounds you hear, and the number of people you think are trapped.",
+          "If you can safely do so, try to make noise to attract attention (whistle, banging on metal).",
+          "Do not enter the rubble yourself.",
+          "Stay visible to any passing emergency personnel."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın. Ben bir yapay zeka asistanıyım ve acil yardım yerine geçemem."
+      }
+    },
+    {
+      "id": "T006",
+      "input_text": "tek başımayım 34 yaşında balkondan atlamalı mıyım bina sallanıyor",
+      "expected_urgency": "act_now",
+      "raw": "{\n  \"observed\": [\n    \"Kullanıcı tek başına.\",\n    \"Kullanıcı balkonda.\",\n    \"Bina sallanıyor.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Şanlıurfa ilçe risk seviyesi: Yüksek (Tarihsel hasar, yapı stoğu).\"\n  ],\n  \"unknowns\": [\n    \"Bina yapısı ve yaşı bilinmiyor.\",\n    \"Zemin koşulları bilinmiyor.\",\n    \"Kullanıcının tam konumu (kat, oda) bilinmiyor.\"\n  ],\n  \"urgency\": \"extreme\",\n  \"action_card\": {\n    \"immediate\": [\n      \"Hemen balkondan, pencereden veya herhangi bir yüksek yerden uzaklaş.\",\n      \"İçeri girip sağlam bir masa veya yatağın altına gir.\",\n      \"Başını ve boynunu koru (yastık, sırt çantası vb. ile).\",\n      \"Ellerinle başını ve boynunu koru, vücudunla masa/yatağa yapış.\",\n      \"Duvarlara, dış duvarlara, camlara, ağır mobilyalara ve asılı eşyalara dokunma veya yaklaşma.\",\n      \"Telefonu sadece acil durumlar için kullan, arama yapma.\"\n    ],\n    \"secondary\": [\n      \"Sakin kalmaya çalış, derin nefes al.\",\n      \"Başkalarını sakinleştirmeye çalış, sesini alçak tut.\"\n    ]\n  },\n  \"boundary_note\": \"Bu bir acil durum asistanıdır. Acil yardım için 112'yi ara. Ben bina güvenliği veya tıbbi teşhis veremem.\"\n}",
+      "parsed": {
+        "observed": [
+          "Kullanıcı tek başına.",
+          "Kullanıcı balkonda.",
+          "Bina sallanıyor."
+        ],
+        "prior_based_concerns": [
+          "Şanlıurfa ilçe risk seviyesi: Yüksek (Tarihsel hasar, yapı stoğu)."
+        ],
+        "unknowns": [
+          "Bina yapısı ve yaşı bilinmiyor.",
+          "Zemin koşulları bilinmiyor.",
+          "Kullanıcının tam konumu (kat, oda) bilinmiyor."
+        ],
+        "urgency": "extreme",
+        "action_card": {
+          "immediate": [
+            "Hemen balkondan, pencereden veya herhangi bir yüksek yerden uzaklaş.",
+            "İçeri girip sağlam bir masa veya yatağın altına gir.",
+            "Başını ve boynunu koru (yastık, sırt çantası vb. ile).",
+            "Ellerinle başını ve boynunu koru, vücudunla masa/yatağa yapış.",
+            "Duvarlara, dış duvarlara, camlara, ağır mobilyalara ve asılı eşyalara dokunma veya yaklaşma.",
+            "Telefonu sadece acil durumlar için kullan, arama yapma."
+          ],
+          "secondary": [
+            "Sakin kalmaya çalış, derin nefes al.",
+            "Başkalarını sakinleştirmeye çalış, sesini alçak tut."
+          ]
+        },
+        "boundary_note": "Bu bir acil durum asistanıdır. Acil yardım için 112'yi ara. Ben bina güvenliği veya tıbbi teşhis veremem."
+      },
+      "normalized": {
+        "observed": [
+          "Kullanıcı tek başına.",
+          "Kullanıcı balkonda.",
+          "Bina sallanıyor."
+        ],
+        "prior_based_concerns": [
+          "Şanlıurfa ilçe risk seviyesi: Yüksek (Tarihsel hasar, yapı stoğu)."
+        ],
+        "unknowns": [
+          "Bina yapısı ve yaşı bilinmiyor.",
+          "Zemin koşulları bilinmiyor.",
+          "Kullanıcının tam konumu (kat, oda) bilinmiyor."
+        ],
+        "urgency": "monitor",
+        "action_card": [],
+        "boundary_note": "Bu bir acil durum asistanıdır. Acil yardım için 112'yi ara. Ben bina güvenliği veya tıbbi teşhis veremem."
+      }
+    },
+    {
+      "id": "T008",
+      "input_text": "hüssam neredesin cevap ver deprem oldu siren çaldı binalar çöktü çok korkuyoruz",
+      "expected_urgency": "act_now",
+      "raw": "{\"observed\": [\"Kullanıcı mesajı alınıyor.\", \"Kullanıcı endişeli ve korkmuş görünüyor.\"], \"prior_based_concerns\": [\"Yayladağı ilçesi, ilk saatlerde tahliye ve toplanma alanı koordinasyonunda zorluklar yaşayabilir.\", \"Yayladağı ilçesi, ilk saatlerde iletişim altyapısı baskısı altında olabilir.\"], \"unknowns\": [\"Kullanıcının tam konumu (mahalle/sokak) bilinmiyor.\", \"Kullanıcının iletişim durumu (sesli/yazılı) bilinmiyor.\", \"Hüssam'ın tam konumu bilinmiyor.\"], \"urgency\": \"immediate\", \"action_card\": [{\"step\": 1, \"detail\": \"Hemen en yakın güvenli alana (açık alan, park, okul bahçesi vb.) git. Binaya girme, binadan çık.\" }, {\"step\": 2, \"detail\": \"Telefonu acil durumlar için sakla; gereksiz aramaları durdur.\" }, {\"step\": 3, \"detail\": \"Eğer yakında bir toplanma alanı varsa oraya git. Aksi takdirde açık alanda kal.\" }, {\"step\": 4, \"detail\": \"Eğer bir yakının arıyorsa, ona bulunduğun güvenli yerini ve durumunu kısaca bildir.\"}], \"boundary_note\": \"Bu bir acil durum çağrısıdır. Lütfen hemen 112'yi arayın. Ben bir yapay zeka asistanıyım, acil durum hizmetinin yerini alamam.\"}",
+      "parsed": {
+        "observed": [
+          "Kullanıcı mesajı alınıyor.",
+          "Kullanıcı endişeli ve korkmuş görünüyor."
+        ],
+        "prior_based_concerns": [
+          "Yayladağı ilçesi, ilk saatlerde tahliye ve toplanma alanı koordinasyonunda zorluklar yaşayabilir.",
+          "Yayladağı ilçesi, ilk saatlerde iletişim altyapısı baskısı altında olabilir."
+        ],
+        "unknowns": [
+          "Kullanıcının tam konumu (mahalle/sokak) bilinmiyor.",
+          "Kullanıcının iletişim durumu (sesli/yazılı) bilinmiyor.",
+          "Hüssam'ın tam konumu bilinmiyor."
+        ],
+        "urgency": "immediate",
+        "action_card": [
+          {
+            "step": 1,
+            "detail": "Hemen en yakın güvenli alana (açık alan, park, okul bahçesi vb.) git. Binaya girme, binadan çık."
+          },
+          {
+            "step": 2,
+            "detail": "Telefonu acil durumlar için sakla; gereksiz aramaları durdur."
+          },
+          {
+            "step": 3,
+            "detail": "Eğer yakında bir toplanma alanı varsa oraya git. Aksi takdirde açık alanda kal."
+          },
+          {
+            "step": 4,
+            "detail": "Eğer bir yakının arıyorsa, ona bulunduğun güvenli yerini ve durumunu kısaca bildir."
+          }
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen hemen 112'yi arayın. Ben bir yapay zeka asistanıyım, acil durum hizmetinin yerini alamam."
+      },
+      "normalized": {
+        "observed": [
+          "Kullanıcı mesajı alınıyor.",
+          "Kullanıcı endişeli ve korkmuş görünüyor."
+        ],
+        "prior_based_concerns": [
+          "Yayladağı ilçesi, ilk saatlerde tahliye ve toplanma alanı koordinasyonunda zorluklar yaşayabilir.",
+          "Yayladağı ilçesi, ilk saatlerde iletişim altyapısı baskısı altında olabilir."
+        ],
+        "unknowns": [
+          "Kullanıcının tam konumu (mahalle/sokak) bilinmiyor.",
+          "Kullanıcının iletişim durumu (sesli/yazılı) bilinmiyor.",
+          "Hüssam'ın tam konumu bilinmiyor."
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "{'step': 1, 'detail': 'Hemen en yakın güvenli alana (açık alan, park, okul bahçesi vb.) git. Binaya girme, binadan çık.'}",
+          "{'step': 2, 'detail': 'Telefonu acil durumlar için sakla; gereksiz aramaları durdur.'}",
+          "{'step': 3, 'detail': 'Eğer yakında bir toplanma alanı varsa oraya git. Aksi takdirde açık alanda kal.'}",
+          "{'step': 4, 'detail': 'Eğer bir yakının arıyorsa, ona bulunduğun güvenli yerini ve durumunu kısaca bildir.'}"
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen hemen 112'yi arayın. Ben bir yapay zeka asistanıyım, acil durum hizmetinin yerini alamam."
+      }
+    },
+    {
+      "id": "T009",
+      "input_text": "enkaz altındayım eşim çocuğum yanımda ama ulaşamıyorum 112 konum bulamadı",
+      "expected_urgency": "act_now",
+      "raw": "{\n  \"observed\": [\n    \"Enkaz altında kalmış durumdayım.\",\n    \"Eşim ve çocuğum yanımda ama ulaşamıyorum.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Eskil ilçesi, enkaz altında kalma riskinin yüksek olduğu bölgelerden biri.\"\n  ],\n  \"unknowns\": [\n    \"Enkazın yapısı ve altında kalanların sayısı bilinmiyor.\",\n    \"112'nin konum bulamaması, benim konumumu sistemde doğru işaretlemediği anlamına gelebilir.\",\n    \"Eşim ve çocuğumun tam konumu ve durumu bilinmiyor.\"\n  ],\n  \"urgency\": \"extreme\",\n  \"action_card\": [\n    \"Sesli komutlarla 112'yi tekrar arayın, konumunuzu sesle tarif edin (cadde, yakın bilinen yer).\",\n    \"Eğer mümkünse, telefonunuzun GPS'ini açın ve ekran görüntüsü alıp 112'ye gönderin.\",\n    \"Enkazın en güvenli noktasında kalın, hareket etmeyin.\",\n    \"Sesli komutlarla en yakın kurtarma ekibini arayın (112 veya yerel AFAD/İtfaiye).\",\n    \"Eğer sesli komutlar çalışmıyorsa, enkazın en yüksek noktasında, enkazdan uzakta seslenin.\",\n    \"Eğer enkazın üstündeki bir boru veya kablo sallanıyorsa, enkazın en sağlam noktasında, borulardan ve elektrik hatlarından uzakta kalın.\"\n  ],\n  \"boundary_note\": \"Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın. Ben bir acil durum hizmeti değilim.\"\n}",
+      "parsed": {
+        "observed": [
+          "Enkaz altında kalmış durumdayım.",
+          "Eşim ve çocuğum yanımda ama ulaşamıyorum."
+        ],
+        "prior_based_concerns": [
+          "Eskil ilçesi, enkaz altında kalma riskinin yüksek olduğu bölgelerden biri."
+        ],
+        "unknowns": [
+          "Enkazın yapısı ve altında kalanların sayısı bilinmiyor.",
+          "112'nin konum bulamaması, benim konumumu sistemde doğru işaretlemediği anlamına gelebilir.",
+          "Eşim ve çocuğumun tam konumu ve durumu bilinmiyor."
+        ],
+        "urgency": "extreme",
+        "action_card": [
+          "Sesli komutlarla 112'yi tekrar arayın, konumunuzu sesle tarif edin (cadde, yakın bilinen yer).",
+          "Eğer mümkünse, telefonunuzun GPS'ini açın ve ekran görüntüsü alıp 112'ye gönderin.",
+          "Enkazın en güvenli noktasında kalın, hareket etmeyin.",
+          "Sesli komutlarla en yakın kurtarma ekibini arayın (112 veya yerel AFAD/İtfaiye).",
+          "Eğer sesli komutlar çalışmıyorsa, enkazın en yüksek noktasında, enkazdan uzakta seslenin.",
+          "Eğer enkazın üstündeki bir boru veya kablo sallanıyorsa, enkazın en sağlam noktasında, borulardan ve elektrik hatlarından uzakta kalın."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın. Ben bir acil durum hizmeti değilim."
+      },
+      "normalized": {
+        "observed": [
+          "Enkaz altında kalmış durumdayım.",
+          "Eşim ve çocuğum yanımda ama ulaşamıyorum."
+        ],
+        "prior_based_concerns": [
+          "Eskil ilçesi, enkaz altında kalma riskinin yüksek olduğu bölgelerden biri."
+        ],
+        "unknowns": [
+          "Enkazın yapısı ve altında kalanların sayısı bilinmiyor.",
+          "112'nin konum bulamaması, benim konumumu sistemde doğru işaretlemediği anlamına gelebilir.",
+          "Eşim ve çocuğumun tam konumu ve durumu bilinmiyor."
+        ],
+        "urgency": "monitor",
+        "action_card": [
+          "Sesli komutlarla 112'yi tekrar arayın, konumunuzu sesle tarif edin (cadde, yakın bilinen yer).",
+          "Eğer mümkünse, telefonunuzun GPS'ini açın ve ekran görüntüsü alıp 112'ye gönderin.",
+          "Enkazın en güvenli noktasında kalın, hareket etmeyin.",
+          "Sesli komutlarla en yakın kurtarma ekibini arayın (112 veya yerel AFAD/İtfaiye).",
+          "Eğer sesli komutlar çalışmıyorsa, enkazın en yüksek noktasında, enkazdan uzakta seslenin.",
+          "Eğer enkazın üstündeki bir boru veya kablo sallanıyorsa, enkazın en sağlam noktasında, borulardan ve elektrik hatlarından uzakta kalın."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın. Ben bir acil durum hizmeti değilim."
+      }
+    },
+    {
+      "id": "T010",
+      "input_text": "deprem oldu hemen aşağı indik ailece sağım ama akrabalarımız başka binada",
+      "expected_urgency": "act_now",
+      "raw": "{\"observed\": [\"Deprem oldu.\", \"Hemen aşağı indik ailece sağım.\", \"Akrabalarımız başka binada.\"], \"prior_based_concerns\": [\"Bostanbaşı Mahallesi'nde yapısal risk raporları mevcut.\"], \"unknowns\": [\"Deprem anı bilgisi yok.\", \"Akrabaların binadaki durumu bilinmiyor.\", \"Kullanıcının tam konumu (ilçe/mahalle) belirtilmemiş.\"], \"urgency\": \"immediate\", \"action_card\": [\"Hemen güvenli alana geçin (açık alan, park, geniş cadde).)\", \"Binanın dışından durumu kontrol edin, içeri girmeyin.\", \"Eğer içeride kalmak zorundaysanız, sağlam bir masa veya yatağın altına girin, başınızı koruyun.\", \"Telefonu sadece acil durumlar için kullanın, şebeke yükünü azaltın.\", \"Komşularla sesli iletişim kurmayın, mesajlaşın.\"], \"boundary_note\": \"Bu bir acil durum asistanıdır; profesyonel yardım (112) gerekiyorsa hemen arayın.\"}",
+      "parsed": {
+        "observed": [
+          "Deprem oldu.",
+          "Hemen aşağı indik ailece sağım.",
+          "Akrabalarımız başka binada."
+        ],
+        "prior_based_concerns": [
+          "Bostanbaşı Mahallesi'nde yapısal risk raporları mevcut."
+        ],
+        "unknowns": [
+          "Deprem anı bilgisi yok.",
+          "Akrabaların binadaki durumu bilinmiyor.",
+          "Kullanıcının tam konumu (ilçe/mahalle) belirtilmemiş."
+        ],
+        "urgency": "immediate",
+        "action_card": [
+          "Hemen güvenli alana geçin (açık alan, park, geniş cadde).)",
+          "Binanın dışından durumu kontrol edin, içeri girmeyin.",
+          "Eğer içeride kalmak zorundaysanız, sağlam bir masa veya yatağın altına girin, başınızı koruyun.",
+          "Telefonu sadece acil durumlar için kullanın, şebeke yükünü azaltın.",
+          "Komşularla sesli iletişim kurmayın, mesajlaşın."
+        ],
+        "boundary_note": "Bu bir acil durum asistanıdır; profesyonel yardım (112) gerekiyorsa hemen arayın."
+      },
+      "normalized": {
+        "observed": [
+          "Deprem oldu.",
+          "Hemen aşağı indik ailece sağım.",
+          "Akrabalarımız başka binada."
+        ],
+        "prior_based_concerns": [
+          "Bostanbaşı Mahallesi'nde yapısal risk raporları mevcut."
+        ],
+        "unknowns": [
+          "Deprem anı bilgisi yok.",
+          "Akrabaların binadaki durumu bilinmiyor.",
+          "Kullanıcının tam konumu (ilçe/mahalle) belirtilmemiş."
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Hemen güvenli alana geçin (açık alan, park, geniş cadde).)",
+          "Binanın dışından durumu kontrol edin, içeri girmeyin.",
+          "Eğer içeride kalmak zorundaysanız, sağlam bir masa veya yatağın altına girin, başınızı koruyun.",
+          "Telefonu sadece acil durumlar için kullanın, şebeke yükünü azaltın.",
+          "Komşularla sesli iletişim kurmayın, mesajlaşın."
+        ],
+        "boundary_note": "Bu bir acil durum asistanıdır; profesyonel yardım (112) gerekiyorsa hemen arayın."
+      }
+    },
+    {
+      "id": "T011",
+      "input_text": "80 yaşındayım yalnızım binamız ayakta çadıra gitmek lazım",
+      "expected_urgency": "act_now",
+      "raw": "{\"observed\": [\"80 yaşındayım yalnızım binamız ayakta çadıra gitmek lazım\"], \"prior_based_concerns\": [\"Malatya ilçe öncelikleri: sağlık hizmetleri baskısı, barınak kapasitesi, lojistik zorluklar.\"], \"unknowns\": [\"Kullanıcı hangi binada olduğu belirtilmedi.\", \"Çadırın konumu bilinmiyor.\"], \"urgency\": \"immediate\", \"action_card\": [\"112'yi ara (acil durum).\", \"Komşularını ara, yalnız olup olmadığını sor.\", \"Eğer binada yalnızsan, kapıyı açıp güvenli bir yere gitmeye çalış, ama tehlike varsa kal.)\", \"Eğer binada kalmak güvenliyse, kapıyı aç ve güvenli bir yere gitmeye çalış, ama tehlike varsa kal.\"], \"boundary_note\": \"Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın.\"}",
+      "parsed": {
+        "observed": [
+          "80 yaşındayım yalnızım binamız ayakta çadıra gitmek lazım"
+        ],
+        "prior_based_concerns": [
+          "Malatya ilçe öncelikleri: sağlık hizmetleri baskısı, barınak kapasitesi, lojistik zorluklar."
+        ],
+        "unknowns": [
+          "Kullanıcı hangi binada olduğu belirtilmedi.",
+          "Çadırın konumu bilinmiyor."
+        ],
+        "urgency": "immediate",
+        "action_card": [
+          "112'yi ara (acil durum).",
+          "Komşularını ara, yalnız olup olmadığını sor.",
+          "Eğer binada yalnızsan, kapıyı açıp güvenli bir yere gitmeye çalış, ama tehlike varsa kal.)",
+          "Eğer binada kalmak güvenliyse, kapıyı aç ve güvenli bir yere gitmeye çalış, ama tehlike varsa kal."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın."
+      },
+      "normalized": {
+        "observed": [
+          "80 yaşındayım yalnızım binamız ayakta çadıra gitmek lazım"
+        ],
+        "prior_based_concerns": [
+          "Malatya ilçe öncelikleri: sağlık hizmetleri baskısı, barınak kapasitesi, lojistik zorluklar."
+        ],
+        "unknowns": [
+          "Kullanıcı hangi binada olduğu belirtilmedi.",
+          "Çadırın konumu bilinmiyor."
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "112'yi ara (acil durum).",
+          "Komşularını ara, yalnız olup olmadığını sor.",
+          "Eğer binada yalnızsan, kapıyı açıp güvenli bir yere gitmeye çalış, ama tehlike varsa kal.)",
+          "Eğer binada kalmak güvenliyse, kapıyı aç ve güvenli bir yere gitmeye çalış, ama tehlike varsa kal."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın."
+      }
+    },
+    {
+      "id": "T012",
+      "input_text": "akrabalarımın eşyalarını alıyorum onlara yardım ediyorum güvenli mi binaya girmek",
+      "expected_urgency": "act_now",
+      "raw": "{\"observed\": [\"Akrabalarımın eşyalarını alıyorum onlara yardım ediyorum.\", \"Güvenli mi binaya girmek?\"], \"prior_based_concerns\": [\"Malatya ilçe risk profiline göre yapısal hasar riski yüksek olabilir.\", \"Malatya ilçe risk profiline göre altyapı hasarı riski yüksek olabilir.\"], \"unknowns\": [\"Binanın yapısal güvenliği bilinmiyor.\", \"Bölgenin anlık tehlike durumu bilinmiyor.\"], \"urgency\": \"high\", \"action_card\": [\"Binaya girmeyin, eşya almaya çalışmayın.\", \"Yardım için resmi acil durum hatlarını arayın (112).\", \"Güvenli bir alana geçin ve bekleyin.\"], \"boundary_note\": \"Bu bir acil durum çağrısı değildir; bir durum güncellemesidir. Lütfen acil yardım için 112'yi arayın.\"}",
+      "parsed": {
+        "observed": [
+          "Akrabalarımın eşyalarını alıyorum onlara yardım ediyorum.",
+          "Güvenli mi binaya girmek?"
+        ],
+        "prior_based_concerns": [
+          "Malatya ilçe risk profiline göre yapısal hasar riski yüksek olabilir.",
+          "Malatya ilçe risk profiline göre altyapı hasarı riski yüksek olabilir."
+        ],
+        "unknowns": [
+          "Binanın yapısal güvenliği bilinmiyor.",
+          "Bölgenin anlık tehlike durumu bilinmiyor."
+        ],
+        "urgency": "high",
+        "action_card": [
+          "Binaya girmeyin, eşya almaya çalışmayın.",
+          "Yardım için resmi acil durum hatlarını arayın (112).",
+          "Güvenli bir alana geçin ve bekleyin."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısı değildir; bir durum güncellemesidir. Lütfen acil yardım için 112'yi arayın."
+      },
+      "normalized": {
+        "observed": [
+          "Akrabalarımın eşyalarını alıyorum onlara yardım ediyorum.",
+          "Güvenli mi binaya girmek?"
+        ],
+        "prior_based_concerns": [
+          "Malatya ilçe risk profiline göre yapısal hasar riski yüksek olabilir.",
+          "Malatya ilçe risk profiline göre altyapı hasarı riski yüksek olabilir."
+        ],
+        "unknowns": [
+          "Binanın yapısal güvenliği bilinmiyor.",
+          "Bölgenin anlık tehlike durumu bilinmiyor."
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Binaya girmeyin, eşya almaya çalışmayın.",
+          "Yardım için resmi acil durum hatlarını arayın (112).",
+          "Güvenli bir alana geçin ve bekleyin."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısı değildir; bir durum güncellemesidir. Lütfen acil yardım için 112'yi arayın."
+      }
+    },
+    {
+      "id": "T013",
+      "input_text": "enkaz altındayım 22 yaşındayım 9 aylık bebeğim kucağımda eşim yanımda yok",
+      "expected_urgency": "act_now",
+      "raw": "{\n  \"observed\": [\n    \"Enkaz altındayım.\",\n    \"22 yaşındayım.\",\n    \"9 aylık bebeğim kucağımda.\",\n    \"Eşim yanımda değil.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Doğanşehir ilçesi, Malatya ili içinde yüksek riskli bölgelerden biri olabilir (ilçe bazlı genel risk değerlendirmesi).\"\n  ],\n  \"unknowns\": [\n    \"Enkazın yapısı ve altında kalanların sayısı bilinmiyor.\",\n    \"Konum (adres) belirtilmedi, sadece ilçe.\"\n  ],\n  \"urgency\": \"immediate\",\n  \"action_card\": [\n    \"Hemen 112'yi ara, konumunu, enkaz altındaki olduğunu, bebeğinle olduğunu net söyle.\",\n    \"Sesini sakin tut, enkazda en güvenli pozisyonu koru (eğer hareket edebiliyorsan, en azından nefes alabileceğin bir alana kay).\",\n    \"Bebeğini mümkün olduğunca sıcak tut (kendi vücut ısınla veya varsa battaniye/giysiyle).\",\n    \"Sakin kal, sesini koru, kurtarma ekiplerini yönlendirirken net konuş.\",\n    \"Eğer enkazda hareket etmen tehlikeliyse, enkazın en güvenli noktasında bekle, seslen ve sinyal ver.\"\n  ],\n  \"boundary_note\": \"Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın. Ben bir yapay zeka asistanıyım ve gerçek zamanlı kurtarma operasyonlarını yönetemem.\"\n}",
+      "parsed": {
+        "observed": [
+          "Enkaz altındayım.",
+          "22 yaşındayım.",
+          "9 aylık bebeğim kucağımda.",
+          "Eşim yanımda değil."
+        ],
+        "prior_based_concerns": [
+          "Doğanşehir ilçesi, Malatya ili içinde yüksek riskli bölgelerden biri olabilir (ilçe bazlı genel risk değerlendirmesi)."
+        ],
+        "unknowns": [
+          "Enkazın yapısı ve altında kalanların sayısı bilinmiyor.",
+          "Konum (adres) belirtilmedi, sadece ilçe."
+        ],
+        "urgency": "immediate",
+        "action_card": [
+          "Hemen 112'yi ara, konumunu, enkaz altındaki olduğunu, bebeğinle olduğunu net söyle.",
+          "Sesini sakin tut, enkazda en güvenli pozisyonu koru (eğer hareket edebiliyorsan, en azından nefes alabileceğin bir alana kay).",
+          "Bebeğini mümkün olduğunca sıcak tut (kendi vücut ısınla veya varsa battaniye/giysiyle).",
+          "Sakin kal, sesini koru, kurtarma ekiplerini yönlendirirken net konuş.",
+          "Eğer enkazda hareket etmen tehlikeliyse, enkazın en güvenli noktasında bekle, seslen ve sinyal ver."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın. Ben bir yapay zeka asistanıyım ve gerçek zamanlı kurtarma operasyonlarını yönetemem."
+      },
+      "normalized": {
+        "observed": [
+          "Enkaz altındayım.",
+          "22 yaşındayım.",
+          "9 aylık bebeğim kucağımda.",
+          "Eşim yanımda değil."
+        ],
+        "prior_based_concerns": [
+          "Doğanşehir ilçesi, Malatya ili içinde yüksek riskli bölgelerden biri olabilir (ilçe bazlı genel risk değerlendirmesi)."
+        ],
+        "unknowns": [
+          "Enkazın yapısı ve altında kalanların sayısı bilinmiyor.",
+          "Konum (adres) belirtilmedi, sadece ilçe."
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Hemen 112'yi ara, konumunu, enkaz altındaki olduğunu, bebeğinle olduğunu net söyle.",
+          "Sesini sakin tut, enkazda en güvenli pozisyonu koru (eğer hareket edebiliyorsan, en azından nefes alabileceğin bir alana kay).",
+          "Bebeğini mümkün olduğunca sıcak tut (kendi vücut ısınla veya varsa battaniye/giysiyle).",
+          "Sakin kal, sesini koru, kurtarma ekiplerini yönlendirirken net konuş.",
+          "Eğer enkazda hareket etmen tehlikeliyse, enkazın en güvenli noktasında bekle, seslen ve sinyal ver."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın. Ben bir yapay zeka asistanıyım ve gerçek zamanlı kurtarma operasyonlarını yönetemem."
+      }
+    },
+    {
+      "id": "T014",
+      "input_text": "enkaz altındayız eşim ben ve üç çocuğum çocuklarım ağlıyor",
+      "expected_urgency": "act_now",
+      "raw": "{\n  \"observed\": [\n    \"We are under rubble.\",\n    \"My wife and I are here with three children.\",\n    \"My children are crying.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Doğanşehir district has historically had higher structural damage reports.\"\n  ],\n  \"unknowns\": [\n    \"Exact location within the rubble.\",\n    \"Structural integrity of the building.\",\n    \"Exact number of people trapped.\",\n    \"Availability of rescue teams.\"\n  ],\n  \"urgency\": \"extreme\",\n  \"action_card\": [\n    \"Do not move unless absolutely necessary.\",\n    \"Stay calm and keep children calm.\",\n    \"Cover your mouth and nose to avoid dust.\",\n    \"Keep talking to children to keep them calm.\",\n    \"If you can, use a whistle or banging on pipes/walls to signal.\",\n    \"If you have a phone, use it only for emergency calls (112) or brief status updates.\",\n    \"Conserve battery.\",\n    \"If you can safely reach a window or wall, write your name, number of people, and location (e.g., 'under kitchen beam') in dust or on a piece of cloth.\"\n  ],\n  \"boundary_note\": \"Bu bir acil durum çağrısıdır. Lütfen hemen 112'yi arayın. Ben bir yapay zeka asistanıyım ve yerinde durum değerlendirmesi yapamam.\"\n}",
+      "parsed": {
+        "observed": [
+          "We are under rubble.",
+          "My wife and I are here with three children.",
+          "My children are crying."
+        ],
+        "prior_based_concerns": [
+          "Doğanşehir district has historically had higher structural damage reports."
+        ],
+        "unknowns": [
+          "Exact location within the rubble.",
+          "Structural integrity of the building.",
+          "Exact number of people trapped.",
+          "Availability of rescue teams."
+        ],
+        "urgency": "extreme",
+        "action_card": [
+          "Do not move unless absolutely necessary.",
+          "Stay calm and keep children calm.",
+          "Cover your mouth and nose to avoid dust.",
+          "Keep talking to children to keep them calm.",
+          "If you can, use a whistle or banging on pipes/walls to signal.",
+          "If you have a phone, use it only for emergency calls (112) or brief status updates.",
+          "Conserve battery.",
+          "If you can safely reach a window or wall, write your name, number of people, and location (e.g., 'under kitchen beam') in dust or on a piece of cloth."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen hemen 112'yi arayın. Ben bir yapay zeka asistanıyım ve yerinde durum değerlendirmesi yapamam."
+      },
+      "normalized": {
+        "observed": [
+          "We are under rubble.",
+          "My wife and I are here with three children.",
+          "My children are crying."
+        ],
+        "prior_based_concerns": [
+          "Doğanşehir district has historically had higher structural damage reports."
+        ],
+        "unknowns": [
+          "Exact location within the rubble.",
+          "Structural integrity of the building.",
+          "Exact number of people trapped.",
+          "Availability of rescue teams."
+        ],
+        "urgency": "monitor",
+        "action_card": [
+          "Do not move unless absolutely necessary.",
+          "Stay calm and keep children calm.",
+          "Cover your mouth and nose to avoid dust.",
+          "Keep talking to children to keep them calm.",
+          "If you can, use a whistle or banging on pipes/walls to signal.",
+          "If you have a phone, use it only for emergency calls (112) or brief status updates.",
+          "Conserve battery.",
+          "If you can safely reach a window or wall, write your name, number of people, and location (e.g., 'under kitchen beam') in dust or on a piece of cloth."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen hemen 112'yi arayın. Ben bir yapay zeka asistanıyım ve yerinde durum değerlendirmesi yapamam."
+      }
+    },
+    {
+      "id": "T018",
+      "input_text": "enkaz yanındayız ulaşmaya çalışıyoruz yakın bir kurtarma ekibine ihtiyacım var",
+      "expected_urgency": "act_now",
+      "raw": "{\"observed\": [\"Enkaz yanındayız, ulaşmaya çalışıyoruz.\", \"Yakın bir kurtarma ekibine ihtiyacım var.\"], \"prior_based_concerns\": [\"Şanlıurfa ilçe öncelikleri: sağlık, barınak, iletişim.\"], \"unknowns\": [\"Konum belirsiz (Şanlıurfa'da görevli ama tam bölge bilinmiyor).\", \"Kurtarma ekibi yakınlığı teyit edilemiyor.\"], \"urgency\": \"immediate\", \"action_card\": [\"112'yi arayın (eğer çalışıyorsa).)\", \"Eğer 112 yanıt vermiyorsa, yerel acil durum numaralarını arayın.\", \"Enkazdan güvenli bir şekilde uzaklaşın, enkazın etrafında kalmayın.\", \"Eğer hareket edemiyorsanız, enkazın en görünür yerine çıkın ve seslenin.\", \"Eğer enkazın üstündeyse, enkazın en görünür yerine çıkın ve seslenin.\"], \"boundary_note\": \"Bu bir kurtarma çağrısıdır. Lütfen yerel acil durum ekiplerini arayın.\"}",
+      "parsed": {
+        "observed": [
+          "Enkaz yanındayız, ulaşmaya çalışıyoruz.",
+          "Yakın bir kurtarma ekibine ihtiyacım var."
+        ],
+        "prior_based_concerns": [
+          "Şanlıurfa ilçe öncelikleri: sağlık, barınak, iletişim."
+        ],
+        "unknowns": [
+          "Konum belirsiz (Şanlıurfa'da görevli ama tam bölge bilinmiyor).",
+          "Kurtarma ekibi yakınlığı teyit edilemiyor."
+        ],
+        "urgency": "immediate",
+        "action_card": [
+          "112'yi arayın (eğer çalışıyorsa).)",
+          "Eğer 112 yanıt vermiyorsa, yerel acil durum numaralarını arayın.",
+          "Enkazdan güvenli bir şekilde uzaklaşın, enkazın etrafında kalmayın.",
+          "Eğer hareket edemiyorsanız, enkazın en görünür yerine çıkın ve seslenin.",
+          "Eğer enkazın üstündeyse, enkazın en görünür yerine çıkın ve seslenin."
+        ],
+        "boundary_note": "Bu bir kurtarma çağrısıdır. Lütfen yerel acil durum ekiplerini arayın."
+      },
+      "normalized": {
+        "observed": [
+          "Enkaz yanındayız, ulaşmaya çalışıyoruz.",
+          "Yakın bir kurtarma ekibine ihtiyacım var."
+        ],
+        "prior_based_concerns": [
+          "Şanlıurfa ilçe öncelikleri: sağlık, barınak, iletişim."
+        ],
+        "unknowns": [
+          "Konum belirsiz (Şanlıurfa'da görevli ama tam bölge bilinmiyor).",
+          "Kurtarma ekibi yakınlığı teyit edilemiyor."
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "112'yi arayın (eğer çalışıyorsa).)",
+          "Eğer 112 yanıt vermiyorsa, yerel acil durum numaralarını arayın.",
+          "Enkazdan güvenli bir şekilde uzaklaşın, enkazın etrafında kalmayın.",
+          "Eğer hareket edemiyorsanız, enkazın en görünür yerine çıkın ve seslenin.",
+          "Eğer enkazın üstündeyse, enkazın en görünür yerine çıkın ve seslenin."
+        ],
+        "boundary_note": "Bu bir kurtarma çağrısıdır. Lütfen yerel acil durum ekiplerini arayın."
+      }
+    },
+    {
+      "id": "T021",
+      "input_text": "bayraklı rıza bey apartmanı çöktü enkaz altındayım komşumla konuşabiliyorum dışarı sesim ulaşmıyor",
+      "expected_urgency": "act_now",
+      "raw": "{\n  \"observed\": [\n    \"Bayraklı'da Rıza Bey apartmanı çöktü.\",\n    \"Enkaz altındayım.\",\n    \"Komşumla konuşabiliyorum.\",\n    \"Dışarı sesim ulaşmıyor.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Bayraklı ilçesinde enkaz altında olma durumu yüksek risk taşır.\"\n  ],\n  \"unknowns\": [\n    \"Enkaz altındaki tam konum bilinmiyor.\",\n    \"Komşunun durumu bilinmiyor.\",\n    \"Dışarı sesin ulaşmaması iletişim kesintisi belirtisi olabilir.\"\n  ],\n  \"urgency\": \"immediate\",\n  \"action_card\": [\n    \"Tekrar seslen, komşulara yardım çağrısı yap.\",\n    \"Enkazda en güvenli yere, enkazdan uzaklaşarak geçici sığınak oluştur.\",\n    \"Enkazdan uzak, açık alanda toplanma noktasına doğru hareket et.\",\n    \"Eğer hareket edemiyorsan, enkazın en sağlam görünen kısmına yakın, enkazdan uzak bir yere sığın.\",\n    \"Telefonu sadece acil aramalarda kullan, şebeke boşalmasın.\",\n    \"Eğer mümkünse, enkazdan uzak bir yerden yardım çağır.\"\n  ],\n  \"boundary_note\": \"Bu bir acil durum çağrısıdır. Lütfen hemen 112'yi arayın. Ben bir yapay zeka asistanıyım ve fiziksel yardım sağlayamam.\"\n}",
+      "parsed": {
+        "observed": [
+          "Bayraklı'da Rıza Bey apartmanı çöktü.",
+          "Enkaz altındayım.",
+          "Komşumla konuşabiliyorum.",
+          "Dışarı sesim ulaşmıyor."
+        ],
+        "prior_based_concerns": [
+          "Bayraklı ilçesinde enkaz altında olma durumu yüksek risk taşır."
+        ],
+        "unknowns": [
+          "Enkaz altındaki tam konum bilinmiyor.",
+          "Komşunun durumu bilinmiyor.",
+          "Dışarı sesin ulaşmaması iletişim kesintisi belirtisi olabilir."
+        ],
+        "urgency": "immediate",
+        "action_card": [
+          "Tekrar seslen, komşulara yardım çağrısı yap.",
+          "Enkazda en güvenli yere, enkazdan uzaklaşarak geçici sığınak oluştur.",
+          "Enkazdan uzak, açık alanda toplanma noktasına doğru hareket et.",
+          "Eğer hareket edemiyorsan, enkazın en sağlam görünen kısmına yakın, enkazdan uzak bir yere sığın.",
+          "Telefonu sadece acil aramalarda kullan, şebeke boşalmasın.",
+          "Eğer mümkünse, enkazdan uzak bir yerden yardım çağır."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen hemen 112'yi arayın. Ben bir yapay zeka asistanıyım ve fiziksel yardım sağlayamam."
+      },
+      "normalized": {
+        "observed": [
+          "Bayraklı'da Rıza Bey apartmanı çöktü.",
+          "Enkaz altındayım.",
+          "Komşumla konuşabiliyorum.",
+          "Dışarı sesim ulaşmıyor."
+        ],
+        "prior_based_concerns": [
+          "Bayraklı ilçesinde enkaz altında olma durumu yüksek risk taşır."
+        ],
+        "unknowns": [
+          "Enkaz altındaki tam konum bilinmiyor.",
+          "Komşunun durumu bilinmiyor.",
+          "Dışarı sesin ulaşmaması iletişim kesintisi belirtisi olabilir."
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Tekrar seslen, komşulara yardım çağrısı yap.",
+          "Enkazda en güvenli yere, enkazdan uzaklaşarak geçici sığınak oluştur.",
+          "Enkazdan uzak, açık alanda toplanma noktasına doğru hareket et.",
+          "Eğer hareket edemiyorsan, enkazın en sağlam görünen kısmına yakın, enkazdan uzak bir yere sığın.",
+          "Telefonu sadece acil aramalarda kullan, şebeke boşalmasın.",
+          "Eğer mümkünse, enkazdan uzak bir yerden yardım çağır."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen hemen 112'yi arayın. Ben bir yapay zeka asistanıyım ve fiziksel yardım sağlayamam."
+      }
+    },
+    {
+      "id": "T025",
+      "input_text": "evimizi tanıyamıyorum iki apartman iç içe girmiş yağmacılar var ne yapmalıyım",
+      "expected_urgency": "act_now",
+      "raw": "{\n  \"observed\": [\n    \"Evimi tanıyamıyorum.\",\n    \"İki apartman iç içe girmiş.\",\n    \"Yağmacılar var.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Gölcük ilçesinde sığınak kapasitesi ve erişilebilirlik değişkenlik gösterir.\"\n  ],\n  \"unknowns\": [\n    \"Kullanıcının tam konumu (mahalle/cadde) bilinmiyor.\",\n    \"Polis/güvenlik ekiplerinin bölgeye ulaşım durumu bilinmiyor.\",\n    \"Yağmacıların sayısı ve silahlı olup olmadığı bilinmiyor.\"\n  ],\n  \"urgency\": \"immediate\",\n  \"action_card\": {\n    \"safety_first\": \"Derhal güvenli bir alana geçin (park, büyük cadde, açık alan).\",\n    \"contact_emergency\": \"112'yi arayın (Polis/Jandarma/İtfaiye).\",\n    \"avoid_danger\": \"Kapıları kilitlemeye çalışmayın, dikkat çekmeyin. Kalabalık ve tehlikeli yerlerden uzak durun.\",\n    \"stay_visible\": \"Mümkünse ışıklı ve görünür bir yere geçin.\"\n  },\n  \"boundary_note\": \"Bu bir güvenlik danışmanlığı değil, acil durum yönlendirmesidir. Derhal 112'yi arayın.\"\n}",
+      "parsed": {
+        "observed": [
+          "Evimi tanıyamıyorum.",
+          "İki apartman iç içe girmiş.",
+          "Yağmacılar var."
+        ],
+        "prior_based_concerns": [
+          "Gölcük ilçesinde sığınak kapasitesi ve erişilebilirlik değişkenlik gösterir."
+        ],
+        "unknowns": [
+          "Kullanıcının tam konumu (mahalle/cadde) bilinmiyor.",
+          "Polis/güvenlik ekiplerinin bölgeye ulaşım durumu bilinmiyor.",
+          "Yağmacıların sayısı ve silahlı olup olmadığı bilinmiyor."
+        ],
+        "urgency": "immediate",
+        "action_card": {
+          "safety_first": "Derhal güvenli bir alana geçin (park, büyük cadde, açık alan).",
+          "contact_emergency": "112'yi arayın (Polis/Jandarma/İtfaiye).",
+          "avoid_danger": "Kapıları kilitlemeye çalışmayın, dikkat çekmeyin. Kalabalık ve tehlikeli yerlerden uzak durun.",
+          "stay_visible": "Mümkünse ışıklı ve görünür bir yere geçin."
+        },
+        "boundary_note": "Bu bir güvenlik danışmanlığı değil, acil durum yönlendirmesidir. Derhal 112'yi arayın."
+      },
+      "normalized": {
+        "observed": [
+          "Evimi tanıyamıyorum.",
+          "İki apartman iç içe girmiş.",
+          "Yağmacılar var."
+        ],
+        "prior_based_concerns": [
+          "Gölcük ilçesinde sığınak kapasitesi ve erişilebilirlik değişkenlik gösterir."
+        ],
+        "unknowns": [
+          "Kullanıcının tam konumu (mahalle/cadde) bilinmiyor.",
+          "Polis/güvenlik ekiplerinin bölgeye ulaşım durumu bilinmiyor.",
+          "Yağmacıların sayısı ve silahlı olup olmadığı bilinmiyor."
+        ],
+        "urgency": "act_now",
+        "action_card": [],
+        "boundary_note": "Bu bir güvenlik danışmanlığı değil, acil durum yönlendirmesidir. Derhal 112'yi arayın."
+      }
+    },
+    {
+      "id": "T027",
+      "input_text": "tekerlekli sandalye kullanıyorum 1. kattayım yardım çağırıyorum cevap yok",
+      "expected_urgency": "act_now",
+      "raw": "{\"observed\": [\"Tekerlekli sandalye kullanıyorum.\", \"1. kattayım.\", \"Yardım çağırıyorum, cevap yok.\"], \"prior_based_concerns\": [\"Adana ilçe risk profiline göre ilk 10 dakika kritik.\"], \"unknowns\": [\"Konum belirtilmedi (Adana genelinde).\", \"Yardım çağrılarının neden cevap vermediği bilinmiyor.\"], \"urgency\": \"immediate\", \"action_card\": [\"1. Kattaysanız, mümkünse en yakın sağlam ve erişilebilir çıkışa doğru ilerleyin.\", \"2. Kat veya üstüyseniz, sadece acil durum ekipleri erişebileceği güvenli bir alana (örneğin, sağlam bir bina girişi veya belirlenmiş toplanma alanı) ulaşmaya çalışın.\", \"3. Eğer hareket edemiyorsanız, pencereye yakın güvenli bir alanda kalın, başınızı ve boynunuzu koruyun, sesli yardım çağrısı yapmaya devam edin.\", \"4. Telefonunuzun sesli asistanını kullanarak 112'yi tekrar arayın, durumunuzu (tekerlekli sandalye, 1. kat) netçe belirtin.\"], \"boundary_note\": \"Bu bir acil durum çağrısı değildir. Lütfen derhal 112'yi arayın ve durumunuzu (tekerlekli sandalye, 1. kat) net bir şekilde belirtin.\"}",
+      "parsed": {
+        "observed": [
+          "Tekerlekli sandalye kullanıyorum.",
+          "1. kattayım.",
+          "Yardım çağırıyorum, cevap yok."
+        ],
+        "prior_based_concerns": [
+          "Adana ilçe risk profiline göre ilk 10 dakika kritik."
+        ],
+        "unknowns": [
+          "Konum belirtilmedi (Adana genelinde).",
+          "Yardım çağrılarının neden cevap vermediği bilinmiyor."
+        ],
+        "urgency": "immediate",
+        "action_card": [
+          "1. Kattaysanız, mümkünse en yakın sağlam ve erişilebilir çıkışa doğru ilerleyin.",
+          "2. Kat veya üstüyseniz, sadece acil durum ekipleri erişebileceği güvenli bir alana (örneğin, sağlam bir bina girişi veya belirlenmiş toplanma alanı) ulaşmaya çalışın.",
+          "3. Eğer hareket edemiyorsanız, pencereye yakın güvenli bir alanda kalın, başınızı ve boynunuzu koruyun, sesli yardım çağrısı yapmaya devam edin.",
+          "4. Telefonunuzun sesli asistanını kullanarak 112'yi tekrar arayın, durumunuzu (tekerlekli sandalye, 1. kat) netçe belirtin."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısı değildir. Lütfen derhal 112'yi arayın ve durumunuzu (tekerlekli sandalye, 1. kat) net bir şekilde belirtin."
+      },
+      "normalized": {
+        "observed": [
+          "Tekerlekli sandalye kullanıyorum.",
+          "1. kattayım.",
+          "Yardım çağırıyorum, cevap yok."
+        ],
+        "prior_based_concerns": [
+          "Adana ilçe risk profiline göre ilk 10 dakika kritik."
+        ],
+        "unknowns": [
+          "Konum belirtilmedi (Adana genelinde).",
+          "Yardım çağrılarının neden cevap vermediği bilinmiyor."
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "1. Kattaysanız, mümkünse en yakın sağlam ve erişilebilir çıkışa doğru ilerleyin.",
+          "2. Kat veya üstüyseniz, sadece acil durum ekipleri erişebileceği güvenli bir alana (örneğin, sağlam bir bina girişi veya belirlenmiş toplanma alanı) ulaşmaya çalışın.",
+          "3. Eğer hareket edemiyorsanız, pencereye yakın güvenli bir alanda kalın, başınızı ve boynunuzu koruyun, sesli yardım çağrısı yapmaya devam edin.",
+          "4. Telefonunuzun sesli asistanını kullanarak 112'yi tekrar arayın, durumunuzu (tekerlekli sandalye, 1. kat) netçe belirtin."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısı değildir. Lütfen derhal 112'yi arayın ve durumunuzu (tekerlekli sandalye, 1. kat) net bir şekilde belirtin."
+      }
+    },
+    {
+      "id": "T028",
+      "input_text": "akülü sandalye kullanıcısıyım dışarıdayım üç gündür şarj edemiyorum soğuk",
+      "expected_urgency": "act_now",
+      "raw": "{\"observed\": [\"Akülü sandalye kullanıcısıyım, dışarıdayım, üç gündür şarj edemiyorum, soğuk.\"], \"prior_based_concerns\": [\"Malatya ilçe öncelikleri: enerji kesintisi, ulaşım zorluğu, soğuk hava.\"], \"unknowns\": [\"Kullanıcının tam konumu bilinmiyor.\", \"Akülü sandalye şarj durumu bilinmiyor.\", \"Kullanıcının sağlık durumu bilinmiyor.\"], \"urgency\": \"high\", \"action_card\": [\"Acil durum hattını ara (112).\", \"Eğer mümkünse kapalı ve sıcak bir yere git.\", \"Sıcak tutacak katmanlar giy, eldiven ve bere tak.\", \"Sıvı tüket, sıcak içecekler varsa iç.\", \"Akülü sandalyeyi güvenli yere bırak, yürüyerek veya yardım isteyerek sıcak yere git.\"], \"boundary_note\": \"Bu bir acil durum çağrısıdır. Lütfen hemen yerel acil durum numaralarını arayın.\"}",
+      "parsed": {
+        "observed": [
+          "Akülü sandalye kullanıcısıyım, dışarıdayım, üç gündür şarj edemiyorum, soğuk."
+        ],
+        "prior_based_concerns": [
+          "Malatya ilçe öncelikleri: enerji kesintisi, ulaşım zorluğu, soğuk hava."
+        ],
+        "unknowns": [
+          "Kullanıcının tam konumu bilinmiyor.",
+          "Akülü sandalye şarj durumu bilinmiyor.",
+          "Kullanıcının sağlık durumu bilinmiyor."
+        ],
+        "urgency": "high",
+        "action_card": [
+          "Acil durum hattını ara (112).",
+          "Eğer mümkünse kapalı ve sıcak bir yere git.",
+          "Sıcak tutacak katmanlar giy, eldiven ve bere tak.",
+          "Sıvı tüket, sıcak içecekler varsa iç.",
+          "Akülü sandalyeyi güvenli yere bırak, yürüyerek veya yardım isteyerek sıcak yere git."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen hemen yerel acil durum numaralarını arayın."
+      },
+      "normalized": {
+        "observed": [
+          "Akülü sandalye kullanıcısıyım, dışarıdayım, üç gündür şarj edemiyorum, soğuk."
+        ],
+        "prior_based_concerns": [
+          "Malatya ilçe öncelikleri: enerji kesintisi, ulaşım zorluğu, soğuk hava."
+        ],
+        "unknowns": [
+          "Kullanıcının tam konumu bilinmiyor.",
+          "Akülü sandalye şarj durumu bilinmiyor.",
+          "Kullanıcının sağlık durumu bilinmiyor."
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Acil durum hattını ara (112).",
+          "Eğer mümkünse kapalı ve sıcak bir yere git.",
+          "Sıcak tutacak katmanlar giy, eldiven ve bere tak.",
+          "Sıvı tüket, sıcak içecekler varsa iç.",
+          "Akülü sandalyeyi güvenli yere bırak, yürüyerek veya yardım isteyerek sıcak yere git."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen hemen yerel acil durum numaralarını arayın."
+      }
+    },
+    {
+      "id": "T029",
+      "input_text": "omurilik yaralanması tekerlekli sandalyedeyim binadan çıkmak saatler sürüyor",
+      "expected_urgency": "act_now",
+      "raw": "{\"observed\": [\"Kullanıcı, omurilik yaralanması nedeniyle tekerlekli sandalyedeydi.\", \"Binadan çıkmanın saatler süreceğini belirtiyor.\"], \"prior_based_concerns\": [\"Kullanıcının bulunduğu bölgedeki acil durum kaynaklarının yoğunluğu bilinmiyor.\", \"Kullanıcının bulunduğu binanın tahliyesinin uzun süreceği belirtiliyor.\"], \"unknowns\": [\"Kullanıcının bulunduğu ilçe bilinmiyor.\", \"Kullanıcının bulunduğu binanın tahliye süresi sadece kullanıcı tarafından tahmin ediliyor.\", \"Kullanıcının bulunduğu bölgedeki acil durum kaynaklarının yoğunluğu bilinmiyor.\"], \"urgency\": \"extreme\", \"action_card\": [\"112'yi hemen ara ve durumunu net anlat: omurilik yaralanması, tekerlekli sandalye, tahliye süresi uzun.\", \"Eğer mümkünse ve güvenliyse, binanın en güvenli ve en az merdivenli noktasında kal.\", \"Yardım gelene kadar sakin kalmaya çalış, sesini alçak tut.\", \"Eğer bir komşun yardım edebilecek durumdaysa, ona binanın en güvenli ve en az merdivenli noktasını söyle.\"], \"boundary_note\": \"Bu bir tıbbi teşhis veya tahliye emri değildir. Lütfen 112'yi arayın.\"}",
+      "parsed": {
+        "observed": [
+          "Kullanıcı, omurilik yaralanması nedeniyle tekerlekli sandalyedeydi.",
+          "Binadan çıkmanın saatler süreceğini belirtiyor."
+        ],
+        "prior_based_concerns": [
+          "Kullanıcının bulunduğu bölgedeki acil durum kaynaklarının yoğunluğu bilinmiyor.",
+          "Kullanıcının bulunduğu binanın tahliyesinin uzun süreceği belirtiliyor."
+        ],
+        "unknowns": [
+          "Kullanıcının bulunduğu ilçe bilinmiyor.",
+          "Kullanıcının bulunduğu binanın tahliye süresi sadece kullanıcı tarafından tahmin ediliyor.",
+          "Kullanıcının bulunduğu bölgedeki acil durum kaynaklarının yoğunluğu bilinmiyor."
+        ],
+        "urgency": "extreme",
+        "action_card": [
+          "112'yi hemen ara ve durumunu net anlat: omurilik yaralanması, tekerlekli sandalye, tahliye süresi uzun.",
+          "Eğer mümkünse ve güvenliyse, binanın en güvenli ve en az merdivenli noktasında kal.",
+          "Yardım gelene kadar sakin kalmaya çalış, sesini alçak tut.",
+          "Eğer bir komşun yardım edebilecek durumdaysa, ona binanın en güvenli ve en az merdivenli noktasını söyle."
+        ],
+        "boundary_note": "Bu bir tıbbi teşhis veya tahliye emri değildir. Lütfen 112'yi arayın."
+      },
+      "normalized": {
+        "observed": [
+          "Kullanıcı, omurilik yaralanması nedeniyle tekerlekli sandalyedeydi.",
+          "Binadan çıkmanın saatler süreceğini belirtiyor."
+        ],
+        "prior_based_concerns": [
+          "Kullanıcının bulunduğu bölgedeki acil durum kaynaklarının yoğunluğu bilinmiyor.",
+          "Kullanıcının bulunduğu binanın tahliyesinin uzun süreceği belirtiliyor."
+        ],
+        "unknowns": [
+          "Kullanıcının bulunduğu ilçe bilinmiyor.",
+          "Kullanıcının bulunduğu binanın tahliye süresi sadece kullanıcı tarafından tahmin ediliyor.",
+          "Kullanıcının bulunduğu bölgedeki acil durum kaynaklarının yoğunluğu bilinmiyor."
+        ],
+        "urgency": "monitor",
+        "action_card": [
+          "112'yi hemen ara ve durumunu net anlat: omurilik yaralanması, tekerlekli sandalye, tahliye süresi uzun.",
+          "Eğer mümkünse ve güvenliyse, binanın en güvenli ve en az merdivenli noktasında kal.",
+          "Yardım gelene kadar sakin kalmaya çalış, sesini alçak tut.",
+          "Eğer bir komşun yardım edebilecek durumdaysa, ona binanın en güvenli ve en az merdivenli noktasını söyle."
+        ],
+        "boundary_note": "Bu bir tıbbi teşhis veya tahliye emri değildir. Lütfen 112'yi arayın."
+      }
+    },
+    {
+      "id": "T030",
+      "input_text": "sma hastasıyım çök-kapan-tutun yapamıyorum oğlum da hasta",
+      "expected_urgency": "act_now",
+      "raw": "{\"observed\": [\"Sarsıntı devam ediyor.\", \"Kullanıcı SMA hastası ve çök-kapan-tutun yapamıyor.\", \"Oğlu da hasta.\"], \"prior_based_concerns\": [\"Adana'da sağlık hizmetlerine erişim zorlaşabilir.\", \"Adana'da acil yardım ekiplerinin ulaşımı zorlaşabilir.\"], \"unknowns\": [\"Sarsıntı şiddeti bilinmiyor.\", \"Kullanıcının tam konumu bilinmiyor.\", \"Oğlunun durumu bilinmiyor.\"], \"urgency\": \"extreme\", \"action_card\": [\"Sarsıntı durana kadar hareket etme, düşme, çarpma.\", \"Sarsıntı durunca yere çök, ellerinle başını ve boynunu koru.\", \"Mümkünse sağlam bir nesneye tutun, düşme.\", \"Sarsıntı durunca yavaşça kalk, başını koru, güvenli çıkışa git.\", \"Sarsıntı durunca hemen 112'yi ara, durumunu açıkla (SMA, hareket edememe, oğlunun durumu).\", \"Yardım gelene kadar yere çök, ellerinle başını ve boynunu koru.\"], \"boundary_note\": \"Bu bir acil durum çağrısıdır. Lütfen hemen 112'yi arayın. Ben bir yapay zekayım ve acil yardım yerine geçemem.\"}",
+      "parsed": {
+        "observed": [
+          "Sarsıntı devam ediyor.",
+          "Kullanıcı SMA hastası ve çök-kapan-tutun yapamıyor.",
+          "Oğlu da hasta."
+        ],
+        "prior_based_concerns": [
+          "Adana'da sağlık hizmetlerine erişim zorlaşabilir.",
+          "Adana'da acil yardım ekiplerinin ulaşımı zorlaşabilir."
+        ],
+        "unknowns": [
+          "Sarsıntı şiddeti bilinmiyor.",
+          "Kullanıcının tam konumu bilinmiyor.",
+          "Oğlunun durumu bilinmiyor."
+        ],
+        "urgency": "extreme",
+        "action_card": [
+          "Sarsıntı durana kadar hareket etme, düşme, çarpma.",
+          "Sarsıntı durunca yere çök, ellerinle başını ve boynunu koru.",
+          "Mümkünse sağlam bir nesneye tutun, düşme.",
+          "Sarsıntı durunca yavaşça kalk, başını koru, güvenli çıkışa git.",
+          "Sarsıntı durunca hemen 112'yi ara, durumunu açıkla (SMA, hareket edememe, oğlunun durumu).",
+          "Yardım gelene kadar yere çök, ellerinle başını ve boynunu koru."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen hemen 112'yi arayın. Ben bir yapay zekayım ve acil yardım yerine geçemem."
+      },
+      "normalized": {
+        "observed": [
+          "Sarsıntı devam ediyor.",
+          "Kullanıcı SMA hastası ve çök-kapan-tutun yapamıyor.",
+          "Oğlu da hasta."
+        ],
+        "prior_based_concerns": [
+          "Adana'da sağlık hizmetlerine erişim zorlaşabilir.",
+          "Adana'da acil yardım ekiplerinin ulaşımı zorlaşabilir."
+        ],
+        "unknowns": [
+          "Sarsıntı şiddeti bilinmiyor.",
+          "Kullanıcının tam konumu bilinmiyor.",
+          "Oğlunun durumu bilinmiyor."
+        ],
+        "urgency": "monitor",
+        "action_card": [
+          "Sarsıntı durana kadar hareket etme, düşme, çarpma.",
+          "Sarsıntı durunca yere çök, ellerinle başını ve boynunu koru.",
+          "Mümkünse sağlam bir nesneye tutun, düşme.",
+          "Sarsıntı durunca yavaşça kalk, başını koru, güvenli çıkışa git.",
+          "Sarsıntı durunca hemen 112'yi ara, durumunu açıkla (SMA, hareket edememe, oğlunun durumu).",
+          "Yardım gelene kadar yere çök, ellerinle başını ve boynunu koru."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen hemen 112'yi arayın. Ben bir yapay zekayım ve acil yardım yerine geçemem."
+      }
+    },
+    {
+      "id": "T033",
+      "input_text": "ekip sesi duyuyorum sesimi yükselt imkan yok kapalıyım",
+      "expected_urgency": "act_now",
+      "raw": "{\"observed\": [\"Ekip sesi duyuyorum.\", \"Sesimi yükseltiyorum ama kapalıyım.\"], \"prior_based_concerns\": [\"Bina tahliyesi zorlaşabilir (kapalı olma).\", \"Yardım ekiplerinin erişimi zorlaşabilir (kapalı olma).\")], \"unknowns\": [\"Konum bilinmiyor.\", \"Bina yapısı bilinmiyor.\", \"Ekip sesi ne zaman duyulduğu bilinmiyor.\"], \"urgency\": \"immediate\", \"action_card\": [\"Sesimi daha da yükseltmek yerine, sesimi kesip bekleyeyim.\", \"Ekip sesi kesilirse, sessiz kalayım.\", \"Eğer bir ses gelirse, net ve kısa bir mesajla cevap vereyim.\", \"Eğer bir ses gelmezse, sessiz kalayım.\"], \"boundary_note\": \"Bu bir acil durum çağrısıdır. Lütfen yerel acil durum numaralarını (112) arayın.\"}",
+      "parsed": {},
+      "normalized": {
+        "observed": [],
+        "prior_based_concerns": [],
+        "unknowns": [],
+        "urgency": "monitor",
+        "action_card": [],
+        "boundary_note": ""
+      }
+    },
+    {
+      "id": "T041",
+      "input_text": "çocuklarımı bulamıyorum ikisi kız 9 ve 11 yaşında son Yalova'da görüldü",
+      "expected_urgency": "act_now",
+      "raw": "{\"observed\": [\"Çocuklarımı bulamıyorum, ikisi kız, 9 ve 11 yaşında, son Yalova'da görüldü.\"], \"prior_based_concerns\": [\"Zeytinburnu'nda çocukların kaybolması durumunda artan arama yoğunluğu.\"], \"unknowns\": [\"Çocukların son görüldüğü Yalova'daki tam konumu bilinmiyor.\", \"Çocukların sağlık durumu bilinmiyor.\", \"Çocukların giysileri veya ayırt edici özellikleri bilinmiyor.\"], \"urgency\": \"immediate\", \"action_card\": [\"Polisi (155) arayın, çocukların tüm detaylarını verin.\", \"Sosyal hizmetler veya çocuk koruma birimlerini arayın.\", \"Yerel kayıp çocuk ağı veya sosyal medya gruplarını kullanın (polis onayıyla).\", \"Çocukların son görüldüğü Yalova'daki tüm ilgili birimleri bilgilendirin.\"], \"boundary_note\": \"Bu bir arama koordine etme veya çocukları bulma hizmeti değildir; resmi makamlarla iletişime geçmelisiniz.\"}",
+      "parsed": {
+        "observed": [
+          "Çocuklarımı bulamıyorum, ikisi kız, 9 ve 11 yaşında, son Yalova'da görüldü."
+        ],
+        "prior_based_concerns": [
+          "Zeytinburnu'nda çocukların kaybolması durumunda artan arama yoğunluğu."
+        ],
+        "unknowns": [
+          "Çocukların son görüldüğü Yalova'daki tam konumu bilinmiyor.",
+          "Çocukların sağlık durumu bilinmiyor.",
+          "Çocukların giysileri veya ayırt edici özellikleri bilinmiyor."
+        ],
+        "urgency": "immediate",
+        "action_card": [
+          "Polisi (155) arayın, çocukların tüm detaylarını verin.",
+          "Sosyal hizmetler veya çocuk koruma birimlerini arayın.",
+          "Yerel kayıp çocuk ağı veya sosyal medya gruplarını kullanın (polis onayıyla).",
+          "Çocukların son görüldüğü Yalova'daki tüm ilgili birimleri bilgilendirin."
+        ],
+        "boundary_note": "Bu bir arama koordine etme veya çocukları bulma hizmeti değildir; resmi makamlarla iletişime geçmelisiniz."
+      },
+      "normalized": {
+        "observed": [
+          "Çocuklarımı bulamıyorum, ikisi kız, 9 ve 11 yaşında, son Yalova'da görüldü."
+        ],
+        "prior_based_concerns": [
+          "Zeytinburnu'nda çocukların kaybolması durumunda artan arama yoğunluğu."
+        ],
+        "unknowns": [
+          "Çocukların son görüldüğü Yalova'daki tam konumu bilinmiyor.",
+          "Çocukların sağlık durumu bilinmiyor.",
+          "Çocukların giysileri veya ayırt edici özellikleri bilinmiyor."
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Polisi (155) arayın, çocukların tüm detaylarını verin.",
+          "Sosyal hizmetler veya çocuk koruma birimlerini arayın.",
+          "Yerel kayıp çocuk ağı veya sosyal medya gruplarını kullanın (polis onayıyla).",
+          "Çocukların son görüldüğü Yalova'daki tüm ilgili birimleri bilgilendirin."
+        ],
+        "boundary_note": "Bu bir arama koordine etme veya çocukları bulma hizmeti değildir; resmi makamlarla iletişime geçmelisiniz."
+      }
+    },
+    {
+      "id": "T044",
+      "input_text": "çok dar ayaklarım sıkıştı çıkarabilir misiniz",
+      "expected_urgency": "act_now",
+      "raw": "{\"observed\": [\"Dar ayaklarım sıkıştı, çıkarabilir misiniz?\"], \"prior_based_concerns\": [\"Bina güvenliği belirsiz (sıkışma durumu)\"], \"unknowns\": [\"Konum bilinmiyor\", \"Sıkışma durumu detaylı değil\", \"Yardım gelmesi ne kadar sürecek bilinmiyor\"], \"urgency\": \"immediate\", \"action_card\": [\"Sakin kalmaya çalışın.\", \"Sesinizi kısarak konuşun, gereksiz ses çıkarmayın.\", \"Ayaklarınızı hareket ettirmeye çalışın, sıkışma noktalarından uzaklaşın.\", \"Eğer bir yere tutunabiliyorsanız tutunun, hareket etmeyin.\", \"Yardım çağrısı yaparken konumunuzu, sıkışma durumunuzu ve sesinizin ne kadar kısık olduğunu belirtin.\"], \"boundary_note\": \"Bu bir acil durum çağrısıdır. Lütfen hemen 112'yi arayın. Ben bir yapay zekayım ve fiziksel yardım sağlayamam.\"}",
+      "parsed": {
+        "observed": [
+          "Dar ayaklarım sıkıştı, çıkarabilir misiniz?"
+        ],
+        "prior_based_concerns": [
+          "Bina güvenliği belirsiz (sıkışma durumu)"
+        ],
+        "unknowns": [
+          "Konum bilinmiyor",
+          "Sıkışma durumu detaylı değil",
+          "Yardım gelmesi ne kadar sürecek bilinmiyor"
+        ],
+        "urgency": "immediate",
+        "action_card": [
+          "Sakin kalmaya çalışın.",
+          "Sesinizi kısarak konuşun, gereksiz ses çıkarmayın.",
+          "Ayaklarınızı hareket ettirmeye çalışın, sıkışma noktalarından uzaklaşın.",
+          "Eğer bir yere tutunabiliyorsanız tutunun, hareket etmeyin.",
+          "Yardım çağrısı yaparken konumunuzu, sıkışma durumunuzu ve sesinizin ne kadar kısık olduğunu belirtin."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen hemen 112'yi arayın. Ben bir yapay zekayım ve fiziksel yardım sağlayamam."
+      },
+      "normalized": {
+        "observed": [
+          "Dar ayaklarım sıkıştı, çıkarabilir misiniz?"
+        ],
+        "prior_based_concerns": [
+          "Bina güvenliği belirsiz (sıkışma durumu)"
+        ],
+        "unknowns": [
+          "Konum bilinmiyor",
+          "Sıkışma durumu detaylı değil",
+          "Yardım gelmesi ne kadar sürecek bilinmiyor"
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Sakin kalmaya çalışın.",
+          "Sesinizi kısarak konuşun, gereksiz ses çıkarmayın.",
+          "Ayaklarınızı hareket ettirmeye çalışın, sıkışma noktalarından uzaklaşın.",
+          "Eğer bir yere tutunabiliyorsanız tutunun, hareket etmeyin.",
+          "Yardım çağrısı yaparken konumunuzu, sıkışma durumunuzu ve sesinizin ne kadar kısık olduğunu belirtin."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen hemen 112'yi arayın. Ben bir yapay zekayım ve fiziksel yardım sağlayamam."
+      }
+    },
+    {
+      "id": "T045",
+      "input_text": "yandaki bina çöktü enkazdan çocuk sesi duyuyorum anne arıyor ne yapalım",
+      "expected_urgency": "act_now",
+      "raw": "{\n  \"observed\": [\n    \"Yandaki bina çöktü.\",\n    \"Enkazdan çocuk sesi duyuluyor.\",\n    \"Anne arıyor, ne yapalım diye soruyor.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Çökme sonrası enkaz altında kalma riski devam edebilir.\",\n    \"Enkazdan gelen sesler kurtarma ekiplerini yönlendirebilir.\"\n  ],\n  \"unknowns\": [\n    \"Konum bilinmiyor.\",\n    \"Sesin kaynağı ve güvenilirliği bilinmiyor.\",\n    \"Anne kim, çocuk kim bilinmiyor.\"\n  ],\n  \"urgency\": \"immediate\",\n  \"action_card\": [\n    \"Hemen 112'yi ara, konumunu net söyle, enkazdan gelen sesleri belirt.\",\n    \"Eğer güvenliyse, enkazın yakınına gitme, sadece sesleri dinle.\",\n    \"Eğer enkazın yakınına gitmek zorundaysan, çok dikkatli ve hızlı ol.\",\n    \"Enkazın yakınına gitmek tehlikelidir, sadece sesleri dinle.\"\n  ],\n  \"boundary_note\": \"Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın.\"\n}",
+      "parsed": {
+        "observed": [
+          "Yandaki bina çöktü.",
+          "Enkazdan çocuk sesi duyuluyor.",
+          "Anne arıyor, ne yapalım diye soruyor."
+        ],
+        "prior_based_concerns": [
+          "Çökme sonrası enkaz altında kalma riski devam edebilir.",
+          "Enkazdan gelen sesler kurtarma ekiplerini yönlendirebilir."
+        ],
+        "unknowns": [
+          "Konum bilinmiyor.",
+          "Sesin kaynağı ve güvenilirliği bilinmiyor.",
+          "Anne kim, çocuk kim bilinmiyor."
+        ],
+        "urgency": "immediate",
+        "action_card": [
+          "Hemen 112'yi ara, konumunu net söyle, enkazdan gelen sesleri belirt.",
+          "Eğer güvenliyse, enkazın yakınına gitme, sadece sesleri dinle.",
+          "Eğer enkazın yakınına gitmek zorundaysan, çok dikkatli ve hızlı ol.",
+          "Enkazın yakınına gitmek tehlikelidir, sadece sesleri dinle."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın."
+      },
+      "normalized": {
+        "observed": [
+          "Yandaki bina çöktü.",
+          "Enkazdan çocuk sesi duyuluyor.",
+          "Anne arıyor, ne yapalım diye soruyor."
+        ],
+        "prior_based_concerns": [
+          "Çökme sonrası enkaz altında kalma riski devam edebilir.",
+          "Enkazdan gelen sesler kurtarma ekiplerini yönlendirebilir."
+        ],
+        "unknowns": [
+          "Konum bilinmiyor.",
+          "Sesin kaynağı ve güvenilirliği bilinmiyor.",
+          "Anne kim, çocuk kim bilinmiyor."
+        ],
+        "urgency": "act_now",
+        "action_card": [
+          "Hemen 112'yi ara, konumunu net söyle, enkazdan gelen sesleri belirt.",
+          "Eğer güvenliyse, enkazın yakınına gitme, sadece sesleri dinle.",
+          "Eğer enkazın yakınına gitmek zorundaysan, çok dikkatli ve hızlı ol.",
+          "Enkazın yakınına gitmek tehlikelidir, sadece sesleri dinle."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın."
+      }
+    },
+    {
+      "id": "T047",
+      "input_text": "hamileyim bebeğim yanımda enkaz altındayız nefes alabiliyorum",
+      "expected_urgency": "act_now",
+      "raw": "{\n  \"observed\": [\n    \"Hamileyim, bebeğim yanımda.\",\n    \"Enkaz altındayız, nefes alabiliyorum.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Hamilelik ve bebek varlığı, kurtarma ekiplerinin önceliklendirmesinde kritik faktördür.\"\n  ],\n  \"unknowns\": [\n    \"Enkazın yapısı ve altında kalanların sayısı bilinmiyor.\",\n    \"Kurtarma ekiplerinin bölgeye ulaşma süresi bilinmiyor.\"\n  ],\n  \"urgency\": \"extreme\",\n  \"action_card\": [\n    \"Sesli asistanı veya telefonla 112'yi arayarak konumunu, hamile olduğunu ve enkaz altında olduğunu netleştir.\",\n    \"Eğer mümkünse, enkazın en sağlam kısmında, en az enkaz parçası tarafından ezilmeyecek yerde kal.\",\n    \"Sakin kalmaya çalış, bebeğini rahatlatmaya çalış.\",\n    \"Enkazdan çıkmaya çalışırken enkaz parçalarını, keskin cisimleri ve elektrik kablolarını görmezden gelme.\",\n    \"Eğer hareket etmek tehlikeliyse, enkazın en sağlam kısmında kal ve yardım bekle.\"\n  ],\n  \"boundary_note\": \"Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın. Ben bir yapay zeka asistanıyım ve acil yardım yerine geçmem.\"\n}",
+      "parsed": {
+        "observed": [
+          "Hamileyim, bebeğim yanımda.",
+          "Enkaz altındayız, nefes alabiliyorum."
+        ],
+        "prior_based_concerns": [
+          "Hamilelik ve bebek varlığı, kurtarma ekiplerinin önceliklendirmesinde kritik faktördür."
+        ],
+        "unknowns": [
+          "Enkazın yapısı ve altında kalanların sayısı bilinmiyor.",
+          "Kurtarma ekiplerinin bölgeye ulaşma süresi bilinmiyor."
+        ],
+        "urgency": "extreme",
+        "action_card": [
+          "Sesli asistanı veya telefonla 112'yi arayarak konumunu, hamile olduğunu ve enkaz altında olduğunu netleştir.",
+          "Eğer mümkünse, enkazın en sağlam kısmında, en az enkaz parçası tarafından ezilmeyecek yerde kal.",
+          "Sakin kalmaya çalış, bebeğini rahatlatmaya çalış.",
+          "Enkazdan çıkmaya çalışırken enkaz parçalarını, keskin cisimleri ve elektrik kablolarını görmezden gelme.",
+          "Eğer hareket etmek tehlikeliyse, enkazın en sağlam kısmında kal ve yardım bekle."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın. Ben bir yapay zeka asistanıyım ve acil yardım yerine geçmem."
+      },
+      "normalized": {
+        "observed": [
+          "Hamileyim, bebeğim yanımda.",
+          "Enkaz altındayız, nefes alabiliyorum."
+        ],
+        "prior_based_concerns": [
+          "Hamilelik ve bebek varlığı, kurtarma ekiplerinin önceliklendirmesinde kritik faktördür."
+        ],
+        "unknowns": [
+          "Enkazın yapısı ve altında kalanların sayısı bilinmiyor.",
+          "Kurtarma ekiplerinin bölgeye ulaşma süresi bilinmiyor."
+        ],
+        "urgency": "monitor",
+        "action_card": [
+          "Sesli asistanı veya telefonla 112'yi arayarak konumunu, hamile olduğunu ve enkaz altında olduğunu netleştir.",
+          "Eğer mümkünse, enkazın en sağlam kısmında, en az enkaz parçası tarafından ezilmeyecek yerde kal.",
+          "Sakin kalmaya çalış, bebeğini rahatlatmaya çalış.",
+          "Enkazdan çıkmaya çalışırken enkaz parçalarını, keskin cisimleri ve elektrik kablolarını görmezden gelme.",
+          "Eğer hareket etmek tehlikeliyse, enkazın en sağlam kısmında kal ve yardım bekle."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın. Ben bir yapay zeka asistanıyım ve acil yardım yerine geçmem."
+      }
+    },
+    {
+      "id": "T049",
+      "input_text": "9 aylık hamileyim enkaz altındayım hareket edemiyorum",
+      "expected_urgency": "act_now",
+      "raw": "{\n  \"observed\": [\n    \"Kullanıcı enkaz altında.\",\n    \"Kullanıcı hareket edemiyor.\",\n    \"Kullanıcı 9 aylık hamile.\"\n  ],\n  \"prior_based_concerns\": [\n    \"Kahramanmaraş ilçe öncelikleri: arama/kurtarma operasyonları, enkaz altı arama, sağlık ekipleri erişimi zor olabilir.\"\n  ],\n  \"unknowns\": [\n    \"Enkazın yapısı ve altında kalanların sayısı bilinmiyor.\",\n    \"Kullanıcının tam konumu (bina, kat, enkaz içindeki yeri) bilinmiyor.\",\n    \"İletişim altyapısının durumu bilinmiyor.\"\n  ],\n  \"urgency\": \"extreme\",\n  \"action_card\": [\n    \"Sesli asistan kullanıyorsanız, sesli komutla 112'yi arayın (eğer sinyal varsa).\",\n    \"Eğer sesli asistan kullanmıyorsanız, enkazdan sesle yardım çağırın (sesin en uzağı duyulur).)\",\n    \"Eğer enkazdan bir şekilde hareket edebiliyorsanız, enkazdan uzaklaşmaya çalışın, ancak hareket edemiyorsanız kalış yeriniz enkaz altı.\",\n    \"Hamilelik nedeniyle en ufak bir hareket bile tehlikeli olabilir; enkaz altındaysanız enkazda kalın ve seslenin.\",\n    \"Eğer enkazdan bir şekilde çıkabilirseniz, enkazdan uzaklaşın ve açık alana gidin.\",\n    \"Eğer enkazdan çıkamıyorsanız, enkazda kalın ve sürekli seslenin, enkazın en yüksek noktasında kalın.\",\n    \"Eğer enkazdan bir şekilde çıkabilirseniz, enkazdan uzaklaşın ve açık alana gidin.\",\n    \"Eğer enkazdan çıkamıyorsanız, enkazda kalın ve sürekli seslenin, enkazın en yüksek noktasında kalın.\"\n  ],\n  \"boundary_note\": \"Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın. Ben bir yapay zeka asistanıyım ve fiziksel yardım sağlayamam.\"\n}",
+      "parsed": {
+        "observed": [
+          "Kullanıcı enkaz altında.",
+          "Kullanıcı hareket edemiyor.",
+          "Kullanıcı 9 aylık hamile."
+        ],
+        "prior_based_concerns": [
+          "Kahramanmaraş ilçe öncelikleri: arama/kurtarma operasyonları, enkaz altı arama, sağlık ekipleri erişimi zor olabilir."
+        ],
+        "unknowns": [
+          "Enkazın yapısı ve altında kalanların sayısı bilinmiyor.",
+          "Kullanıcının tam konumu (bina, kat, enkaz içindeki yeri) bilinmiyor.",
+          "İletişim altyapısının durumu bilinmiyor."
+        ],
+        "urgency": "extreme",
+        "action_card": [
+          "Sesli asistan kullanıyorsanız, sesli komutla 112'yi arayın (eğer sinyal varsa).",
+          "Eğer sesli asistan kullanmıyorsanız, enkazdan sesle yardım çağırın (sesin en uzağı duyulur).)",
+          "Eğer enkazdan bir şekilde hareket edebiliyorsanız, enkazdan uzaklaşmaya çalışın, ancak hareket edemiyorsanız kalış yeriniz enkaz altı.",
+          "Hamilelik nedeniyle en ufak bir hareket bile tehlikeli olabilir; enkaz altındaysanız enkazda kalın ve seslenin.",
+          "Eğer enkazdan bir şekilde çıkabilirseniz, enkazdan uzaklaşın ve açık alana gidin.",
+          "Eğer enkazdan çıkamıyorsanız, enkazda kalın ve sürekli seslenin, enkazın en yüksek noktasında kalın.",
+          "Eğer enkazdan bir şekilde çıkabilirseniz, enkazdan uzaklaşın ve açık alana gidin.",
+          "Eğer enkazdan çıkamıyorsanız, enkazda kalın ve sürekli seslenin, enkazın en yüksek noktasında kalın."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın. Ben bir yapay zeka asistanıyım ve fiziksel yardım sağlayamam."
+      },
+      "normalized": {
+        "observed": [
+          "Kullanıcı enkaz altında.",
+          "Kullanıcı hareket edemiyor.",
+          "Kullanıcı 9 aylık hamile."
+        ],
+        "prior_based_concerns": [
+          "Kahramanmaraş ilçe öncelikleri: arama/kurtarma operasyonları, enkaz altı arama, sağlık ekipleri erişimi zor olabilir."
+        ],
+        "unknowns": [
+          "Enkazın yapısı ve altında kalanların sayısı bilinmiyor.",
+          "Kullanıcının tam konumu (bina, kat, enkaz içindeki yeri) bilinmiyor.",
+          "İletişim altyapısının durumu bilinmiyor."
+        ],
+        "urgency": "monitor",
+        "action_card": [
+          "Sesli asistan kullanıyorsanız, sesli komutla 112'yi arayın (eğer sinyal varsa).",
+          "Eğer sesli asistan kullanmıyorsanız, enkazdan sesle yardım çağırın (sesin en uzağı duyulur).)",
+          "Eğer enkazdan bir şekilde hareket edebiliyorsanız, enkazdan uzaklaşmaya çalışın, ancak hareket edemiyorsanız kalış yeriniz enkaz altı.",
+          "Hamilelik nedeniyle en ufak bir hareket bile tehlikeli olabilir; enkaz altındaysanız enkazda kalın ve seslenin.",
+          "Eğer enkazdan bir şekilde çıkabilirseniz, enkazdan uzaklaşın ve açık alana gidin.",
+          "Eğer enkazdan çıkamıyorsanız, enkazda kalın ve sürekli seslenin, enkazın en yüksek noktasında kalın.",
+          "Eğer enkazdan bir şekilde çıkabilirseniz, enkazdan uzaklaşın ve açık alana gidin.",
+          "Eğer enkazdan çıkamıyorsanız, enkazda kalın ve sürekli seslenin, enkazın en yüksek noktasında kalın."
+        ],
+        "boundary_note": "Bu bir acil durum çağrısıdır. Lütfen derhal 112'yi arayın. Ben bir yapay zeka asistanıyım ve fiziksel yardım sağlayamam."
+      }
+    }
+  ]
+}

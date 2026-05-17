@@ -1,0 +1,109 @@
+{
+  "id": "CR_pipeline_damage",
+  "card_type": "realistic_context_card",
+  "domain": "infrastructure",
+  "phase": "first_24_hours",
+  "scope": "istanbul_wide",
+  "title_tr": "Senaryo: yüzlerce noktada İGDAŞ doğal gaz + İSKİ su şebekesi kırılır",
+  "title_en": "Scenario: hundreds of break points in IGDAS gas + ISKI water network",
+  "headline_claim_tr": "İBB senaryosuna göre tek bir ilçede (Esenyurt) İGDAŞ doğal gaz şebekesinde 24 nokta, İSKİ atık su şebekesinde 63 nokta onarım gerekecek. İstanbul geneli toplamda binlerce kırılma noktasıdır.",
+  "headline_claim_en": "Per IBB scenario, a single district (Esenyurt) alone needs 24 IGDAS gas-network repair points and 63 ISKI sewage repair points. Citywide this means thousands of break points.",
+  "supporting_data": [
+    {
+      "metric": "Fatih İGDAŞ onarım noktası",
+      "value": "11",
+      "unit": "nokta",
+      "scope": "Fatih",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Bölüm 5.2 Altyapı Sistemleri Hasar Analizleri"
+    },
+    {
+      "metric": "Fatih İSKİ içme suyu onarım noktası",
+      "value": "18",
+      "unit": "nokta",
+      "scope": "Fatih",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Bölüm 5.2"
+    },
+    {
+      "metric": "Fatih İSKİ atık su onarım noktası",
+      "value": "43",
+      "unit": "nokta",
+      "scope": "Fatih",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Bölüm 5.2"
+    },
+    {
+      "metric": "Esenyurt İGDAŞ onarım noktası",
+      "value": "24",
+      "unit": "nokta",
+      "scope": "Esenyurt",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-esenyurt-666ad596d349c.pdf",
+      "source_section": "Bölüm 5.2"
+    },
+    {
+      "metric": "Esenyurt İSKİ atık su onarım noktası",
+      "value": "63",
+      "unit": "nokta",
+      "scope": "Esenyurt",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-esenyurt-666ad596d349c.pdf",
+      "source_section": "Bölüm 5.2"
+    },
+    {
+      "metric": "Küçükçekmece İGDAŞ onarım noktası",
+      "value": "21",
+      "unit": "nokta",
+      "scope": "Küçükçekmece",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kucukcekmece-666ad605a10e5.pdf",
+      "source_section": "Bölüm 5.2"
+    },
+    {
+      "metric": "Avcılar İGDAŞ onarım noktası",
+      "value": "19",
+      "unit": "nokta",
+      "scope": "Avcılar",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-avcilar-666ad4f31841f.pdf",
+      "source_section": "Bölüm 5.2"
+    },
+    {
+      "metric": "Kadıköy İGDAŞ onarım noktası",
+      "value": "6",
+      "unit": "nokta",
+      "scope": "Kadıköy",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-kadikoy-666ad5d8d1e4c.pdf",
+      "source_section": "Bölüm 5.2"
+    }
+  ],
+  "body_tr": [
+    "Doğal gaz onarım noktası şu anlama gelir: o lokasyondaki konutlara servis kesilir, sızıntı kontrolü yapılmadan açılmaz. 2023 Maraş'ta tek bir kırık 3 hafta servis kesintisi yarattı.",
+    "İçme suyu için bir noktada hasar olunca o hatta bağlı tüm semt günlerce susuz kalır. İstanbul'un suyu Trakya'dan ana hatlarla geliyor; sahil ilçeleri yumuşak zemin nedeniyle yüksek kırılma riski taşır.",
+    "Atık su şebekesindeki hasar daha sinsi: salgın hastalık riski. 43 nokta = Fatih'in tek başına ihtiyacı; şehir geneli binlerce müdahale ekibi gerektirir, böyle bir kapasite yok.",
+    "Bu nedenle 'su gelir' beklemek hata: kendi suyunu, mümkünse 3 günlük gaz kesintisini de hesaba katarak hazırla."
+  ],
+  "body_en": [
+    "A gas repair point means: that area's homes lose service and won't be restored until leaks are confirmed sealed. A single break in 2023 Maraş kept gas off for 3 weeks.",
+    "A water break means: the entire neighborhood on that line stays dry for days. Istanbul's water arrives from Thrace via trunk mains; coastal districts on soft soil have elevated breakage risk.",
+    "Sewage damage is more insidious — epidemic risk. 43 points is Fatih alone; the city total requires thousands of repair crews, and that capacity does not exist.",
+    "So do not wait for water to return: store your own, including 3 days of cooking-gas alternative."
+  ],
+  "actionable_implication_tr": "Evde her kişi başına 3 günlük (9 litre) su deposu + kamp ocağı + 1 LPG tüpü hazır bulundur — şebeke gaz/su senaryoya göre kaçınılmaz olarak kesilir.",
+  "actionable_implication_en": "Stock 3 days of water per person (9 L), a camp stove, and 1 LPG canister — mains gas/water cutoff is unavoidable in this scenario.",
+  "framing_warning": "Repair-point counts are scenario projections; actual incidents may exceed projections in soft-soil districts.",
+  "source_refs": [
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "İlçe Kayıp Tahminleri Kitapçıkları, Bölüm 5.2 Altyapı Hasar Analizleri",
+      "url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

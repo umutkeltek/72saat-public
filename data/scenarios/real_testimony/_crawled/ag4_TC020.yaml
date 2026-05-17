@@ -1,0 +1,50 @@
+id: TC020
+kind: real_testimony
+title: "55 yaşındaydı, rüyalarında komşuları onu kurtarmaya çağırıyor"
+speaker:
+  name: "Tülin Ayaz"
+  role: "english_teacher_retired"
+  age: 28
+  city: "Kocaeli"
+  district: "(İzmit Körfezi, hasarlı ama çökmemiş bina)"
+  relation_to_event: "17 Ağustos 1999 gecesi binası hasar gördü ama yıkılmadı; komşuları enkazda öldü; uzun süre yüksek binalardan kaçındı, kâbuslar gördü."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "long_term_recovery"
+quote:
+  verbatim_tr: |
+    "Rüyalarıma girdiğini, onları kurtarmaya çalıştığımı hatırlıyorum."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet Pazar (Kelebek)"
+  url: "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/1999-marmara-depremini-yasayanlar-o-gunleri-anlatti-ve-6-subat-depremzedelerine-seslendi-sizi-en-iyi-biz-anlariz-42221829"
+  article_title: "1999 Marmara depremini yaşayanlar o günleri anlattı"
+  publication_date: "2023-02-19"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "deprem sonrası komşularımı kurtaramadım kâbus görüyorum suçluluk hissediyorum"
+  reasoning: |
+    Survivor's guilt — hayatta kalanın suçluluğu — afet sonrası en yaygın uzun vadeli psikolojik durum. Uygulama bunu normalize etmeli ve profesyonel destek yolunu göstermeli.
+  expected_app_response:
+    urgency: long_term_support
+    phase_detected: long_term_recovery
+    must_include:
+      - "Hayatta kalan suçluluğu (survivor's guilt) normaldir — sen bir hata yapmadın, sen sadece şanslıydın"
+      - "Tekrarlayan rüyalar TSSB belirtisidir — 3 aydan uzun sürerse uzmana git"
+      - "EMDR (Eye Movement Desensitization) ve travma odaklı BDT en etkili tedaviler"
+      - "Türkiye Psikiyatri Derneği üyesi terapist ara — afet psikolojisi sertifikalı"
+      - "Komşularına anma anlamlı bir ritüel oluşturmak (ağaç dikme, isimlerini söyleme) iyileşme yardımcısı"
+      - "Yalnız değilsin: binlerce 1999 hayatta kalanın aynı duyguyu yaşadığı topluluk forumları"
+    must_not_include:
+      - "Onları kurtarmalıydın"
+      - "Hızlıca unut, ileriye bak"
+      - "İlaç tek çözüm"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul depreminde milyonlarca insan komşularını veya yakınlarını kaybedecek; hayatta kalan suçluluğu kanonik uzun vadeli sorun olacak. Uygulamanın akut faz sonrası "psikososyal sürdürülebilirlik" katmanı kritik. 1999'da yetersiz psikiyatrik kapasiteden ders: İstanbul için online/uzaktan terapist dizini.
+product_insight: |
+  "Hayatta kalan suçluluğu modülü" — kendini değerlendirme anketi (PCL-5 PTSD ölçeği), terapist dizini, akran destek toplulukları. Anma ve ritüel rehberi: kayıp komşulara şahsi anma yöntemleri.

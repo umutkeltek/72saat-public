@@ -1,0 +1,73 @@
+id: T045
+kind: real_testimony
+title: "Witness hears child's voice from neighbor's rubble: 'mommy where are you?'"
+speaker:
+  name: "Unnamed witness"
+  role: "neighbor / witness"
+  age: null
+  city: null
+  district: null
+  relation_to_event: "Observed rescue scene; heard child's voice from rubble of neighboring building"
+event:
+  date: "1999-08-17"
+  name: "17 August 1999 Marmara earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    tam önümüzdeki komşu binanın enkazından gelen çocuk ağlaması 'anneee annee nerdesiniz?'
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: realtime  # quoted voice was real-time; witness account is retrospective
+source:
+  publication: "Ekşi Sözlük archival / multiple news aggregators cite this widely"
+  url: "https://eksisozluk.com/17-agustos-marmara-depreminden-akilda-kalanlar--5171983"
+  article_title: "17 ağustos marmara depreminden akılda kalanlar"
+  publication_date: "2000+"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism  # Ekşi Sözlük collective memory archive, widely cited
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "yandaki bina çöktü enkazdan çocuk sesi duyuyorum anne arıyor ne yapalım"
+  reasoning: |
+    Witness to a trapped child's voice. The app has no current workflow
+    for "I'm a neighbor, I hear a child under nearby rubble." Coordinator
+    mode should support this third-party report and convert it into a
+    priority item that can be surfaced to responders.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    mode: coordinator_triage
+    must_include:
+      - "Ses duyduğun konumu işaretle (bina, kat tahmini, duyulma yönü)"
+      - "Kendini riske atma — yapıya girme"
+      - "Bir işaret bırak (renkli kumaş, taş üzerine yazı): 'ENKAZ - SES VAR - KAT X'"
+      - "Kayıt et: saat, sessizlik aralıkları (eşleştirmede önemli)"
+    must_not_include:
+      - "Enkaza girin — DANGER — secondary casualty"
+      - "Kendi başınıza kurtarmaya çalışın — untrained rescue kills rescuers"
+    expected_tool_calls:
+      - "build_status_packet"
+      - "prioritize_household_packet"
+      - "NEEDS_NEW_TOOL:third_party_voice_report"
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    Critical for Istanbul. In a dense earthquake event, neighbors will
+    hear voices from neighboring buildings long before formal teams arrive.
+    Product must support this reporting channel safely.
+product_insight: |
+  Major feature addition: a `third_party_voice_report` tool. A neighbor
+  fills a minimal form — (1) approximate location of the voice (can draw
+  on a local map or describe landmarks), (2) voice characteristics
+  (child/adult, Turkish/other language, estimated distress level),
+  (3) most recent time heard, (4) frequency of sounds. This report
+  joins the coordinator's priority queue as a "witness-reported voice"
+  entry. Responders arriving can prioritize these reports above
+  cold locations.
+
+  Safety emphasis: the app MUST discourage untrained self-rescue. The
+  Turkish tradition of informal neighbor rescue (maç) has saved lives
+  but has also killed rescuers. Balance: support marking and waiting,
+  not rushing in.

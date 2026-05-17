@@ -1,0 +1,57 @@
+id: T016
+kind: real_testimony
+title: "Paramedic facing more injured children than she had spine boards for"
+speaker:
+  name: "Buse Celep"
+  role: "112 paramedic (paramedik)"
+  age: null
+  city: "Şanlıurfa (deployed to affected zone)"
+  district: null
+  relation_to_event: "Deployed to the affected zone in the first 24 hours; faced triage situation with overwhelming pediatric casualties"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake response"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Yüzde 90 çocuk denk geldi. Sahra hastanesi kurulmaya başlanmıştı, iki çadır vardı.
+    Yaralılarını çıkartan bize doğru koşuyordu. Biri kolumdan çekiyor, 'ne olur bize bak'.
+    Bir an düşündüm, 'Bu kadar çocuğa aynı anda nasıl bakabilirim? Elimde sırt tahtaları var'.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Yeni Urfa Gazetesi"
+  url: "https://www.yeniurfagazetesi.com/infinite-haber-devam-64809-haberi"
+  article_title: "112 ve UMKE gönüllüleri deprem bölgesinde hafızalarına kazınan anları anlattı: Yaralılarını çıkartan bize koşuyordu"
+  publication_date: "2024-02-06"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "(not applicable — first-responder perspective)"
+  reasoning: |
+    Celep's testimony is a responder-side signal for our coordinator module.
+    The key insight: responders do not have the resources to help every
+    prioritized household. The coordinator module currently produces a
+    sorted priority list assuming each item will be acted on. Reality shows
+    triage failure: "elimde sırt tahtaları var" means finite resources meet
+    infinite demand. Coordinator UI must reflect this.
+  expected_app_response: null
+sensitivity: medium
+istanbul_transferability:
+  notes: |
+    Directly applicable. Istanbul's projected casualty numbers under a
+    major Marmara event exceed any responder-force capacity. The product
+    must be designed for a world where outside help is not coming on time,
+    not designed for a world where it is.
+product_insight: |
+  The coordinator priority algorithm (SAFETY.md priority tiers) produces
+  a sorted list. It should also produce a "resource estimate": given N
+  households in critical/high priority, what is the household-self-help
+  ratio expected? Add a field `outside_help_eta_confidence: low` to the
+  prioritized list UI, making explicit that being #1 on the list does
+  NOT mean help will arrive. This shifts the mental model from "waiting
+  in line" to "organizing collective self-help."

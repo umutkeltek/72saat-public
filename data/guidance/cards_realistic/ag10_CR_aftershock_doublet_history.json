@@ -1,0 +1,87 @@
+{
+  "id": "CR_aftershock_doublet_history",
+  "card_type": "realistic_context_card",
+  "domain": "aftershock_reality",
+  "phase": "first_24_hours",
+  "scope": "nationwide",
+  "title_tr": "Büyük artçı 'tek deprem' değildir: 9 saat ve 87 gün doublet'leri",
+  "title_en": "Big aftershocks are not 'one quake' events: doublets at 9 hours and 87 days",
+  "headline_claim_tr": "Türkiye'nin son iki büyük olayında ikinci büyük sarsıntı saatler veya haftalar sonra geldi: 2023'te 9 saat sonra M7.5, 1999'da 87 gün sonra M7.2.",
+  "headline_claim_en": "In Turkey's two most recent major events, a second major shock came hours or weeks later: M7.5 at 9 hours in 2023, M7.2 at 87 days in 1999.",
+  "supporting_data": [
+    {
+      "metric": "second_mainshock_delay_2023",
+      "value": "9",
+      "unit": "hours",
+      "scope": "event:2023-kahramanmaras",
+      "year": "2023",
+      "source_url": "https://www.usgs.gov/news/featured-story/m78-and-m75-kahramanmaras-earthquake-sequence-near-nurdagi-turkey-turkiye",
+      "source_section": "Sequence summary"
+    },
+    {
+      "metric": "second_mainshock_magnitude_2023",
+      "value": "7.5",
+      "unit": "Mw",
+      "scope": "Elbistan",
+      "year": "2023",
+      "source_url": "https://www.usgs.gov/tools/2023-kahramanmaras-turkey-earthquake-sequence",
+      "source_section": "Event details"
+    },
+    {
+      "metric": "duzce_delay_after_golcuk",
+      "value": "87",
+      "unit": "days",
+      "scope": "event:1999-marmara-duzce",
+      "year": "1999",
+      "source_url": "https://en.wikipedia.org/wiki/1999_D%C3%BCzce_earthquake",
+      "source_section": "Tectonic context"
+    },
+    {
+      "metric": "duzce_magnitude",
+      "value": "7.2",
+      "unit": "Mw",
+      "scope": "Duzce",
+      "year": "1999",
+      "source_url": "https://en.wikipedia.org/wiki/1999_D%C3%BCzce_earthquake",
+      "source_section": "Summary"
+    },
+    {
+      "metric": "duzce_deaths",
+      "value": "845",
+      "unit": "people",
+      "scope": "Duzce_only",
+      "year": "1999",
+      "source_url": "https://en.wikipedia.org/wiki/1999_D%C3%BCzce_earthquake",
+      "source_section": "Casualties"
+    }
+  ],
+  "body_tr": [
+    "6 Şubat 2023: 04:17'de M7.8, 13:24'te M7.5 — sadece 9 saat arayla, ilk depremde hasar görmüş ama ayakta kalmış binaları yıktı.",
+    "17 Ağustos 1999 ve 12 Kasım 1999: M7.4 Gölcük'ten 87 gün sonra M7.2 Düzce, Düzce-Kaynaşlı'da en az 845 kişiyi öldürdü.",
+    "Yani ilk sarsıntı 'olay' değildir; bina hasar gördüyse 9 saat ile 3 ay arasında ikinci bir büyük sarsıntı bekleyin."
+  ],
+  "body_en": [
+    "6 Feb 2023: M7.8 at 04:17, M7.5 at 13:24 — just 9 hours apart; the second quake collapsed buildings that survived damaged from the first.",
+    "17 Aug 1999 + 12 Nov 1999: 87 days after the M7.4 Gölcük quake, an M7.2 Düzce quake killed at least 845 people in Düzce-Kaynaşlı.",
+    "The first shock is not 'the event'; if your building was damaged, expect a second major shock between 9 hours and 3 months later."
+  ],
+  "actionable_implication_tr": "İlk büyük sarsıntıdan sonra hasarlı binaya tek bir eşya için bile dönmeyin — 'kısa süreliğine girip çıkma' planını silin, hayatınızda büyük artçı için bir yedek kalacak yer hazırlayın.",
+  "actionable_implication_en": "After the first major shock, do not re-enter a damaged building even for a single item — delete the 'quick in-and-out' plan and prepare a backup place to stay through aftershock weeks.",
+  "framing_warning": "Doublet timing is statistical and unpredictable; 'wait 87 days then go in' is the wrong reading. The card argues for indefinite avoidance of damaged structures.",
+  "source_refs": [
+    {
+      "authority": "other",
+      "document_title": "M7.8 and M7.5 Kahramanmaraş Earthquake Sequence near Nurdağı — U.S. Geological Survey",
+      "url": "https://www.usgs.gov/news/featured-story/m78-and-m75-kahramanmaras-earthquake-sequence-near-nurdagi-turkey-turkiye",
+      "publication_date": "2023-02-06",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "1999 Düzce earthquake — Wikipedia (USGS / KOERI sourced)",
+      "url": "https://en.wikipedia.org/wiki/1999_D%C3%BCzce_earthquake",
+      "publication_date": "1999-11-12",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

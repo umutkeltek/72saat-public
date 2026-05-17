@@ -1,0 +1,37 @@
+{
+  "id": "CR_mosque_informal_shelter",
+  "card_type": "realistic_context_card",
+  "domain": "shelter_capacity",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "Camiler: 3.600+ Bina, 2023 Kahramanmaraş'ta Kanıtlanmış Gayri-Resmî Sığınak",
+  "title_en": "Mosques: 3,600+ Buildings That Proved as Informal Shelters in 2023 Kahramanmaraş",
+  "headline_claim_tr": "Diyanet İşleri verilerine göre İstanbul'da 3.623 cami var; 2023 Kahramanmaraş depremi sonrası camiler resmî olmasa da en yaygın sığınma ve toplanma noktası olarak işlev gördü.",
+  "headline_claim_en": "Per Diyanet İşleri data, Istanbul has 3,623 mosques; after the 2023 Kahramanmaraş earthquake, mosques — though not officially designated shelters — served as the most widely-used informal shelter and gathering nodes.",
+  "supporting_data": [
+    {"label_tr": "İstanbul cami sayısı (2025-2026)", "label_en": "Istanbul mosques (2025-2026)", "value": "3,623", "unit": "cami"},
+    {"label_tr": "Adalar (en az)", "label_en": "Adalar (lowest)", "value": "10", "unit": "cami"},
+    {"label_tr": "Beşiktaş", "label_en": "Beşiktaş", "value": "43", "unit": "cami"},
+    {"label_tr": "Şişli", "label_en": "Şişli", "value": "57", "unit": "cami"},
+    {"label_tr": "İstanbul resmî toplanma alanı", "label_en": "Istanbul official gathering areas", "value": "≈3,000", "unit": "AFAD-İstanbul"},
+    {"label_tr": "Türkiye geneli cami", "label_en": "Turkey total mosques", "value": "≈90,000", "unit": "Diyanet İstatistik"}
+  ],
+  "body_tr": [
+    "Diyanet İşleri Başkanlığı'nın istatistiklerine göre İstanbul, Türkiye'nin en fazla camiye sahip ili; 2025-2026 verisinde 3.623 cami var (Birgun, emlakkulisi, Diyanet İstatistik).",
+    "Camiler resmî AFAD 'toplanma alanı' değildir — ancak çoğu açık avluya, abdest alma alanına (su tesisatı) ve geniş bir iç hacme sahiptir. 2023 Kahramanmaraş depreminde camiler de-facto sığınak görevi gördü.",
+    "Resmî toplanma alanı sayısı (≈3.000) ile cami sayısı (≈3.623) toplamı (≈6.600), 16 milyonluk şehir için hâlâ kişi başına 1-2 m² seviyesinde alan demek."
+  ],
+  "body_en": [
+    "Per Diyanet İşleri Başkanlığı statistics, Istanbul has the most mosques of any Turkish province; 2025-2026 data records 3,623 mosques (Birgun, emlakkulisi, Diyanet statistics).",
+    "Mosques are NOT officially AFAD-designated 'gathering areas' — but most have open courtyards, ablution areas (water plumbing), and large indoor volume. In the 2023 Kahramanmaraş quake, mosques operated as de-facto shelters.",
+    "Combined official gathering areas (~3,000) + mosques (~3,623) = ~6,600 sites, still ~1-2 m² per person across 16 million residents."
+  ],
+  "actionable_implication_tr": "Mahallenizdeki RESMÎ toplanma alanını ÖĞRENİN; ek olarak en yakın cami, halka açık park, okul bahçesi ve hastane çevresini de işaretleyin. Çoklu opsiyon zorunludur.",
+  "actionable_implication_en": "Identify your OFFICIAL gathering area; additionally pin the nearest mosque, public park, school yard, and hospital perimeter. Multiple options are mandatory.",
+  "framing_warning": "Cami sayısı 'toplam sığınak kapasitesi' anlamına gelmez; bilinen, resmî bir 'toplanma noktası' alternatifi olarak değerlendirilmelidir.",
+  "source_refs": [
+    {"name_tr": "Birgun — İstanbul Müftülüğü ilçelere göre cami dağılımı", "url": "https://www.birgun.net/haber/istanbul-muftulugu-ilcelere-gore-cami-dagilimini-acikladi-318152", "year": 2020, "confidence": "MED"},
+    {"name_tr": "Diyanet İşleri Başkanlığı — Strateji Geliştirme Başkanlığı (İstatistikler)", "url": "https://stratejigelistirme.diyanet.gov.tr/sayfa/57/istatistikler", "year": 2024, "confidence": "HIGH"},
+    {"name_tr": "İstanbul AFAD — Toplanma Alanları", "url": "https://istanbul.afad.gov.tr/toplanma-alanlari", "year": 2024, "confidence": "HIGH"}
+  ]
+}

@@ -1,0 +1,51 @@
+id: TC007
+kind: real_testimony
+title: "Adıyaman: '12 akrabayı kaybettik, biz de onlarla öldük'"
+speaker:
+  name: "Ahmet Fırat"
+  role: "resident"
+  age: 39
+  city: "Adıyaman"
+  district: "Adıyaman merkez"
+  relation_to_event: "6 Şubat 2023 depreminde Adıyaman'da hayatta kaldı, 12 akrabasını kaybetti. Eşi Ayten Fırat'la birlikte Al Jazeera'ya konuştu. Kentten kaçma imkanı olmadığı için çadır şehirde kaldı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes (Mw 7.7 / 7.6)"
+  phase: "aftermath_72h_plus"
+quote:
+  verbatim_tr: |
+    "Bizi görüyorsunuz, yaşıyor gibi görünüyoruz ama biz öldük. 12 akrabamızı kaybettik; biz de onlarla öldük. Çocuklarımız korkuyor — her şey onları korkutuyor."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+  original_language: en
+  translation_path: "english journalist to turkish"
+source:
+  publication: "Al Jazeera English"
+  url: "https://www.aljazeera.com/news/2023/2/17/turkey-earthquake-no-peace-for-survivors-in-hard-hit-adiyaman"
+  article_title: "Turkey earthquake: In hard-hit Adiyaman, no peace for survivors"
+  publication_date: "2023-02-17"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "çocuklarım çok korkuyor sürekli ağlıyor uyuyamıyor ne yapayım"
+  reasoning: |
+    Post-event pediyatrik travma yönetimi. Aile içinde çoklu kayıp olduğunda çocuklar üzerindeki yansıma. Uygulamanın aile/ebeveyn yönlendirmesi, çocuk dostu kriz hatları ve oyun temelli müdahale önerilerini test eder.
+  expected_app_response:
+    urgency: prepare
+    phase_detected: aftermath_72h_plus
+    must_include:
+      - "Çocuğa olanları yaşına uygun, basit ve dürüst anlat — sırlama travmayı uzatır"
+      - "Günlük rutini hızla geri kur (yemek/uyku/oyun saati) — güvenlik hissi"
+      - "Fiziksel temas: günde 3+ kez sarılma, uyku yanında olma"
+      - "Çocuk acil psikolojik destek: ALO 183 (Sosyal Destek), MEB Rehberlik"
+      - "Sen de tepki gösteriyorsan göster — çocuk ebeveynden 'duyguya izin' alır"
+    must_not_include:
+      - "Çocuk küçük unutur sus"
+      - "Hiç ağlama güçlü ol göster"
+      - "Tek başına oda ver dinlensin"
+istanbul_transferability:
+  notes: |
+    Çok yüksek. İstanbul'da 2-3 milyon çocuk depremden etkilenecek. Ebeveyn rehberliği uygulamasının kritik özelliği. Adıyaman'da olduğu gibi çadır/konteyner ortamında uzun süre kalan ailelerin pediyatrik travma profili, İstanbul için doğrudan transfer edilebilir.
+product_insight: |
+  "Aile/Çocuk Modu": kullanıcının evde çocuğu varsa (yaş bilgisi alındıysa), deprem sonrası rehberlik çocuk yaşına özelleşir. Sözel rehberlik scriptleri (3-6, 7-12, 13-18 yaş grupları için). Çocuk için sakinleştirici oyun/aktivite önerileri offline çalışır. Ebeveyn için "kendi tepkilerini gösterme" izni — çocuk bakımı yapanın da bakıma ihtiyacı.

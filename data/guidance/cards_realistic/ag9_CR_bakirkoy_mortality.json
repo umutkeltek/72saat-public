@@ -1,0 +1,109 @@
+{
+  "id": "CR_bakirkoy_mortality",
+  "card_type": "realistic_context_card",
+  "domain": "district_risk",
+  "phase": "prepare",
+  "scope": "district:Bakırköy",
+  "title_tr": "Bakırköy: 1.046 ölü tahmini — düşük nüfus, yüksek ölüm oranı",
+  "title_en": "Bakırköy: 1,046 deaths projected — low population, high mortality rate",
+  "headline_claim_tr": "Bakırköy 229.239 nüfusla küçük bir ilçe ama Mw 7.5 senaryosunda 1.046 ölü — bu Beşiktaş'tan 40 kat fazla. Sahil alüvyonu ve eski yapı stoku birleşimi.",
+  "headline_claim_en": "Bakırköy has only 229,239 residents but projects 1,046 deaths in the Mw 7.5 scenario — 40x higher than Beşiktaş. Coastal alluvium plus old stock.",
+  "supporting_data": [
+    {
+      "metric": "Tahmini can kaybı (gece)",
+      "value": "1046",
+      "unit": "kişi",
+      "scope": "Bakırköy",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bakirkoy-666ad51994cd5.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Hastane gerektiren yaralı",
+      "value": "2701",
+      "unit": "kişi",
+      "scope": "Bakırköy",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bakirkoy-666ad51994cd5.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Çok ağır + ağır hasarlı bina",
+      "value": "2088",
+      "unit": "adet (782 + 1.306)",
+      "scope": "Bakırköy",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bakirkoy-666ad51994cd5.pdf",
+      "source_section": "Tablo 5-1 TOPLAM"
+    },
+    {
+      "metric": "Toplam bina",
+      "value": "11950",
+      "unit": "adet",
+      "scope": "Bakırköy",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bakirkoy-666ad51994cd5.pdf",
+      "source_section": "Bölüm 6"
+    },
+    {
+      "metric": "1980 öncesi bina",
+      "value": "1989",
+      "unit": "adet (%16)",
+      "scope": "Bakırköy",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bakirkoy-666ad51994cd5.pdf",
+      "source_section": "Şekil 3-2"
+    },
+    {
+      "metric": "1980-2000 arası bina",
+      "value": "5092",
+      "unit": "adet (%43)",
+      "scope": "Bakırköy",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bakirkoy-666ad51994cd5.pdf",
+      "source_section": "Şekil 3-2"
+    },
+    {
+      "metric": "İlçe nüfusu",
+      "value": "229239",
+      "unit": "kişi",
+      "scope": "Bakırköy",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bakirkoy-666ad51994cd5.pdf",
+      "source_section": "Bölüm 3.3"
+    },
+    {
+      "metric": "Geçici barınma ihtiyacı",
+      "value": "28910",
+      "unit": "kişi",
+      "scope": "Bakırköy",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-bakirkoy-666ad51994cd5.pdf",
+      "source_section": "Tablo 5-4 TOPLAM"
+    }
+  ],
+  "body_tr": [
+    "Bakırköy senaryoda her 100.000 kişiye 456 ölüm verir; Beşiktaş'ta bu oran 14. Aynı şehirde 32 kat fark.",
+    "Nedeni iki katmanlı: sahil boyu alüvyon zemin + binaların %59'unun 2000 öncesi inşa olması. Yeşilköy-Sakızağacı hattı 1999 İzmit'inde hafif zarar görmüştü.",
+    "11.950 binadan 2.088'i (%17.5) onarılamaz — şehir ortalamasının üstü. Yıkım oranı yüksek çünkü stok eski + zemin yumuşak.",
+    "İlçe nüfusunun %12.6'sı barınma kuyruğuna girer. Atatürk Havalimanı yakınlığı tahliye için avantaj, ama hava ulaşımı ilk 48 saatte kapalı olabilir."
+  ],
+  "body_en": [
+    "Bakırköy projects 456 deaths per 100,000 residents — Beşiktaş projects 14. A 32x difference in the same city.",
+    "Two-layered cause: coastal alluvium + 59% of buildings pre-2000. The Yeşilköy-Sakızağacı line was lightly damaged in 1999 İzmit.",
+    "2,088 of 11,950 buildings (17.5%) beyond repair — above city average. High because stock is old AND soil is soft.",
+    "12.6% of district population enters shelter queue. Atatürk Airport proximity helps evacuation, but air operations may be closed for the first 48 hours."
+  ],
+  "actionable_implication_tr": "Yeşilköy, Sakızağacı, Cevizlik sahil mahallelerinde 2000 öncesi bir binada oturuyorsan bu yıl bir zemin etüdü maliyetini öğren — apartman bütçesi 30 bin TL civarındadır.",
+  "actionable_implication_en": "If you live in Yeşilköy/Sakızağacı/Cevizlik in a pre-2000 building, get a soil-structure assessment quote this year — typical apartment cost is around 30,000 TL.",
+  "framing_warning": "Mw 7.5 deterministic median; coastal sites may exceed median due to amplification.",
+  "source_refs": [
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "İstanbul İli Bakırköy İlçesi Olası Deprem Kayıp Tahminleri Kitapçığı",
+      "url": "https://depremzemin.ibb.istanbul/uploads/prefix-bakirkoy-666ad51994cd5.pdf",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

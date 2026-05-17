@@ -1,0 +1,98 @@
+{
+  "id": "CR_assembly_areas_shortage",
+  "card_type": "realistic_context_card",
+  "domain": "evacuation_capacity",
+  "phase": "first_24_hours",
+  "scope": "istanbul_wide",
+  "title_tr": "İstanbul'da kişi başına 2,99 m² toplanma alanı — uluslararası standart 4,5 m²",
+  "title_en": "Istanbul has 2.99 m² assembly area per person — international standard is 4.5 m²",
+  "headline_claim_tr": "AFAD'a göre İstanbul'da 5.636 toplanma alanı var, toplam 32,3 milyon m², kişi başına 2,99 m². Uluslararası standart minimum 4,5 m² — İstanbul %33 yetersiz.",
+  "headline_claim_en": "AFAD lists 5,636 assembly areas in Istanbul, totaling 32.3M m², averaging 2.99 m² per person. International standard is minimum 4.5 m² — Istanbul is 33% short.",
+  "supporting_data": [
+    {
+      "metric": "Toplam toplanma alanı sayısı",
+      "value": "5636",
+      "unit": "alan",
+      "scope": "Istanbul wide",
+      "year": "2023",
+      "source_url": "https://www.cumhuriyet.com.tr/turkiye/icisleri-bakani-suleyman-soylu-istanbulda-metrekare-olarak-kisi-basina-dusen-toplanma-alani-neredeyse-25-kati-1938189",
+      "source_section": "İçişleri Bakanlığı açıklaması"
+    },
+    {
+      "metric": "Toplam toplanma alanı yüzölçümü",
+      "value": "32347530",
+      "unit": "m²",
+      "scope": "Istanbul wide",
+      "year": "2023",
+      "source_url": "https://www.cumhuriyet.com.tr/turkiye/icisleri-bakani-suleyman-soylu-istanbulda-metrekare-olarak-kisi-basina-dusen-toplanma-alani-neredeyse-25-kati-1938189",
+      "source_section": "İçişleri Bakanlığı"
+    },
+    {
+      "metric": "Kişi başına toplanma alanı",
+      "value": "2.99",
+      "unit": "m²/kişi",
+      "scope": "Istanbul wide",
+      "year": "2023",
+      "source_url": "https://www.cumhuriyet.com.tr/turkiye/icisleri-bakani-suleyman-soylu-istanbulda-metrekare-olarak-kisi-basina-dusen-toplanma-alani-neredeyse-25-kati-1938189",
+      "source_section": "İçişleri Bakanlığı"
+    },
+    {
+      "metric": "Toplanma alanlarının kapasitesi",
+      "value": "21565000",
+      "unit": "kişi",
+      "scope": "Istanbul wide",
+      "year": "2023",
+      "source_url": "https://www.aa.com.tr/tr/turkiye/afad-turkiye-genelinde-18-bin-910-toplanma-alani-bulunmaktadir/2044632",
+      "source_section": "AFAD ulusal verisi"
+    },
+    {
+      "metric": "Geçici barınma ihtiyacı (senaryo)",
+      "value": "2500000",
+      "unit": "kişi",
+      "scope": "Istanbul wide",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-olasi-deprem-kayip-tahminlerinin-guncellenmesi-projesi",
+      "source_section": "İBB 2019 Güncelleme Projesi"
+    },
+    {
+      "metric": "Geçici barınma kurulacak alan sayısı",
+      "value": "518",
+      "unit": "alan",
+      "scope": "Istanbul wide",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-olasi-deprem-kayip-tahminlerinin-guncellenmesi-projesi",
+      "source_section": "İBB 2019 Güncelleme Projesi"
+    }
+  ],
+  "body_tr": [
+    "5.636 toplanma alanı duyulduğunda büyük bir rakam gibi gelir; gerçekte bunların çoğu küçük park, AVM otoparkı veya mezarlık. Uzman değerlendirmeleri 'kağıt üzerinde hazır' olduğunu vurguluyor.",
+    "İstanbul'un yaklaşık 16 milyon nüfusu için kişi başına 2,99 m² düşüyor. Uluslararası standart (örnek: Japon Disaster Prevention Standard) minimum 4,5 m². İstanbul %33 eksik.",
+    "Senaryoda 2,5 milyon kişi barınma ihtiyacı duyacak. 518 geçici barınma alanı planlandı — alan başına ortalama 4.826 kişi. Bu, FEMA/UNHCR çadır şehri tasarım yoğunluğunun 2-3 katı.",
+    "Sonuç: ailenle hangi alana gideceğini önceden seç ve oraya alternatif rota da bilmek zorundasın. İBB Şehir Haritası (sehirharitasi.ibb.gov.tr) toplanma alanı katmanını gösterir."
+  ],
+  "body_en": [
+    "5,636 assembly areas sounds like a lot; in reality most are small parks, mall parking lots, or cemeteries. Experts call it 'ready on paper only.'",
+    "Istanbul's ~16M population gets 2.99 m² per person. International standard (e.g. Japan Disaster Prevention) is minimum 4.5 m². Istanbul is 33% short.",
+    "Scenario: 2.5M will need shelter. 518 temporary-shelter zones planned — averaging 4,826 people per zone. That is 2-3x FEMA/UNHCR tent-city design density.",
+    "Conclusion: pre-select an assembly point with your family AND an alternative route. The IBB City Map (sehirharitasi.ibb.gov.tr) shows the assembly-area layer."
+  ],
+  "actionable_implication_tr": "İBB Şehir Haritası'na (sehirharitasi.ibb.gov.tr) bugün gir; semtindeki en yakın toplanma alanını ve B planı olarak ikinci alanı belirle — ailenle paylaş.",
+  "actionable_implication_en": "Visit the IBB City Map (sehirharitasi.ibb.gov.tr) today; identify your nearest assembly area and a backup — share both with your family.",
+  "framing_warning": "Per-capita area is a citywide average; some districts (Fatih, Beyoğlu) have <1 m² per person.",
+  "source_refs": [
+    {
+      "authority": "İçişleri Bakanlığı",
+      "document_title": "Türkiye'de 18.910 Toplanma Alanı Bulunuyor",
+      "url": "https://www.icisleri.gov.tr/turkiyede-18910-toplanma-alani-bulunuyor",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "İBB",
+      "document_title": "İstanbul İli Olası Deprem Kayıp Tahminlerinin Güncellenmesi Projesi (2019) - Geçici Barınma",
+      "url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-olasi-deprem-kayip-tahminlerinin-guncellenmesi-projesi",
+      "publication_date": "2020",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

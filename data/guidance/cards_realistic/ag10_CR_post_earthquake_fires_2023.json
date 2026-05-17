@@ -1,0 +1,78 @@
+{
+  "id": "CR_post_earthquake_fires_2023",
+  "card_type": "realistic_context_card",
+  "domain": "logistics_collapse",
+  "phase": "first_24_hours",
+  "scope": "event:2023-kahramanmaras",
+  "title_tr": "Şubat 2023: Depremden sonra yaklaşık 1200 bina yangınla mücadele etti",
+  "title_en": "Feb 2023: roughly 1,200 buildings burned after the quakes",
+  "headline_claim_tr": "6 Şubat 2023 depremlerinden sonra Antakya, Kırıkhan ve İskenderun başta olmak üzere yaklaşık 1.200 binada yangın çıktı; İskenderun Limanı yangını günlerce sürdü.",
+  "headline_claim_en": "After the 6 February 2023 quakes, around 1,200 buildings caught fire — concentrated in Antakya, Kırıkhan, and İskenderun; the İskenderun Port fire burned for days.",
+  "supporting_data": [
+    {
+      "metric": "buildings_on_fire",
+      "value": "~1200",
+      "unit": "buildings",
+      "scope": "Hatay_centers",
+      "year": "2023",
+      "source_url": "https://efectis.com/tr/deprem-sonrasi-yanginlar/",
+      "source_section": "Efectis post-earthquake fire analysis"
+    },
+    {
+      "metric": "iskenderun_port_fire",
+      "value": "1",
+      "unit": "major_event",
+      "scope": "Iskenderun_Port",
+      "year": "2023",
+      "source_url": "https://tr.wikipedia.org/wiki/2023_Kahramanmara%C5%9F_depremleri",
+      "source_section": "İkincil afetler"
+    },
+    {
+      "metric": "firefighter_deployment",
+      "value": "132",
+      "unit": "personnel",
+      "scope": "single_team_first_rotation",
+      "year": "2023",
+      "source_url": "https://dergipark.org.tr/tr/download/article-file/4114695",
+      "source_section": "Hatay'a müdahale eden ekipler"
+    }
+  ],
+  "body_tr": [
+    "Depremin yan etkisi olarak boru hatlarındaki doğal gaz, devrilen elektrik panoları ve devrik soba/şofbenler çok sayıda yangın başlattı.",
+    "Toplam yaklaşık 1.200 bina yandı; İskenderun Limanı'ndaki konteyner yangını günlerce devam etti, hava ve liman lojistiğini bozdu.",
+    "Bazı yangınlar eğitimli/eğitimsiz vatandaşlar tarafından söndürüldü; itfaiye, gaz/sıvı yangınlar için kritik fakat sınırlı sayıda ulaşılabilirdi.",
+    "Yıkık değil ama hasarlı bir binadayken yangın, depremin kendisinden daha hızlı öldürür."
+  ],
+  "body_en": [
+    "As a knock-on effect, gas mains, fallen electrical panels, and overturned stoves/heaters started many fires.",
+    "About 1,200 buildings burned overall; the İskenderun Port container fire continued for days, disrupting air and sea logistics.",
+    "Some fires were put out by trained or untrained citizens; firefighters were critical for gas/liquid fires but reached only limited sites.",
+    "If you are in a building that is damaged but not collapsed, a fire kills faster than the quake itself."
+  ],
+  "actionable_implication_tr": "Deprem aniden bittiğinde ilk işiniz: doğal gaz vanasını ana kesimden, elektrik sigortalarını ana panodan kapatın. Bunu 30 saniyede yapmayı şimdiden eve ezberletin.",
+  "actionable_implication_en": "The moment shaking stops, your first action: shut the main gas valve and trip the main electrical breaker. Drill this into the household so it takes 30 seconds.",
+  "framing_warning": "1,200 figure is an Efectis post-event summary, not an official AFAD count; the order of magnitude is robust but the exact number may shift in later audits.",
+  "source_refs": [
+    {
+      "authority": "other",
+      "document_title": "Deprem Sonrası Yangınlar — Efectis (post-earthquake fire analysis brief)",
+      "url": "https://efectis.com/tr/deprem-sonrasi-yanginlar/",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "6 Şubat 2023 Depreminde Hatay İline Müdahale Eden Ekipler — Dergipark",
+      "url": "https://dergipark.org.tr/tr/download/article-file/4114695",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "other",
+      "document_title": "2023 Kahramanmaraş depremleri — Türkçe Vikipedi (İkincil afetler bölümü)",
+      "url": "https://tr.wikipedia.org/wiki/2023_Kahramanmara%C5%9F_depremleri",
+      "publication_date": "2023",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

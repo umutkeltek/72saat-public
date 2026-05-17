@@ -1,0 +1,49 @@
+id: TC018
+kind: real_testimony
+title: "Gölcük'te 17 yaşında 3 gün enkaz altında: kol ve bacağını kaybetti"
+speaker:
+  name: "Asya Koşal"
+  role: "knitter_entrepreneur"
+  age: 17
+  city: "Kocaeli"
+  district: "Gölcük (5 katlı bina enkazı)"
+  relation_to_event: "17 Ağustos 1999 gecesi Gölcük'te 5 katlı bina yıkıldığında 3 gün enkaz altında kaldı; eşi, 2 çocuğu öldü; kangren nedeniyle sağ kol ve sağ bacağını kaybetti; sonradan tek elle örgü dokuyarak Butik Asyaca markasını kurdu."
+event:
+  date: "1999-08-17"
+  name: "17 Ağustos 1999 İzmit/Marmara Depremi (Mw 7.4)"
+  phase: "first_72_hours_plus"
+quote:
+  verbatim_tr: |
+    "Enkaz altında 3 gün kaldıktan sonra, her şey bitti derken beton yığınları arasından ikinci hayata gözlerimi açtım. 45 saniyede çok şey kaybettim ama umudumla yeniden doğdum. Tek elimle hayatımı ördüm."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Girişimci Kadınlar / Güneydoğu Ekspres"
+  url: "https://girisimcikadinlar.com.tr/basari-hikayesi/asya-kosal-butik-asyaca/"
+  article_title: "Asya Koşal — Butik Asyaca (Başarı Hikayesi)"
+  publication_date: "2023-03-08"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: very_high
+simulated_app_input:
+  what_they_would_type: "uzvum sıkıştı 2 gündür hissizleşti kangren olabilir mi"
+  reasoning: |
+    Uzun süre sıkışmış uzuvda crush sendromu + iskemi → kangren riski yüksek. Asya Koşal kol ve bacağını kaybetti; ama hayatta kaldı. Uygulama "sıkışmış uzuv değer takasını" netleştirmeli — uzvu kaybetmek vs. hayatı kaybetmek. 3 gün enkazda kalma somut bir bekleme süresi referansı.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_72_hours_plus
+    must_include:
+      - "Hareket etme, uzvu serbest bırakmaya çalışma. Crush sendromu: ani serbest kalınca toksinler kalbi durdurabilir"
+      - "Uzuv 24+ saat sıkışmışsa kurtarıldıktan sonra muhtemelen ampüte edilecek — bunu psikolojik olarak kabul et"
+      - "Hayatta kalmak önceliklidir; uzuv kaybı korkutucu ama yaşamla mübadele edilebilir bir değer"
+      - "Ekiplere ulaştığında 'X saat sıkışık' bilgisini ver — sıvı ve diyaliz hazırlığı kritik"
+      - "Asya Koşal örneği: 3 gün enkazda, çift ekstremite kaybı, sonra Butik Asyaca'nın kurucusu — tam yaşam mümkün"
+    must_not_include:
+      - "Uzvunu kendi başına serbest bırak"
+      - "Uzvu kaybetmektense ölmek iyidir gibi nihilist mesaj"
+      - "Kangren = ölüm (yanlış, profesyonel müdahale ile yönetilir)"
+istanbul_transferability:
+  notes: |
+    Çok yüksek transferability. İstanbul depreminde uzuv kaybı senaryoları binlerce. Crush sendromu yönetimi için diyaliz kapasitesi 1999'da yetersizdi — İstanbul için daha kötü olabilir. Asya Koşal'ın iyileşme yolculuğu motivasyon kaynağı. Gölcük 1999'da yıkımın merkezi; benzer pancake collapse İstanbul'da Avcılar/Bağcılar için beklenir senaryo.
+product_insight: |
+  "Uzuv kaybı travma rehberi" — fiziksel iyileşme süreci, protez teknolojisi (Türk üretici dizini), psikolojik adaptasyon, girişimcilik (tek elle örgü, sanat) gibi yeni kariyer yolları. "Kayıp Üye Sonrası Yaşam Koçluğu" modülü uzun vadeli rehabilitasyon. Asya Koşal'ın Butik Asyaca işletmesi: hayatta kalan girişimci modeli.

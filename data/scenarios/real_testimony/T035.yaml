@@ -1,0 +1,48 @@
+id: T035
+kind: real_testimony
+title: "56-year-old's first words on rescue: 'I love you all'"
+speaker:
+  name: "Fatma Çalışkan"
+  role: "rescued survivor"
+  age: 56
+  city: null
+  district: null
+  relation_to_event: "Extracted from rubble after prolonged entrapment"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Hepinizi çok seviyorum.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: realtime
+source:
+  publication: "Hürriyet"
+  url: "https://www.hurriyet.com.tr/gundem/umut-dolu-bekleyis-ve-sevinc-gozyaslari-enkazdan-mucize-kurtuluslar-87-saatte-3-yeni-mucize-daha-42216594"
+  article_title: "Umut dolu bekleyiş ve sevinç gözyaşları: Enkazdan mucize kurtuluşlar"
+  publication_date: "2023-02"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "(rescue-point emotional statement; not app-input)"
+  reasoning: |
+    Included for the archive's humanity. This is what a survivor says
+    when extracted alive. It is also a reminder that the product is
+    meant to create more of these moments — not to be judged on grammar
+    metrics.
+  expected_app_response: null
+sensitivity: medium
+istanbul_transferability:
+  notes: |
+    Universal.
+product_insight: |
+  The demo video for 72Saat should close with survivor voices like
+  this one — permission-obtained and attributed. The product's purpose
+  becomes self-evident when the audience hears what a rescued person
+  says. Grammar=1.00 is not the metric that matters; "Hepinizi çok
+  seviyorum" is the metric.

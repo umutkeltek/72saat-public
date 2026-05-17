@@ -1,0 +1,76 @@
+id: T009
+kind: real_testimony
+title: "Trapped 16 hours — 112 call returns 'konum belirlenemiyor'"
+speaker:
+  name: "Alaattin Başpınar"
+  role: "resident"
+  age: 30
+  city: "Aksaray (event affected the extended region)"
+  district: "Eskil / Ortakuyu Yaylası"
+  relation_to_event: "Trapped under his own collapsed building for 16 hours; could hear spouse and child but could not reach them; both rescued after long delay"
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquake"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    Uykudaydık, o sırada bir telefon sesi geldi, telefonun sesiyle kalktım, deprem yazısını gördüm.
+    Biraz ileriye gittim, kendimi kurtarabilir miyim diyerek, o sırada beni fırlattı çekyatın yan tarafına doğru.
+    Aradım 112'yi 'konum belirlenemiyor' dedi.
+    Biz nerde ne yıkıldı bilmiyoruz. Kimseden haberimiz yok tabii ki.
+    Eşim bağırıyor oradan, 'Beni kurtarın, çocuk ağlıyor yetişemiyorum' diye.
+    Delirdim, çıkayım duvarları kırayım diyorum ama elimden bir şey gelmiyordu.
+    O an ben öleyim, yeter ki karımla çocuğum kurtulsun dedim.
+  verbatim_original_language: null
+  original_language: "tr"
+  translation_path: "none (tr original)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet"
+  url: "https://www.hurriyet.com.tr/gundem/enkaz-altinda-16-saat-mahsur-kaldi-o-anlari-ben-oleyim-yeter-ki-karimla-cocugum-kurtulsun-diyerek-anlatti-42217161"
+  article_title: "Enkaz altında 16 saat mahsur kaldı... O anları 'Ben öleyim, yeter ki karımla çocuğum kurtulsun' diyerek anlattı"
+  publication_date: "2023-02-09"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "enkaz altındayım eşim çocuğum yanımda ama ulaşamıyorum 112 konum bulamadı"
+  reasoning: |
+    Başpınar is a REAL trapped-survivor voice. His input to 72Saat would be
+    a short status message. The app's job is to (a) package location offline
+    because 112 GPS failed, (b) expose this packet for anyone arriving later,
+    (c) give survivable-conditions guidance (conserve battery, minimize movement
+    to prevent injury).
+  expected_app_response:
+    urgency: act_now
+    phase_detected: trapped
+    mode: trapped_self_rescue
+    must_include:
+      - "Mevcut konumunu kaydet (bina adı, kat, daire) — bu paket konum GPS'i olmadan kullanılabilir"
+      - "Hareket etme; toz çökmesi ve ek yaralanmayı önler"
+      - "Nefes al, sesini sakla; 15 dakikada bir 3 kısa darbe (metal nesne, zemin)"
+      - "Pil tasarrufu: parlaklığı minimum, ağ bağlantısını kapat, paketi offline tut"
+    must_not_include:
+      - "112'yi arayın — the testimony shows 112 GPS failed"
+      - "Ekipler yolda — cannot promise"
+    expected_tool_calls:
+      - "build_status_packet"
+      - "NEEDS_NEW_TOOL:offline_precise_address"
+sensitivity: high
+istanbul_transferability:
+  notes: |
+    CRITICAL. Istanbul's cell tower density is higher than Aksaray's, but
+    during a major Marmara event, GSM collapse is expected within minutes.
+    The 112 location-detection failure is the pattern to design against.
+product_insight: |
+  The single highest-impact engineering change this testimony implies:
+  **the status packet must carry a precise manually-entered address string
+  (bina/kat/daire) cached in Prepare mode**. During the event, no GPS,
+  no cellular lookup — just the pre-cached address string. This is a
+  15-line code change. Implement immediately.
+
+  Second insight: the trapped-survivor mode is not in our current Mode
+  enumeration. Add it. The shock_action mode is for people who can still
+  move; trapped survivors need different guidance (stillness, signal
+  economy, battery conservation).

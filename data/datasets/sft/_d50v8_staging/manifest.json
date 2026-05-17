@@ -1,0 +1,18 @@
+{
+  "version": "d50v8-corpus",
+  "generated_at": "2026-05-15",
+  "per_source": {
+    "existing": 28,
+    "crawled": 107
+  },
+  "deduped_unique": 72,
+  "duplicates_dropped": 63,
+  "upsample": 3,
+  "total_sft_pairs": 216,
+  "tasks_emitted": [
+    "state"
+  ],
+  "tasks_dropped_vs_d50v7": [
+    "cards (architectural fix for T021)"
+  ]
+}

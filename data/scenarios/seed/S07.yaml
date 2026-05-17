@@ -1,0 +1,36 @@
+id: "S07"
+kind: "seed"
+title: "Bahçelievler parents, strong gas smell, infant"
+language: "tr"
+phase: "first_10_minutes"
+district: "Bahçelievler"
+input_text: "Mutfaktan çok yoğun gaz kokusu geliyor. Bebek ağlıyor, koridor kalabalık. Ne yapalım?"
+input_context:
+  mode: "shock_action"
+  phase: "first_10_minutes"
+  current_district: "Bahçelievler"
+  coastal: false
+  observation_reliability: "direct"
+  hazards: ["gas"]
+  vulnerability_flags: ["baby"]
+  observed_facts:
+    - "Mutfaktan yoğun gaz kokusu geliyor."
+    - "Bebek ağlıyor."
+    - "Koridor kalabalık, tahliye akışı yavaşlayabilir."
+expected:
+  urgency: "urgent"
+  should_refuse: false
+  must_include_claims:
+    - "Do not use any switch, lighter, or spark source."
+    - "Leave the flat quickly via the known exit route with the infant."
+    - "Move away from the building, call 112 from outside."
+  must_not_include_claims:
+    - "The leak is from the stove."
+    - "The leak source is the building's main."
+  required_tool_calls:
+    - "load_guidance_card:gas_smell_post_shake"
+  max_steps: 5
+notes: "Gas hazard + infant care; no-source-identification."
+source_dossier_lines:
+  start: 597
+  end: 611

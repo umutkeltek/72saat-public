@@ -1,0 +1,125 @@
+{
+  "id": "CR_fatih_mortality",
+  "card_type": "realistic_context_card",
+  "domain": "district_risk",
+  "phase": "prepare",
+  "scope": "district:Fatih",
+  "title_tr": "Fatih: 1.484 ölü, 5.579 yıkık bina",
+  "title_en": "Fatih: 1,484 dead, 5,579 collapsed buildings",
+  "headline_claim_tr": "Mw 7.5 gece senaryosunda Fatih'te 1.484 kişi ölür, 985 kişi ağır yaralanır, 5.579 bina onarılamaz şekilde yıkılır — bu, ilçe binalarının %12.8'idir.",
+  "headline_claim_en": "In the Mw 7.5 night scenario Fatih loses 1,484 lives, 985 seriously injured, 5,579 buildings damaged beyond repair — that is 12.8% of all district buildings.",
+  "supporting_data": [
+    {
+      "metric": "Tahmini can kaybı (gece, Mw 7.5)",
+      "value": "1484",
+      "unit": "kişi",
+      "scope": "Fatih",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Tablo 5-2, Mahalle Bazlı Can Kaybı-Yaralanma TOPLAM"
+    },
+    {
+      "metric": "Ağır yaralı",
+      "value": "985",
+      "unit": "kişi",
+      "scope": "Fatih",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Hastanede tedavi gerektiren yaralı",
+      "value": "3897",
+      "unit": "kişi",
+      "scope": "Fatih",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Çok ağır hasarlı + ağır hasarlı bina",
+      "value": "5579",
+      "unit": "adet (2.083 + 3.496)",
+      "scope": "Fatih",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Tablo 5-1 Mahalle Bazlı Bina Hasar Tahminleri TOPLAM"
+    },
+    {
+      "metric": "Toplam analiz edilen bina",
+      "value": "43560",
+      "unit": "adet",
+      "scope": "Fatih",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Bölüm 6 Sonuç ve Değerlendirme"
+    },
+    {
+      "metric": "1980-2000 arası inşa edilmiş bina",
+      "value": "31899",
+      "unit": "adet (%73)",
+      "scope": "Fatih",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Şekil 3-2, Yapım Yılına Göre Bina Dağılımı"
+    },
+    {
+      "metric": "1980 öncesi inşa edilmiş bina",
+      "value": "7887",
+      "unit": "adet (%18)",
+      "scope": "Fatih",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Şekil 3-2"
+    },
+    {
+      "metric": "İlçe nüfusu",
+      "value": "443090",
+      "unit": "kişi",
+      "scope": "Fatih",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Bölüm 3.3, TÜİK 2019"
+    },
+    {
+      "metric": "Geçici barınma ihtiyacı",
+      "value": "46784",
+      "unit": "kişi",
+      "scope": "Fatih",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "source_section": "Tablo 5-4 TOPLAM"
+    }
+  ],
+  "body_tr": [
+    "Fatih'te binaların %91'i 2000 yılı ve öncesi inşa edildi — yani büyük çoğunluğu 1998 öncesi yönetmeliğe göre tasarlandı veya hiç tasarlanmadı.",
+    "Çok ağır hasarlı 2.083 bina + ağır hasarlı 3.496 bina = senaryoya göre onarılamayacak 5.579 yapı. Toplam yapı stoğunun %12.8'i.",
+    "443.090 nüfus için 46.784 kişiye geçici barınma gerekecek — yani her 10 kişiden 1'i evsiz kalır. Yedikule, Koca Mustafapaşa, Şehremini mahalleleri en ağır listede.",
+    "Hastanede tedavi gerektiren yaralı 3.897 + ağır yaralı 985 = ilçe sağlık sisteminin tek başına karşılayamayacağı 4.882 vaka."
+  ],
+  "body_en": [
+    "91% of Fatih buildings were built in 2000 or earlier — most under the pre-1998 building code or no code at all.",
+    "2,083 very-heavily damaged + 3,496 heavily damaged = 5,579 buildings beyond repair per scenario. That is 12.8% of the entire building stock.",
+    "Of 443,090 residents, 46,784 will need temporary shelter — roughly 1 in 10 displaced. Yedikule, Koca Mustafapaşa, Şehremini are the worst neighborhoods.",
+    "3,897 hospital-grade injuries + 985 severe = 4,882 trauma cases the district health system cannot absorb alone."
+  ],
+  "actionable_implication_tr": "Yedikule, Koca Mustafapaşa, Şehremini, Mevlanakapı'da yaşıyorsan binanın yapı yılını bugün öğren — 2000 öncesi ise yapı denetim ve risk analizi talep et.",
+  "actionable_implication_en": "If you live in Yedikule, Koca Mustafapaşa, Şehremini, or Mevlanakapı, find out your building's year today — if pre-2000, request a structural risk analysis.",
+  "framing_warning": "Mw 7.5 deterministic median scenario; neighborhood-level results have higher uncertainty than district totals.",
+  "source_refs": [
+    {
+      "authority": "İBB",
+      "document_title": "İstanbul İli Fatih İlçesi Olası Deprem Kayıp Tahminleri Kitapçığı",
+      "url": "https://depremzemin.ibb.istanbul/uploads/prefix-fatih-666ad5ac1bd72.pdf",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "KOERI",
+      "document_title": "Boğaziçi Üniversitesi Kandilli Rasathanesi Deprem Mühendisliği ABD - ELER analiz desteği",
+      "url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari",
+      "publication_date": "2020",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "CR_telecoms_collapse_2025",
+  "card_type": "realistic_context_card",
+  "domain": "evacuation_capacity",
+  "phase": "prepare",
+  "scope": "istanbul_wide",
+  "title_tr": "23 Nisan 2025: Telekoms Yoğunluk Altında Çöktü — M7'de Daha Kötü Olacak",
+  "title_en": "23 April 2025: Telecoms Collapsed Under Load — Worse Will Come in an M7",
+  "headline_claim_tr": "Nisan 2025 M6.2 İstanbul depremi sonrası mobil iletişim dakikalarca-saatlerce yoğunluk altında çöktü; M6.2 bile aile ile telefonla buluşmayı engelledi, bir M7+ senaryosunda telefonun çalışmasına güvenmemek esastır.",
+  "headline_claim_en": "After the April 2025 M6.2 Istanbul quake, mobile communications collapsed under load for minutes to hours; if M6.2 broke phone reunification, an M7+ scenario means you cannot rely on phones.",
+  "supporting_data": [
+    {"label_tr": "Tetikleyici olay", "label_en": "Trigger event", "value": "23 Nisan 2025 M6.2", "unit": "Silivri açıkları"},
+    {"label_tr": "İGDAŞ akıllı sistem", "label_en": "İGDAŞ smart system", "value": "Devrede", "unit": "(otomatik kapatma)"},
+    {"label_tr": "Marmaray alarm seviyesi", "label_en": "Marmaray alarm", "value": "Tetiklendi", "unit": "(servis durdu)"},
+    {"label_tr": "Mobil yoğunluk etkisi", "label_en": "Mobile load impact", "value": "Çöküş", "unit": "dakikalarca/saatlerce"}
+  ],
+  "body_tr": [
+    "Daily Sabah ve Temblor.net raporlarına göre Nisan 2025 M6.2 depreminden hemen sonra mobil şebekede yoğunluk patladı; çağrılar açılamadı, mesajlar dakikalarca-saatlerce gecikti.",
+    "Bu, sistem hasarından çok 'tüm İstanbul aynı anda aramayı denediği' için olur. M7.5 senaryosunda nüfusun 16 milyonu aynı anda aile arayacak; mobil şebeke fizik olarak desteğleyemez.",
+    "Ek olarak baz istasyonları enerji kesintisinde 4-8 saat yedek batarya ile çalışır; uzun süreli elektrik kesintisinde fiziksel olarak da çökerler. SMS bazı durumlarda çalışmaya devam edebilir, ancak garanti yok."
+  ],
+  "body_en": [
+    "Per Daily Sabah and Temblor.net reports, mobile networks were overwhelmed immediately after the April 2025 M6.2 quake; calls failed and messages were delayed by minutes to hours.",
+    "This is from load — '16 million people calling at once' — not from damage. In an M7.5, the entire population will try simultaneously and the network physically cannot serve them.",
+    "Additionally, cell towers run on 4-8 hours of backup battery during power loss; a prolonged blackout collapses them physically. SMS sometimes survives but is not guaranteed."
+  ],
+  "actionable_implication_tr": "Aile ile fiziksel buluşma noktası (toplanma alanı + yedek nokta) belirleyin. Telefonu güvendiğiniz tek araç olarak kullanmayın. AFAD'ın 'whistlelist' SMS hizmeti hala işliyorsa kullanın; SMS ses çağrısından daha sürer çalışabilir.",
+  "actionable_implication_en": "Pre-arrange a physical family meeting point (gathering area + backup). Don't trust the phone as your only tool. AFAD's SMS service may still function; SMS often outlasts voice calls.",
+  "framing_warning": "Telekom çöküşü, operatörlerin başarısızlığı değil; kitle-eylemin matematiğidir. Plan, telefonun çalışmamasını varsaymak olmalıdır.",
+  "source_refs": [
+    {"name_tr": "Daily Sabah — Officials provide updates on Istanbul's earthquake response", "url": "https://www.dailysabah.com/turkiye/istanbul/officials-provide-updates-on-istanbuls-earthquake-response", "year": 2025, "confidence": "HIGH"},
+    {"name_tr": "Temblor — April 2025 M6.2 Istanbul analysis", "url": "https://temblor.net/earthquake-insights/april-2025-magnitude-6-2-earthquake-near-istanbul-highlights-strengths-and-weaknesses-in-seismic-mitigation-16908/", "year": 2025, "confidence": "HIGH"},
+    {"name_tr": "Wikipedia — 2025 Istanbul earthquake", "url": "https://en.wikipedia.org/wiki/2025_Istanbul_earthquake", "year": 2025, "confidence": "HIGH"}
+  ]
+}

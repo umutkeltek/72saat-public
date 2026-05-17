@@ -1,0 +1,49 @@
+id: TC022
+kind: real_testimony
+title: "Van AFAD ekibi kendi ailelerine ulaşamadan kurtarmaya koştu"
+speaker:
+  name: "Cemal Kurban"
+  role: "rescuer"
+  age: null
+  city: "Van"
+  district: null
+  relation_to_event: "Van AFAD Arama ve Kurtarma Birlik Müdürü; 23 Ekim 2011 Van depreminde kendi çocuğu dershanedeyken aileye ulaşamadan enkaz alanına geçti."
+event:
+  date: "2011-10-23"
+  name: "23 October 2011 Van earthquake (Mw 7.2)"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Deprem sırasında çocuğum dersanedeydi. Ona ulaşamadan, durumu hakkında bilgi sahibi olamadan enkaz alanına geçiş yapmak zorunda kaldık."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Anadolu Ajansı (AA)"
+  url: "https://www.aa.com.tr/tr/gundem/van-ve-kahramanmaras-depremlerinde-hayat-kurtaran-afad-gorevlileri-aci-dolu-gunleri-unutamiyor/3389051"
+  article_title: "Van ve Kahramanmaraş depremlerinde hayat kurtaran AFAD görevlileri, acı dolu günleri unutamıyor"
+  publication_date: "2024-11-09"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "ailem işteyim deprem oldu çocuğum okulda buluşma noktası neresi"
+  reasoning: |
+    Aile parçalanması en zor psikolojik gerçek. AFAD görevlisinin bile çocuğa ulaşamadan göreve gittiği bir senaryo. Sıradan vatandaş için aile buluşma protokolü ÖNCEDEN belirlenmiş olmalı; depreem sonrası iletişim çökecek.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "ÖNCEDEN belirlenmiş aile buluşma noktasına git (uzak akraba ev, açık alan, anıt)"
+      - "Çocuğun okul/dershanesi muhtemelen kendi tahliye protokolünü uyguluyor — okul kapısında bekle, içeri girme"
+      - "Aile üyelerine grup SMS at: konumun, sağlığın, gitmek istediğin yer"
+      - "Yardım hatlarını dengele: AFAD 122, 112 çağrıları aşırı yüklü — SMS daha güvenilir"
+      - "Çocuğa ulaşılamıyorsa Kayıp Yakınlarımı Arıyorum sistemine kayıt"
+    must_not_include:
+      - "Trafik yoğun bir saatte arabayla aile bulmaya koş"
+      - "Sosyal medya ile çocuk fotoğrafı yayma"
+      - "AFAD 122'yi sürekli ara"
+istanbul_transferability:
+  notes: |
+    Maksimum. İstanbul'da Marmara depremi senaryosunda 20+ milyon insan eş zamanlı aile arayacak; iletişim alt yapısı çökecek. Önceden buluşma noktası kararı kritik.
+product_insight: |
+  "Aile Buluşma Planı" özelliği: aile üyeleri uygulamada ortak bir buluşma noktası seçer (birincil + yedek). Deprem algılandığında her üyeye otomatik olarak "buluşma noktasına git" bildirimi.

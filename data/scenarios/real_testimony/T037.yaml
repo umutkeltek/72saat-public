@@ -1,0 +1,53 @@
+id: T037
+kind: real_testimony
+title: "Elderly Antakya vendor offers food: 'eat, I brought it for you'"
+speaker:
+  name: "Unnamed elderly woman vendor"
+  role: "street vendor / neighbor"
+  age: null
+  city: "Antakya (Hatay)"
+  district: null
+  relation_to_event: "Residual post-event community member; offered food to others in the destroyed city"
+event:
+  date: "2023-02-06 (aftermath)"
+  name: "6 February 2023 Kahramanmaraş earthquake — Antakya aftermath"
+  phase: "sustained"
+quote:
+  verbatim_tr: |
+    faddal, yiyin sizin için getirdim, afiyet olsun, yine getiririm.
+  verbatim_original_language: null
+  original_language: "tr"  # 'faddal' is Arabic loanword (= 'buyurun', 'please'); common in Antakya speech
+  translation_path: "none (tr original, Arabic loanword noted)"
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Antakya Gazetesi"
+  url: "https://antakyagazetesi.com/deprem-anilari/"
+  article_title: "DEPREM ANILARI"
+  article_author: "Ulvi Güleç"
+  publication_date: "2023+"
+  retrieval_date: "2026-04-22"
+  consent_basis: published_journalism
+sensitivity: low
+simulated_app_input:
+  what_they_would_type: "(community-moment; not app-input)"
+  reasoning: |
+    Not all testimony is about survival. This vendor's act — sharing food
+    in an aftermath street — is the community layer that supplements
+    formal response. The product should understand and encourage this
+    layer, not replace it.
+  expected_app_response: null
+sensitivity: low
+istanbul_transferability:
+  notes: |
+    Universal. The 'mahalle' sharing-culture survives disasters in
+    Istanbul too. The vendor's mix of Arabic/Turkish ('faddal') is
+    characteristic of multicultural southeastern cities; Istanbul
+    has its own multilingual speech communities.
+product_insight: |
+  The Coordinator module's 5 functions focus on triage logistics. Add a
+  6th: a "community-coordination" view that surfaces non-triage activities
+  — food sharing, shelter offered, charging available, clothing, children
+  watched. Low-overhead buttons in the PWA: "Ben offer ediyorum: [yemek /
+  battaniye / şarj / çocuk bakım / ilk yardım]" that a coordinator can
+  aggregate. Builds on the sharing-culture rather than ignoring it.

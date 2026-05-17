@@ -1,0 +1,80 @@
+{
+  "id": "CR_72hour_rescue_reality",
+  "card_type": "realistic_context_card",
+  "domain": "evacuation_capacity",
+  "phase": "first_24_hours",
+  "scope": "istanbul_wide",
+  "title_tr": "Senaryoda enkaz altında 100.000+ kişi — arama-kurtarma 72 saatte hepsine ulaşamaz",
+  "title_en": "Scenario: 100,000+ trapped under rubble — search-and-rescue cannot reach all in 72 hours",
+  "headline_claim_tr": "İBB senaryosunda yaklaşık 48.000 bina onarılamayacak şekilde yıkılır; bunlardan binlerce kişi enkaz altında kalır. AFAD + İBB AKOM + askeri ekipler birlikte ilk 72 saatte tüm enkazlara ulaşamaz.",
+  "headline_claim_en": "In the IBB scenario, ~48,000 buildings collapse beyond repair; thousands of people are trapped under rubble. AFAD + IBB AKOM + military combined cannot reach every collapse site within 72 hours.",
+  "supporting_data": [
+    {
+      "metric": "Senaryoda çok ağır + ağır hasarlı bina",
+      "value": "47840",
+      "unit": "adet (13.495 + 34.345)",
+      "scope": "Istanbul wide",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-olasi-deprem-kayip-tahminlerinin-guncellenmesi-projesi",
+      "source_section": "İBB 2019 Güncelleme Projesi"
+    },
+    {
+      "metric": "Türkiye'de 1900-2023 ortalama enkaz-altında-saat",
+      "value": "Çoğu kurtarma ilk 24 saatte oldu",
+      "unit": "gözlem",
+      "scope": "Türkiye",
+      "year": "1900-2023",
+      "source_url": "https://downloads.ctfassets.net/dq9b2d58kdrp/1lsNnDpzg2mqZAmTMAnnUH/2ce5ba429dda2c2f2f3bcccea2e83292/Deprem_Ara_t_rma_Komisyon_Raporu_2023.pdf",
+      "source_section": "TBMM Raporu, deprem sonrası kurtarma istatistikleri"
+    },
+    {
+      "metric": "2023 Maraş depremi - 72 saat sonrası canlı kurtarma oranı",
+      "value": "Düştü; ilk 24-48 saat altın saatler",
+      "unit": "gözlem",
+      "scope": "11 il",
+      "year": "2023",
+      "source_url": "https://www.preventionweb.net/news/april-2025-magnitude-62-earthquake-near-istanbul-highlights-strengths-and-weaknesses-seismic",
+      "source_section": "PreventionWeb 2025 değerlendirmesi"
+    },
+    {
+      "metric": "İstanbul senaryosunda yıkılan binaların ilçe dağılımı",
+      "value": "Esenyurt 2.331 + Bağcılar 2.621 + Küçükçekmece 3.856 + Fatih 5.579",
+      "unit": "ilçe başı bina",
+      "scope": "Istanbul districts",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari",
+      "source_section": "İlçe Kayıp Tahminleri Kitapçıkları, Tablo 5-1 TOPLAM"
+    }
+  ],
+  "body_tr": [
+    "AFAD + İBB AKOM ekipleri toplam 5-10 bin profesyonel arama-kurtarma personelini İstanbul'a getirebilir. Senaryoda 47.840 yıkık bina = ekip başına 5-10 bina.",
+    "Bir binadan canlı kurtarma süresi enkaz büyüklüğüne göre 6-72 saattir. Tek ekip ilk 72 saatte 1-3 binaya odaklanabilir.",
+    "Pratik sonuç: çoğu enkaz 72 saat içinde dokunulmamış kalır. Bu süre içinde kurtarma büyük oranda komşular tarafından yapılır (Marmara 1999, Maraş 2023, Japonya Kobe 1995 gözlemleri).",
+    "Komşunun seni — veya senin komşunu — kurtarması istatistiksel olarak profesyonel ekipten önce gerçekleşir. Komşularını tanı, mahalle iletişim ağı kur."
+  ],
+  "body_en": [
+    "AFAD + IBB AKOM combined can deploy 5-10K professional rescuers to Istanbul. The scenario has 47,840 collapsed buildings = 5-10 buildings per rescuer.",
+    "Live rescue from one building takes 6-72 hours depending on debris volume. One team can focus on 1-3 buildings in the first 72 hours.",
+    "Practical conclusion: most collapse sites stay untouched for 72+ hours. Within that window rescue is mostly done by neighbors (Marmara 1999, Maraş 2023, Kobe 1995 patterns).",
+    "Your neighbor rescuing you (or you rescuing your neighbor) statistically happens before professional teams arrive. Know your neighbors, build a block communication network."
+  ],
+  "actionable_implication_tr": "Bu hafta komşunun adını, telefonunu, kaç çocuğu/yaşlısı/engellisi olduğunu öğren — apartman WhatsApp grubu kur, yoksa kapı kapı dolaş.",
+  "actionable_implication_en": "This week, learn your neighbors' names, phone numbers, and who has children/elderly/disabled — start a building WhatsApp group, or knock door-to-door.",
+  "framing_warning": "Rescue capacity is an estimate; actual coordination across AFAD, military, international teams is policy-dependent.",
+  "source_refs": [
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "İstanbul İli Olası Deprem Kayıp Tahminlerinin Güncellenmesi Projesi (2019)",
+      "url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-olasi-deprem-kayip-tahminlerinin-guncellenmesi-projesi",
+      "publication_date": "2020",
+      "retrieval_date": "2026-05-16"
+    },
+    {
+      "authority": "TBMM",
+      "document_title": "Deprem Araştırma Komisyonu Raporu 2023, kurtarma sürelerine değin tespitler",
+      "url": "https://downloads.ctfassets.net/dq9b2d58kdrp/1lsNnDpzg2mqZAmTMAnnUH/2ce5ba429dda2c2f2f3bcccea2e83292/Deprem_Ara_t_rma_Komisyon_Raporu_2023.pdf",
+      "publication_date": "2023-04",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

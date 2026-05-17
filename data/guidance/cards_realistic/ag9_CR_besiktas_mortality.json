@@ -1,0 +1,91 @@
+{
+  "id": "CR_besiktas_mortality",
+  "card_type": "realistic_context_card",
+  "domain": "district_risk",
+  "phase": "prepare",
+  "scope": "district:Beşiktaş",
+  "title_tr": "Beşiktaş: 26 ölü tahmin — İstanbul'un en düşük oranı",
+  "title_en": "Beşiktaş: 26 deaths projected — Istanbul's lowest rate",
+  "headline_claim_tr": "Beşiktaş'ta Mw 7.5 senaryosunda 26 ölü ve 251 onarılamayan bina öngörülür — İstanbul'un en düşük ölüm oranı (14 / 100.000), Boğaz boyu kaya zemin nedeniyle.",
+  "headline_claim_en": "Beşiktaş projects 26 deaths and 251 collapsed buildings in the Mw 7.5 scenario — Istanbul's lowest mortality rate (14 per 100,000) due to rocky soil along the Bosphorus.",
+  "supporting_data": [
+    {
+      "metric": "Tahmini can kaybı (gece)",
+      "value": "26",
+      "unit": "kişi",
+      "scope": "Beşiktaş",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-besiktas-666ad538c669f.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Hastane gerektiren yaralı",
+      "value": "99",
+      "unit": "kişi",
+      "scope": "Beşiktaş",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-besiktas-666ad538c669f.pdf",
+      "source_section": "Tablo 5-2 TOPLAM"
+    },
+    {
+      "metric": "Çok ağır + ağır hasarlı bina",
+      "value": "251",
+      "unit": "adet (64 + 187)",
+      "scope": "Beşiktaş",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-besiktas-666ad538c669f.pdf",
+      "source_section": "Tablo 5-1 TOPLAM"
+    },
+    {
+      "metric": "Toplam bina",
+      "value": "16037",
+      "unit": "adet",
+      "scope": "Beşiktaş",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-besiktas-666ad538c669f.pdf",
+      "source_section": "Bölüm 6"
+    },
+    {
+      "metric": "İlçe nüfusu",
+      "value": "182649",
+      "unit": "kişi",
+      "scope": "Beşiktaş",
+      "year": "2019",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-besiktas-666ad538c669f.pdf",
+      "source_section": "Bölüm 3.3"
+    },
+    {
+      "metric": "Geçici barınma ihtiyacı",
+      "value": "4096",
+      "unit": "kişi",
+      "scope": "Beşiktaş",
+      "year": "2019-2020",
+      "source_url": "https://depremzemin.ibb.istanbul/uploads/prefix-besiktas-666ad538c669f.pdf",
+      "source_section": "Tablo 5-4 TOPLAM"
+    }
+  ],
+  "body_tr": [
+    "Beşiktaş'ta her 100.000 kişiye 14 ölüm öngörülür — Fatih'in 1/24'ü. Boğaz sırtı boyunca paleozoik kaya formasyonu zemin büyütmesini neredeyse sıfırlıyor.",
+    "Yine de 251 bina onarılamaz, 4.096 kişi geçici barınma gerekecek. 'Kayalık zemin' bina kalitesini telafi etmez — eski yapı kötü zemine eklenmez ama tek başına da risklidir.",
+    "Boğaz Köprüsü kapanırsa Beşiktaş, ilk vapur seferlerine ulaşılabilen birkaç noktadan biri — afet sonrası bir tahliye geçiş hattıdır.",
+    "Levent, Etiler yüksek katlı bina yoğunluğu nedeniyle düşme/cam kırılması yaralanmalarının çoğunluğu yaşar — yapısal yıkım az, sekonder hasar yüksek."
+  ],
+  "body_en": [
+    "Beşiktaş projects 14 deaths per 100,000 — 1/24th of Fatih. Paleozoic bedrock along the Bosphorus ridge nearly eliminates soil amplification.",
+    "Yet 251 buildings beyond repair, 4,096 needing shelter. 'Rocky soil' does not fix bad buildings — they are still hazardous alone.",
+    "If the Bosphorus Bridge closes, Beşiktaş is one of the few ferry-accessible nodes — an evacuation transit line post-disaster.",
+    "Levent, Etiler high-rise density means most casualties are falling/glass injuries rather than collapse — structural damage low, secondary injury high."
+  ],
+  "actionable_implication_tr": "Beşiktaş'taysan, asıl risk pencere camı ve düşen eşya — yatağının üstünde tablo, ayna, ağır eşya varsa sökmek için bir hafta sonu yeterli.",
+  "actionable_implication_en": "In Beşiktaş, the main risk is window glass and falling objects — if you have paintings, mirrors, or heavy items above your bed, removing them takes one weekend.",
+  "framing_warning": "Mw 7.5 median; Beşiktaş has the lowest exposure, but secondary injuries (glass, falling items) remain.",
+  "source_refs": [
+    {
+      "authority": "İBB / KOERI",
+      "document_title": "İstanbul İli Beşiktaş İlçesi Olası Deprem Kayıp Tahminleri Kitapçığı",
+      "url": "https://depremzemin.ibb.istanbul/uploads/prefix-besiktas-666ad538c669f.pdf",
+      "publication_date": "2020-06",
+      "retrieval_date": "2026-05-16"
+    }
+  ]
+}

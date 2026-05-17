@@ -1,0 +1,50 @@
+{
+  "id": "universal_gas_smell_fallback",
+  "card_type": "universal_fallback",
+  "title": {
+    "tr": "Gaz kokusu — yapılması gereken minimum",
+    "en": "Gas smell — the irreducible minimum"
+  },
+  "applies_when": {
+    "hazards": ["gas_smell"],
+    "OR_retrieval_returned_zero": true
+  },
+  "rationale": "Fail-closed default when gas smell is detected. AFAD/IFRC verbatim: zero ignition sources, ventilation, evacuation.",
+  "steps": {
+    "tr": [
+      "Ateş, kibrit, çakmak veya kıvılcım üretebilecek hiçbir şey yakmayın.",
+      "Aydınlatma için telefonun ekran ışığını dahi açmayın.",
+      "Elektrik anahtarına dokunmayın. Buzdolabı, aspiratör, ocak — hiçbir cihazı çalıştırmayın.",
+      "Camları açın, kapıyı açık bırakın.",
+      "Hemen binayı terk edin.",
+      "Dışarı çıktıktan sonra İGDAŞ/AFAD'a bildirin."
+    ],
+    "en": [
+      "Do not light fire, match, lighter, or anything that can spark.",
+      "Do not turn on any light, not even your phone screen.",
+      "Do not touch electrical switches. Do not start any appliance — fridge, fan, stove.",
+      "Open windows, leave the door open.",
+      "Leave the building immediately.",
+      "After exiting, report to İGDAŞ/AFAD."
+    ]
+  },
+  "boundary_note": {
+    "tr": "72Saat canlı sızıntı tespiti yapamaz. Bu adımlar AFAD/IFRC protokolünden türetilmiştir.",
+    "en": "72Saat cannot detect live leaks. These steps derive from AFAD/IFRC protocol."
+  },
+  "source_refs": [
+    {
+      "authority": "AFAD",
+      "document_title": "Deprem Öncesi, Anı Ve Sonrası Önlemini Al, Güvende Kal",
+      "url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-onlemini-al-guvende-kal",
+      "language": "tr"
+    },
+    {
+      "authority": "IFRC",
+      "document_title": "Gas / fire hazard card — IFRC Earthquakes chapter",
+      "url": "https://www.ifrc.org/sites/default/files/2021-06/13-EARTHQUAKE-HR.pdf",
+      "language": "en"
+    }
+  ],
+  "review_status": "draft_kernel_fallback"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "CC_assess_individual_capacities",
+  "card_type": "static_safety_card",
+  "domain": "vulnerable_populations",
+  "phase": "before",
+  "title_tr": "Hanedeki bireysel kapasite ve erişim ihtiyaçlarını değerlendir",
+  "title_en": "Assess Individual Capabilities and Access/Functional Needs in Your Household",
+  "steps_tr": [
+    "Her bireyin bireysel ihtiyaç ve kapasitelerini belirle. Tüm yaşları ve işlevsel ihtiyaçları — özellikle iletişim ve hareket ile ilgili olanları — dikkate al.",
+    "Her bir hane üyesinin afet sırasında erişim ve işlevsel ihtiyaçlarını dikkate al. Eğer biri herhangi bir nedenle yardıma ihtiyaç duyacaksa, acil durumda yardım sağlayacak komşuları, arkadaşları veya iş arkadaşlarını önceden belirle ve plana dahil et.",
+    "Hayal gücünü ve ağını kullanarak sorunları çöz.",
+    "Tahliye çantasında her hane üyesinin kişisel ihtiyaçlarını karşılayacak öğeler — gözlük gibi yardımcı cihazlar dahil — olmalı.",
+    "Bebek mamasının, bebek bezinin ve aile üyelerinin/evcil hayvanların ya da hizmet hayvanlarının diğer özel beslenme ihtiyaçlarının bulunduğundan emin ol. (Son kullanma tarihlerini her altı ayda bir kontrol et.)",
+    "Her hane üyesi için acil iletişim ve sağlık bilgisi kartı yap; her zaman üzerlerinde taşınmalı (özellikle okuldan veya evden uzaktayken çocuklar için ve özel erişim veya işlevsel ihtiyaçları olanlar için)."
+  ],
+  "steps_en": [
+    "Identify each person's individual needs and capacities. Consider all ages and functional needs – especially those related to communication and mobility.",
+    "Consider the access and functional needs of each member of the household during a disaster. If anyone will need help, for any reason, plan and identify neighbours, friends, and/or co-workers who will provide assistance during an emergency.",
+    "Use imagination and your network to solve problems.",
+    "Personal items to meet the needs of each household member including assistive devices such as spectacles.",
+    "Make sure your emergency provisions include infant and other special dietary needs of family members and pets or service animals. (Check expiry dates every six months.)",
+    "Make emergency contact and health information cards for each household member, to be carried at all times (especially for children when they are away from home or school, and for anyone with particular access or functional needs)."
+  ],
+  "source": {
+    "authority": "IFRC",
+    "document_title": "Public awareness and public education for disaster risk reduction: Action-oriented key messages for households and schools (2nd edition), All-hazards household chapter",
+    "url": "https://www.ifrc.org/sites/default/files/PAPE-2.0-English.pdf",
+    "publication_date": "2018-05-19",
+    "retrieval_date": "2026-05-16",
+    "page_or_section": "All-hazards household → 'Assess individual capabilities and needs', 'Consider access and functional needs and create and prepare a support network'"
+  },
+  "applies_when": [
+    "Pre-disaster household planning",
+    "Household includes infant, elderly, person with disability, or anyone on regular medication",
+    "Household includes pets or service animals"
+  ],
+  "do_not_use_when": [
+    "Active disaster phase — supplies card and PFA card apply"
+  ],
+  "evidence_note": "IFRC consensus international guidance. 'Access and functional needs' is the modern international term replacing 'special needs' — covers mobility, communication, medical-dependence, supervisory needs. Pre-identifying neighbors who will help is the single most important step for elderly-alone and disability-alone households; the 2023 Türkiye earthquake exposed gaps here when buildings collapsed at 4am and pre-identified neighbors did not exist."
+}

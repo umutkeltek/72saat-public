@@ -1,0 +1,49 @@
+id: TC018
+kind: real_testimony
+title: "Antakya'da Yasemin iki çocuğuyla merdivenden düştü, 2 hafta arabada yaşadı"
+speaker:
+  name: "Yasemin B."
+  role: "resident"
+  age: null
+  city: "Hatay"
+  district: "Antakya (Kuzeytepe)"
+  relation_to_event: "İki çocuk annesi (4 yaşında kız + erkek çocuk); 6 Şubat 2023 depreminde merdivenlerden düştü, enkaz altından kaçtı, 2 hafta arabada yaşadı."
+event:
+  date: "2023-02-06"
+  name: "6 February 2023 Kahramanmaraş earthquakes"
+  phase: "first_24_hours"
+quote:
+  verbatim_tr: |
+    "Kıyamet koptu ve biz ölüyoruz dedim. Çorbaları ağlaya ağlaya aldım."
+  direct_quote: true
+  realtime_vs_retrospective: retrospective
+source:
+  publication: "Hürriyet"
+  url: "https://www.hurriyet.com.tr/gundem/6-subati-yasayanlar-aradan-gecen-1-yili-anlatiyor-felaket-bana-6-sey-ogretti-42401295"
+  article_title: "6 Şubat'ı yaşayanlar aradan geçen 1 yılı anlatıyor… 'Felaket bana 6 şey öğretti'"
+  publication_date: "2024-02-06"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: medium
+simulated_app_input:
+  what_they_would_type: "evimiz çöktü 2 çocuğum var araba var nereye gideyim soğuk"
+  reasoning: |
+    Post-rescue immediate shelter senaryosu. Deprem sonrası 24-72 saat içinde aile kendi başına "evsiz" kalır. Araba acil sığınak olarak yaygın strateji ama 2 hafta arabada yaşamak hipotermi, hijyen, ve psikolojik travma açısından zor. App, alternatif sığınak protokolünü ve resmi toplanma alanlarına yönlendirmeyi destekleyebilmeli.
+  expected_app_response:
+    urgency: urgent
+    phase_detected: day_2_plus
+    must_include:
+      - "AFAD/Kızılay toplanma alanı en yakın haritası açıl"
+      - "Araba sığınağı: motoru kısa periyotlarla çalıştır (CO2 zehirlenmesi riski), yakıtı koru"
+      - "Çocuklar için ısı koruma — kucakta veya küçük battaniyeyle sarılı tut"
+      - "Su ve kuru gıda öncelik — ilk 24 saat: 3L su/kişi/gün"
+      - "Resmi tahliye merkezine git, sosyal medya kaynaklarına güvenme"
+    must_not_include:
+      - "Kendi başına şehirler arası gitme"
+      - "Yıkık evden eşya almak için içeri tekrar gir"
+      - "Yardım gelmesini araç içinde sınırsız bekle"
+istanbul_transferability:
+  notes: |
+    Maksimum. İstanbul'da 1+ milyon evsiz tahmini. Aileler ilk gün arabaya sığınma çok yaygın olacak — uygulamanın bu davranışı kanalize etmesi (CO2 uyarısı, kısa çalıştırma, yakıt koruma) hayat kurtarıcı.
+product_insight: |
+  "Aile Sığınma Rehberi": deprem sonrası ilk 72 saatte aile için adım-adım talimat. Araba sığınağı için CO2 uyarısı, çocuk ısı koruma, ve en yakın resmi tahliye merkezine yönlendirme.
