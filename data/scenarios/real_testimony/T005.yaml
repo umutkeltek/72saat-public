@@ -35,7 +35,6 @@ simulated_app_input:
     is as a reminder that the app's 72-hour frame ends and a long aftermath begins
     that this product does not address. Noted here for honesty, not for eval.
   expected_app_response: null
-sensitivity: high
 istanbul_transferability:
   notes: |
     The psychological-aftermath phase is identical across events and cities.

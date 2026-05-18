@@ -36,6 +36,7 @@ byte-reproducible.
 | Training pipeline | [`docs/TRAINING.md`](./TRAINING.md) |
 | Evaluation (3 methods) | [`docs/EVALUATION.md`](./EVALUATION.md) |
 | Knowledge base + taxonomy | [`docs/DATA_AND_KNOWLEDGE.md`](./DATA_AND_KNOWLEDGE.md) |
+| Public data reproducibility | [`docs/DATA_REPRODUCIBILITY.md`](./DATA_REPRODUCIBILITY.md) |
 | Testimony archive (191 accounts) | [`docs/TESTIMONY_ARCHIVE.md`](./TESTIMONY_ARCHIVE.md) |
 | Companion website | [`docs/WEBSITE.md`](./WEBSITE.md) |
 | Reproducibility | [`docs/REPRODUCIBILITY.md`](./REPRODUCIBILITY.md) |
@@ -44,14 +45,12 @@ byte-reproducible.
 | Citation registry | [`docs/SOURCES.md`](./SOURCES.md) |
 | HPO sweep results | [`docs/audits/HPO_SWEEP_RESULTS.md`](./audits/HPO_SWEEP_RESULTS.md) |
 | SFT corpus audit | [`docs/audits/D50V7_DATASET_AUDIT.md`](./audits/D50V7_DATASET_AUDIT.md) |
-| Outside review (hyperparams) | [`docs/audits/HYPERPARAM_REVIEW.md`](./audits/HYPERPARAM_REVIEW.md) |
-| Outside review (taxonomy) | [`docs/audits/TAXONOMY_REVIEW.md`](./audits/TAXONOMY_REVIEW.md) |
 | T021 pivot handoff (historical) | [`docs/archive/T021_PIVOT_HANDOFF_20260516.md`](./archive/T021_PIVOT_HANDOFF_20260516.md) |
 
 | External | Link |
 |---|---|
 | Live demo | <https://72saat.pages.dev> |
-| Fine-tuned model on Kaggle | `umutkeltek/gemma4-e4b-72saat-d50v8a-safe` |
+| Fine-tuned model on Kaggle | `umutkeltek/72saat-d50v8a-safe` |
 | Reproducing notebook on Kaggle | `umutkeltek/72saat-kernel-demo` |
 
 ---
@@ -85,7 +84,7 @@ byte-reproducible.
 - `training/train_one.sh` — single-config end-to-end pipeline
 - `data/datasets/sft/` — 942-row SFT corpus (350 state + 216 testimony +
   350 tools + 26 boundaries). `cards.jsonl` (242 rows) is deliberately
-  excluded from training — the architectural fix the T021 audit demanded.
+  excluded from training — the architectural fix the T021 audit pointed to.
 
 ### Layer 3 — Deterministic safety kernel
 
@@ -157,6 +156,15 @@ make test
 
 Expected: **119 passed**.
 
+### Validating the public data DB
+
+```bash
+make data
+```
+
+Expected: `1539 validated, 0 failed`. This covers the 191 testimony files,
+39 district priors, guidance cards, and SFT provenance inventory.
+
 ### Booting the orchestrator end-to-end
 
 ```bash
@@ -172,5 +180,5 @@ for the exact curl + jq pipeline).
 ### Reproducing on Kaggle (no local setup)
 
 Open `notebooks/72saat-kernel-demo.ipynb` and Save & Run All. The notebook
-loads `google/gemma-4` + `umutkeltek/gemma4-e4b-72saat-d50v8a-safe` from
+loads `google/gemma-4` + `umutkeltek/72saat-d50v8a-safe` from
 Kaggle Models and walks T021 in-notebook.

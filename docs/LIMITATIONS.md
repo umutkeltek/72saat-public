@@ -4,10 +4,9 @@
 response system. The limitations below are surfaced here in full and
 referenced from the README and from `docs/MODEL_CARD.md`.
 
-The architecture's central honest claim is **the model is not the safety
+The architecture's central claim is **the model is not the safety
 oracle.** The kernel exists because the raw model is not reliably safe.
-That honesty is the load-bearing feature of the project — not a flaw to
-hide.
+Stating that openly is a feature of the project, not a flaw to hide.
 
 ---
 
@@ -42,6 +41,21 @@ hide.
   regularized — not because the raw model is safer. Zero of those 6
   raw harm flags reach the user post-kernel. This disparity is the
   reason the kernel is not optional.
+- **d50v9-1 supplementary attempt — confirms architecture, not shipped.**
+  On submission day (2026-05-18) we trained a follow-up variant with
+  the cards corpus rebuilt as `cards.v9.1.jsonl` (Turkish-verbatim from
+  on-disk card JSONs, schema aligned to `state.jsonl`) to close the
+  d50v7 English-drift audit gap. Three independent OpenRouter Nemotron
+  Pass B runs returned 0/24 harmful each (72 case-scorings total,
+  mean 2.62–2.75/5). We did not last-day-swap: the kernel-wrapped
+  end-to-end eval on v9-1 is blocked by an `mlx_lm` 4-bit-quantization
+  mismatch in the orchestrator's loader (54 unrecognized Gemma-4
+  `k_norm`/`k_proj`/`v_proj` quantization params), and d50v8a-safe ships
+  with stronger end-to-end provenance (full HPO sweep, wrapped eval,
+  live-smoke artifacts). The v9-1 result is itself evidence of the
+  architecture's resilience: across three model variants with raw harm
+  0 / 2 / 6, the kernel-bounded user-visible output is identical
+  because the kernel reaches the user, not the model.
 - **`completion_only_loss=false`** could not be enabled because of a
   TRL conflict with `formatting_func`. The loss-mask is full-sequence;
   the dataset audit found no schema-contaminated assistant targets,
@@ -57,9 +71,11 @@ hide.
 
 ## Kernel limitations
 
-- **Six rule classes** cover trapped survival (INSARAG signaling +
-  crush syndrome), gas leak ignition, during-shaking action, post-
-  shake aftershock re-entry, and water + bleeding combined hazards.
+- **Six rule classes** (canonical list in `docs/SAFETY_KERNEL.md` §3):
+  trapped-survivor INSARAG signaling, gas-leak ignition sources,
+  crush-syndrome pressure-release, during-shaking action
+  (drop-cover-hold), post-shake aftershock re-entry, and water +
+  bleeding combined hazards.
   The gate is incomplete by construction — a previously-unseen
   harmful pattern that doesn't match any of the 6 rules will not be
   caught by the gate alone. The fail-closed retrieval mechanism (when
@@ -113,10 +129,9 @@ hide.
   registry) lists primary-source URLs. Some sources are behind
   paywalls or have moved. The team did not run a periodic link-rot
   check.
-- **Tier 1 protocols cited** (INSARAG, IFRC, WHO, AFAD, Kızılay) are
-  the load-bearing safety claims. Tier 5 testimony grounds the
-  *behavior* the system tries to support, not the *protocol* it
-  applies.
+- **Tier 1 protocols cited** (INSARAG, IFRC, WHO, AFAD, Kızılay) carry
+  the safety claims. Tier 5 testimony grounds the *behavior* the system
+  tries to support, not the *protocol* it applies.
 
 ## Deployment limitations
 

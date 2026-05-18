@@ -9,7 +9,7 @@
  */
 
 import { readFileSync, readdirSync, statSync } from 'node:fs';
-import { join, relative, resolve, extname } from 'node:path';
+import { basename, join, relative, resolve, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { dirname } from 'node:path';
 import YAML from 'js-yaml';
@@ -33,6 +33,19 @@ type Summary = {
   validated: number;
   failed: number;
   errors: Array<{ file: string; message: string }>;
+};
+
+type RealTestimony = {
+  id?: unknown;
+  kind?: unknown;
+  quote?: { direct_quote?: unknown; realtime_vs_retrospective?: unknown };
+  source?: { url?: unknown; consent_basis?: unknown };
+  simulated_app_input?: { what_they_would_type?: unknown };
+};
+
+type SftRow = {
+  messages?: Array<{ role?: string; content?: string }>;
+  meta?: Record<string, unknown>;
 };
 
 function walk(dir: string, out: string[] = []): string[] {
@@ -117,6 +130,121 @@ function enforceProvenance(
   }
 }
 
+function fail(summary: Summary, path: string, message: string): void {
+  summary.failed += 1;
+  summary.errors.push({ file: relative(ROOT, path), message });
+}
+
+function expectEqual(summary: Summary, label: string, actual: number, expected: number): void {
+  if (actual !== expected) {
+    summary.failed += 1;
+    summary.errors.push({
+      file: label,
+      message: `Expected ${expected}, found ${actual}`,
+    });
+  }
+}
+
+function validateRealTestimony(
+  path: string,
+  data: unknown,
+  expectedId: string,
+  seenIds: Set<string>,
+  summary: Summary,
+): void {
+  summary.total += 1;
+  const t = data as RealTestimony | null;
+  if (!t || typeof t !== 'object') {
+    fail(summary, path, 'Not a mapping/object');
+    return;
+  }
+
+  let ok = true;
+  if (t.id !== expectedId) {
+    ok = false;
+    fail(summary, path, `id must match filename stem (${expectedId})`);
+  }
+  if (typeof t.id === 'string') {
+    if (seenIds.has(t.id)) {
+      ok = false;
+      fail(summary, path, `Duplicate testimony id: ${t.id}`);
+    }
+    seenIds.add(t.id);
+  }
+  if (t.kind !== 'real_testimony') {
+    ok = false;
+    fail(summary, path, 'kind must be real_testimony');
+  }
+  if (typeof t.source?.url !== 'string' || !/^https?:\/\//.test(t.source.url)) {
+    ok = false;
+    fail(summary, path, 'source.url must be an http(s) URL');
+  }
+  if (
+    typeof t.source?.consent_basis !== 'string' ||
+    ![
+      'published_journalism',
+      'named_public_interview',
+      'documentary_released',
+      'academic_publication_with_ethics_review',
+    ].includes(t.source.consent_basis)
+  ) {
+    ok = false;
+    fail(summary, path, 'source.consent_basis is missing or unsupported');
+  }
+  if (typeof t.quote?.direct_quote !== 'boolean') {
+    ok = false;
+    fail(summary, path, 'quote.direct_quote must be boolean');
+  }
+  if (typeof t.quote?.realtime_vs_retrospective !== 'string') {
+    ok = false;
+    fail(summary, path, 'quote.realtime_vs_retrospective is required');
+  }
+  if (t.simulated_app_input && typeof t.simulated_app_input.what_they_would_type !== 'string') {
+    ok = false;
+    fail(summary, path, 'simulated_app_input.what_they_would_type must be a string when present');
+  }
+
+  if (ok) summary.validated += 1;
+}
+
+function validateSftJsonl(path: string, expectedRows: number, summary: Summary): SftRow[] {
+  const rows: SftRow[] = [];
+  if (!safeExists(path)) {
+    fail(summary, path, 'Missing JSONL file');
+    return rows;
+  }
+
+  const lines = readFileSync(path, 'utf-8').split(/\r?\n/).filter((line) => line.trim());
+  expectEqual(summary, path, lines.length, expectedRows);
+
+  lines.forEach((line, index) => {
+    summary.total += 1;
+    let row: SftRow;
+    try {
+      row = JSON.parse(line) as SftRow;
+    } catch (err) {
+      fail(summary, path, `line ${index + 1}: invalid JSON (${err instanceof Error ? err.message : err})`);
+      return;
+    }
+    rows.push(row);
+    const messages = row.messages || [];
+    const ok =
+      Array.isArray(messages) &&
+      messages.length >= 2 &&
+      messages.every((m) => typeof m.role === 'string' && typeof m.content === 'string') &&
+      row.meta &&
+      typeof row.meta.task_family === 'string' &&
+      typeof row.meta.source_case_id === 'string';
+    if (!ok) {
+      fail(summary, path, `line ${index + 1}: missing messages/meta task fields`);
+      return;
+    }
+    summary.validated += 1;
+  });
+
+  return rows;
+}
+
 function printSummary(label: string, summary: Summary): void {
   // eslint-disable-next-line no-console
   console.log(
@@ -197,6 +325,77 @@ function main(): number {
       check(EvalCase, data, f, summary);
     }
   }
+
+  // --- Real testimony archive ---
+  //
+  // This is intentionally separate from EvalCase validation: the testimony
+  // archive is a richer public research artifact, not an app-input fixture.
+  // The checks below make the public DB auditable with one command.
+  const realTestimonyDir = resolve(scenariosDir, 'real_testimony');
+  const handCurated = walk(realTestimonyDir).filter((f) =>
+    /^T\d{3}\.yaml$/.test(basename(f)),
+  );
+  const crawledDir = resolve(realTestimonyDir, '_crawled');
+  const crawled = walk(crawledDir).filter((f) => f.endsWith('.yaml'));
+  expectEqual(summary, 'data/scenarios/real_testimony/T*.yaml', handCurated.length, 50);
+  expectEqual(summary, 'data/scenarios/real_testimony/_crawled/*.yaml', crawled.length, 141);
+
+  const manifestPathRt = join(realTestimonyDir, 'MANIFEST.yaml');
+  if (safeExists(manifestPathRt)) {
+    const manifest = parseFile(manifestPathRt) as Record<string, unknown>;
+    if (manifest.total_testimonies !== handCurated.length + crawled.length) {
+      fail(
+        summary,
+        manifestPathRt,
+        `total_testimonies must equal public archive count (${handCurated.length + crawled.length})`,
+      );
+    }
+    if (manifest.hand_curated_testimonies !== handCurated.length) {
+      fail(summary, manifestPathRt, `hand_curated_testimonies must equal ${handCurated.length}`);
+    }
+    if (manifest.crawled_testimonies !== crawled.length) {
+      fail(summary, manifestPathRt, `crawled_testimonies must equal ${crawled.length}`);
+    }
+  }
+
+  const testimonyIds = new Set<string>();
+  const testimonySourceUrls = new Set<string>();
+  for (const f of [...handCurated, ...crawled]) {
+    const data = parseFile(f);
+    const sourceUrl = (data as RealTestimony)?.source?.url;
+    if (typeof sourceUrl === 'string') testimonySourceUrls.add(sourceUrl);
+    validateRealTestimony(f, data, basename(f, '.yaml'), testimonyIds, summary);
+  }
+
+  // --- SFT corpus inventory ---
+  const sftDir = resolve(DATA_DIR, 'datasets', 'sft');
+  validateSftJsonl(join(sftDir, 'state.jsonl'), 350, summary);
+  validateSftJsonl(join(sftDir, 'tools.jsonl'), 350, summary);
+  validateSftJsonl(join(sftDir, 'boundaries-v2-reference.jsonl'), 26, summary);
+  const testimonySftRows = validateSftJsonl(
+    join(sftDir, '_d50v8_staging', 'state_testimony_d50v8_new.jsonl'),
+    216,
+    summary,
+  );
+  const uniqueTestimonyUrls = new Set<string>();
+  testimonySftRows.forEach((row, index) => {
+    const sourceUrl = row.meta?.source_url;
+    if (typeof sourceUrl !== 'string' || !testimonySourceUrls.has(sourceUrl)) {
+      fail(
+        summary,
+        join(sftDir, '_d50v8_staging', 'state_testimony_d50v8_new.jsonl'),
+        `line ${index + 1}: source_url must match a public testimony source URL`,
+      );
+      return;
+    }
+    uniqueTestimonyUrls.add(sourceUrl);
+  });
+  expectEqual(
+    summary,
+    'data/datasets/sft/_d50v8_staging/state_testimony_d50v8_new.jsonl unique source_url',
+    uniqueTestimonyUrls.size,
+    72,
+  );
 
   printSummary('validate:data', summary);
   return summary.failed === 0 ? 0 : 1;

@@ -1,11 +1,16 @@
 # 72Saat — Real Testimony Archive Manifest
 #
-# Index of all testimonies. Each entry here is a pointer to a TXXX.yaml file.
+# Index of the public testimony archive. The detailed `sources_processed`
+# list below covers the original 50 hand-curated TXXX.yaml entries; the
+# crawled subset is indexed by the files under `_crawled/`, where each
+# filename stem is the canonical testimony id.
 
 version: "1.0.0"
 updated: "2026-04-22"
-total_testimonies: 50
-target_total: 50  # hit target
+total_testimonies: 191
+hand_curated_testimonies: 50
+crawled_testimonies: 141
+target_total: 50  # original hand-curated target; later expanded by crawled archive
 
 coverage_summary:
   events:

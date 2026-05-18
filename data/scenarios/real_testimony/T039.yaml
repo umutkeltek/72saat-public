@@ -37,7 +37,6 @@ simulated_app_input:
     received, noticed, effective. The Coordinator module should close
     that feedback loop.
   expected_app_response: null
-sensitivity: low
 istanbul_transferability:
   notes: |
     Universal. Responder morale and feedback loops matter in every event.

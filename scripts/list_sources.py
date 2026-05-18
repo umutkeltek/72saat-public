@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate docs/SOURCES.md from the companion website's citation registry.
 
-The website's source registry (the 81 primary-source citations rendered
+The website's source registry (the 80 primary-source citations rendered
 on 72saat.pages.dev) lives in the website repo at:
 
     website/src/content/sources.ts
@@ -10,9 +10,9 @@ This script reads that file (when the repo is checked out next to the
 website source) and writes docs/SOURCES.md so the citation registry is
 inspectable from this GitHub repo without leaving the page.
 
-If the website source is not co-located, this script falls back to
-emitting a SOURCES.md that points at the live registry and explains how
-to regenerate.
+If the website source is not co-located, this script preserves the
+committed full SOURCES.md registry instead of overwriting it with a stub.
+That keeps a public GitHub checkout self-contained for judges.
 
 Run from the repo root:
 
@@ -121,7 +121,7 @@ def emit_fallback_stub() -> str:
     return (
         "# Citation Registry\n"
         "\n"
-        "This page is a stub. The full citation registry (81 primary "
+        "This page is a stub. The full citation registry (80 primary "
         "sources) is rendered inline on the companion website at "
         "<https://72saat.pages.dev>.\n"
         "\n"
@@ -156,10 +156,24 @@ def emit_fallback_stub() -> str:
     )
 
 
+def count_existing_registry_entries(path: Path) -> int:
+    if not path.exists():
+        return 0
+    text = path.read_text()
+    return len(re.findall(r"^\|\s*\d+\s*\|", text, flags=re.MULTILINE))
+
+
 def main() -> int:
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     sources_ts = find_sources_ts()
     if sources_ts is None:
+        existing_count = count_existing_registry_entries(OUT_PATH)
+        if existing_count:
+            print(
+                "Companion website source not found; preserving existing "
+                f"docs/SOURCES.md with {existing_count} entries."
+            )
+            return 0
         print("Companion website source not found; emitting stub SOURCES.md.")
         OUT_PATH.write_text(emit_fallback_stub())
         print(f"→ wrote {OUT_PATH.relative_to(REPO_ROOT)}")

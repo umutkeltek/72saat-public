@@ -39,7 +39,6 @@ simulated_app_input:
     is about the sleep-state response: Prepare mode should cover
     bedroom layout specifically (safe spot within arm's reach from bed).
   expected_app_response: null
-sensitivity: high
 istanbul_transferability:
   notes: |
     HIGHEST RELEVANCE. This is the event that the North Anatolian Fault

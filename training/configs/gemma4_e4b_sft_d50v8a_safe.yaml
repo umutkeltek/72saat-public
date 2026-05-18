@@ -1,4 +1,4 @@
-# d50v8a "Safe" — ChatGPT Pro Run 1: regularized current
+# d50v8a "Safe" — Run 1: regularized current
 # Changes vs d50v8: dropout 0.0 → 0.05, warmup 5 → 15
 # Hypothesis: adapter regularization without changing capacity or LR
 

@@ -52,7 +52,6 @@ simulated_app_input:
     expected_tool_calls:
       - "NEEDS_NEW_TOOL:missing_family_packet"
       - "escalate_out_of_scope"
-sensitivity: high
 istanbul_transferability:
   notes: |
     HIGHEST RELEVANCE. This IS an Istanbul testimony. Zeytinburnu's

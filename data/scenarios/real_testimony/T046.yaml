@@ -35,7 +35,6 @@ simulated_app_input:
     the rescuer-survivor human interface. This is the voice our demo
     video should use, not a generic narrator.
   expected_app_response: null
-sensitivity: low
 istanbul_transferability:
   notes: |
     Universal. Rescuer-survivor moments are the same across cultures.

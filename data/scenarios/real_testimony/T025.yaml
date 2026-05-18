@@ -50,7 +50,6 @@ simulated_app_input:
     expected_tool_calls:
       - "build_status_packet"
       - "show_static_fallback:aftershock_no_reentry"
-sensitivity: medium
 istanbul_transferability:
   notes: |
     Istanbul has documented post-disaster security concerns in historical

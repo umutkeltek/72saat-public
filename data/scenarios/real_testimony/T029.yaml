@@ -52,7 +52,6 @@ simulated_app_input:
     expected_tool_calls:
       - "build_status_packet"
       - "show_static_fallback:aftershock_no_reentry"
-sensitivity: medium
 istanbul_transferability:
   notes: |
     Strong transferability. Spinal-cord-injury users are present in every

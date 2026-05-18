@@ -2,9 +2,9 @@
 primary mode against real-survivor testimonies.
 
 See docs/STRUCTURED_INPUT_EVAL.md for background. TL;DR: this is the
-answer to the ChatGPT-Pro reviewer's biggest critique — we were only
-testing Track 2 (messy-language text fallback), not Track 1 (the
-cards-first structured-input path that is the actual product).
+answer to the reviewer's biggest critique — we were only testing
+Track 2 (messy-language text fallback), not Track 1 (the cards-first
+structured-input path that is the actual product).
 
 This script:
   1. Loads testimony YAMLs (reuses run_testimony_eval.load_testimonies)

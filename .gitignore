@@ -20,6 +20,7 @@ __pycache__/
 # Generated
 packages/contracts/generated/
 services/orchestrator/src/orchestrator/schemas.py.bak
+docs/media/website-screenshots/*.png
 
 # Models
 models/adapters/*.safetensors

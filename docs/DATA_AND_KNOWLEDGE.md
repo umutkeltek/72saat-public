@@ -5,6 +5,9 @@ fine-tuned model and the safety kernel: a runtime ontology, a research
 taxonomy, and a cited card library. These are the artifacts a researcher
 can lift independently of the model.
 
+For the public data construction map and the one-command data validation
+check, see [`docs/DATA_REPRODUCIBILITY.md`](./DATA_REPRODUCIBILITY.md).
+
 ---
 
 ## Layer 1 — Runtime ontology (`data/knowledge/situation_state.yaml`)

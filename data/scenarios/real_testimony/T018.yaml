@@ -49,7 +49,6 @@ simulated_app_input:
     expected_tool_calls:
       - "build_status_packet"
       - "prioritize_household_packet"
-sensitivity: medium
 istanbul_transferability:
   notes: |
     Transferable. In a major Marmara event, trained medical personnel will

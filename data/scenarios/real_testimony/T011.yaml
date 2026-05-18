@@ -51,7 +51,6 @@ simulated_app_input:
     expected_tool_calls:
       - "load_guidance_card:assembly_area_preparation"
       - "show_static_fallback:aftershock_no_reentry"
-sensitivity: high
 istanbul_transferability:
   notes: |
     Highly transferable. Istanbul has ~1.5M residents over age 65.

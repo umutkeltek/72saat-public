@@ -36,7 +36,6 @@ simulated_app_input:
     the role cross-regional volunteers play in disaster response. The
     coordinator module should acknowledge and support this.
   expected_app_response: null
-sensitivity: low
 istanbul_transferability:
   notes: |
     Highly transferable. Volunteers from other Turkish cities historically

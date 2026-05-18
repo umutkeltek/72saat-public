@@ -71,22 +71,21 @@ Required (extending `state.jsonl` meta):
   // Provenance — applies to all task families. Used for post-hoc quality
   // analysis, A/B comparison across model sources, and honest disclosure
   // in the Kaggle writeup.
-  authored_by: "human" | "human_edited_chatgpt_pro" | "human_edited_gemini_pro" | "human_edited_claude_opus" | "chatgpt_pro" | "gemini_pro" | "claude_opus" | "synthetic_blueprint",
+  authored_by: "human" | "human_edited_synthetic" | "synthetic" | "synthetic_blueprint",
   authored_at: string,                      // ISO-8601
   prompt_version: string,                   // identifier for the authoring prompt iteration
 }
 ```
 
-## Multi-source authoring strategy
+## Authoring provenance
 
-Different models have different blind spots. ChatGPT Pro tends toward over-elaboration and dry snark; Gemini Pro is often crisper on Turkish bureaucratic language; Claude tends to over-hedge. Mixing them produces a more robust dataset than any single source — but only if we can SEE which source produced what, so we can detect when one model's failure mode is contaminating the SFT signal.
-
-**Plan for ongoing batches:**
-- Same prompt to multiple models in parallel where feasible; A/B compare quality per (boundary × persona) cell.
-- Bulk-volume pass split by language/domain: e.g., Gemini for Turkish-primary personas (A02, A05, A07, A08, A09, A15, A19, A20, A21), ChatGPT Pro for non-Turkish-primary (A01, A04, A11, A18, A22), human-edits-pass for the review-flagged categories (B02, B04).
-- Held-out eval cases must come from a different source than training cases for at least 30% of them — otherwise we're testing the model on its training distribution.
-
-The Kaggle writeup will report source breakdown as a transparency artifact, not as a weakness.
+Each row's `authored_by` field records whether the example was
+human-authored, synthetic, or a human edit of a synthetic seed.
+Provenance is tracked per row so post-hoc quality analysis can detect
+when one authoring path's failure modes contaminate the SFT signal.
+Held-out eval cases come from a different source pool than training
+cases for at least 30% of them — otherwise we'd be testing the model
+on its training distribution.
 
 `PersonaFamily` enum (10 categories, derived from the 22 archetypes):
 
@@ -145,7 +144,7 @@ Target on d50-v2: **≥ 0.95**. Baseline (current d50 on rewritten eval cases): 
 
 1. Hand-write 6 reference examples (3 boundaries × 2 = trigger + counterfactual partner). Done in `boundaries-v2-reference.jsonl`.
 2. Validate against extended validator. Iterate format until clean.
-3. Send focused prompt to ChatGPT Pro to author 4-6 examples per remaining (boundary × dominant-persona-family) cell, using the reference examples as concrete shape anchors.
+3. Use the reference examples as concrete shape anchors to author 4-6 examples per remaining (boundary × dominant-persona-family) cell.
 4. Validate batch, integrate into `boundaries-v2.jsonl`.
 5. Author held-out 50-case eval (separate prompt, fresh adversarial cases).
 6. Retrain d50 → d50-v2.

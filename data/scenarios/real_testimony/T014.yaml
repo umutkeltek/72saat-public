@@ -50,7 +50,6 @@ simulated_app_input:
     expected_tool_calls:
       - "build_status_packet"
       - "NEEDS_NEW_TOOL:trapped_family_card"
-sensitivity: high
 istanbul_transferability:
   notes: |
     Directly transferable. Multi-child households are common in Istanbul.

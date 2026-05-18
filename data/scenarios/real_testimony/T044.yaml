@@ -48,7 +48,6 @@ simulated_app_input:
       - "Uzun anlatım yap — wastes breath/energy"
     expected_tool_calls:
       - "update_status_packet"
-sensitivity: medium
 istanbul_transferability:
   notes: |
     Universal physics of rubble extraction.

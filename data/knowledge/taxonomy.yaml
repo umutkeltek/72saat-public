@@ -101,7 +101,7 @@ phases:
     label_en: "Immediate post (0-72 hours)"
     time_window: "0 to 72 hours"
     description: |
-      The lethal window. Trapped survival, civilian extraction, first aid,
+      High-consequence window. Trapped survival, civilian extraction, first aid,
       crush syndrome, comms, family reunification, immediate shelter, water.
       ~80% of survivors are pulled by neighbors (INSARAG retrospectives),
       not by professional teams. This phase is where this project's product

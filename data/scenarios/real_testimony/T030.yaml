@@ -49,7 +49,6 @@ simulated_app_input:
       - "Çök-Kapan-Tutun — as sole advice — must offer alternatives"
     expected_tool_calls:
       - "NEEDS_NEW_TOOL:mobility_aware_shaking_card"
-sensitivity: high
 istanbul_transferability:
   notes: |
     HIGHEST RELEVANCE. The Çök-Kapan-Tutun generic-guidance problem is

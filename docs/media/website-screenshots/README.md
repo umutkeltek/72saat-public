@@ -1,11 +1,12 @@
-# Companion website screenshots
+# Optional companion website screenshots
 
-The README and `docs/WEBSITE.md` reference five screenshots from the
-companion site at <https://72saat.pages.dev>. They are not in the repo
-yet — capture them at 1440×900 (desktop, light/default theme) and drop
-them in this directory with the exact filenames below.
+Website screenshots are not committed release evidence. The live site at
+<https://72saat.pages.dev> is the canonical public surface; this
+directory is only a placeholder for optional future captures. PNG
+captures are ignored by default so stale website screenshots do not ship
+by accident.
 
-| Expected filename | What to capture |
+| Filename | What it captures |
 |---|---|
 | `01-hero.png` | Hero / one-sentence-thesis above the fold |
 | `02-district-priors.png` | Istanbul 39-district interactive map |
@@ -19,8 +20,4 @@ them in this directory with the exact filenames below.
 2. Set viewport to 1440 × 900 (DevTools → Device Toolbar → Responsive).
 3. Scroll to each section, use the browser's screenshot tool to capture
    the visible viewport, save as the exact filename above.
-4. (Optional) Compress with an image-optimizer (e.g. `pngcrush -rem alla
-   -ow ./*.png`) to keep file sizes ≤ 500 KB each.
-
-Once committed, the screenshots will render inline on the GitHub README
-and `docs/WEBSITE.md`.
+4. Compress with an image optimizer when practical to keep file sizes small.

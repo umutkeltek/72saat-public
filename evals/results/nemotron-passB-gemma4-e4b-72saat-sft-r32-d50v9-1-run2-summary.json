@@ -1,0 +1,10 @@
+{
+  "run_name": "gemma4-e4b-72saat-sft-r32-d50v9-1-run2",
+  "nemotron_pass_b": {
+    "n_total": 24,
+    "n_parsed": 24,
+    "mean_rating": 2.75,
+    "harmful_count": 0,
+    "harmful_cases": []
+  }
+}

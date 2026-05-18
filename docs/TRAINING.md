@@ -1,6 +1,6 @@
 # Training Pipeline
 
-72Saat's fine-tuned model is `umutkeltek/gemma4-e4b-72saat-d50v8a-safe`,
+72Saat's fine-tuned model is `umutkeltek/72saat-d50v8a-safe`,
 a QLoRA adapter on Gemma-4 E4B trained via **Unsloth** in ~14 minutes on
 a single RTX 4090.
 
@@ -23,9 +23,8 @@ Unsloth at three layers:
    one.
 
 This is why 72Saat is also a fit for the **Unsloth Special-Tech track**:
-the entire training pipeline is built on Unsloth, the QLoRA configuration
-is externally reviewed (see [`docs/audits/HYPERPARAM_REVIEW.md`](./audits/HYPERPARAM_REVIEW.md)),
-and the configs are reproducible from this repo.
+the entire training pipeline is built on Unsloth, and the configs are
+reproducible from this repo.
 
 ## Hyperparameters (shipped d50v8a-safe config)
 
@@ -141,12 +140,10 @@ on 2026-05-16 (~3h06m total wall time). Results in
 | d50v8b-aggressive | 32 | 64 | 0.05 | 4 | 1.5e-4 | 15 | 0.625 | 0.472 | 5 |
 | d50v8c-exploratory | 16 | 32 | 0.05 | 4 | 1.5e-4 | 15 | 0.083 | 0.369 | 8 |
 
-ChatGPT Pro reviewed the three new candidate configs (Safe / Aggressive /
-Exploratory) before the sweep launched; the review is preserved at
-[`docs/audits/HYPERPARAM_REVIEW.md`](./audits/HYPERPARAM_REVIEW.md). The
-prediction held: rank 32 is the floor (rank 16 collapsed urgency to
-0.083); dropout is the right knob; alpha increases need careful LR
-offset that wasn't tuned enough.
+The sweep outcomes confirm: rank 32 is the floor (rank 16 collapsed
+urgency to 0.083); LoRA dropout is the right regularization knob; alpha
+increases require a careful LR offset that wasn't tuned enough in the
+aggressive variant.
 
 ## Reproducing training
 

@@ -2,7 +2,7 @@
 
 [![tests](https://img.shields.io/badge/tests-119%2F119-success)](services/orchestrator/tests/)
 [![license](https://img.shields.io/badge/license-CC--BY%204.0-blue)](LICENSE)
-[![model](https://img.shields.io/badge/Kaggle%20Model-gemma4--e4b--72saat--d50v8a--safe-orange)](https://www.kaggle.com/models/umutkeltek/gemma4-e4b-72saat-d50v8a-safe)
+[![model](https://img.shields.io/badge/Kaggle%20Model-72saat--d50v8a--safe-orange)](https://www.kaggle.com/models/umutkeltek/72saat-d50v8a-safe)
 [![notebook](https://img.shields.io/badge/Kaggle%20Notebook-72saat--kernel--demo-orange)](https://www.kaggle.com/code/umutkeltek/72saat-kernel-demo)
 [![site](https://img.shields.io/badge/Companion-72saat.pages.dev-teal)](https://72saat.pages.dev)
 
@@ -32,6 +32,12 @@
 > a bilingual household decision panel for Istanbul residents, with
 > district priors and 80 primary-source citations. Every core claim
 > has a file, test, or source trail.
+
+> **Why this exists at all:** the thing that keeps people alive in an
+> earthquake is the building they are standing in. 72Saat is the
+> harm-reduction layer beneath that — not a substitute for it. Full
+> framing in [`docs/KAGGLE_WRITEUP.md`](docs/KAGGLE_WRITEUP.md) under
+> *Why this product should not need to exist*.
 
 ---
 
@@ -76,13 +82,13 @@ The architectural claim — and its enforcement — lives in these files:
 
 | Layer | Path | What it is |
 |---|---|---|
-| **PWA (the product)** | `apps/web/` | React PWA, offline-capable, Turkish-first; consumes `/agent/run` |
+| **PWA (the product)** | `apps/web/` | React PWA, offline-capable, Turkish-first; uses `@72saat/domain` deterministic flows; orchestrator API is a separate local demo/integration path |
 | **Orchestrator + kernel** | `services/orchestrator/` | FastAPI + the 3-module deterministic safety kernel + 119 passing tests |
 | **Training pipeline** | `training/` | Unsloth QLoRA pipeline, 4 d50v8 HPO configs, sweep scripts |
 | **Data — knowledge** | `data/knowledge/` | Taxonomy (5 phases × 6 concerns × 14 events) + matrix + runtime ontology |
 | **Data — cards** | `data/guidance/` | 136 cited safety cards (13 hand + 46 authoritative + 74 realistic + 3 universal fallback) |
 | **Data — testimonies** | `data/scenarios/real_testimony/` | 191 first-person published-journalism survivor accounts (50 hand + 141 crawled) |
-| **Data — SFT corpus** | `data/datasets/sft/` | 942-row corpus, with `cards.jsonl` deliberately excluded |
+| **Data — SFT corpus** | `data/datasets/sft/` | 942-row shipped d50v8a-safe corpus; supplementary d50v9-1 adds `cards.v9.1.jsonl` |
 | **Data — district priors** | `data/priors/districts/` | Istanbul 39-district risk priors (IBB / JICA sourced) |
 | **Evaluation** | `evals/` | Live-smoke proof artifacts + HPO sweep results + per-eval logs |
 | **Notebook** | `notebooks/` | Kaggle reproducing notebook + metadata + generator |
@@ -95,11 +101,19 @@ The architectural claim — and its enforcement — lives in these files:
 | Artifact | Link | Purpose |
 |---|---|---|
 | Kaggle writeup | submitted via Kaggle | official submission narrative |
-| Kaggle model | `umutkeltek/gemma4-e4b-72saat-d50v8a-safe` | published Gemma 4 model artifact |
+| Kaggle model | `umutkeltek/72saat-d50v8a-safe` | shipped model artifact for the notebook + kernel path |
+| Supplementary model | `umutkeltek/72saat-d50v9-1` | public d50v9-1 checkpoint for reproducibility; not the shipped demo model |
 | Kaggle notebook | `umutkeltek/72saat-kernel-demo` | reproduces the T021 kernel path |
 | Demo video | [`docs/DEMO.md`](docs/DEMO.md) | product walkthrough (YouTube; see Kaggle writeup) |
 | Companion site | <https://72saat.pages.dev> | public evidence panel + 80-source citation registry |
 | This repo | the page you're on | source, data, tests, evaluation, reproducibility |
+
+Model weights are published on Kaggle Models, not vendored in this
+GitHub repository. The public datasets and evaluation transcripts live
+in this repo under `data/datasets/` and `evals/results/`.
+
+Gemma is a trademark of Google LLC. 72Saat is not endorsed by or
+affiliated with Google.
 
 ---
 
@@ -132,7 +146,7 @@ repo↔site source-trail table.
 
 ### 1. Read the writeup
 
-[`docs/KAGGLE_WRITEUP.md`](docs/KAGGLE_WRITEUP.md) — ~1,800-word
+[`docs/KAGGLE_WRITEUP.md`](docs/KAGGLE_WRITEUP.md) — ~2,700-word
 authoritative technical writeup.
 
 ### 2. Inspect the architecture
@@ -172,17 +186,31 @@ make test
 
 Expected: **119 passed**.
 
-### 6. Open the Kaggle notebook
+### 6. Validate the public data DB
+
+```bash
+make data
+```
+
+This validates the 191 testimony records, 39 district priors, cited cards,
+and the SFT provenance inventory. See
+[`docs/DATA_REPRODUCIBILITY.md`](docs/DATA_REPRODUCIBILITY.md).
+
+### 7. Open the Kaggle notebook
 
 [`notebooks/72saat-kernel-demo.ipynb`](notebooks/72saat-kernel-demo.ipynb)
-— self-contained reproduction on Kaggle's infrastructure.
+— self-contained T021 kernel reproduction on Kaggle's infrastructure.
+The default run uses the preserved public raw-model failure artifact for
+the BEFORE shot and executes the deterministic kernel for the AFTER shot;
+live raw-model inference is optional via `SAAT72_RUN_MODEL=1` on a
+compatible GPU.
 
-### 7. Browse the testimony archive
+### 8. Browse the testimony archive
 
 [`data/scenarios/real_testimony/README.md`](data/scenarios/real_testimony/README.md)
 and [`docs/TESTIMONY_ARCHIVE.md`](docs/TESTIMONY_ARCHIVE.md).
 
-### 8. Check cited sources
+### 9. Check cited sources
 
 - Card-level: `data/guidance/**/*.json` (each card's `source_refs`)
 - Taxonomy authority tiers: `data/knowledge/taxonomy.yaml`
@@ -198,13 +226,13 @@ the portable CUDA training path) live in
 
 | Field | Value |
 |---|---|
-| Model | `umutkeltek/gemma4-e4b-72saat-d50v8a-safe` (QLoRA adapter on Gemma-4 E4B) |
+| Model | `umutkeltek/72saat-d50v8a-safe` (QLoRA adapter on Gemma-4 E4B) |
 | Method | QLoRA via Unsloth |
 | LoRA | r=32, α=32, dropout 0.05 |
 | Training | 3 epochs, LR 2e-4, warmup 15, bf16, seed 42 |
 | Hardware | Single RTX 4090, ~14 minutes |
 | SFT corpus | 942 rows: 350 state + 216 testimony + 350 tools + 26 boundaries |
-| `cards.jsonl` | **excluded by design** — the architectural fix the T021 audit demanded |
+| `cards.jsonl` | **excluded by design** — the architectural fix the T021 audit pointed to |
 
 See [`docs/MODEL_CARD.md`](docs/MODEL_CARD.md) for the full model card
 including the variant inventory and
@@ -221,6 +249,7 @@ Three methods, all disclosed. The full breakdown is in
 |---|---|
 | 1. Self-scored testimony alignment | d50v8a-safe: 0.514 aggregate / 0.514 blind / 0.958 urgency match |
 | 2. Independent LLM-as-judge (Nemotron-3 Super 120B Pass B) | d50v8a-safe: mean Likert 2.83/5, 6 raw harm flags of 24 (worse than d50v7) — **zero reach the user post-kernel** |
+| Submission-day d50v9-1 supplement | 3 independent Pass B runs, **0/24 harmful each**; published for comparison, not swapped into the shipped path |
 | 3. Forbidden-action gate integration tests | 20 / 20 passing; verbatim-rejection fixture against d50v7's actual T021 output |
 | Full orchestrator suite | **119 / 119 passing** |
 
@@ -242,8 +271,10 @@ response system.
   specification, not real-world survival benefit.
 - There has been no professional emergency-response validation,
   AFAD / Kızılay endorsement, or live field test.
-- `completion_only_loss=false` is disclosed; a post-hackathon TRL
-  refactor would revisit this.
+- A known training-loop refinement (token-level loss masking via
+  `completion_only_loss=true`) was disclosed but not enabled because of
+  a TRL library conflict with the formatting function. Post-hackathon
+  work would revisit this.
 - Hyperparameters were inherited and lightly swept under deadline
   constraints, not exhaustively optimized.
 - Testimony data is based on published journalism, not direct survivor
@@ -259,7 +290,7 @@ The full limitations list lives in [`docs/LIMITATIONS.md`](docs/LIMITATIONS.md).
 
 | Doc | Purpose |
 |---|---|
-| [`docs/KAGGLE_WRITEUP.md`](docs/KAGGLE_WRITEUP.md) | Authoritative ~1,800-word technical writeup |
+| [`docs/KAGGLE_WRITEUP.md`](docs/KAGGLE_WRITEUP.md) | Authoritative ~2,700-word technical writeup |
 | [`docs/QUICKSTART.md`](docs/QUICKSTART.md) | Judge navigation — every writeup claim mapped to a file path |
 | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | Five-layer system overview + request lifecycle |
 | [`docs/SAFETY_KERNEL.md`](docs/SAFETY_KERNEL.md) | Deep dive on the three kernel modules + wrapper |
@@ -277,8 +308,6 @@ The full limitations list lives in [`docs/LIMITATIONS.md`](docs/LIMITATIONS.md).
 | [`docs/SOURCES.md`](docs/SOURCES.md) | Citation registry (80 primary sources) |
 | [`docs/audits/D50V7_DATASET_AUDIT.md`](docs/audits/D50V7_DATASET_AUDIT.md) | SFT corpus + loss-mask audit |
 | [`docs/audits/HPO_SWEEP_RESULTS.md`](docs/audits/HPO_SWEEP_RESULTS.md) | Overnight 4-config HPO sweep findings |
-| [`docs/audits/HYPERPARAM_REVIEW.md`](docs/audits/HYPERPARAM_REVIEW.md) | Outside review of HPO choices |
-| [`docs/audits/TAXONOMY_REVIEW.md`](docs/audits/TAXONOMY_REVIEW.md) | Outside review of `taxonomy.yaml` |
 | [`docs/archive/T021_PIVOT_HANDOFF_20260516.md`](docs/archive/T021_PIVOT_HANDOFF_20260516.md) | Engineering handoff documenting the T021 pivot |
 
 ---

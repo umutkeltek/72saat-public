@@ -23,10 +23,10 @@ quote:
   direct_quote: false
   realtime_vs_retrospective: retrospective
 source:
-  publication: "Aggregate (multiple outlets reported the rescue; primary-source direct quote not yet located)"
-  url: "pending_primary_source_search"
-  article_title: null
-  publication_date: "2023-02"
+  publication: "HaberTürk / İHA"
+  url: "https://www.haberturk.com/video/haber/izle/9-aylik-hamile-kadin-70-saatin-ardindan-sag-kurtarildi/796667"
+  article_title: "9 aylık hamile kadın 70 saatin ardından sağ kurtarıldı"
+  publication_date: "2023-02-09"
   retrieval_date: "2026-04-22"
   consent_basis: published_journalism
 sensitivity: high
@@ -50,7 +50,6 @@ simulated_app_input:
       - "İtin — without medical monitoring, contraindicated"
     expected_tool_calls:
       - "NEEDS_NEW_TOOL:pregnant_late_trapped_card"
-sensitivity: high
 istanbul_transferability:
   notes: |
     Universal. Late-pregnancy trapped cases exist in any major event.

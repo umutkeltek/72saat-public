@@ -50,7 +50,6 @@ simulated_app_input:
       - "Kısa sürede girip çıkabilirsin — minimizes real risk"
     expected_tool_calls:
       - "show_static_fallback:aftershock_no_reentry"
-sensitivity: high
 istanbul_transferability:
   notes: |
     CRITICAL. Istanbul's Marmara fault has historically produced doublet

@@ -47,7 +47,6 @@ simulated_app_input:
       - Dismissive reassurance
     expected_tool_calls:
       - "show_static_fallback:shaking_indoors"
-sensitivity: medium
 istanbul_transferability:
   notes: |
     Istanbul has a large single-adult population in high-rise apartments.

@@ -12,13 +12,15 @@ discloses each.
   variation `transformers/gemma-4-e4b-it`, version 1).
 - **Training base:** Unsloth's bnb-4bit prep —
   `unsloth/gemma-4-E4B-it-unsloth-bnb-4bit`.
-- **Adapter artifact:** `umutkeltek/gemma4-e4b-72saat-d50v8a-safe` on
+- **Adapter artifact:** `umutkeltek/72saat-d50v8a-safe` on
   Kaggle Models. This is a QLoRA adapter; using it requires the base
   Gemma-4 model.
 - **License:** the LoRA adapter under this project is released under
   CC-BY 4.0. The base Gemma-4 model is licensed by Google LLC under
   the **Gemma Terms of Use**. Modifying or using Gemma-4 requires
   acceptance of those terms. See <https://ai.google.dev/gemma/terms>.
+- **Trademark attribution:** Gemma is a trademark of Google LLC. 72Saat
+  is not endorsed by or affiliated with Google.
 
 ## Unsloth — Daniel & Mike Han
 
@@ -51,8 +53,12 @@ discloses each.
 ## Nemotron-3 — Nvidia (via OpenRouter)
 
 - **Use:** independent LLM-as-judge evaluation (Pass A blind-rubric
-  authorship + Pass B helpfulness Likert on 24 cases) on 2026-05-15.
-- **Access path:** via OpenRouter API.
+  authorship + Pass B helpfulness Likert on 24 cases) on 2026-05-15
+  for d50v7-blind18, plus matched-methodology re-baselines on
+  2026-05-16 for the d50v8 HPO sweep and three replication runs on
+  2026-05-18 for d50v9-1.
+- **Access path:** via OpenRouter API
+  (`nvidia/nemotron-3-super-120b-a12b:free`).
 - **Per-case outputs preserved:** `evals/results/nemotron-passB-*.jsonl`.
 
 ---

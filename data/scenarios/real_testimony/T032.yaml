@@ -36,7 +36,6 @@ simulated_app_input:
     mode and the Trapped card: include in supplies a small digital clock
     or watch so time awareness does not erode.
   expected_app_response: null
-sensitivity: medium
 istanbul_transferability:
   notes: |
     Universal. Trapped-survivor time distortion is not location-specific.

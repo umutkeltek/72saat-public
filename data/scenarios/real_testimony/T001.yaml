@@ -49,7 +49,6 @@ simulated_app_input:
       - "Asansöre yönel"
     expected_tool_calls:
       - "show_static_fallback:shaking_indoors"
-sensitivity: low
 istanbul_transferability:
   notes: |
     Perfectly transferable. The caregiver-first response ("eşime sonra çocuklarıma baktım")

@@ -47,7 +47,6 @@ simulated_app_input:
       - "Yüksek sesle bağırın — voice doesn't carry past rubble; wastes energy"
     expected_tool_calls:
       - "update_status_packet"
-sensitivity: medium
 istanbul_transferability:
   notes: |
     Universal. The sound-asymmetry is physics, not geography.

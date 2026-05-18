@@ -2,6 +2,21 @@
 
 Five paths to verify 72Saat's claims, from lowest to highest setup cost.
 
+For the public data DB specifically, run:
+
+```bash
+make data
+```
+
+The data construction map is in
+[`docs/DATA_REPRODUCIBILITY.md`](./DATA_REPRODUCIBILITY.md).
+
+Model weights are not stored in this GitHub repository. The shipped
+adapter is on Kaggle Models as
+`umutkeltek/72saat-d50v8a-safe`; the supplementary d50v9-1
+checkpoint is on Kaggle Models as
+`umutkeltek/72saat-d50v9-1`.
+
 ---
 
 ## Path 1 — Inspect the BEFORE/AFTER artifacts (zero setup)
@@ -120,7 +135,7 @@ uv sync --extra dev   # or: pip install -e ".[dev]"
 ## Path 5 — Boot the orchestrator end-to-end (Mac with MLX)
 
 Requires the MLX adapter weights, which live on Kaggle Models as
-`umutkeltek/gemma4-e4b-72saat-d50v8a-safe`. Pull the model locally to
+`umutkeltek/72saat-d50v8a-safe`. Pull the model locally to
 `~/models/72saat/gemma4-e4b-72saat-sft-r32-d50v8a-safe-mlx/` then:
 
 ```bash
@@ -169,18 +184,27 @@ Open the notebook on Kaggle:
 The notebook attaches two Kaggle Models as inputs:
 
 - `google/gemma-4` (variation `transformers/gemma-4-e4b-it`, v1)
-- `umutkeltek/gemma4-e4b-72saat-d50v8a-safe` (variation
+- `umutkeltek/72saat-d50v8a-safe` (variation
   `transformers/default`, v1)
+
+The supplementary d50v9-1 checkpoint is also public at
+`umutkeltek/72saat-d50v9-1`, but the Kaggle notebook stays
+on d50v8a-safe because that is the shipped model-plus-kernel path with
+complete end-to-end loader provenance.
 
 Click "Save & Run All". The notebook will:
 
 1. Install minimal dependencies
-2. Load the base model + LoRA adapter
-3. Embed the safety kernel modules inline
-4. Run T021 raw model inference (the BEFORE shot)
-5. Run T021 through `run_kernel_wrapped` (the AFTER shot)
-6. Print side-by-side comparative analysis
-7. Run sibling scenarios (gas-smell danger class)
+2. Embed the safety kernel modules inline
+3. Print the preserved public T021 raw-model failure artifact (the BEFORE shot)
+4. Run T021 through `run_kernel_wrapped` (the AFTER shot)
+5. Print side-by-side comparative analysis
+6. Run sibling scenarios (gas-smell danger class)
+
+Live raw-model inference is available as an optional path by setting
+`SAAT72_RUN_MODEL=1` before running the notebook on a compatible GPU.
+The default notebook run avoids Kaggle GPU hardware variability while
+still reproducing the deterministic kernel proof.
 
 ---
 

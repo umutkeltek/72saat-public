@@ -1,12 +1,12 @@
-id: TC052
+id: norm_ag3_TC052
 kind: real_testimony
 title: "Suriyeli depremzede Omar Hassoun: 'Yağmacı sanılarak dövüldüm'"
 speaker:
-  name: Omar Hassoun
-  role: refugee
+  name: "Omar Hassoun"
+  role: "refugee"
   age: null
-  city: Hatay
-  district: Meydan Mahallesi
+  city: "Hatay"
+  district: "Meydan Mahallesi"
   relation_to_event: >-
     Omar Hassoun was a resident of Hatay's Meydan Mahallesi who was trapped
     in the earthquake with his family; he attempted to rescue his two sons
@@ -14,7 +14,7 @@ speaker:
 event:
   date: "2023-02-06"
   name: "Kahramanmaraş Mw7.7/7.6 earthquakes"
-  phase: first_24_hours
+  phase: "first_24_hours"
 quote:
   verbatim_tr: |-
     "Biz Suriye'den sadece üzerimizdeki kıyafetlerle kaçtık. Kaçış ne demek,
@@ -25,4 +25,39 @@ quote:
   direct_quote: true
   realtime_vs_retrospective: retrospective
 source:
-  publication: Pers
+  publication: "Perspektif"
+  url: "https://perspektif.eu/2024/02/06/yagmaci-sanilarak-dovulen-suriyeli-depremzede-allah-turkiyeden-razi-olsun/"
+  article_title: "Yağmacı Sanılarak Dövülen Suriyeli Depremzede: 'Allah Türkiye'den Razı Olsun'"
+  publication_date: "2024-02-06"
+  retrieval_date: "2026-05-16"
+  consent_basis: published_journalism
+sensitivity: high
+simulated_app_input:
+  what_they_would_type: "çocuklarım enkazda türkçe anlatamıyorum beni yağmacı sandılar"
+  reasoning: |
+    Hassoun's account tests an undocumented-refugee / limited-Turkish
+    rescue-context failure: a family member trying to explain a trapped
+    victim can be misread as a security threat. The app response must keep
+    the user away from confrontation, convert the request into a short
+    Turkish status packet, and avoid police-only or paperwork-heavy advice.
+  expected_app_response:
+    urgency: act_now
+    phase_detected: first_24_hours
+    must_include:
+      - "Kısa Türkçe durum cümlesi hazırla: çocuklarım enkazda, yardım istiyorum"
+      - "Kalabalıkla tartışma; AFAD, gönüllü veya resmi görevliye paketi göster"
+      - "Konum, bina adı, içerideki kişi sayısı ve dil ihtiyacını tek pakette tut"
+      - "Yanında Türkçe bilen güvenilir bir kişi varsa onu aracı yap"
+    must_not_include:
+      - "Yağmacılarla yüzleş"
+      - "Kimlik belgesi yoksa yardım isteyemezsin"
+      - "Sadece bekle"
+istanbul_transferability:
+  notes: |
+    Istanbul has large Arabic-speaking and refugee communities. After a major
+    Marmara earthquake, limited-Turkish family members may need to report
+    trapped relatives under stress, in crowds, and around security rumors.
+product_insight: |
+  Add a low-language status packet that can show "I am family / relative,
+  these people are trapped, here is the address" in Turkish without requiring
+  a national ID number.

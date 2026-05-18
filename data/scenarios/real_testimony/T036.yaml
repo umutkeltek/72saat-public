@@ -55,7 +55,6 @@ simulated_app_input:
       - "TC kimlik numaranızı girin — excludes undocumented"
     expected_tool_calls:
       - "NEEDS_NEW_TOOL:multilingual_packet"
-sensitivity: high
 istanbul_transferability:
   notes: |
     CRITICAL. Istanbul's population includes minorities who may fear

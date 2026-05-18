@@ -22,7 +22,7 @@ the first 72 hours.
 
 ---
 
-## What's on the website (20 sections)
+## What's on the website (15 sections)
 
 1. Hero / one-sentence thesis
 2. The risk frame — Istanbul fault dynamics, NAF progressive rupture
@@ -80,22 +80,11 @@ Each website section is backed by data or code in this repo:
 
 ## Screenshots
 
-The website's hero, district priors, model card T021 proof,
-first-72-hours timeline, and citation registry sections live at:
-
-| File | What it captures |
-|---|---|
-| `docs/media/website-screenshots/01-hero.png` | hero / one-sentence thesis |
-| `docs/media/website-screenshots/02-district-priors.png` | Istanbul 39-district map |
-| `docs/media/website-screenshots/03-model-card-t021.png` | T021 BEFORE/AFTER side-by-side |
-| `docs/media/website-screenshots/04-first-72h-timeline.png` | hour-by-hour timeline |
-| `docs/media/website-screenshots/05-citation-registry.png` | source registry |
-
-> **Note for the maintainer:** the five screenshots above are not
-> committed yet. After the public repo is up, capture them from
-> <https://72saat.pages.dev> at 1440×900 (desktop) and drop them in
-> `docs/media/website-screenshots/`. The README and this doc both
-> reference them by filename.
+The repo commits Kaggle-facing screenshots under `docs/media/`.
+Website screenshots are not committed release evidence; the live
+website remains the canonical public surface for the hero, district
+priors, model-card T021 proof, first-72-hours timeline, and citation
+registry sections.
 
 ---
 

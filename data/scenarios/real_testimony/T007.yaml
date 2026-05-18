@@ -39,7 +39,6 @@ simulated_app_input:
     actual duration. Users will describe a 45-second quake as "forever."
     Phase detection should not rely on user time estimates.
   expected_app_response: null
-sensitivity: low
 istanbul_transferability:
   notes: |
     Time-perception distortion is a universal trauma response. Transferable.

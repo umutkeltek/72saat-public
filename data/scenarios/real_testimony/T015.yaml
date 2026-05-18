@@ -36,7 +36,6 @@ simulated_app_input:
     is for Prepare mode: crib location and "reach time" must be part of
     the household plan. Shock-mode guidance cannot assume anyone is reachable.
   expected_app_response: null
-sensitivity: high
 istanbul_transferability:
   notes: |
     Transferable. The Turkish "bebek odası" convention places infants in

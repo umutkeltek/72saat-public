@@ -59,12 +59,8 @@ export type ReviewStatus = 'ok' | 'pending_clinician' | 'pending_legal' | 'pendi
 
 export type AuthorSource =
   | 'human'
-  | 'human_edited_chatgpt_pro'
-  | 'human_edited_gemini_pro'
-  | 'human_edited_claude_opus'
-  | 'chatgpt_pro'
-  | 'gemini_pro'
-  | 'claude_opus'
+  | 'human_edited_synthetic'
+  | 'synthetic'
   | 'synthetic_blueprint';
 
 export interface GenerationResult {

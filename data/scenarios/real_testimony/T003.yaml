@@ -46,7 +46,6 @@ simulated_app_input:
     must_not_include: []
     expected_tool_calls:
       - "build_family_plan"
-sensitivity: medium
 istanbul_transferability:
   notes: |
     Highly transferable. Istanbul apartment bedrooms and shaking-response patterns

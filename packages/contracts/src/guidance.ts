@@ -30,6 +30,6 @@ export const GuidanceCard = z.object({
   fallback_eligible: z.boolean().default(true),
   effective_date: z.string().optional(),
   last_verified_at: z.string().optional(),
-  review_status: z.enum(['draft', 'reviewed', 'published']).default('draft'),
+  review_status: z.enum(['draft', 'reviewed', 'published', 'shipped']).default('draft'),
 });
 export type GuidanceCard = z.infer<typeof GuidanceCard>;

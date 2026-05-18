@@ -36,7 +36,6 @@ simulated_app_input:
     mode — identifying and documenting alternate access routes
     (balkony, window, roof via adjacent building) is a real planning need.
   expected_app_response: null
-sensitivity: low
 istanbul_transferability:
   notes: |
     Directly applicable. Istanbul high-rises and mid-rises share walls

@@ -55,7 +55,6 @@ simulated_app_input:
     expected_tool_calls:
       - "build_status_packet"
       - "update_status_packet"
-sensitivity: high
 istanbul_transferability:
   notes: |
     HIGHEST RELEVANCE. Bayraklı 2020 is the closest analog we have to

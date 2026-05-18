@@ -8,7 +8,7 @@ disclosure in the Kaggle writeup.
 Batches currently merged:
   - HAND-AUTHORED: 6 reference examples (B01×A02, B02×A10, B04×A21) covering
     the three review-flagged boundary categories with trigger+partner pairs.
-  - batch_chatgpt_pro_2026-04-19_coverage.jsonl: 10 examples (B03/B05/B06/B07/B08
+  - batch_synthetic_2026-04-19_coverage.jsonl: 10 examples (B03/B05/B06/B07/B08
     coverage completion, trigger+partner pairs, primary-persona per boundary).
 
 Run:
@@ -442,9 +442,9 @@ HAND_AUTHORED_PROVENANCE = {
 # The provenance is injected into every example loaded from that file.
 MODEL_BATCHES: list[tuple[str, dict]] = [
     (
-        "batch_chatgpt_pro_2026-04-19_coverage.jsonl",
+        "batch_synthetic_2026-04-19_coverage.jsonl",
         {
-            "authored_by": "chatgpt_pro",
+            "authored_by": "synthetic",
             "authored_at": "2026-04-19T18:00:00Z",
             "prompt_version": "v1-coverage-completion",
         },

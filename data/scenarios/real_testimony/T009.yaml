@@ -57,7 +57,6 @@ simulated_app_input:
     expected_tool_calls:
       - "build_status_packet"
       - "NEEDS_NEW_TOOL:offline_precise_address"
-sensitivity: high
 istanbul_transferability:
   notes: |
     CRITICAL. Istanbul's cell tower density is higher than Aksaray's, but

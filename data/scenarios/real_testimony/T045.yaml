@@ -51,7 +51,6 @@ simulated_app_input:
       - "build_status_packet"
       - "prioritize_household_packet"
       - "NEEDS_NEW_TOOL:third_party_voice_report"
-sensitivity: high
 istanbul_transferability:
   notes: |
     Critical for Istanbul. In a dense earthquake event, neighbors will

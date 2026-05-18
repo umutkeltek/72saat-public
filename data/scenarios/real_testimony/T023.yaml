@@ -57,7 +57,6 @@ simulated_app_input:
       - "Her iki teknik eşdeğerdir — false equivalence"
     expected_tool_calls:
       - "load_guidance_card:shaking_indoors"
-sensitivity: medium
 istanbul_transferability:
   notes: |
     Highly relevant. "Hayat üçgeni" is widely promoted in Turkish social

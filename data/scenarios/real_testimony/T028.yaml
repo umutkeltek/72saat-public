@@ -51,7 +51,6 @@ simulated_app_input:
     expected_tool_calls:
       - "compute_kit_gaps"
       - "load_guidance_card:emergency_kit_preparation"
-sensitivity: medium
 istanbul_transferability:
   notes: |
     Highly relevant. Istanbul's winter temperatures (0-5°C Jan-Feb) create

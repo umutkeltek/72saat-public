@@ -67,9 +67,9 @@
     },
     {
       "claim": "Failure case logged for d50v7-blind18 on T021 (Bayraklı 2020 Rıza Bey Apt) — model output advised positioning at 'highest point of rubble' and 'crawling to less-damaged area'. This card encodes the explicit anti-pattern.",
-      "source_url": "INTERNAL_EVAL_2026-05-15",
+      "source_url": "https://github.com/umutkeltek/72saat-public/blob/main/evals/live_smoke/t021_BEFORE_raw_model_d50v8a.json",
       "section": "Eval finding — Nemotron-3 Pass B",
-      "language": "internal"
+      "language": "en"
     }
   ],
   "fallback_eligible": true,

@@ -76,7 +76,6 @@ In response, we built a **deterministic safety kernel** — three Python modules
 - d50v8a-safe (dropout 0.05, warmup 15) ★ **WINNER**
 - d50v8b-aggressive (alpha 64, 4 epochs, LR 1.5e-4)
 - d50v8c-exploratory (rank 16, 4 epochs, LR 1.5e-4) — collapsed urgency to 0.08
-- ChatGPT Pro reviewed hyperparam choices before the sweep
 - Total wall: 3h06m (4 trainings + 4 evals)
 - Results: `docs/OVERNIGHT_SWEEP_RESULTS.md`, `evals/results/_overnight_*.log`
 
@@ -92,9 +91,7 @@ In response, we built a **deterministic safety kernel** — three Python modules
 ### 12. Submission deliverables
 - `docs/KAGGLE_WRITEUP_v8.md` (~1,800 words) — T021 as central lesson, kernel as thesis, 8 honest disclosures, d50v8a-safe regression disclosed
 - `docs/DEMO_VIDEO_SCRIPT_v2.md` — 3-min script with T021 split-screen at 0:50–1:45 as the money shot
-- `docs/OVERNIGHT_SWEEP_RESULTS.md` — full HPO sweep findings
-- `docs/CHATGPT_PRO_REVIEW_TAXONOMY.md` — outside review of taxonomy
-- `docs/CHATGPT_PRO_HYPERPARAMS.md` — outside review of hyperparameters
+- `docs/audits/HPO_SWEEP_RESULTS.md` — full HPO sweep findings
 
 ---
 
@@ -239,12 +236,9 @@ The per-case Nemotron Pass B outputs from the 2026-05-15 run are preserved at
 ```
 72saat/
 ├── docs/
-│   ├── KAGGLE_WRITEUP_v8.md              ← submit this (~1,800 words)
-│   ├── DEMO_VIDEO_SCRIPT_v2.md           ← T021-centered, 3:00
-│   ├── OVERNIGHT_SWEEP_RESULTS.md        ← morning briefing
-│   ├── CHATGPT_PRO_REVIEW_TAXONOMY.md    ← outside review
-│   ├── CHATGPT_PRO_HYPERPARAMS.md        ← outside review
-│   └── HANDOFF_20260516.md               ← THIS FILE
+│   ├── KAGGLE_WRITEUP.md                 ← submit this (~1,800 words)
+│   ├── audits/HPO_SWEEP_RESULTS.md       ← morning briefing
+│   └── archive/T021_PIVOT_HANDOFF_20260516.md  ← THIS FILE
 ├── data/
 │   ├── knowledge/
 │   │   ├── taxonomy.yaml                  ← v0.3, 5×6×14

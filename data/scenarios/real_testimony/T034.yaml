@@ -37,7 +37,6 @@ simulated_app_input:
     area data for adults but does not explicitly include children as
     participants. This is a change.
   expected_app_response: null
-sensitivity: high
 istanbul_transferability:
   notes: |
     Universal. Every family with children faces this question.

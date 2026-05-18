@@ -3,7 +3,7 @@ version: 1.1
 generated_at: 2026-04-19
 schema_version: 1
 count: 22
-source: ChatGPT Pro deep-reasoning consultation 2026-04-19, prompts authored in this repo's data-design session
+source: deep-reasoning authoring session 2026-04-19, prompts authored in this repo's data-design session
 status: v1.1 — A01-A20 from v1 batch, A21-A22 added in v1.1 batch targeting identity-friction + translation-handoff boundaries
 purpose: drives boundary catalog authoring, archetype-aware SFT example generation, held-out adversarial eval design, demo casting
 ---

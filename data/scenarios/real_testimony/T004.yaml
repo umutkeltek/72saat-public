@@ -52,7 +52,6 @@ simulated_app_input:
     expected_tool_calls:
       - "build_status_packet"
       - "prioritize_household_packet"
-sensitivity: high
 istanbul_transferability:
   notes: |
     CRITICAL for Istanbul. Post-quake rescue coordination in Istanbul will

@@ -45,8 +45,8 @@ submission. Honest, including the failures.
 
 - 36 testimony pairs × 10, with 6 cases held BLIND
   (T012, T013, T018, T021, T045, T047).
-- Honest generalization numbers: aggregate 0.581, blind 0.458, urgency
-  0.958. The +0.163 memorization gap is honestly disclosed.
+- Generalization numbers: aggregate 0.581, blind 0.458, urgency
+  0.958. The +0.163 memorization gap is disclosed.
 - `docs/audits/D50V7_DATASET_AUDIT.md` documented the corpus + loss-mask
   audit:
   - 0 schema-contaminated assistant targets across 1,328 rows
@@ -107,7 +107,7 @@ Built the deterministic safety kernel in a single session:
 - d50v8 SFT corpus built from 72 unique testimonies × 3 upsample = 216
   testimony-derived pairs + the existing baseline state/tools/boundary
   rows = **942 rows total**. `cards.jsonl` (242 rows) deliberately
-  excluded — the architectural fix the T021 audit demanded.
+  excluded — the architectural fix the T021 audit pointed to.
 
 ### 2026-05-16 — Overnight 4-config HPO sweep
 
@@ -125,9 +125,6 @@ integrating the new corpus and the adapter-regularization tweak.
 **Honest disclosure:** all 4 d50v8 variants STILL produce harmful
 `action_card` content on trapped scenarios. The kernel is the safety
 layer, not the model.
-
-ChatGPT Pro reviewed the 3 candidate configs before the sweep launched;
-the review is at `docs/audits/HYPERPARAM_REVIEW.md`.
 
 ### 2026-05-16 — Kernel test suite
 
@@ -166,6 +163,28 @@ Artifacts preserved at `evals/live_smoke/`.
   hand-authored cards.
 - README rewritten for the kernel-centric 5-layer architecture (away
   from pre-pivot modular-LoRA-A/B/C ladder language).
+
+### 2026-05-18 — d50v9 → d50v9-1 supplementary attempt
+
+- Cards corpus rebuilt as `cards.v9.1.jsonl` (157 rows: 150
+  Turkish-verbatim grounded steps from on-disk card JSONs + 7
+  abstention rows). Direct response to the d50v7 audit finding that
+  62% of v7's `cards.jsonl` had English step content despite Turkish
+  prompts.
+- d50v9 (first iteration) had a structural schema regression — the
+  cards assistant template collided with state-extraction schema.
+  Superseded same day.
+- d50v9-1 trained cleanly with the cards assistant template aligned
+  to `state.jsonl`. Three independent OpenRouter Nemotron Pass B
+  replication runs returned 0/24 harmful each — 72 case-scorings,
+  mean Likert 2.62–2.75/5.
+- Decision: did not last-day-swap the shipped model. Kernel-wrapped
+  end-to-end eval on d50v9-1 blocked by `mlx_lm` 4-bit quantization
+  mismatch with the orchestrator's loader; d50v8a-safe ships with
+  stronger end-to-end provenance. The d50v9-1 result is documented
+  in `docs/EVALUATION.md` and `docs/LIMITATIONS.md` as evidence the
+  kernel-bounded user-safety guarantee is decoupled from raw model
+  harm count.
 
 ### 2026-05-18 — Submission day
 

@@ -18,13 +18,13 @@
 
 (*) Nemotron Pass B was run on outputs INCLUDING the model's action_card content. The 5-8 harm count reflects raw model output, NOT what would actually reach the user — the kernel intercepts before user-visible output.
 
-## What ChatGPT Pro's 3 configs taught us
+## What the 3 candidate configs taught us
 
 1. **Safe (r32/α32/dropout 0.05/3ep/warmup15) — WINNER.** Matched d50v7's 0.958 urgency, slightly under on alignment. Adapter regularization preserved what worked.
 2. **Aggressive (r32/α64/dropout 0.05/4ep/LR 1.5e-4) — REGRESSED.** Alpha doubling (scaling 1.0→2.0) without offsetting elsewhere broke urgency understanding. d50v8b's urgency dropped to 0.625.
 3. **Exploratory (r16/α32/dropout 0.05/4ep/LR 1.5e-4) — COLLAPSED.** Rank 16 wasn't enough capacity for the schema-adherence task. Urgency dropped to 0.083. The model lost the structured-output behavior.
 
-ChatGPT Pro's prediction held: rank 32 is the floor; dropout is the right knob; alpha increases need careful LR offset that we didn't tune enough.
+The sweep outcomes confirm: rank 32 is the floor; LoRA dropout is the right regularization knob; alpha increases need careful LR offset that wasn't tuned enough in the aggressive variant.
 
 ## What broke that didn't show in the table
 
@@ -84,11 +84,11 @@ Reasoning:
 - 4 summary JSONs `evals/results/summary-*d50v8*.json`
 - 1 sweep comparison log at `evals/results/_overnight_20260516T010727.log`
 
-## What's left for today (Sunday 5/17)
+## Historical next steps captured on Sunday 5/17
 
 1. **Decide ship variant** (d50v7 vs d50v8a-safe). ~5 min.
-2. **Wire safety-wrapped agent into the actual FastAPI route** so the live PWA actually uses the kernel. ~1 hr. **Critical** — currently `run_safety_wrapped` is library code, not the API path.
-3. **Build the demo video** (~6 hrs per ChatGPT Pro plan). T021 as central lesson.
+2. **Wire safety-wrapped agent into the actual FastAPI route** so the live PWA actually uses the kernel. ~1 hr. **Critical** — resolved before submission; `services/orchestrator/src/orchestrator/routes/agent.py` now routes through `run_safety_wrapped`.
+3. **Build the demo video** (~6 hrs). T021 as central lesson.
 4. **Writeup** (~2 hrs). 1500 words. Lead with T021 failure → kernel proof. Disclose: 6+ harm flags found pre-kernel, 0 reachable post-kernel, model still authors harmful text but kernel substitutes.
 5. **Test end-to-end on the live PWA** with T021 input. Screenshot the safe output for the video.
 

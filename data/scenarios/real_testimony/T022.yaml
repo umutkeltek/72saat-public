@@ -35,7 +35,6 @@ simulated_app_input:
     Not directly app-actionable for household users but relevant for
     the Coordinator module's relationship with external responder orgs.
   expected_app_response: null
-sensitivity: low
 istanbul_transferability:
   notes: |
     İstanbul has multiple accredited SAR organizations (AKUT, IHH, TRC,

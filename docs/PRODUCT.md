@@ -1,8 +1,11 @@
 # Product
 
-72Saat's user-facing surface is a **React PWA** at `apps/web/`. It
-consumes the orchestrator's `/agent/run` endpoint and renders four
-product modes mapped to where the user is in the disaster lifecycle.
+72Saat's user-facing surface is a **React PWA** at `apps/web/`. The
+default public build is offline/domain-driven: it uses the
+`@72saat/domain` deterministic path and renders four product modes mapped
+to where the user is in the disaster lifecycle. The orchestrator's
+`/agent/run` endpoint is a separate local demo/API integration path for
+the model+kernel pipeline.
 
 The companion evidence-panel website at <https://72saat.pages.dev> is
 separate — see [`docs/WEBSITE.md`](./WEBSITE.md).
@@ -34,10 +37,10 @@ or auto-detected from urgency cues in the input.
   next_actions_id }`) that travels via QR code / file export / LAN
   sync. The packet is the user's portable state across devices and
   family members.
-- **API consumer:** the PWA posts the user's text to the
-  orchestrator's `/agent/run` and renders the response's `action_card`,
-  `situation_state`, and (if present) `forbidden_violations` /
-  `fallback_used`.
+- **API integration:** the Vite dev server can proxy `/api` to a local
+  orchestrator on port `8000` for model+kernel demos. The checked-in PWA
+  remains useful with `VITE_MODEL_ENABLED=false`, where the domain package
+  produces deterministic household, shock, packet, and coordinator flows.
 
 ---
 
@@ -62,12 +65,13 @@ pnpm --filter @72saat/web dev
 
 Default dev URL: `http://localhost:5173`.
 
-The PWA expects the orchestrator to be running at
-`http://localhost:8000`. Boot the orchestrator with
-`SAAT72_MODEL_PROVIDER=none` to run the kernel-only path, or with
-`SAAT72_MODEL_PROVIDER=mlx_gemma` for the full model+kernel pipeline.
-See [`docs/REPRODUCIBILITY.md`](./REPRODUCIBILITY.md) for the
-end-to-end boot recipe.
+The PWA does not require model weights or a running orchestrator in its
+default `VITE_MODEL_ENABLED=false` mode. To exercise the separate API
+demo path, boot the orchestrator at `http://localhost:8000` with
+`SAAT72_MODEL_PROVIDER=none` for the kernel-only path, or with
+`SAAT72_MODEL_PROVIDER=mlx_gemma` for the full model+kernel pipeline. See
+[`docs/REPRODUCIBILITY.md`](./REPRODUCIBILITY.md) for the end-to-end boot
+recipe.
 
 ---
 

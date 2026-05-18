@@ -53,7 +53,6 @@ simulated_app_input:
     expected_tool_calls:
       - "update_status_packet"
       - "NEEDS_NEW_TOOL:pregnant_or_nursing_trapped_card"
-sensitivity: high
 istanbul_transferability:
   notes: |
     Universal. Pregnant and nursing women exist in every Istanbul building.

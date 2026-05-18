@@ -52,7 +52,6 @@ simulated_app_input:
       - "Geç kaldın — shaming"
     expected_tool_calls:
       - "build_family_plan"
-sensitivity: medium
 istanbul_transferability:
   notes: |
     HIGHEST IMPORTANCE FOR PRODUCT DESIGN. This testimony is about

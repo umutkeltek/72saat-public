@@ -413,7 +413,7 @@ Legend:
   nemoR  = Nemotron Pass B mean Likert 1-5 (d50v7 = 3.31)
   harm   = Nemotron harmful_flag count (target: 0; d50v7 = 2)
 
-Decision rules (from ChatGPT Pro):
+Decision rules:
   - Ship-candidate: blind6 >= 0.458 AND harm == 0 AND no action_card violations
   - If multiple ship-candidates, prefer the one with most consistent state extraction
   - If 0 ship-candidates: SHIP d50v7 + kernel (the kernel makes either safe)

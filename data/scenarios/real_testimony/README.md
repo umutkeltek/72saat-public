@@ -79,12 +79,9 @@ When this archive is referenced publicly (demo video, Kaggle writeup, GitHub), w
 ```
 real_testimony/
   README.md                  <- this file
-  MANIFEST.yaml              <- index of all testimonies
-  T001-T0XX.yaml             <- one file per testimony
-  sources/
-    T001-source.md           <- clipped source excerpt with URL, retrieval date
-  videos/
-    V001-transcript.md       <- transcripts we produced or extracted
+  MANIFEST.yaml              <- public archive counts + hand-curated source index
+  T001-T050.yaml             <- 50 hand-curated testimony records
+  _crawled/*.yaml            <- 141 crawled testimony records
 ```
 
 ### Testimony schema (superset of seed scenario schema)
@@ -140,17 +137,16 @@ product_insight: |
 
 ## Current status
 
-| Batch | Source type | Count | Status |
-|---|---|---|---|
-| 1 | Feb 2023 journalism (Hürriyet, Gazete Oksijen, Malatya Haber, Yeni Urfa) | 20 | drafting |
-| 2 | Feb 2023 video interviews (YouTube + official channels) | TBD | pending |
-| 3 | Feb 2023 documentaries (Kalanların Hikayesi et al.) | TBD | pending |
-| 4 | Feb 2023 academic tweet analysis | TBD | pending |
-| 5 | 1999 Gölcük oral histories | TBD | pending |
-| 6 | 2020 İzmir first-person accounts | TBD | pending |
-| 7 | Istanbul drill/preparedness interviews | TBD | pending |
+| Subset | Source type | Count | Status |
+|---|---|---:|---|
+| Hand-curated | Published journalism, video/article interviews, and public oral histories | 50 | published |
+| Crawled | Public cross-jurisdiction testimony sweep | 141 | published |
+| **Total** | Public testimony records with source URL + consent basis | **191** | validated by `make data` |
 
-Target: ≥50 testimonies across ≥15 sources by hackathon submission (2026-05-18).
+The original hackathon target was 50 testimonies across at least 15
+sources. The public archive now ships 191 records. Run `make data` from
+the repo root to validate strict YAML parsing, unique ids, source URLs,
+consent basis, quote metadata, and SFT provenance links.
 
 ---
 

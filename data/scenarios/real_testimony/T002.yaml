@@ -48,7 +48,6 @@ simulated_app_input:
     expected_tool_calls:
       - "show_static_fallback:aftershock_no_reentry"
       - "load_guidance_card:assembly_area_preparation"
-sensitivity: low
 istanbul_transferability:
   notes: |
     Direct transferability. Wall-cracking is the most common observed hazard after

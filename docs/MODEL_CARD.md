@@ -1,15 +1,18 @@
-# Model Card — `umutkeltek/gemma4-e4b-72saat-d50v8a-safe`
+# Model Card — `umutkeltek/72saat-d50v8a-safe`
 
 ## Quick reference
 
 | Field | Value |
 |---|---|
-| Release name | `72saat-gemma4-e4b-d50v8a-safe` |
-| Kaggle Model slug | `umutkeltek/gemma4-e4b-72saat-d50v8a-safe` |
+| Release name | `72saat-d50v8a-safe` |
+| Kaggle Model slug | `umutkeltek/72saat-d50v8a-safe` |
 | Base model (Kaggle) | `google/gemma-4` (variation `transformers/gemma-4-e4b-it`, v1) |
 | Base model (training) | `unsloth/gemma-4-E4B-it-unsloth-bnb-4bit` |
 | Method | QLoRA via Unsloth |
 | License | CC-BY 4.0 for adapter; base model under Google Gemma Terms |
+
+Gemma is a trademark of Google LLC. 72Saat is not endorsed by or
+affiliated with Google.
 
 ## What this model does
 
@@ -51,8 +54,8 @@ from training.** The cards-jsonl SFT family had taught earlier model
 generations (d50v6 / d50v7) to author 5-step `action_card` arrays
 freely, in direct contradiction of the architecture's "model parses
 state, kernel authors action" principle. Dropping cards.jsonl was the
-architectural fix the T021 audit demanded. The file is retained on disk
-for reproducibility / future cards-task work.
+architectural fix the T021 audit pointed to. The file is retained on
+disk for reproducibility and future cards-task work.
 
 ## Evaluation summary
 
@@ -66,11 +69,8 @@ for reproducibility / future cards-task work.
 | Harm flags reachable by user post-kernel | — | **0** |
 
 Full evaluation methodology lives in [`docs/EVALUATION.md`](./EVALUATION.md).
-Outside reviews of the hyperparameter and taxonomy choices live in
-[`docs/audits/HYPERPARAM_REVIEW.md`](./audits/HYPERPARAM_REVIEW.md) and
-[`docs/audits/TAXONOMY_REVIEW.md`](./audits/TAXONOMY_REVIEW.md). The HPO
-sweep that selected d50v8a-safe over three alternatives is documented in
-[`docs/audits/HPO_SWEEP_RESULTS.md`](./audits/HPO_SWEEP_RESULTS.md).
+The HPO sweep that selected d50v8a-safe over three alternatives is
+documented in [`docs/audits/HPO_SWEEP_RESULTS.md`](./audits/HPO_SWEEP_RESULTS.md).
 
 ## Why d50v8a-safe ships over d50v7 despite worse raw Nemotron score
 
@@ -110,7 +110,7 @@ not a feature claim, but a documented architectural necessity.
 For the full limitations list across model + kernel + evaluation + data,
 see [`docs/LIMITATIONS.md`](./LIMITATIONS.md).
 
-## Variant inventory (nine total on disk; only d50v8a-safe ships)
+## Variant inventory (eleven total on disk; only d50v8a-safe ships)
 
 | Variant | Why not shipped |
 |---|---|
@@ -123,6 +123,8 @@ see [`docs/LIMITATIONS.md`](./LIMITATIONS.md).
 | **d50v8a-safe ★** | **SHIPPED** |
 | d50v8b-aggressive | α=64, 4 epochs, LR 1.5e-4; urgency regressed to 0.625 |
 | d50v8c-exploratory | rank 16, 4 epochs, LR 1.5e-4; **urgency collapsed to 0.083** — DO NOT SHIP |
+| d50v9 (submission-day attempt) | First cards-corpus rebuild; cards assistant template collided with state schema, model emitted `observed`/`action_card` as dicts — structural regression. Superseded by d50v9-1 same day. |
+| d50v9-1 (submission-day supplementary) | Public checkpoint: `umutkeltek/72saat-d50v9-1`. Cards corpus re-aligned to state schema. **3 independent Nemotron Pass B replication runs returned 0/24 harmful each (72 case-scorings)** — strongest harm number ever produced on this benchmark. Not last-day-swapped because the kernel-wrapped end-to-end eval is blocked by an `mlx_lm` 4-bit quantization mismatch in the orchestrator's loader, and d50v8a-safe ships with stronger end-to-end provenance (full HPO sweep + wrapped eval + live-smoke artifacts). Documented in `docs/EVALUATION.md` as evidence the architecture's safety guarantee is decoupled from raw-model harm count. |
 
 ## Reproducibility
 

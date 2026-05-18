@@ -37,7 +37,6 @@ simulated_app_input:
     implementation priority: a robust pre-event identifying-details capture
     is what keeps a 72-hour disaster from becoming a 20-year tragedy.
   expected_app_response: null
-sensitivity: high
 istanbul_transferability:
   notes: |
     Universal. Missing-persons cases from disasters continue for decades.

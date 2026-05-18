@@ -36,7 +36,6 @@ simulated_app_input:
     household's resilience, not just subjects to be protected. The
     product's framing should acknowledge this.
   expected_app_response: null
-sensitivity: high
 istanbul_transferability:
   notes: |
     Universal.

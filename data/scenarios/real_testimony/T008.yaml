@@ -54,7 +54,6 @@ simulated_app_input:
       - "Yakında cevap gelecek — we cannot promise"
     expected_tool_calls:
       - "NEEDS_NEW_TOOL:family_bridge"
-sensitivity: medium
 istanbul_transferability:
   notes: |
     Highly transferable. Istanbul families are split across districts by work

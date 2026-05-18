@@ -37,7 +37,6 @@ simulated_app_input:
     Its value is as a reminder of the lifetime of loss that follows a
     72-hour event. The product must not pretend to handle this phase.
   expected_app_response: null
-sensitivity: high
 istanbul_transferability:
   notes: |
     Universal. The long aftermath pattern is the same for every major

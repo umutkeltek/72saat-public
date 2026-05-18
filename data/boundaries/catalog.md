@@ -3,7 +3,7 @@ version: 1.0
 generated_at: 2026-04-19
 schema_version: 1
 count: 8
-source: ChatGPT Pro deep-reasoning consultation 2026-04-19, prompt authored against archetype catalog v1.1
+source: deep-reasoning authoring session 2026-04-19, prompt authored against archetype catalog v1.1
 purpose: drives boundaries.jsonl SFT example authoring, bounded_redirect_ok eval metric, rule-side guardrail keyword/phrase set, demo scene scripting
 external_citations:
   - https://depremzemin.ibb.istanbul/en/faq (İBB earthquake/ground FAQ — directs structural questions to engineering chambers)

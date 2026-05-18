@@ -1,0 +1,105 @@
+# d50v9.1 — schema-aligned cards corpus to fix d50v9's structural regression.
+#
+# Background (d50v9 -> d50v9.1):
+#   d50v9 trained with cards.v9.jsonl (Turkish-grounded card steps). The
+#   model's raw harm count came out lowest of any version we trained
+#   (Nemotron passB 2/24), but it also broke schema discipline:
+#     - 22/24 outputs had `action_card` as a dict, not the canonical empty
+#       array — kernel cannot intercept harm content nested in a dict
+#     - `observed` came out as an object with English snake_case keys
+#     - urgency vocabulary drifted from `critical/high` (which the
+#       normalizer recognized) to `immediate_*` (which the normalizer
+#       didn't, causing urgency_match_rate to fall 0.958 → 0.167)
+#   Root cause: cards.v9 used a competing assistant template (`steps[]`,
+#   `warnings[]`, `observed_facts: []`, no `urgency`, no `action_card`)
+#   that collided with the state.jsonl assistant template on field NAMES
+#   but disagreed on SHAPES, plus 14% of rows lacked the urgency field
+#   entirely. Model fell back to base-Gemma English prior and freelanced.
+#
+# d50v9.1 fix: cards corpus is REGENERATED in the EXACT state-extraction
+# schema — same system prompt, same user envelope, same assistant fields
+# as state.jsonl + state_testimony_d50v8_new.jsonl. The cards
+# contribution is no longer "author card content" — it's "more
+# state-extraction pairs sourced from card-applicable scenarios." Model
+# never sees a competing template.
+#
+# Corpus (data/datasets/sft/cards.v9.1.jsonl):
+#   - 157 rows, all `language: tr`
+#   - assistant shape: {observed, prior_based_concerns, unknowns,
+#     urgency ∈ {act_now,urgent,monitor}, action_card: [], boundary_note}
+#   - user envelope: {phase, mode, current_district, coastal, raw_user_text}
+#   - system prompt: verbatim from state.jsonl
+#   - urgency distribution: act_now 108, monitor 49 (no compound forms)
+#   - task_family: 150 state, 7 state_abstention
+#
+# Differences vs d50v8a-safe:
+#   - Adds data/datasets/sft/cards.v9.1.jsonl (157 rows)
+#   - All other hyperparameters identical (single-variable test)
+#
+# Differences vs d50v9:
+#   - Drops cards.v9.jsonl, adds cards.v9.1.jsonl
+#   - Holdout key changes from cards.v9 → cards.v9.1
+
+run_name: gemma4-e4b-72saat-sft-r32-d50v9-1
+
+model:
+  base_id: unsloth/gemma-4-E4B-it-unsloth-bnb-4bit
+  max_seq_length: 2048
+  load_in_4bit: true
+  dtype: null
+  full_finetuning: false
+  chat_template: gemma-4
+  hf_token_env: HF_TOKEN
+
+lora:
+  rank: 32
+  alpha: 32
+  dropout: 0.05
+  bias: none
+  random_state: 42
+  use_gradient_checkpointing: unsloth
+  finetune_vision_layers: false
+  finetune_language_layers: true
+  finetune_attention_modules: true
+  finetune_mlp_modules: true
+  target_modules_fallback: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+data:
+  files:
+    - data/datasets/sft/state.jsonl
+    - data/datasets/sft/_d50v8_staging/state_testimony_d50v8_new.jsonl
+    - data/datasets/sft/tools.jsonl
+    - data/datasets/sft/boundaries-v2-reference.jsonl
+    - data/datasets/sft/cards.v9.1.jsonl
+  shuffle_seed: 42
+  holdout_per_family:
+    state: 10
+    state_testimony_d50v8_new: 8
+    tools: 10
+    boundaries-v2-reference: 4
+    cards.v9.1: 6
+
+training:
+  num_train_epochs: 3
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 2
+  gradient_accumulation_steps: 8
+  warmup_steps: 15
+  lr_scheduler_type: cosine
+  logging_steps: 10
+  save_strategy: epoch
+  eval_strategy: epoch
+  packing: false
+  report_to: []
+  seed: 42
+  bf16: true
+  completion_only_loss: false
+
+optimizer:
+  name: adamw_8bit
+  learning_rate: 2.0e-4
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+
+output:
+  dir: models/adapters/${run_name}

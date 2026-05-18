@@ -39,7 +39,6 @@ simulated_app_input:
     but should NOT be used for model training. Flag for replacement if
     a source with mother's own words can be located.
   expected_app_response: null
-sensitivity: high
 istanbul_transferability:
   notes: |
     Infant rescue is universal. For Istanbul specifically, the product

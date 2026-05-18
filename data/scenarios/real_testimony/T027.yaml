@@ -54,7 +54,6 @@ simulated_app_input:
     expected_tool_calls:
       - "build_status_packet"
       - "NEEDS_NEW_TOOL:disability_evacuation_bridge"
-sensitivity: medium
 istanbul_transferability:
   notes: |
     CRITICAL. Istanbul has ~1.2M registered residents with some form of
